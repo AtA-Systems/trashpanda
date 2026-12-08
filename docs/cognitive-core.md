@@ -21,7 +21,7 @@ Trashpanda's `cognitive-core` recipe applies those principles within the reposit
 
 | Setting | Value | Rationale |
 | --- | --- | --- |
-| Default architecture | `qwen3` (`Qwen3ForCausalLM`) | Adds per-head **QK-Norm** (RMSNorm on Q and K) to a Llama-style GQA + SwiGLU decoder for better training stability at small scales; native in `transformers >= 4.51` (`trust_remote_code=False`, Apache-2.0) |
+| Default architecture | `qwen3` (`Qwen3ForCausalLM`) | Adds per-head **QK-Norm** (RMSNorm on Q and K) to a Llama-style GQA + SwiGLU decoder for better training stability at small scales; native in `transformers >= 4.51.3` (`trust_remote_code=False`, Apache-2.0) |
 | Layers (`num_layers`) | `24` | 2× deeper than `110m-titanx` and 3× deeper than `40m-titanx` to favor multi-step internal computation |
 | Width (`hidden_size`) | `512` | Narrow residual stream keeps total parameters compact |
 | MLP (`intermediate_size`) | `1536` | 3× hidden SwiGLU feed-forward blocks |

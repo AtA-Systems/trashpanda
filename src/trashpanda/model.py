@@ -38,7 +38,7 @@ def _require_model_dependencies() -> None:
         or Qwen3Config is None
         or Qwen3ForCausalLM is None
     ):
-        raise RuntimeError("model construction requires torch and transformers>=4.51")
+        raise RuntimeError("model construction requires torch and transformers>=4.51.3")
 
 
 def _make_llama_config(config: ModelConfig) -> Any:
