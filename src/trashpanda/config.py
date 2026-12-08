@@ -350,14 +350,15 @@ def _recipes() -> dict[str, Config]:
     }
 
 
-def model_recipe(name: str, architecture: str = "llama") -> Config:
-    """Return a supported recipe with an explicitly selected architecture."""
-    if architecture not in MODEL_ARCHITECTURES:
-        raise ValueError(f"unsupported model architecture {architecture!r}; choose {', '.join(MODEL_ARCHITECTURES)}")
+def model_recipe(name: str, architecture: str | None = None) -> Config:
+    """Return a supported recipe with an explicitly selected (or recipe-default) architecture."""
     base = get_recipe(name)
-    if architecture == "gpt2" and name != "tiny":
+    selected = base.model.architecture if architecture is None else architecture
+    if selected not in MODEL_ARCHITECTURES:
+        raise ValueError(f"unsupported model architecture {selected!r}; choose {', '.join(MODEL_ARCHITECTURES)}")
+    if selected == "gpt2" and name != "tiny":
         raise ValueError("gpt2 only supports the tiny recipe")
-    return replace(base, model=replace(base.model, architecture=architecture))
+    return replace(base, model=replace(base.model, architecture=selected))
 
 
 def get_recipe(name: str) -> Config:

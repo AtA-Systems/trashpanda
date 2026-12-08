@@ -49,6 +49,8 @@ def test_cognitive_core_recipe():
     assert core.model.tie_embeddings is True
     assert core.parameter_count == 88_763_904
     assert (core.training.precision, core.training.device) == ("bf16", "cuda")
+    assert model_recipe("cognitive-core").model.architecture == "qwen3"
+    assert model_recipe("tiny").model.architecture == "llama"
     assert model_recipe("cognitive-core", "llama").parameter_count == 88_760_832
     assert config_from_dict(core.to_dict()).model.architecture == "qwen3"
     with pytest.raises(ValueError, match="only supports"):

@@ -2,7 +2,7 @@
 """Bounded smoke test for an installed Trashpanda distribution.
 
 The script intentionally runs outside the source checkout in release CI. It
-uses only generated text and validates both model adapters plus federation.
+uses only generated text and validates all model adapters plus federation.
 """
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ def main() -> int:
         validation = root / "validation.jsonl"
         train.write_text("".join(json.dumps({"text": " ".join(f"w{i % 29}" for i in range(256))}) + "\n" for _ in range(8)), encoding="utf-8")
         validation.write_text(json.dumps({"text": " ".join(f"w{i % 29}" for i in range(128))}) + "\n", encoding="utf-8")
-        for architecture in ("llama", "gpt2"):
+        for architecture in ("llama", "gpt2", "qwen3"):
             prepared = root / f"prepared-{architecture}"
             run("prepare", "--model", architecture, "--recipe", "tiny", "--train", str(train), "--validation", str(validation), "--output", str(prepared), cwd=root)
             run_dir = root / f"run-{architecture}"

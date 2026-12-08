@@ -399,8 +399,7 @@ def _main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.command == "prepare":
-        base = load_config(args.recipe)
-        config = model_recipe(args.recipe, args.model or base.model.architecture)
+        config = model_recipe(args.recipe, args.model)
         tokenizer = _tokenizer_for(config, args.tokenizer)
         result = prepare_splits(
             args.output,
