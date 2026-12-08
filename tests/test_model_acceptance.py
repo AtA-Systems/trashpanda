@@ -21,7 +21,7 @@ def _write_inputs(root: Path) -> tuple[Path, Path]:
     return train, validation
 
 
-@pytest.mark.parametrize("architecture", ["llama", "gpt2"])
+@pytest.mark.parametrize("architecture", ["llama", "gpt2", "qwen3"])
 def test_cli_lifecycle_is_architecture_specific_and_portable(tmp_path: Path, architecture: str):
     train_input, validation_input = _write_inputs(tmp_path)
     prepared = tmp_path / f"prepared-{architecture}"

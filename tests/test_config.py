@@ -40,6 +40,21 @@ def test_small_single_gpu_recipe():
     assert laptop.training.checkpoint_interval == 1000
 
 
+def test_cognitive_core_recipe():
+    core = get_recipe("cognitive-core")
+    assert core.model.architecture == "qwen3"
+    assert (core.model.num_layers, core.model.hidden_size, core.model.intermediate_size) == (24, 512, 1536)
+    assert (core.model.num_attention_heads, core.model.kv_heads) == (8, 2)
+    assert core.model.context_length == 2048
+    assert core.model.tie_embeddings is True
+    assert core.parameter_count == 88_763_904
+    assert (core.training.precision, core.training.device) == ("bf16", "cuda")
+    assert model_recipe("cognitive-core", "llama").parameter_count == 88_760_832
+    assert config_from_dict(core.to_dict()).model.architecture == "qwen3"
+    with pytest.raises(ValueError, match="only supports"):
+        model_recipe("cognitive-core", "gpt2")
+
+
 def test_strict_flat_overrides_and_precedence():
     config = load_config("tiny", overrides={"token_budget": 248, "repeat_data": False})
     assert config.training.token_budget == 248
@@ -65,6 +80,10 @@ def test_model_selection_is_explicit_and_round_trips():
         "model": {key: value for key, value in gpt2.to_dict()["model"].items() if key != "architecture"},
     }
     assert config_from_dict(legacy).model.architecture == "llama"
+    qwen3 = model_recipe("tiny", "qwen3")
+    assert qwen3.model.architecture == "qwen3"
+    assert qwen3.model.parameter_count() == get_recipe("tiny").parameter_count + 2 * 2 * (32 // 4)
+    assert config_from_dict(qwen3.to_dict()).model.architecture == "qwen3"
     try:
         model_recipe("300m-a100", "gpt2")
     except ValueError as exc:

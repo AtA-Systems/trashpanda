@@ -9,8 +9,9 @@ implemented together.
 
 | Model | Selectors | Recipes | Initialization | Tokenizer and test scope |
 | --- | --- | --- | --- | --- |
-| Llama | `--model llama` (default) | `tiny`, `300m-a100`, `40m-titanx`, `110m-titanx`, `22m-gtx1060` | Scratch initialization through `LlamaForCausalLM` | Project-owned 32-token WordLevel tokenizer for `tiny`; pinned Mistral tokenizer for `300m-a100`, `40m-titanx` and `22m-gtx1060` (40.5M- and 22.5M-parameter FP32 recipes sized for one 12 GB or 6 GB GPU, and a 109.5M-parameter FP32 recipe for two 12 GB GPUs that shares the 40M recipe's shards; GPU evidence is limited to a 20-update `22m-gtx1060` run, see the [small GPU guide](small-gpu.md)); tiny CPU workflow is CI-safe |
+| Llama | `--model llama` (default for non-cognitive-core recipes) | `tiny`, `300m-a100`, `40m-titanx`, `110m-titanx`, `22m-gtx1060`, `cognitive-core` | Scratch initialization through `LlamaForCausalLM` | Project-owned 32-token WordLevel tokenizer for `tiny`; pinned Mistral tokenizer for `300m-a100`, `40m-titanx`, `110m-titanx`, `22m-gtx1060`, and `cognitive-core` (see the [small GPU guide](small-gpu.md) and [cognitive core guide](cognitive-core.md)); tiny CPU workflow is CI-safe |
 | GPT-2 | `--model gpt2` | `tiny` | Scratch initialization through `GPT2LMHeadModel` | Project-owned 32-token WordLevel tokenizer; context 32; FP32 CPU workflow is CI-safe |
+| Qwen3 | `--model qwen3` (default for `cognitive-core`) | `tiny`, `cognitive-core`, `300m-a100`, `40m-titanx`, `110m-titanx`, `22m-gtx1060` | Scratch initialization through `Qwen3ForCausalLM` | Project-owned 32-token WordLevel tokenizer for `tiny`; pinned Mistral 32k tokenizer for GPU recipes including the deep-and-thin ~88.8M `cognitive-core` recipe ([Cognitive core](cognitive-core.md)); requires `transformers>=4.51`; tiny CPU workflow is CI-safe |
 
 For example, select GPT-2 while preparing and training the tiny fixture:
 
@@ -21,7 +22,7 @@ trashpanda train --model gpt2 --recipe tiny \
   --data prepared-gpt2/ --output run-gpt2/ --tokens 744
 ```
 
-Both implemented models are randomly initialized demonstration/training
+All implemented models are randomly initialized demonstration/training
 recipes. “Implemented” does not mean that Trashpanda ships pretrained weights,
 claims model quality, or accepts arbitrary remote Hugging Face code. Resume,
 evaluation, sampling, export, and checkpoint identity are derived from the

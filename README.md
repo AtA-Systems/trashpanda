@@ -8,19 +8,19 @@ practical workflow for selecting a model, training it, and delivering weights
 with inspectable provenance, not another PyTorch or Hugging Face replacement.
 
 **Today:** an experimental single-machine causal-LM training foundation with
-CLI-selectable tiny Llama and GPT-2 architectures, plus an offline-first,
-inspectable provenance bundle and a local, synthetic-data federated training
-prototype. Provenance records are evidence
-mechanisms, not a delivered certification, legal conclusion, safety verdict, or
-privacy guarantee. [Read the vision and boundaries →](docs/vision.md)
+CLI-selectable Llama, GPT-2, and Qwen3 architectures (including a deep-and-thin
+`cognitive-core` recipe), plus an offline-first, inspectable provenance bundle
+and a local, synthetic-data federated training prototype. Provenance records
+are evidence mechanisms, not a delivered certification, legal conclusion,
+safety verdict, or privacy guarantee. [Read the vision and boundaries →](docs/vision.md)
 
 ## What is implemented
 
 | Capability | Current scope and implementation details |
 | --- | --- |
 | Local data preparation | Separate train/validation JSONL → token shards, counts, and integrity hashes. [How data flows](docs/implementation/data.md) |
-| Training and checkpoint state | Tiny Llama and GPT-2 recipes selected with `--model`, token-budgeted PyTorch training, model/optimizer/RNG/sampler saves and resume support. [Supported models](docs/models.md) · [How training and recovery work—and their limits](docs/implementation/training.md) |
-| CLI-selectable models | `--model llama` and `--model gpt2` use explicit native Hugging Face adapters; architecture identity is retained through checkpoints, resume, evaluation, and export. [Supported models](docs/models.md) |
+| Training and checkpoint state | Llama, GPT-2, and Qwen3 recipes selected with `--model` (including the deep-and-thin `cognitive-core` recipe), token-budgeted PyTorch training, model/optimizer/RNG/sampler saves and resume support. [Supported models](docs/models.md) · [Cognitive core](docs/cognitive-core.md) · [How training and recovery work—and their limits](docs/implementation/training.md) |
+| CLI-selectable models | `--model llama`, `--model gpt2`, and `--model qwen3` use explicit native Hugging Face adapters; architecture identity is retained through checkpoints, resume, evaluation, and export. [Supported models](docs/models.md) |
 | Evaluation and model export | Loss/perplexity, sampling, and native Hugging Face model/tokenizer files, checked against the checkpoint with `scripts/run_export.py --check`. [How evaluation and export work](docs/implementation/export.md) |
 | Container images | `pascal` (CUDA 12.6) and `modern` (CUDA 13.0) images from one Dockerfile, a host test script through transformers and vLLM, CI publishing to GHCR, and Hugging Face publishing for exports. [Containers](docs/containers.md) |
 | Provenance-carrying checkpoints/exports | Versioned input/preparation/run/evaluation/artifact records, canonical identities, payload hashes, offline verification, and native HF export bundles. Adopters still provide policy/trust and interpret claims. [Implementation contract](docs/implementation/provenance.md) |
@@ -67,6 +67,8 @@ The [roadmap](docs/roadmap/README.md) tracks remaining first-model work.
 - [Small local GPU guide](docs/small-gpu.md): install, prepare, train, and resume the
   `22m-gtx1060` and `40m-titanx` recipes on consumer NVIDIA cards, and split each
   update across several cards with `--gpus`.
+- [Cognitive core guide](docs/cognitive-core.md): the deep-and-thin `cognitive-core`
+  recipe and native `--model qwen3` adapter (`Qwen3ForCausalLM`).
 - [Offline provenance fixture](docs/getting-started.md#run-the-offline-provenance-fixture):
   two synthetic sources, a real 100-parameter CPU model, resume evidence, and
   relocatable verification.

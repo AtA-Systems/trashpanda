@@ -9,7 +9,14 @@ from .config import ModelConfig
 try:  # Keep config/prepare usable in a minimal source checkout.
     import torch
     import torch.nn.functional as F
-    from transformers import GPT2Config, GPT2LMHeadModel, LlamaConfig, LlamaForCausalLM
+    from transformers import (
+        GPT2Config,
+        GPT2LMHeadModel,
+        LlamaConfig,
+        LlamaForCausalLM,
+        Qwen3Config,
+        Qwen3ForCausalLM,
+    )
 except ImportError:  # pragma: no cover
     torch = None  # type: ignore
     F = None  # type: ignore
@@ -17,11 +24,21 @@ except ImportError:  # pragma: no cover
     GPT2LMHeadModel = None  # type: ignore
     LlamaConfig = None  # type: ignore
     LlamaForCausalLM = None  # type: ignore
+    Qwen3Config = None  # type: ignore
+    Qwen3ForCausalLM = None  # type: ignore
 
 
 def _require_model_dependencies() -> None:
-    if torch is None or LlamaConfig is None or LlamaForCausalLM is None or GPT2Config is None or GPT2LMHeadModel is None:
-        raise RuntimeError("model construction requires torch and transformers")
+    if (
+        torch is None
+        or LlamaConfig is None
+        or LlamaForCausalLM is None
+        or GPT2Config is None
+        or GPT2LMHeadModel is None
+        or Qwen3Config is None
+        or Qwen3ForCausalLM is None
+    ):
+        raise RuntimeError("model construction requires torch and transformers>=4.51")
 
 
 def _make_llama_config(config: ModelConfig) -> Any:
@@ -82,6 +99,39 @@ def _make_gpt2_config(config: ModelConfig) -> Any:
     return hf_config
 
 
+def _make_qwen3_config(config: ModelConfig) -> Any:
+    kwargs = dict(
+        vocab_size=config.vocab_size,
+        hidden_size=config.hidden_size,
+        intermediate_size=config.intermediate_size,
+        num_hidden_layers=config.num_layers,
+        num_attention_heads=config.num_attention_heads,
+        num_key_value_heads=config.kv_heads,
+        head_dim=config.hidden_size // config.num_attention_heads,
+        max_position_embeddings=config.context_length,
+        rms_norm_eps=config.rms_norm_eps,
+        tie_word_embeddings=config.tie_embeddings,
+        attention_bias=False,
+        attention_dropout=0.0,
+        rope_theta=1_000_000.0,
+        hidden_act="silu",
+        initializer_range=0.02,
+        use_sliding_window=False,
+        bos_token_id=1,
+        eos_token_id=2,
+        pad_token_id=None,
+    )
+    try:
+        hf_config = Qwen3Config(attn_implementation="sdpa", **kwargs)
+    except TypeError:  # transformers releases before the public constructor kwarg
+        hf_config = Qwen3Config(**kwargs)
+    hf_config._attn_implementation = "sdpa"
+    hf_config.attn_implementation = "sdpa"
+    hf_config.use_cache = False
+    hf_config.context_length = config.context_length
+    return hf_config
+
+
 def make_hf_config(config: ModelConfig) -> Any:
     """Build the native Transformers config for the selected architecture."""
     _require_model_dependencies()
@@ -89,6 +139,8 @@ def make_hf_config(config: ModelConfig) -> Any:
         return _make_llama_config(config)
     if config.architecture == "gpt2":
         return _make_gpt2_config(config)
+    if config.architecture == "qwen3":
+        return _make_qwen3_config(config)
     raise ValueError(f"unsupported model architecture {config.architecture!r}")
 
 
@@ -97,6 +149,8 @@ def _model_class(architecture: str) -> Any:
         return LlamaForCausalLM
     if architecture == "gpt2":
         return GPT2LMHeadModel
+    if architecture == "qwen3":
+        return Qwen3ForCausalLM
     raise ValueError(f"unsupported model architecture {architecture!r}")
 
 
@@ -151,6 +205,7 @@ TinyLanguageModel = LlamaForCausalLM
 
 __all__ = [
     "GPT2Config", "GPT2LMHeadModel", "LlamaConfig", "LlamaForCausalLM",
+    "Qwen3Config", "Qwen3ForCausalLM",
     "TinyLanguageModel", "TransformerLM", "build_model", "causal_loss",
     "count_parameters", "make_hf_config",
 ]

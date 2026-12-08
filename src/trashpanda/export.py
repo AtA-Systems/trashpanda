@@ -38,7 +38,11 @@ def export_hf(
 ) -> Path:
     """Call the real HF ``save_pretrained`` path for the selected adapter."""
     _require_torch()
-    expected_class = {"llama": "LlamaForCausalLM", "gpt2": "GPT2LMHeadModel"}[config.model.architecture]
+    expected_class = {
+        "llama": "LlamaForCausalLM",
+        "gpt2": "GPT2LMHeadModel",
+        "qwen3": "Qwen3ForCausalLM",
+    }[config.model.architecture]
     if not hasattr(model, "save_pretrained") or model.__class__.__name__ != expected_class:
         raise TypeError(f"export_hf requires the selected {config.model.architecture} model ({expected_class})")
     output = Path(output_dir)

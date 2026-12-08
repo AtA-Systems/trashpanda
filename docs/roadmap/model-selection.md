@@ -1,9 +1,10 @@
 # Roadmap: select supported models through the CLI
 
-**Status: partially implemented.** The CLI supports two explicit scratch
-architectures: `--model llama` and `--model gpt2`. Llama supports `tiny` and
-`300m-a100`; GPT-2 currently supports `tiny` only. Both use the shared training,
-checkpoint, provenance, evaluation, sampling, export, and offline CPU contracts.
+**Status: partially implemented.** The CLI supports three explicit scratch
+architectures: `--model llama`, `--model gpt2`, and `--model qwen3`. Llama and
+Qwen3 support `tiny`, `cognitive-core`, and the GPU recipes; GPT-2 currently
+supports `tiny` only. All three use the shared training, checkpoint,
+provenance, evaluation, sampling, export, and offline CPU contracts.
 
 [Roadmap](README.md) · [Comparisons](../comparisons.md)
 
