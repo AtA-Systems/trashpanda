@@ -11,7 +11,7 @@ implemented together.
 | --- | --- | --- | --- | --- |
 | Llama | `--model llama` (default for non-cognitive-core recipes) | `tiny`, `300m-a100`, `40m-titanx`, `110m-titanx`, `22m-gtx1060`, `cognitive-core` | Scratch initialization through `LlamaForCausalLM` | Project-owned 32-token WordLevel tokenizer for `tiny`; pinned Mistral tokenizer for `300m-a100`, `40m-titanx`, `110m-titanx`, `22m-gtx1060`, and `cognitive-core` (see the [small GPU guide](small-gpu.md) and [cognitive core guide](cognitive-core.md)); tiny CPU workflow is CI-safe |
 | GPT-2 | `--model gpt2` | `tiny` | Scratch initialization through `GPT2LMHeadModel` | Project-owned 32-token WordLevel tokenizer; context 32; FP32 CPU workflow is CI-safe |
-| Qwen3 | `--model qwen3` (default for `cognitive-core`) | `tiny`, `cognitive-core`, `300m-a100`, `40m-titanx`, `110m-titanx`, `22m-gtx1060` | Scratch initialization through `Qwen3ForCausalLM` | Project-owned 32-token WordLevel tokenizer for `tiny`; pinned Mistral 32k tokenizer for GPU recipes including the deep-and-thin ~88.8M `cognitive-core` recipe ([Cognitive core](cognitive-core.md)); requires `transformers>=4.51.3`; tiny CPU workflow is CI-safe |
+| Qwen3 | `--model qwen3` (default for `cognitive-core` and `cognitive-core-titanx`) | `tiny`, `cognitive-core`, `cognitive-core-titanx`, `300m-a100`, `40m-titanx`, `110m-titanx`, `22m-gtx1060` | Scratch initialization through `Qwen3ForCausalLM` | Project-owned 32-token WordLevel tokenizer for `tiny`; pinned Mistral 32k tokenizer for GPU recipes including the deep-and-thin ~88.8M `cognitive-core` recipe ([Cognitive core](cognitive-core.md)); requires `transformers>=4.51.3`; tiny CPU workflow is CI-safe |
 
 For example, select GPT-2 while preparing and training the tiny fixture:
 

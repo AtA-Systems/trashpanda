@@ -113,3 +113,52 @@ def test_fetch_fineweb_write_splits(tmp_path):
         fetch.write_splits(iter([{"text": "x"}]), tmp_path / "short", train_documents=2, validation_documents=1)
     d = fetch.descriptor("HuggingFaceFW/fineweb-edu", "sample-10BT", "train", "abc", kind="validation", start=3, count=2)
     assert d["selection"]["first_record"] == 3 and d["source_id"].endswith(":validation")
+
+
+@pytest.mark.skipif(shutil.which("git") is None, reason="git not installed")
+def test_from_manifest_rebuilds_the_same_collection_after_upstream_moves(tmp_path):
+    clones = tmp_path / "clones"
+    git = ["git", "-c", "user.name=t", "-c", "user.email=t@t"]
+    for name in ("alpha", "beta", "gamma", "delta"):
+        repo = clones / name
+        repo.mkdir(parents=True)
+        (repo / "Main.java").write_text(f"/* {HEADER} */\nclass {name.title()} {{}}\n")
+        subprocess.run(["git", "init", "-q", str(repo)], check=True)
+        subprocess.run(["git", "-C", str(repo), "add", "."], check=True)
+        subprocess.run([*git, "-C", str(repo), "commit", "-qm", "one"], check=True)
+    repo_list = tmp_path / "repos.json"
+    repo_list.write_text(json.dumps(["alpha", "beta", "gamma", "delta"]))
+    first = tmp_path / "first"
+    assert collect.main([str(first), "--repo-list", str(repo_list), "--repos", "3", "--validation-repos", "1",
+                         "--clone-dir", str(clones), "--seed", "5", "--max-files-per-repo", "7"]) == 0
+
+    # Upstream moves on: every repository gets a new commit with another source file.
+    for name in ("alpha", "beta", "gamma", "delta"):
+        repo = clones / name
+        (repo / "Extra.java").write_text(f"/* {HEADER} */\nclass Extra{name.title()} {{}}\n")
+        subprocess.run(["git", "-C", str(repo), "add", "."], check=True)
+        subprocess.run([*git, "-C", str(repo), "commit", "-qm", "two"], check=True)
+
+    again = tmp_path / "again"
+    assert collect.main([str(again), "--from-manifest", str(first), "--clone-dir", str(clones),
+                         "--seed", "99", "--repos", "4"]) == 0  # seed/repos are taken from the manifest
+    old, new = (json.loads((d / "manifest.json").read_text()) for d in (first, again))
+    assert new["differs_from_original"] == [] and new["rebuilt_from"].endswith("first/manifest.json")
+    assert (new["seed"], new["requested_repos"]) == (5, 3)
+    strip = lambda m: [{k: r[k] for k in ("name", "split", "commit", "kept_files", "kept_bytes")} for r in m["repos"]]
+    assert strip(new) == strip(old)
+    for split in ("train", "validation"):
+        assert sorted(p.name for p in (first / split).iterdir()) == sorted(p.name for p in (again / split).iterdir())
+        for p in (first / split).iterdir():
+            assert (again / split / p.name).read_text() == p.read_text()
+    desc_max = json.loads(next((again / "descriptors" / "train").iterdir()).read_text())["selection"]["max_files"]
+    assert desc_max == 7  # caps come from the original descriptors
+
+
+def test_from_manifest_needs_descriptors(tmp_path):
+    old = tmp_path / "old"
+    old.mkdir()
+    (old / "manifest.json").write_text(json.dumps({"org": "apache", "seed": 1, "license": "asf", "requested_repos": 2,
+                                                   "repos": [{"name": "a", "split": "train", "commit": "0" * 40}]}))
+    with pytest.raises(SystemExit):
+        collect.main([str(tmp_path / "out"), "--from-manifest", str(old)])

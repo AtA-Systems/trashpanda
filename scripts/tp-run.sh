@@ -14,14 +14,22 @@
 #               --fineweb-docs 400000 --name big-110m                      # the big one
 #   scripts/tp-run.sh --name trial-40m                                           # resume after a stop
 #   scripts/tp-run.sh --size 40m --data apache --dry-run                          # print the plan only
+#   scripts/tp-run.sh --size cogcore --data apache --apache-from /data/datasets/raw/apache-300-s1 \
+#               --name cogcore-apache                                      # same repos as apache-110m
 #
 # Options
-#   --size tiny|22m|40m|110m   model (tiny = CPU smoke test)            [40m]
+#   --size tiny|22m|40m|110m|cogcore
+#                              model (tiny = CPU smoke test; cogcore = cognitive-core-titanx,
+#                              2048-token rows, so it gets its own prepared dataset)  [40m]
 #   --tokens N                 training tokens, K/M/B suffixes ok      [recipe budget]
 #   --data apache|fineweb|mix  sources                                 [mix]
 #   --apache-repos N           Apache repos to sample (10% held out)   [60]
 #   --fineweb-docs N           FineWeb-Edu training documents          [60000]
 #   --seed N                   repo sampling seed                      [1]
+#   --apache-from DIR          use exactly the Apache repos, split and commits of an earlier
+#                              collection: a raw folder (/data/datasets/raw/apache-300-s1) or
+#                              a run's saved copy (/data/runs/NAME/apache-source). Sets
+#                              --apache-repos and --seed, and rebuilds the raw folder if missing.
 #   --dataset DIR              use an already prepared dataset, skip the data stages
 #   --runner docker|venv       where trashpanda runs                   [docker]
 #   --image REF                [ghcr.io/ata-systems/trashpanda:main-pascal]
@@ -50,7 +58,7 @@ DOCKER=${DOCKER:-docker}
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 FANS_PY=$HERE/tp-fans.py
 
-SIZE=40m TOKENS="" DATA=mix APACHE=60 FINEWEB=60000 SEED=1 DATASET="" RUNNER=docker
+SIZE=40m TOKENS="" DATA=mix APACHE=60 FINEWEB=60000 SEED=1 DATASET="" RUNNER=docker APACHE_FROM=""
 IMAGE=ghcr.io/ata-systems/trashpanda:main-pascal GPUS="" MICRO="" MAX_STEPS="" FANS=on
 PUBLISH="" NAME="" YES=0 DRY=0 SET=0 TRAIN_SEED="" BENCH=standard
 
@@ -63,6 +71,7 @@ while (($#)); do
     --tokens) TOKENS=$2; shift ;;
     --data) DATA=$2; shift ;;
     --apache-repos) APACHE=$2; shift ;;
+    --apache-from) APACHE_FROM=$2; shift ;;
     --fineweb-docs) FINEWEB=$2; shift ;;
     --seed) SEED=$2; shift ;;
     --dataset) DATASET=$2; shift ;;
@@ -88,17 +97,27 @@ done
 # `--name X` alone resumes run X with the settings it was started with.
 if [[ -n $NAME && -f $RUNS/$NAME/settings.env ]] && ((SET == 0)); then
   # shellcheck disable=SC1090
-  source <(grep -E '^(SIZE|TOKENS|DATA|APACHE|FINEWEB|SEED|RUNNER|IMAGE|GPUS|MICRO|MAX_STEPS|FANS|TRAIN_SEED|BENCH)=' "$RUNS/$NAME/settings.env")
+  source <(grep -E '^(SIZE|TOKENS|DATA|APACHE|APACHE_FROM|FINEWEB|SEED|RUNNER|IMAGE|GPUS|MICRO|MAX_STEPS|FANS|TRAIN_SEED|BENCH)=' "$RUNS/$NAME/settings.env")
   echo "tp-run: resuming $NAME with its saved settings"
 fi
 
+# CTX: rows longer than the usual 512 tokens get their own prepared dataset.
+# TOKS: rough tokens/s on two Titan X cards, for the time estimate only.
+CTX=""
 case $SIZE in
   tiny) RECIPE=tiny; TOKS=12000; DEVICE=cpu ;;
   22m) RECIPE=22m-gtx1060; TOKS=60000; DEVICE=cuda ;;
   40m) RECIPE=40m-titanx; TOKS=33000; DEVICE=cuda ;;
   110m) RECIPE=110m-titanx; TOKS=12000; DEVICE=cuda ;;
-  *) die "--size must be tiny, 22m, 40m or 110m" ;;
+  cogcore) RECIPE=cognitive-core-titanx; TOKS=9000; DEVICE=cuda; CTX=2048 ;;
+  *) die "--size must be tiny, 22m, 40m, 110m or cogcore" ;;
 esac
+if [[ -n $APACHE_FROM ]]; then
+  [[ $DATA != fineweb ]] || die "--apache-from needs --data apache or mix"
+  [[ -f $APACHE_FROM/manifest.json ]] || die "--apache-from: no manifest.json in $APACHE_FROM"
+  APACHE_FROM=$(cd "$APACHE_FROM" && pwd)
+  read -r APACHE SEED < <(python3 -c 'import json,sys; m=json.load(open(sys.argv[1])); print(m["requested_repos"], m["seed"])' "$APACHE_FROM/manifest.json")
+fi
 case $DATA in apache|fineweb|mix) ;; *) die "--data must be apache, fineweb or mix" ;; esac
 case $RUNNER in docker|venv) ;; *) die "--runner must be docker or venv" ;; esac
 case $FANS in on|max|off) ;; *) die "--fans must be on, max or off" ;; esac
@@ -126,9 +145,9 @@ APACHE_RAW=$DATASETS/raw/apache-$APACHE-s$SEED
 FINEWEB_RAW=$DATASETS/raw/fineweb-edu-$FINEWEB
 if [[ -z $DATASET ]]; then
   case $DATA in
-    apache) DATASET=$DATASETS/apache-$APACHE-s$SEED-$TOK_FAMILY ;;
-    fineweb) DATASET=$DATASETS/fineweb-$FINEWEB-$TOK_FAMILY ;;
-    mix) DATASET=$DATASETS/mix-a$APACHE-s$SEED-f$FINEWEB-$TOK_FAMILY ;;
+    apache) DATASET=$DATASETS/apache-$APACHE-s$SEED-$TOK_FAMILY${CTX:+-c$CTX} ;;
+    fineweb) DATASET=$DATASETS/fineweb-$FINEWEB-$TOK_FAMILY${CTX:+-c$CTX} ;;
+    mix) DATASET=$DATASETS/mix-a$APACHE-s$SEED-f$FINEWEB-$TOK_FAMILY${CTX:+-c$CTX} ;;
   esac
   BUILD_DATA=1
 else
@@ -172,7 +191,7 @@ cat <<EOF
 trashpanda run: $NAME
   model      $SIZE  (recipe $RECIPE)
   tokens     $EFFECTIVE_TOKENS    est. time ${ETA}
-  data       $DATA$([[ $DATA != fineweb ]] && echo "  apache: $APACHE repos (seed $SEED)")$([[ $DATA != apache ]] && echo "  fineweb-edu: $FINEWEB docs")
+  data       $DATA$([[ $DATA != fineweb ]] && echo "  apache: $APACHE repos (seed $SEED)${APACHE_FROM:+, pinned to $APACHE_FROM}")$([[ $DATA != apache ]] && echo "  fineweb-edu: $FINEWEB docs")
   dataset    $DATASET $([[ $BUILD_DATA == 0 ]] && echo "(given)" || { [[ -f $DATASET/manifest.json ]] && echo "(already prepared, reused)" || echo "(will be built)"; })
   runner     $RUNNER$([[ $RUNNER == docker ]] && echo "  $IMAGE")
   gpus       $GPUS   microbatch ${MICRO:-recipe default}   max steps ${MAX_STEPS:-none}   train seed ${TRAIN_SEED:-recipe}
@@ -183,7 +202,7 @@ EOF
 
 mkdir -p "$RUN" "$CKPT"
 exec > >(tee -a "$RUN/run.log") 2>&1
-declare -p SIZE TOKENS DATA APACHE FINEWEB SEED DATASET RUNNER IMAGE GPUS MICRO MAX_STEPS FANS TRAIN_SEED BENCH \
+declare -p SIZE TOKENS DATA APACHE APACHE_FROM FINEWEB SEED DATASET RUNNER IMAGE GPUS MICRO MAX_STEPS FANS TRAIN_SEED BENCH \
   | sed 's/^declare -[-a-z]* //' > "$RUN/settings.env"
 START=$(date +%s)
 
@@ -232,13 +251,25 @@ else
 fi
 
 # ---------------------------------------------------------------- data
+# The repos and commits in a manifest, one per line, to compare two collections.
+repo_commits() { python3 -c 'import json,sys; [print(r["name"], r.get("split"), r.get("commit")) for r in json.load(open(sys.argv[1]))["repos"] if "error" not in r]' "$1"; }
+if [[ -n $APACHE_FROM && -f $APACHE_RAW/manifest.json && $APACHE_FROM != "$APACHE_RAW" ]]; then
+  cmp -s <(repo_commits "$APACHE_RAW/manifest.json") <(repo_commits "$APACHE_FROM/manifest.json") \
+    || die "$APACHE_RAW holds different repos or commits than $APACHE_FROM; move it aside to rebuild it"
+fi
 if ((BUILD_DATA)) && [[ ! -f $DATASET/manifest.json ]]; then
   if [[ $DATA != fineweb && ! -f $APACHE_RAW/manifest.json ]]; then
-    say "collect $APACHE Apache repos -> $APACHE_RAW"
-    [[ -z ${GITHUB_TOKEN:-} ]] && command -v gh > /dev/null && GITHUB_TOKEN=$(gh auth token 2>/dev/null || true) && export GITHUB_TOKEN
     resume=(); [[ -d $APACHE_RAW ]] && resume=(--resume)
-    python3 "$REPO/scripts/collect_apache_repos.py" "$APACHE_RAW" --repos "$APACHE" --seed "$SEED" \
-      --clone-dir "$DATASETS/raw/.clones" --jobs 6 "${resume[@]}"
+    if [[ -n $APACHE_FROM ]]; then
+      say "rebuild the Apache repos of $APACHE_FROM -> $APACHE_RAW"
+      python3 "$REPO/scripts/collect_apache_repos.py" "$APACHE_RAW" --from-manifest "$APACHE_FROM" \
+        --clone-dir "$DATASETS/raw/.clones" --jobs 6 "${resume[@]}"
+    else
+      say "collect $APACHE Apache repos -> $APACHE_RAW"
+      [[ -z ${GITHUB_TOKEN:-} ]] && command -v gh > /dev/null && GITHUB_TOKEN=$(gh auth token 2>/dev/null || true) && export GITHUB_TOKEN
+      python3 "$REPO/scripts/collect_apache_repos.py" "$APACHE_RAW" --repos "$APACHE" --seed "$SEED" \
+        --clone-dir "$DATASETS/raw/.clones" --jobs 6 "${resume[@]}"
+    fi
   fi
   if [[ $DATA != apache && ! -f $FINEWEB_RAW/train.jsonl ]]; then
     say "fetch $FINEWEB FineWeb-Edu documents -> $FINEWEB_RAW"
@@ -267,6 +298,14 @@ if ((BUILD_DATA)) && [[ ! -f $DATASET/manifest.json ]]; then
   mv "$DATASET.partial" "$DATASET"
 fi
 [[ -f $DATASET/manifest.json ]] || die "no prepared dataset at $DATASET"
+# Keep the Apache selection with the run (a few hundred KB), so any run can be
+# repeated on exactly its repos: --apache-from $RUN/apache-source
+if [[ $DATA != fineweb && -f $APACHE_RAW/manifest.json && ! -d $RUN/apache-source ]]; then
+  mkdir -p "$RUN/apache-source.partial"
+  cp "$APACHE_RAW/manifest.json" "$RUN/apache-source.partial/"
+  cp -r "$APACHE_RAW/descriptors" "$RUN/apache-source.partial/"
+  mv "$RUN/apache-source.partial" "$RUN/apache-source"
+fi
 
 read -r DS_TRAIN DS_VAL < <(python3 -c '
 import json, sys

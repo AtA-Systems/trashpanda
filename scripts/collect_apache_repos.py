@@ -20,6 +20,11 @@ records which repository and commit every token came from):
 
 Needs only the Python standard library and git. The repository list comes from
 the GitHub API (set GITHUB_TOKEN for a higher rate limit), or from --repo-list.
+
+To rebuild an earlier collection exactly (same repositories, same split, same
+commits, same filters), pass its folder with --from-manifest OLD. Each
+repository is fetched at the commit OLD/manifest.json records, and any
+repository whose kept files or bytes differ from the original is reported.
 """
 from __future__ import annotations
 
@@ -157,6 +162,56 @@ def clone(name: str, org: str, dest: Path) -> str:
     return git("rev-parse", "HEAD", cwd=dest).strip()
 
 
+def clone_at(name: str, org: str, dest: Path, commit: str) -> str:
+    """Check out ``commit`` of ``org/name`` in ``dest``, fetching only that commit."""
+    if (dest / ".git").exists():
+        if git("rev-parse", "HEAD", cwd=dest).strip() == commit:
+            return commit
+        try:
+            git("checkout", "--quiet", "--detach", commit, cwd=dest)
+            return git("rev-parse", "HEAD", cwd=dest).strip()
+        except subprocess.CalledProcessError:
+            pass  # not in this clone yet: fetch it below
+    else:
+        if dest.exists():
+            shutil.rmtree(dest)
+        dest.mkdir(parents=True)
+        git("init", "--quiet", cwd=dest)
+        git("remote", "add", "origin", f"https://github.com/{org}/{name}.git", cwd=dest)
+    git("fetch", "--quiet", "--depth", "1", "--no-tags", "origin", commit, cwd=dest)
+    git("checkout", "--quiet", "--detach", "FETCH_HEAD", cwd=dest)
+    head = git("rev-parse", "HEAD", cwd=dest).strip()
+    if head != commit:
+        raise RuntimeError(f"{name}: asked for {commit}, got {head}")
+    return head
+
+
+def load_pinned(old: Path) -> dict:
+    """Selection, split, commits and filters of an earlier collection in ``old``."""
+    manifest = json.loads((old / "manifest.json").read_text(encoding="utf-8"))
+    repos = [r for r in manifest["repos"] if "error" not in r]
+    if not repos:
+        raise ValueError(f"{old}/manifest.json lists no collected repositories")
+    selection = None
+    for r in repos:
+        desc = old / "descriptors" / r["split"] / f"{r['name']}.json"
+        if desc.is_file():
+            selection = json.loads(desc.read_text(encoding="utf-8"))["selection"]
+            break
+    if selection is None:
+        raise ValueError(f"no source descriptors under {old}/descriptors; can't recover the file filters")
+    return {
+        "org": manifest["org"], "seed": manifest["seed"], "license": manifest["license"],
+        "requested_repos": manifest["requested_repos"],
+        "commits": {r["name"]: r["commit"] for r in repos},
+        "validation": {r["name"] for r in repos if r["split"] == "validation"},
+        "expected": {r["name"]: (r.get("kept_files"), r.get("kept_bytes")) for r in repos},
+        "max_file_bytes": selection["max_file_bytes"], "max_files": selection["max_files"],
+        "max_bytes": selection["max_bytes"], "strip_header": selection["license_header_stripped"],
+        "source": str((old / "manifest.json").resolve()),
+    }
+
+
 def collect_repo(repo_dir: Path, *, license_mode: str, max_file_bytes: int, max_files: int, max_bytes: int, seed: int, strip_header: bool = True) -> tuple[list[str], dict]:
     tracked = sorted(git("ls-files", "-z", cwd=repo_dir).split("\0"))
     candidates = [p for p in tracked if p and Path(p).suffix in SOURCE_EXTENSIONS]
@@ -210,7 +265,21 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--keep-clones", action="store_true")
     parser.add_argument("--jobs", type=int, default=4)
     parser.add_argument("--resume", action="store_true", help="reuse an existing output directory and clones")
+    parser.add_argument("--from-manifest", type=Path, metavar="OLD",
+                        help="rebuild the collection in folder OLD: its repositories, split, commits and filters "
+                             "(overrides --org, --repos, --validation-repos, --seed, --license and the size caps)")
     args = parser.parse_args(argv)
+    pinned = None
+    if args.from_manifest:
+        try:
+            pinned = load_pinned(args.from_manifest)
+        except (OSError, KeyError, ValueError) as error:
+            parser.error(f"--from-manifest {args.from_manifest}: {error}")
+        args.org, args.seed, args.license = pinned["org"], pinned["seed"], pinned["license"]
+        args.repos = pinned["requested_repos"]
+        args.max_file_bytes, args.max_files_per_repo, args.max_bytes_per_repo = (
+            pinned["max_file_bytes"], pinned["max_files"], pinned["max_bytes"])
+        args.keep_license_header = not pinned["strip_header"]
 
     if args.output.exists() and not args.resume:
         parser.error(f"output already exists: {args.output} (use --resume to continue)")
@@ -225,7 +294,11 @@ def main(argv: list[str] | None = None) -> int:
     acquired_at = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
     # 1. Candidate list
-    if args.repo_list:
+    if pinned:
+        candidates = sorted(pinned["commits"])
+        listed = candidates
+        list_source = f"manifest:{pinned['source']}"
+    elif args.repo_list:
         raw = json.loads(args.repo_list.read_text(encoding="utf-8"))
         listed = [r if isinstance(r, dict) else {"name": r} for r in raw]
         candidates = sorted({r["name"] for r in listed if not SKIP_REPO_NAME.search(r["name"])} | set(args.include))
@@ -241,21 +314,29 @@ def main(argv: list[str] | None = None) -> int:
     if len(candidates) < args.repos:
         log(f"only {len(candidates)} eligible; using all of them")
 
-    # 2. Sample, then split whole repositories
-    rng = random.Random(args.seed)
-    forced = [name for name in args.include if name in candidates]
-    rest = sorted(set(candidates) - set(forced))
-    selected = forced + rng.sample(rest, max(0, min(args.repos, len(candidates)) - len(forced)))
-    n_valid = args.validation_repos if args.validation_repos is not None else max(1, round(len(selected) * 0.1))
-    validation = set(rng.sample(sorted(selected), n_valid))
-    log(f"sampled {len(selected)} repositories ({n_valid} held out for validation)")
+    # 2. Sample, then split whole repositories (or take both from the earlier collection)
+    if pinned:
+        selected, validation = candidates, pinned["validation"]
+        n_valid = len(validation)
+        log(f"rebuilding {len(selected)} repositories from {pinned['source']} ({n_valid} held out for validation)")
+    else:
+        rng = random.Random(args.seed)
+        forced = [name for name in args.include if name in candidates]
+        rest = sorted(set(candidates) - set(forced))
+        selected = forced + rng.sample(rest, max(0, min(args.repos, len(candidates)) - len(forced)))
+        n_valid = args.validation_repos if args.validation_repos is not None else max(1, round(len(selected) * 0.1))
+        validation = set(rng.sample(sorted(selected), n_valid))
+        log(f"sampled {len(selected)} repositories ({n_valid} held out for validation)")
 
     # 3. Clone at pinned commits and keep licensed source files
     seen_hashes: set[str] = set()
     results: dict[str, dict] = {}
 
     def work(name: str) -> tuple[str, str, list[str], dict]:
-        commit = clone(name, args.org, clone_root / name)
+        if pinned:
+            commit = clone_at(name, args.org, clone_root / name, pinned["commits"][name])
+        else:
+            commit = clone(name, args.org, clone_root / name)
         texts, stats = collect_repo(clone_root / name, license_mode=args.license, max_file_bytes=args.max_file_bytes,
                                     max_files=args.max_files_per_repo, max_bytes=args.max_bytes_per_repo, seed=args.seed,
                                     strip_header=not args.keep_license_header)
@@ -342,6 +423,16 @@ def main(argv: list[str] | None = None) -> int:
         "org": args.org, "acquired_at": acquired_at, "list_source": list_source, "seed": args.seed,
         "requested_repos": args.repos, "license": args.license, "totals": totals, "repos": manifest_repos,
     }
+    if pinned:
+        manifest["rebuilt_from"] = pinned["source"]
+        got = {r["name"]: (r.get("kept_files"), r.get("kept_bytes")) for r in manifest_repos if "error" not in r}
+        differ = sorted(n for n in pinned["expected"] if got.get(n) != pinned["expected"][n])
+        manifest["differs_from_original"] = differ
+        if differ:
+            log(f"WARNING: {len(differ)} repositories differ from the original collection "
+                f"(kept files or bytes): {', '.join(differ[:10])}{' ...' if len(differ) > 10 else ''}")
+        else:
+            log("every repository matches the original collection (kept files and bytes)")
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     if not args.keep_clones and args.clone_dir is None:
         shutil.rmtree(clone_root, ignore_errors=True)

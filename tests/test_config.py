@@ -57,6 +57,16 @@ def test_cognitive_core_recipe():
         model_recipe("cognitive-core", "gpt2")
 
 
+def test_cognitive_core_titanx_is_the_same_model_in_fp32():
+    core, titan = get_recipe("cognitive-core"), get_recipe("cognitive-core-titanx")
+    assert titan.model == core.model  # same architecture, so results compare with cognitive-core
+    assert titan.parameter_count == core.parameter_count == 88_763_904
+    assert (titan.training.precision, titan.training.device) == ("fp32", "cuda")  # Pascal has no bf16
+    assert titan.training.token_budget == get_recipe("110m-titanx").training.token_budget == 800_000_000
+    assert titan.training.microbatch_size == 4 and titan.training.batch_size == core.training.batch_size
+    assert model_recipe("cognitive-core-titanx").model.architecture == "qwen3"
+
+
 def test_strict_flat_overrides_and_precedence():
     config = load_config("tiny", overrides={"token_budget": 248, "repeat_data": False})
     assert config.training.token_budget == 248

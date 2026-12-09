@@ -75,6 +75,42 @@ Every stage leaves a marker, so rerunning with the same `--name` picks up where
 it stopped. It keeps the newest five checkpoints plus every 10,000th step
 (`TP_KEEP_LAST`). `--bench off` skips the benchmark at the end.
 
+### Training on the same Apache repositories
+
+The Apache repositories are collected once per `--apache-repos`/`--seed` pair
+into `/data/datasets/raw/apache-N-sS` and reused by every later run with the
+same pair: the same repositories, commits and held-out split, whatever the
+model. Only tokenization is per recipe, and recipes with longer rows (`cogcore`,
+2048 tokens) get their own prepared folder, `...-c2048`, beside the 512 one.
+
+Each run also keeps its selection in `RUN/apache-source` (the collection's
+`manifest.json` and source descriptors). To make a run use exactly the
+repositories of an earlier one, point `--apache-from` at that folder, or at the
+raw collection itself for runs made before runs kept a copy:
+
+```bash
+scripts/tp-run.sh --size cogcore --data apache --apache-from /data/datasets/raw/apache-300-s1 --name cogcore-apache
+scripts/tp-run.sh --size 110m --data apache --apache-from /data/runs/cogcore-apache/apache-source --name apache-110m-again
+```
+
+`--apache-from` sets `--apache-repos` and `--seed` from it, stops if the raw
+folder holds different repositories or commits, and if the raw folder is gone,
+rebuilds it by fetching each repository at its recorded commit
+(`collect_apache_repos.py --from-manifest`). The rebuild reports any repository
+whose kept files differ from the original.
+
+### cognitive-core on Bob
+
+`--size cogcore` trains `cognitive-core-titanx`: the `cognitive-core` model
+(qwen3, 24 layers of 512, 2048-token rows) in fp32, since Pascal has no bf16,
+with 800M tokens. Try 50 steps first and watch memory in `nvidia-smi`; lower
+`--microbatch` if it runs out:
+
+```bash
+scripts/tp-run.sh --size cogcore --data apache --apache-from /data/datasets/raw/apache-300-s1 \
+  --max-steps 50 --bench off --name cogcore-probe
+```
+
 ## Benchmarking
 
 ```bash

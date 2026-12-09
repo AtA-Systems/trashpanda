@@ -21,7 +21,7 @@ MISTRAL_TOKENIZER_HASHES = MISTRAL_TOKENIZER_FILE_HASHES
 MISTRAL_TOKENIZER_SHA256 = MISTRAL_TOKENIZER_FILE_HASHES["tokenizer.json"]
 MISTRAL_TOKENIZER_FILES_SHA256 = MISTRAL_TOKENIZER_FILE_HASHES
 MODEL_ARCHITECTURES = ("llama", "gpt2", "qwen3")
-RECIPE_NAMES = ("tiny", "300m-a100", "40m-titanx", "110m-titanx", "22m-gtx1060", "cognitive-core")
+RECIPE_NAMES = ("tiny", "300m-a100", "40m-titanx", "110m-titanx", "22m-gtx1060", "cognitive-core", "cognitive-core-titanx")
 
 
 @dataclass(frozen=True)
@@ -346,6 +346,27 @@ def _recipes() -> dict[str, Config]:
             data=DataConfig(),
             training=TrainingConfig(batch_size=64, microbatch_size=4, token_budget=2_000_000_000, checkpoint_interval=500, precision="bf16", device="cuda", learning_rate=3e-4, warmup_steps=200, min_lr_ratio=0.1, seed=42, repeat_data=True),
             runtime=RuntimeConfig(output_dir="runs/cognitive-core"),
+        ),
+        # cognitive-core for two 12 GB Pascal cards (e.g. Titan X): the same
+        # model, so results compare, in fp32 because Pascal has no bf16, with
+        # 800M tokens (as 110m-titanx) instead of 2B, about a day on two cards.
+        # 2048-token rows: shards prepared for the 512-context recipes don't fit.
+        "cognitive-core-titanx": Config(
+            recipe_name="cognitive-core-titanx",
+            model=ModelConfig(
+                vocab_size=32_000,
+                num_layers=24,
+                hidden_size=512,
+                intermediate_size=1536,
+                context_length=2048,
+                num_attention_heads=8,
+                num_key_value_heads=2,
+                tie_embeddings=True,
+                architecture="qwen3",
+            ),
+            data=DataConfig(),
+            training=TrainingConfig(batch_size=64, microbatch_size=4, token_budget=800_000_000, checkpoint_interval=500, precision="fp32", device="cuda", learning_rate=3e-4, warmup_steps=200, min_lr_ratio=0.1, seed=42, repeat_data=True),
+            runtime=RuntimeConfig(output_dir="runs/cognitive-core-titanx"),
         ),
     }
 

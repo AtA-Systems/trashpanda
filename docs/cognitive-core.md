@@ -68,6 +68,14 @@ trashpanda export --checkpoint run-cognitive-core/checkpoint-00000500.pt \
   --output export-cognitive-core/
 ```
 
+### Pascal cards (`cognitive-core-titanx`)
+
+Pascal GPUs (Titan X, GTX 10-series) have no bf16. `cognitive-core-titanx` is
+the same model in fp32 with an 800M-token budget for two 12 GB cards; on Bob,
+`scripts/tp-run.sh --size cogcore` runs it ([workstation guide](workstation.md)).
+Shards are 2048 tokens wide, so data prepared for the 512-context recipes has to
+be prepared again from the same raw collection.
+
 ## Boundaries and current status
 
 - **Scratch initialization only:** Selecting `--model qwen3 --recipe cognitive-core` constructs a randomly initialized `Qwen3ForCausalLM`. Trashpanda does not ship pretrained Qwen3 weights or download remote code.
