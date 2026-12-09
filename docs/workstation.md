@@ -103,8 +103,9 @@ whose kept files differ from the original.
 
 `--size cogcore` trains `cognitive-core-titanx`: the `cognitive-core` model
 (qwen3, 24 layers of 512, 2048-token rows) in fp32, since Pascal has no bf16,
-with 800M tokens. Try 50 steps first and watch memory in `nvidia-smi`; lower
-`--microbatch` if it runs out:
+with 800M tokens, two rows per card at a time (at four, the fp32 logits alone
+are 1 GB and a 12 GB card runs out). Try 50 steps first and watch memory in
+`nvidia-smi`:
 
 ```bash
 scripts/tp-run.sh --size cogcore --data apache --apache-from /data/datasets/raw/apache-300-s1 \

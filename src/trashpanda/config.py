@@ -351,6 +351,8 @@ def _recipes() -> dict[str, Config]:
         # model, so results compare, in fp32 because Pascal has no bf16, with
         # 800M tokens (as 110m-titanx) instead of 2B, about a day on two cards.
         # 2048-token rows: shards prepared for the 512-context recipes don't fit.
+        # Microbatch 2: the fp32 logits alone are 4 x 2048 x 32k x 4 bytes = 1000
+        # MiB at microbatch 4, and that ran out of memory on a 12 GB card.
         "cognitive-core-titanx": Config(
             recipe_name="cognitive-core-titanx",
             model=ModelConfig(
@@ -365,7 +367,7 @@ def _recipes() -> dict[str, Config]:
                 architecture="qwen3",
             ),
             data=DataConfig(),
-            training=TrainingConfig(batch_size=64, microbatch_size=4, token_budget=800_000_000, checkpoint_interval=500, precision="fp32", device="cuda", learning_rate=3e-4, warmup_steps=200, min_lr_ratio=0.1, seed=42, repeat_data=True),
+            training=TrainingConfig(batch_size=64, microbatch_size=2, token_budget=800_000_000, checkpoint_interval=500, precision="fp32", device="cuda", learning_rate=3e-4, warmup_steps=200, min_lr_ratio=0.1, seed=42, repeat_data=True),
             runtime=RuntimeConfig(output_dir="runs/cognitive-core-titanx"),
         ),
     }
