@@ -12,13 +12,13 @@ license = {file = "LICENSE"}
 dependencies = [
   "numpy>=1.24",
   "torch>=2.0",
-  "transformers>=4.40",
+  "transformers>=4.51.3",
   "tokenizers>=0.15",
   "safetensors>=0.4",
 ]
 
 [project.optional-dependencies]
-huggingface = ["transformers>=4.40", "tokenizers>=0.15"]
+huggingface = ["transformers>=4.51.3", "tokenizers>=0.15"]
 datasets = ["datasets>=2.16"]
 test = ["pytest>=7"]
 provenance = ["cryptography>=41"]

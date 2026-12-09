@@ -35,7 +35,7 @@ def _assert_nested_equal(left, right, path="state"):
         assert left == right, path
 
 
-@pytest.mark.parametrize("architecture", ["llama", "gpt2"])
+@pytest.mark.parametrize("architecture", ["llama", "gpt2", "qwen3"])
 def test_split_resume_matches_uninterrupted_training(architecture: str, tmp_path: Path):
     prepared = make_prepared_fixture(tmp_path / "input")
     dataset = SequenceReader(prepared)
@@ -70,3 +70,5 @@ def test_resume_restores_rng_and_rejects_architecture_change(tmp_path: Path):
     assert checkpoint is not None
     with pytest.raises(ValueError, match="model configuration"):
         train(model_recipe("tiny", "gpt2"), dataset, resume=checkpoint, checkpoint_dir=tmp_path / "bad", max_steps=6)
+    with pytest.raises(ValueError, match="model configuration"):
+        train(model_recipe("tiny", "qwen3"), dataset, resume=checkpoint, checkpoint_dir=tmp_path / "bad-qwen3", max_steps=6)

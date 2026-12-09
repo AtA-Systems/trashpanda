@@ -28,7 +28,7 @@ def build_parser() -> argparse.ArgumentParser:
     prepare.add_argument("--validation", type=Path, action="append", required=True)
     prepare.add_argument("--output", type=Path, required=True)
     prepare.add_argument("--recipe", choices=RECIPE_NAMES, default="tiny")
-    prepare.add_argument("--model", choices=MODEL_ARCHITECTURES, default="llama")
+    prepare.add_argument("--model", choices=MODEL_ARCHITECTURES, default=None)
     prepare.add_argument("--tokenizer")
     prepare.add_argument("--revision")
     prepare.add_argument("--text-field", default="text")
@@ -74,7 +74,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     show = commands.add_parser("show-config", help="print a resolved recipe")
     show.add_argument("--recipe", choices=RECIPE_NAMES, default="tiny")
-    show.add_argument("--model", choices=MODEL_ARCHITECTURES, default="llama")
+    show.add_argument("--model", choices=MODEL_ARCHITECTURES, default=None)
     show.add_argument("--config", type=Path)
 
     provenance = commands.add_parser("provenance", help="inspect or verify an offline provenance bundle")
@@ -395,7 +395,7 @@ def _main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "show-config":
         config = load_config(args.recipe, config_json=args.config)
-        print(json.dumps(_with_model(config, args.model).to_dict(), sort_keys=True, indent=2))
+        print(json.dumps(_with_model(config, args.model or config.model.architecture).to_dict(), sort_keys=True, indent=2))
         return 0
 
     if args.command == "prepare":
@@ -431,7 +431,7 @@ def _main(argv: list[str] | None = None) -> int:
             config = saved_config
         else:
             config = load_config(args.recipe or "tiny", config_json=args.config)
-            config = _with_model(config, args.model or "llama")
+            config = _with_model(config, args.model or config.model.architecture)
         config = resolve_training_config(
             config,
             token_budget=args.tokens,

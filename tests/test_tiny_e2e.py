@@ -30,7 +30,7 @@ def _dataset(tmp_path):
     return SequenceReader(result["train"].directory, split="train"), SequenceReader(result["train"].directory, split="validation")
 
 
-@pytest.mark.parametrize("architecture", ["llama", "gpt2"])
+@pytest.mark.parametrize("architecture", ["llama", "gpt2", "qwen3"])
 def test_tiny_train_resume_evaluate_export(tmp_path, architecture):
     from trashpanda.config import model_recipe
 
@@ -56,7 +56,7 @@ def test_tiny_train_resume_evaluate_export(tmp_path, architecture):
 
     offline_model = AutoModelForCausalLM.from_pretrained(output, local_files_only=True, trust_remote_code=False)
     offline_tokenizer = AutoTokenizer.from_pretrained(output, local_files_only=True, trust_remote_code=False)
-    assert offline_model.config.model_type == {"llama": "llama", "gpt2": "gpt2"}[architecture]
+    assert offline_model.config.model_type == {"llama": "llama", "gpt2": "gpt2", "qwen3": "qwen3"}[architecture]
     assert offline_tokenizer.vocab_size == config.model.vocab_size
 
     other = model_recipe("tiny", "gpt2" if architecture == "llama" else "llama")

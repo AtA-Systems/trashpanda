@@ -20,8 +20,8 @@ MISTRAL_TOKENIZER_FILE_HASHES = {
 MISTRAL_TOKENIZER_HASHES = MISTRAL_TOKENIZER_FILE_HASHES
 MISTRAL_TOKENIZER_SHA256 = MISTRAL_TOKENIZER_FILE_HASHES["tokenizer.json"]
 MISTRAL_TOKENIZER_FILES_SHA256 = MISTRAL_TOKENIZER_FILE_HASHES
-MODEL_ARCHITECTURES = ("llama", "gpt2")
-RECIPE_NAMES = ("tiny", "300m-a100", "40m-titanx", "110m-titanx", "22m-gtx1060")
+MODEL_ARCHITECTURES = ("llama", "gpt2", "qwen3")
+RECIPE_NAMES = ("tiny", "300m-a100", "40m-titanx", "110m-titanx", "22m-gtx1060", "cognitive-core")
 
 
 @dataclass(frozen=True)
@@ -69,6 +69,9 @@ class ModelConfig:
             return output + self.num_layers * block
         head_dim = h // self.num_attention_heads
         attention = h * h + 2 * (self.kv_heads * head_dim) * h + h * h
+        if self.architecture == "qwen3":
+            # Qwen3 applies RMSNorm per head to Q and K projections.
+            attention += 2 * head_dim
         mlp = 3 * h * self.intermediate_size
         output = self.vocab_size * h + self.num_layers * (attention + mlp + 2 * h) + h
         if not self.tie_embeddings:
@@ -323,17 +326,39 @@ def _recipes() -> dict[str, Config]:
             training=TrainingConfig(batch_size=32, microbatch_size=8, token_budget=100_000_000, checkpoint_interval=1000, precision="fp32", device="cuda", learning_rate=3e-4, warmup_steps=200, min_lr_ratio=0.1, seed=42, repeat_data=True),
             runtime=RuntimeConfig(output_dir="runs/22m-gtx1060"),
         ),
+        # Deep-and-thin ~89M cognitive-core recipe: 24 layers, narrow 512 width,
+        # 4:1 GQA, tied embeddings, 2048 context, and Qwen3 QK-Norm by default.
+        # Concentrates parameters in sequential depth rather than wide layers
+        # while reusing the pinned 32k Mistral tokenizer (uint16 shards).
+        "cognitive-core": Config(
+            recipe_name="cognitive-core",
+            model=ModelConfig(
+                vocab_size=32_000,
+                num_layers=24,
+                hidden_size=512,
+                intermediate_size=1536,
+                context_length=2048,
+                num_attention_heads=8,
+                num_key_value_heads=2,
+                tie_embeddings=True,
+                architecture="qwen3",
+            ),
+            data=DataConfig(),
+            training=TrainingConfig(batch_size=64, microbatch_size=4, token_budget=2_000_000_000, checkpoint_interval=500, precision="bf16", device="cuda", learning_rate=3e-4, warmup_steps=200, min_lr_ratio=0.1, seed=42, repeat_data=True),
+            runtime=RuntimeConfig(output_dir="runs/cognitive-core"),
+        ),
     }
 
 
-def model_recipe(name: str, architecture: str = "llama") -> Config:
-    """Return a supported recipe with an explicitly selected architecture."""
-    if architecture not in MODEL_ARCHITECTURES:
-        raise ValueError(f"unsupported model architecture {architecture!r}; choose {', '.join(MODEL_ARCHITECTURES)}")
+def model_recipe(name: str, architecture: str | None = None) -> Config:
+    """Return a supported recipe with an explicitly selected (or recipe-default) architecture."""
     base = get_recipe(name)
-    if architecture == "gpt2" and name != "tiny":
+    selected = base.model.architecture if architecture is None else architecture
+    if selected not in MODEL_ARCHITECTURES:
+        raise ValueError(f"unsupported model architecture {selected!r}; choose {', '.join(MODEL_ARCHITECTURES)}")
+    if selected == "gpt2" and name != "tiny":
         raise ValueError("gpt2 only supports the tiny recipe")
-    return replace(base, model=replace(base.model, architecture=architecture))
+    return replace(base, model=replace(base.model, architecture=selected))
 
 
 def get_recipe(name: str) -> Config:
