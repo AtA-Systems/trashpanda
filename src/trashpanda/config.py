@@ -349,7 +349,8 @@ def _recipes() -> dict[str, Config]:
         ),
         # cognitive-core for two 12 GB Pascal cards (e.g. Titan X): the same
         # model, so results compare, in fp32 because Pascal has no bf16, with
-        # 800M tokens (as 110m-titanx) instead of 2B, about a day on two cards.
+        # 800M tokens (as 110m-titanx) instead of 2B: about 27 hours on two cards
+        # at the 8,100 tokens/s measured on Bob.
         # 2048-token rows: shards prepared for the 512-context recipes don't fit.
         # Microbatch 2: the fp32 logits alone are 4 x 2048 x 32k x 4 bytes = 1000
         # MiB at microbatch 4, and that ran out of memory on a 12 GB card.

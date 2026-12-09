@@ -109,7 +109,7 @@ case $SIZE in
   22m) RECIPE=22m-gtx1060; TOKS=60000; DEVICE=cuda ;;
   40m) RECIPE=40m-titanx; TOKS=33000; DEVICE=cuda ;;
   110m) RECIPE=110m-titanx; TOKS=12000; DEVICE=cuda ;;
-  cogcore) RECIPE=cognitive-core-titanx; TOKS=9000; DEVICE=cuda; CTX=2048 ;;
+  cogcore) RECIPE=cognitive-core-titanx; TOKS=8100; DEVICE=cuda; CTX=2048 ;;  # measured on Bob, microbatch 2
   *) die "--size must be tiny, 22m, 40m, 110m or cogcore" ;;
 esac
 if [[ -n $APACHE_FROM ]]; then
@@ -439,8 +439,8 @@ cat <<EOF
   checkpoint    $LAST
   export        $RUN/export
   evaluation    $RUN/evaluation.txt
-  samples       $RUN/samples.txt
-  benchmark     $RUN/bench/result.json
+  samples       $RUN/samples.txt$([[ -f $RUN/bench/result.json ]] && echo "
+  benchmark     $RUN/bench/result.json")
   log           $RUN/run.log$([[ -n $FANS_PID ]] && echo "
   fans          $RUN/fans.csv (controller stops on its own now; fans return to automatic)")
 EOF
