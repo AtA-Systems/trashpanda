@@ -124,6 +124,8 @@ def _run(args):
         args.memory and args.memory.resolve().is_relative_to(args.bundle.resolve())
     ):
         raise ValueError('Bundle is immutable; choose external output and memory paths')
+    if args.memory and args.output.resolve().is_relative_to(args.memory.resolve()):
+        raise ValueError('Episode output must be outside the memory directory')
     if args.depth is not None and not 1 <= args.depth <= system.config.max_steps:
         raise ValueError('Invalid fixed depth')
     episodes = _episodes(args, system)
@@ -144,6 +146,10 @@ def _run(args):
     if args.memory and snapshot is None:
         snapshot = parse_json((args.memory / 'snapshot.json').read_bytes())
     cfg = replace(system.config, memory_policy='episodic_write' if args.memory else 'read_only')
+    # Bind cached outputs to verified execution assets, not their filesystem
+    # location or export packaging. Sharing an anchor/memory is not sufficient:
+    # independently trained modules can produce different answers and writes.
+    execution = identity({key: meta[key] for key in ('config', 'anchor', 'modules')})
     base, journal, outputs = meta['memory_identity'], {}, []
     committed_path = args.memory / 'committed.json' if args.memory else None
     with system.memory(writable=bool(args.memory), synthetic=snapshot is None or snapshot['metadata']['synthetic']) as store:
@@ -151,6 +157,8 @@ def _run(args):
             committed = parse_json(committed_path.read_bytes())
             if committed['base'] != base:
                 raise ValueError('Committed memory belongs to a different base snapshot')
+            if committed.get('execution') != execution:
+                raise ValueError('Committed memory execution identity is missing or incompatible; use a fresh memory directory')
             store.restore(committed['snapshot'])
             journal = committed['episodes']
         elif snapshot is not None:
@@ -184,7 +192,8 @@ def _run(args):
             value = dict(session_id=ctx.session, episode_id=ctx.episode, **result)
             if committed_path:
                 journal[episode_key] = dict(session=ctx.session, as_of=ctx.as_of, request=request, output=value)
-                artifacts.write_json(committed_path, dict(base=base, snapshot=store.snapshot(), episodes=journal))
+                artifacts.write_json(committed_path, dict(base=base, execution=execution,
+                                                         snapshot=store.snapshot(), episodes=journal))
             outputs.append(value)
     atomic_file(args.output, lambda io: io.write(b''.join(canonical_bytes(row) + b'\n' for row in outputs)))
 

@@ -49,13 +49,18 @@ before mutation. Tiny can legitimately exhaust its reasoning or decode budget;
 this is not considered a successful write. `--swap core`, `--swap encoder` and
 `--swap decoder` select one bundled replacement; replacements for language
 support English only. To retry a committed episode, submit the identical
-request; changing its text, swap/depth or timestamp causes rejection.
+request; changing its text, swap/depth or timestamp causes rejection. The
+journal also pins the model modules, anchor and resolved execution config;
+changing those requires a fresh memory directory, even if the base snapshot
+matches. Relocating the same bundle does not invalidate replay. Older journals
+without an execution identity are rejected rather than trusting cached answers.
 
 The bundle is read-only. Without `--memory`, inference cannot write episodes.
 With it, `committed.json` is a private, local snapshot and replay journal. A
 successful grounded observation can persist; model-generated text is not
 promoted to fact. Sessions cannot see each other's episodic records. Keep
-this directory private. Exporting without `--include-synthetic-memory`
+this directory private, and put `--output` outside it so episode output cannot
+overwrite the snapshot or replay journal. Exporting without `--include-synthetic-memory`
 requires the exact `snapshot.json` in the external memory directory if the
 bundle declares memory. Private snapshots cannot be embedded with that flag.
 Hashes/references are not anonymization, trust, rights or quality certification.

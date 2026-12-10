@@ -48,6 +48,47 @@ def test_offline_cli_lifecycle(tmp_path, monkeypatch):
     assert [json.loads(line)['iterations'] for line in first.splitlines()] == [2, 2]
     cli(*base, '--memory', memory)
     assert output.read_bytes() == first
+    committed = memory / 'committed.json'
+    journal = committed.read_bytes()
+    # Neither explicit nor symlinked output aliases may overwrite session state.
+    for destination in (committed, memory / 'snapshot.json'):
+        cli('run', '--bundle', bundle, '--input', request, '--output', destination,
+            '--memory', memory, '--depth', 2, expected=2)
+        assert committed.read_bytes() == journal
+    alias = tmp_path / 'memory-alias'
+    alias.symlink_to(memory, target_is_directory=True)
+    cli('run', '--bundle', bundle, '--input', request, '--output', alias / 'committed.json',
+        '--memory', memory, '--depth', 2, expected=2)
+    assert committed.read_bytes() == journal
+    # A relocated bundle retains execution identity and can replay its journal.
+    bundle = bundle.rename(tmp_path / 'relocated-again')
+    base = ['run', '--bundle', bundle, '--input', request, '--output', output, '--depth', 2]
+    cli(*base, '--memory', memory)
+    assert output.read_bytes() == first
+    from trashpanda.cognition import artifacts
+    load_bundle = artifacts.load_bundle
+    for change in ('weights', 'config'):
+        def changed_bundle(path):
+            system, meta, snapshot = load_bundle(path)
+            if change == 'weights':
+                meta['modules']['core']['weights'] = 'different-trained-core'
+            else:
+                meta['config']['halt_threshold'] = .75
+            return system, meta, snapshot
+        with monkeypatch.context() as patch:
+            patch.setattr(artifacts, 'load_bundle', changed_bundle)
+            cli(*base, '--memory', memory, expected=2)
+        assert committed.read_bytes() == journal
+        assert output.read_bytes() == first
+    # Legacy journals lack evidence tying cached answers to execution assets.
+    legacy = json.loads(journal)
+    del legacy['execution']
+    committed.write_text(json.dumps(legacy))
+    before = committed.read_bytes()
+    cli(*base, '--memory', memory, expected=2)
+    assert committed.read_bytes() == before
+    assert output.read_bytes() == first
+    committed.write_bytes(journal)
     cli(*base, '--swap', 'core')
     assert verify_bundle(bundle).artifact_id == digest
     write([dict(rows[1], input_language='es', text='recuerda clave e0')])
