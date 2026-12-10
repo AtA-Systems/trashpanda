@@ -14,3 +14,10 @@ The `unit` group covers pure configuration, data, provenance, model construction
 The pull-request workflow uses one pinned Linux CPU environment and runs the unit and acceptance groups. The nightly workflow adds extra seeds and a small Python/dependency compatibility matrix. Release validation builds a wheel and source distribution, installs them in a clean environment outside the checkout, and runs the same bounded scenarios. Release validation retains distributions, hashes and test reports but does not publish them.
 
 Numerical equality claims are scoped to the same CPU environment: split training and uninterrupted training must have identical tensors, counters, sampler state and RNG state. Export logits use `atol=1e-6, rtol=1e-5`. Tests assert accounting, recovery, identity and valid artifacts; they do not gate on generated prose or on federation outperforming a baseline.
+
+The cognition contract, data, core, language, memory, training, artifact and
+metric suites use `@unit`; `tests/test_cognition_acceptance.py` uses
+`@acceptance` so it runs under the existing CPU workflow's selector. Its offline
+fixture interrupts/resumes, evaluates, moves and verifies a bundle, and replays
+local episodes under a 300-second budget. It checks mechanics, not trained task
+quality. Run just this feature with `uv run pytest -q tests/test_cognition_*.py`.

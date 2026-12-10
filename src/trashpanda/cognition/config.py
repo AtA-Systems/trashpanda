@@ -12,7 +12,7 @@ STAGES = {
     'anchor': ('anchor',),
     'core': ('core', 'core_heads'),
     **{f'language.{role}.{lang}': (f'{role}_{lang}',) for lang in ('en', 'es') for role in ('encoder', 'decoder')},
-    'retrieval': ('core.query_head',),
+    'retrieval': ('core.query_head', 'core.memory_adapter'),
     'halting': ('core.halt_head',),
     'replacement.encoder': ('replacement_encoder',),
     'replacement.decoder': ('replacement_decoder',),
@@ -96,8 +96,11 @@ def resolve(recipe: str, override: dict | None = None) -> Config:
                        lr=0.0003, batch=32, microbatch=8, updates=2000, validation_every=100, checkpoint_every=100)
     if override is None:
         override = {}
-    if not isinstance(override, dict) or set(override) - options.keys() or override.get('recipe', recipe) != recipe:
+    if not isinstance(override, dict) or set(override) - (options.keys() | {'stage_budgets'}) or override.get('recipe', recipe) != recipe:
         raise ValueError('Unknown config keys or conflicting recipe')
+    override = dict(override)
+    if 'stage_budgets' in override and override.pop('stage_budgets') != dict.fromkeys(STAGES, override.get('updates', options['updates'])):
+        raise ValueError('Stage budgets must agree with the resolved update budget')
     wire = override.get('wire', {})
     if not isinstance(wire, dict) or set(wire) - options['wire'].keys():
         raise ValueError('Unknown wire keys')

@@ -7,6 +7,7 @@ import torch
 
 from trashpanda.cognition.config import RECIPES, resolve
 from trashpanda.cognition.interfaces import Manifest, Slots, Wire, cosine_key
+pytestmark = pytest.mark.unit
 
 
 def test_resolved_config_roundtrip():

@@ -2,11 +2,10 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Protocol
+from typing import TYPE_CHECKING, Protocol
 
-import torch
-from torch import Tensor
-from torch.nn import functional as F
+if TYPE_CHECKING:
+    from torch import Tensor
 
 INTERFACE = 'trashpanda.cognition.interface.v1'
 LANGUAGES = ('en', 'es')
@@ -36,6 +35,8 @@ class Slots:
     valid: Tensor
 
     def checked(self, count: int, width: int, *, device=None, required=True) -> Slots:
+        import torch
+
         x, mask = self.values, self.valid
         if x.ndim != 3 or x.shape[0] < 1 or x.shape[1:] != (count, width) or not x.is_floating_point():
             raise ValueError(f'Expected floating-point slots [batch,{count},{width}]')
@@ -50,11 +51,15 @@ class Slots:
         return Slots(x.masked_fill(~mask.unsqueeze(-1), 0), mask)
 
     def normalized(self) -> Slots:
+        from torch.nn import functional as F
+
         x = F.layer_norm(self.values, (self.values.shape[-1],), eps=1e-5)
         return Slots(x.masked_fill(~self.valid.unsqueeze(-1), 0), self.valid)
 
 
 def cosine_key(x: Tensor) -> Tensor:
+    from torch.nn import functional as F
+
     return F.normalize(x, dim=-1, eps=1e-8)
 
 

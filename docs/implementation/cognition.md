@@ -26,3 +26,41 @@ reports `budget_exhausted` when the cap is reached without halting. Finished
 examples do not update or read while other examples continue. Writes can only
 be emitted as typed proposals and committed after successful completion and
 decoding, never on exhaustion. Trace metadata excludes private state tensors.
+
+## Data, modules and persistence
+
+Episode JSONL uses `trashpanda.cognition.data.v1`. Splits keep whole worlds,
+languages and sessions together. The structured row ordering is `(operation,
+left, operand, edge label, start/target, path label)`; rows are in instruction
+order for variables or in supplied edge order for graphs. The path labels in
+the final field preserve their own order independently of edge ordering.
+Padding is field index zero and never valid. Anchor answer slots encode the
+answer category; structured state labels supervise a separate working-state
+classifier during training only. No answer/state targets are part of encoded
+prompts or record inputs. The exact task templates are in
+[`tasks.py`](../../src/trashpanda/cognition/tasks.py); whitespace tokenizers
+are pinned per language, with a 96-token input cap and an 8-token output cap.
+
+| Stage | Trainable parameters | Input/target |
+|---|---|---|
+| anchor | reference projection, field and answer recovery | structured fields and answers |
+| core | recurrent core and state classifier | anchored tensors and oracle evidence; fixed depths 1/2/4/8 |
+| language | one encoder or decoder, one language at a time | anchor slot alignment/field recovery or teacher-forced answer tokens |
+| retrieval | query head and memory boundary adapter | real top-k reads plus contrastive indexed-key supervision |
+| halting | halt head only | detached suffix correctness and expected steps from full fixed-depth unroll |
+| replacement | one independently initialized English encoder, English decoder, or distinct-width core | same frozen anchor and initial objectives |
+
+Retrieval's SQLite/top-k selection is nondifferentiable. `memory.py` scopes and
+filters authoritative records by validity time and session *before* exact
+ranking. Derived slots and index identities are not authoritative facts.
+Replay keys bind `(session, episode, ordinal)`; conflicting replays fail. Logical
+snapshots are independent of physical SQLite layout. Runtime journals publish
+committed outputs with the snapshot atomically; in-flight work is not recoverable.
+
+The checkpoint and custom bundle use the existing portable provenance manifest
+as the completion marker. `cognition.json` binds module identities, tokens,
+wire, frozen anchor, and stage/cursor; `model.safetensors` contains local weights,
+`tokenizers.json` supplies local vocabulary, and checkpoints additionally have
+`optimizer.pt` for the trusted optimizer/sampler/RNG state. `memory.json` is a
+logical snapshot when present. Neither a native Hugging Face export nor an
+`AutoModel` bundle; the runtime entry point is `trashpanda cognition run`.
