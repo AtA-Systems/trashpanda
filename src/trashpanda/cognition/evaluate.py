@@ -223,5 +223,6 @@ def evaluate(system, data, split, *, protocol='smoke'):
     return dict(schema=REPORT, protocol=protocol, split=split, seed=cfg.seed,
                 evidence='partial_single_seed' if research else 'execution_only',
                 wall_seconds=time.perf_counter() - started, parameters=sum(p.numel() for p in system.parameters()),
-                variants=variants, seed_metrics=metrics, paired_intervals=intervals, gates=evidence_gates({}),
+                variants=variants, seed_metrics=metrics, paired_intervals=intervals,
+                observations=raw if research else {}, gates=evidence_gates({}),
                 missing_research_evidence=['matched LM baselines', 'three-seed aggregation', 'training FLOPs accounting'] if research else [])

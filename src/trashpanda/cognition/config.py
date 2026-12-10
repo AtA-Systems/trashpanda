@@ -53,8 +53,8 @@ class Config:
     def __post_init__(self):
         if self.schema != SCHEMA or self.recipe not in RECIPES:
             raise ValueError('Unknown configuration schema or recipe')
-        if self.device != 'cpu' or self.precision != 'fp32':
-            raise ValueError('Cognition v1 supports CPU FP32 only')
+        if self.device not in ('cpu', 'cuda') or self.precision != 'fp32':
+            raise ValueError('Cognition supports CPU or single-device CUDA FP32 only')
         if type(self.seed) is not int or not 0 <= self.seed < 2**32:
             raise ValueError('Invalid seed')
         for name in ('internal_width', 'replacement_width', 'working_slots', 'heads', 'ffn_width',

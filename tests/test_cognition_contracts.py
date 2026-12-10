@@ -19,7 +19,7 @@ def test_resolved_config_roundtrip():
 
 @pytest.mark.parametrize('override', [
     {'unknown': 1}, {'schema': 'v0'}, {'wire': {'unknown': 1}}, {'wire': {'version': 'v0'}},
-    {'stage': 'core', 'trainable_modules': ['anchor']}, {'device': 'cuda'},
+    {'stage': 'core', 'trainable_modules': ['anchor']}, {'device': 'cuda:1'},
     {'precision': 'fp16'}, {'max_steps': 9}, {'updates': 5}, {'lr': float('nan')},
 ])
 def test_invalid_config(override):
@@ -52,3 +52,8 @@ def test_manifest_identity_not_just_dimensions():
     with pytest.raises(ValueError, match='adapter'):
         replace(m, internal_width=64)
     replace(m, internal_width=64, adapter='projection').compatible(**expected)
+
+
+def test_cuda_config_is_explicit_and_roundtrips():
+    config = resolve(RECIPES[0], {'device': 'cuda'})
+    assert resolve(RECIPES[0], config.to_dict()) == config

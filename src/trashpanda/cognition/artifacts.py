@@ -10,14 +10,14 @@ import json
 from pathlib import Path
 
 import torch
-from safetensors.torch import load_file, save
+from safetensors.torch import load_file
 
 from .._io import atomic_file
 from ..checkpoint import save_optimizer_payload
 from ..provenance.core import canonical_bytes, make_record, verify_bundle, build_bundle_manifest
 from .config import STAGES, resolve
 from .data import identity, load
-from .training import LOSSES, System, Trainer
+from .training import LOSSES, System, Trainer, weight_bytes
 
 CHECKPOINT = 'trashpanda.cognition.checkpoint.v1'
 BUNDLE = 'trashpanda.cognition.bundle.v1'
@@ -30,7 +30,7 @@ def write_json(path, value):
 
 
 def _weights(path, system):
-    atomic_file(path, lambda handle: handle.write(save(system.state_dict())))
+    atomic_file(path, lambda handle: handle.write(weight_bytes(system)))
 
 
 def save_checkpoint(directory: Path, trainer: Trainer, data_path: Path, data_manifest: dict, *,

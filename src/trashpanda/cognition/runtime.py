@@ -89,8 +89,8 @@ def unroll(core: Recurrent, config: Config, inputs: Slots, contexts: list[Contex
             else:
                 next_active.append(i)
                 if memory is not None and (force_reads or step.read[j].item() >= config.read_threshold):
-                    result = memory.retrieve(step.query[j].detach(), contexts[i])
-                    slots = result.slots.checked(n, w.width, device=inputs.values.device, required=False)
+                    result = memory.retrieve(step.query[j].detach().cpu(), contexts[i])
+                    slots = result.slots.checked(n, w.width, device='cpu', required=False).to(inputs.values.device)
                     if slots.values.shape[0] != 1:
                         raise ValueError('One retrieval result per query required')
                     next_values[i], next_valid[i] = slots.values[0], slots.valid[0]

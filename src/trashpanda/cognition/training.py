@@ -27,14 +27,21 @@ LOSSES = dict(task=1., answer_slots=1., state=1., input_slots=1., fields=1., lan
               read=1., query=1., query_temperature=.1, halting_compute=.01)
 
 
+def weight_bytes(module: nn.Module) -> bytes:
+    """One device-independent serialization for identities and artifacts."""
+    return save({k: v.detach().cpu().contiguous() for k, v in module.state_dict().items()})
+
+
 def weight_hash(module: nn.Module) -> str:
-    return hashlib.sha256(save(module.state_dict())).hexdigest()
+    return hashlib.sha256(weight_bytes(module)).hexdigest()
 
 
 class System(nn.Module):
     def __init__(self, config: Config, vocabulary: dict):
         super().__init__()
         self.config = config
+        if config.device == 'cuda' and not torch.cuda.is_available():
+            raise ValueError('CUDA requested but no CUDA device is available')
         self.tokenizers = {lang: Tokenizer(vocabulary[lang]) for lang in ('en', 'es')}
         self.anchor = Anchor(config)
         self.core = Core(config)
@@ -46,6 +53,7 @@ class System(nn.Module):
         self.replacement_decoder = TextDecoder(config, self.tokenizers['en'], replacement=True)
         self.replacement_core = Core(config, replacement=True)
         self.replacement_heads = nn.Linear(config.replacement_width, len(ANSWERS))
+        self.to(config.device)
 
     @property
     def anchor_id(self):
@@ -70,7 +78,7 @@ class System(nn.Module):
 
     def memory(self, path=':memory:', **kwargs):
         anchor_id = self.anchor_id
-        return Store(path, self.config.wire, self.record_slots, encoder_id=identity(['record.v1', anchor_id]),
+        return Store(path, self.config.wire, lambda r: self.record_slots(r).to('cpu'), encoder_id=identity(['record.v1', anchor_id]),
                      anchor=anchor_id, **kwargs)
 
 
@@ -113,8 +121,8 @@ class _PerExampleMemory:
 def objective(system: System, stage: str, rows: list[dict], depth: int) -> tuple[torch.Tensor, Counters]:
     cfg = system.config
     work = Counters(examples=len(rows))
-    fields = pad_fields([r['fields'] for r in rows], cfg.wire.input_slots)
-    gold = torch.tensor([ANSWERS.index(r['answer']) for r in rows])
+    fields = pad_fields([r['fields'] for r in rows], cfg.wire.input_slots).to(cfg.device)
+    gold = torch.tensor([ANSWERS.index(r['answer']) for r in rows], device=cfg.device)
     anchor = system.anchor
     x, y = anchor.inputs(fields), anchor.answers(gold)
     if stage == 'anchor':
@@ -124,12 +132,12 @@ def objective(system: System, stage: str, rows: list[dict], depth: int) -> tuple
         role, lang = parts[1], parts[-1] if len(parts) == 3 else 'en'
         model = system.get_submodule(STAGES[stage][0])
         if role == 'encoder':
-            tokens = model.tokenizer.batch([row['text'][lang] for row in rows])
+            tokens = model.tokenizer.batch([row['text'][lang] for row in rows]).to(cfg.device)
             slots, mask_logits = model(tokens)
             loss = alignment(slots, x) + fields_loss(anchor.recover(slots), fields, x.valid) + (
                 F.binary_cross_entropy_with_logits(mask_logits, x.valid.float(), reduction='none').mean(1))
         else:
-            tokens = model.tokenizer.batch([render_answer(row['answer'], lang) for row in rows])
+            tokens = model.tokenizer.batch([render_answer(row['answer'], lang) for row in rows]).to(cfg.device)
             loss = language_loss(model(y, tokens[:, :-1]), tokens[:, 1:])
         work.linguistic_tokens = int((tokens != model.tokenizer.PAD).sum())
         return loss, work
@@ -155,7 +163,7 @@ def objective(system: System, stage: str, rows: list[dict], depth: int) -> tuple
                             if records else None)
                 positive.append(next((i for i, r in enumerate(records) if r.id in targets), None))
         core = system.replacement_core if stage == 'replacement.core' else system.core
-        initial = Slots(torch.cat([m.values for m in oracle]), torch.cat([m.valid for m in oracle]))
+        initial = Slots(torch.cat([m.values for m in oracle]), torch.cat([m.valid for m in oracle])).to(cfg.device)
         args = (dict(memory=_PerExampleMemory(stores), force_reads=stage == 'retrieval')
                 if stage in ('retrieval', 'halting') else dict(initial_memory=initial))
         depth = cfg.max_steps if stage == 'halting' else min(cfg.max_steps, max(2, depth) if stage == 'retrieval' else depth)
@@ -172,11 +180,11 @@ def objective(system: System, stage: str, rows: list[dict], depth: int) -> tuple
         contrastive = []
         for q, candidates, index in zip(query, keys, positive):
             contrastive.append(q.sum() * 0 if index is None else F.cross_entropy(
-                ((candidates @ q) / LOSSES['query_temperature'])[None], torch.tensor([index])))
+                ((candidates @ q) / LOSSES['query_temperature'])[None], torch.tensor([index], device=cfg.device)))
         return loss + torch.stack(contrastive), work
     states = [r['states'] for r in rows]
-    targets = torch.tensor([[ANSWERS.index(s[i]) if i < len(s) else 0 for i in range(depth)] for s in states])
-    valid = torch.tensor([[i < len(s) for i in range(depth)] for s in states])
+    targets = torch.tensor([[ANSWERS.index(s[i]) if i < len(s) else 0 for i in range(depth)] for s in states], device=cfg.device)
+    valid = torch.tensor([[i < len(s) for i in range(depth)] for s in states], device=cfg.device)
     head = system.replacement_heads if stage == 'replacement.core' else system.core_heads
     logits = torch.stack([head(step.state.mean(1)) for step in result.steps], dim=1)
     supervise = F.cross_entropy(logits.transpose(1, 2), targets, reduction='none')
@@ -188,6 +196,9 @@ def objective(system: System, stage: str, rows: list[dict], depth: int) -> tuple
 class Trainer:
     def __init__(self, config: Config, vocabulary: dict, data: dict[str, list]):
         seed_everything(config.seed)
+        if config.device == 'cuda':
+            # Fail rather than silently accepting nondeterministic CUDA kernels.
+            torch.use_deterministic_algorithms(True)
         self.system = System(config, vocabulary)
         self.config, self.data = config, data
         self.rng = torch.Generator().manual_seed(config.seed)
@@ -220,6 +231,8 @@ class Trainer:
         if self.stage is None or self.update >= self.config.updates:
             raise ValueError('No updates remain for the active stage')
         before = self.rng.get_state()
+        if self.config.device == 'cuda':
+            torch.cuda.synchronize()
         started = time.perf_counter()
         data = self.data['train']
         rows = [data[i] for i in torch.randint(len(data), (self.config.batch,), generator=self.rng).tolist()]
@@ -238,9 +251,13 @@ class Trainer:
             self.optimizer.zero_grad(set_to_none=True)
             raise
         self.update += 1
+        if self.config.device == 'cuda':
+            torch.cuda.synchronize()
         pending.wall_seconds = time.perf_counter() - started
         import resource
         pending.peak_memory_bytes = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss * 1024
+        if self.config.device == 'cuda':
+            pending.peak_memory_bytes = torch.cuda.max_memory_allocated()
         self.counters.add(pending)
 
     @torch.no_grad()

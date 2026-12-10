@@ -1,6 +1,11 @@
 # Latent cognition v1 contracts
 
-This experimental CPU FP32 interface is distinct from the existing Qwen causal LM.
+This experimental FP32 interface is distinct from the existing Qwen causal LM.
+CPU is the default; explicit single-device CUDA execution is also supported.
+The authoritative SQLite memory/index remains on CPU, with explicit tensor
+transfers at retrieval boundaries. CUDA runs require an available GPU and
+`CUBLAS_WORKSPACE_CONFIG=:4096:8`; deterministic-kernel failures are fatal.
+See the [Colab execution amendment](../experiments/latent-core-colab.md).
 `trashpanda.cognition.config.v1` and `trashpanda.cognition.interface.v1` reject
 unknown versions/keys. See `examples/latent-core-tiny.json` for resolved defaults.
 

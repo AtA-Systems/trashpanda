@@ -43,10 +43,12 @@ class Anchor(nn.Module):
         self.answer_head = nn.Linear(width, len(ANSWERS))
 
     def inputs(self, fields: Tensor) -> Slots:
+        fields = fields.to(self.input_projection.weight.device)
         valid = fields[:, :, 0] != 0
         return Slots(self.input_projection(F.one_hot(fields, FEATURES).float().flatten(2)), valid).normalized()
 
     def answers(self, answers: Tensor) -> Slots:
+        answers = answers.to(self.answer_projection.weight.device)
         x = self.answer_projection(F.one_hot(answers, len(ANSWERS)).float())
         # Every answer slot uses the same anchor payload, so the mask is identical
         # during structured teacher forcing and normal core inference.
@@ -83,7 +85,7 @@ class TextEncoder(nn.Module):
         return full, self.validity_head(full.values).squeeze(-1)
 
     def encode(self, texts: list[str]) -> Slots:
-        slots, logits = self(self.tokenizer.batch(texts))
+        slots, logits = self(self.tokenizer.batch(texts).to(self.embedding.weight.device))
         mask = logits >= 0
         mask = mask.scatter(1, logits.argmax(dim=1, keepdim=True), True)
         return Slots(slots.values.masked_fill(~mask.unsqueeze(-1), 0), mask)

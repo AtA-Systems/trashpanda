@@ -50,6 +50,9 @@ class Slots:
             raise ValueError('Required slots cannot be entirely masked')
         return Slots(x.masked_fill(~mask.unsqueeze(-1), 0), mask)
 
+    def to(self, device) -> Slots:
+        return Slots(self.values.to(device), self.valid.to(device))
+
     def normalized(self) -> Slots:
         from torch.nn import functional as F
 
