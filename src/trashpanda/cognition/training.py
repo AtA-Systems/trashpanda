@@ -196,9 +196,6 @@ def objective(system: System, stage: str, rows: list[dict], depth: int) -> tuple
 class Trainer:
     def __init__(self, config: Config, vocabulary: dict, data: dict[str, list]):
         seed_everything(config.seed)
-        if config.device == 'cuda':
-            # Fail rather than silently accepting nondeterministic CUDA kernels.
-            torch.use_deterministic_algorithms(True)
         self.system = System(config, vocabulary)
         self.config, self.data = config, data
         self.rng = torch.Generator().manual_seed(config.seed)
