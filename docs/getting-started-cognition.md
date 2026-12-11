@@ -121,3 +121,9 @@ Common failures:
   result, not duplicate writes. Never reuse an incomplete checkpoint directory.
 - CUDA unavailable: CUDA-configured artifacts require CUDA; CPU/GPU bitwise
   equivalence is not promised. The quickstart above uses CPU defaults.
+
+The [comparative study amendment](experiments/latent-core-comparisons.md) specifies
+the matched native-LM runner, Drive/CUDA preflight and cost/uncertainty methodology.
+Once its complete report set exists, `cognition compare --modular FILE... --baselines
+FILE... --costs FILE... --output DIR` validates and aggregates the three seeds.
+Implementation/preflight is not evidence that the baseline study has run.

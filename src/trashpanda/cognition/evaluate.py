@@ -51,6 +51,14 @@ def evidence_gates(metrics):
                 causal_use=both(minimum('input_shuffle_drop', .2), minimum('answer_shuffle_drop', .2)))
 
 
+def accuracy_summary(rows):
+    if not rows:
+        raise ValueError('Empty accuracy cohort')
+    return dict(examples=len(rows), semantic_accuracy=sum(r['semantic'] for r in rows) / len(rows),
+                raw_exact=sum(r['raw'] for r in rows) / len(rows),
+                decode_failure_rate=sum(r['decode_failure'] for r in rows) / len(rows))
+
+
 def _summarize(rows):
     count = len(rows)
     def mean(key):
@@ -58,8 +66,7 @@ def _summarize(rows):
     strata = defaultdict(list)
     for row in rows:
         strata[f"{row['task']}:depth{row['depth']}"].append(row)
-    return dict(examples=count, semantic_accuracy=mean('semantic'), raw_exact=mean('raw'),
-                decode_failure_rate=mean('decode_failure'), cap_exhaustion_rate=mean('cap_exhausted'),
+    return accuracy_summary(rows) | dict(cap_exhaustion_rate=mean('cap_exhausted'),
                 mean_iterations=mean('iterations'), reads=sum(row['reads'] for row in rows),
                 difficulty={key: dict(examples=len(group), semantic_accuracy=sum(r['semantic'] for r in group)/len(group),
                                       mean_iterations=sum(r['iterations'] for r in group)/len(group))
@@ -89,8 +96,28 @@ class _MemoryIntervention:
         return answer
 
 
+def _profile_call(enabled, call):
+    if not enabled:
+        return call(), 0
+    from torch.utils.flop_counter import FlopCounterMode
+    with FlopCounterMode(display=False) as counter:
+        result = call()
+    return result, counter.get_total_flops()
+
+
 @torch.no_grad()
-def evaluate(system, data, split, *, protocol='smoke'):
+def evaluate(system, data, split, *, protocol='smoke', profile_flops=False):
+    from contextlib import nullcontext
+    context = nullcontext()
+    if profile_flops:
+        from .costs import frozen_parameters
+        context = frozen_parameters(system)
+    # ModuleTracker must not register autograd hooks on no-grad parameter views.
+    with context:
+        return _evaluate(system, data, split, protocol=protocol, profile_flops=profile_flops)
+
+
+def _evaluate(system, data, split, *, protocol, profile_flops):
     if split not in ('validation', 'test') or protocol not in ('smoke', 'research'):
         raise ValueError('Explicit held-out split and supported protocol required')
     from .config import RECIPES
@@ -169,21 +196,29 @@ def evaluate(system, data, split, *, protocol='smoke'):
             return
         clock = time.perf_counter()
         decoder = system.replacement_decoder if variant == 'decoder_swap' else getattr(system, f'decoder_{dst}')
-        wrong = None
+        wrong, donor_flops = None, [0] * len(cohort)
         if variant in ('input_shuffle', 'answer_shuffle'):
             # A held-out prediction (never a gold answer anchor) under a different world.
             wrong = []
             for i, row in enumerate(cohort):
                 donor = next(other for other in cohort[i+1:] + cohort[:i] if row['world'] != other['world'])
-                wire = inputs(donor, src)
-                if variant == 'answer_shuffle':
-                    with system.memory(synthetic=True) as store:
-                        store.seed(_record_list(donor))
-                        wire = unroll(system.core, cfg, wire, [Context(donor['session'], donor['episode'], donor['as_of'])],
-                                      memory=store, fixed_depth=depth).answer
+                def donor_prediction():
+                    wire = inputs(donor, src)
+                    if variant == 'answer_shuffle':
+                        with system.memory(synthetic=True) as store:
+                            store.seed(_record_list(donor))
+                            wire = unroll(system.core, cfg, wire, [Context(donor['session'], donor['episode'], donor['as_of'])],
+                                          memory=store, fixed_depth=depth).answer
+                    return wire
+                wire, donor_flops[i] = _profile_call(profile_flops, donor_prediction)
                 wrong.append(wire)
-        results = [one(row, inputs(row, src), decoder, dst, depth, variant, wrong=wrong[i] if wrong else None)
-                   for i, row in enumerate(cohort)]
+        results = []
+        for i, row in enumerate(cohort):
+            result, flops = _profile_call(profile_flops, lambda: one(
+                row, inputs(row, src), decoder, dst, depth, variant, wrong=wrong[i] if wrong else None))
+            if profile_flops:
+                result['dense_attention_flops'] = flops + donor_flops[i]
+            results.append(result)
         raw[name] = results
         variants[name] = _summarize(results) | {'wall_seconds': time.perf_counter() - clock}
 

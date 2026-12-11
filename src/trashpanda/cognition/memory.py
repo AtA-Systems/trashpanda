@@ -47,6 +47,12 @@ class Record:
             raise ValueError('Episodes require a session and cannot supersede facts')
 
 
+def eligible(record: Record, context: Context) -> bool:
+    """Canonical temporal/session eligibility, independent of retrieval ranking."""
+    return (record.time <= context.as_of and (record.until is None or context.as_of < record.until)
+            and (record.kind != 'episode' or record.session == context.session))
+
+
 class Store:
     def __init__(self, path: Path | str, wire: Wire, encoder: Callable[[Record], Slots], *,
                  encoder_id: str, anchor: str, writable=False, synthetic=False):
@@ -140,9 +146,7 @@ class Store:
         matches = []
         if oracle_ids is not None or key.any():
             for record, packed in self._records():
-                if record.time > context.as_of or (record.until is not None and record.until <= context.as_of):
-                    continue
-                if record.kind == 'episode' and record.session != context.session:
+                if not eligible(record, context):
                     continue
                 if oracle_ids is not None and record.id not in oracle_ids:
                     continue
