@@ -40,6 +40,9 @@ class Record:
             raise ValueError('Invalid record kind or trust label')
         if self.kind == 'fact' and (self.generated or self.session is not None):
             raise ValueError('Facts must be authoritative and globally scoped')
+        if self.supersedes is not None and (not isinstance(self.supersedes, str) or
+                                           not self.supersedes or self.supersedes == self.id):
+            raise ValueError('Invalid superseded record identifier')
         if self.kind == 'episode' and (not isinstance(self.session, str) or not self.session or self.supersedes):
             raise ValueError('Episodes require a session and cannot supersede facts')
 
@@ -181,21 +184,39 @@ class Store:
         return dict(content, identity=identity(content))
 
     def restore(self, snapshot: dict, *, expected: str | None = None):
+        if (not isinstance(snapshot, dict) or set(snapshot) != {'metadata', 'records', 'writes', 'identity'}
+                or not isinstance(snapshot['records'], list) or not isinstance(snapshot['writes'], list)):
+            raise ValueError('Invalid memory snapshot schema')
         content = {k: v for k, v in snapshot.items() if k != 'identity'}
         digest = identity(content)
         if snapshot.get('identity') != digest or (expected is not None and expected != digest) or content.get('metadata') != self.metadata:
             raise ValueError('Memory snapshot hash or metadata mismatch')
+        try:
+            records = [Record(**payload) for payload in content['records']]
+        except TypeError as exc:
+            raise ValueError('Invalid memory snapshot record') from exc
         with self._transaction():
             if self.db.execute('SELECT 1 FROM records LIMIT 1').fetchone():
                 raise ValueError('Restore requires an empty memory store')
-            for payload in content['records']:
-                self._insert(Record(**payload))
-            for session, episode, index, record_id in content['writes']:
-                if identity([session, episode, index]) != record_id or not self.db.execute(
-                    'SELECT 1 FROM records WHERE id=?', (record_id,)
-                ).fetchone():
-                    raise ValueError('Dangling memory write reference')
+            for record in records:
+                self._insert(record)
+            ordinals = {}
+            for write in content['writes']:
+                if not isinstance(write, list) or len(write) != 4:
+                    raise ValueError('Invalid memory write reference')
+                session, episode, index, record_id = write
+                if (not isinstance(session, str) or not session or not isinstance(episode, str) or not episode
+                        or type(index) is not int or index < 0 or identity([session, episode, index]) != record_id):
+                    raise ValueError('Invalid memory write reference')
+                row = self.db.execute('SELECT content FROM records WHERE id=?', (record_id,)).fetchone()
+                record = Record(**json.loads(row[0])) if row else None
+                seen = ordinals.setdefault((session, episode), set())
+                if not record or record.kind != 'episode' or record.session != session or index in seen:
+                    raise ValueError('Dangling, conflicting or cross-session memory write reference')
+                seen.add(index)
                 self.db.execute('INSERT INTO writes VALUES (?,?,?,?)', (session, episode, index, record_id))
+            if any(indices != set(range(len(indices))) for indices in ordinals.values()):
+                raise ValueError('Noncontiguous memory write ordinals')
 
     def rebuild(self, encoder: Callable[[Record], Slots], encoder_id: str, *, anchor: str):
         before = self.encoder

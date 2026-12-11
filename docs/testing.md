@@ -21,3 +21,13 @@ metric suites use `@unit`; `tests/test_cognition_acceptance.py` uses
 fixture interrupts/resumes, evaluates, moves and verifies a bundle, and replays
 local episodes under a 300-second budget. It checks mechanics, not trained task
 quality. Run just this feature with `uv run pytest -q tests/test_cognition_*.py`.
+
+`tests/test_cognition_cli.py` additionally covers parser discovery, strict
+preflight rejection, absolute stage ceilings, missing external memory,
+incompatible modules, successful chronological recall and lost commit
+acknowledgements. Artifact tests compare checkpoint and relocated-export
+answers/status/read IDs with networking disabled; controlled EOS/read heads
+make this a non-vacuous mechanics test, not an accuracy result. Memory fault
+tests cover transaction rollback, index rebuild rollback and malformed replay
+references. All of these retain the existing `unit` CI marker; no separate
+workflow or verifier is introduced.

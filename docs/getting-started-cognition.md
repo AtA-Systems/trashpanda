@@ -65,3 +65,59 @@ requires the exact `snapshot.json` in the external memory directory if the
 bundle declares memory. Private snapshots cannot be embedded with that flag.
 Hashes/references are not anonymization, trust, rights or quality certification.
 Use trusted checkpoint directories only; portable inference uses safetensors.
+
+## Stage selection, evaluation and troubleshooting
+
+Inspect resolved stages/budgets with `show-config`; both recipe names are
+`latent-core-tiny` and `latent-core-research`. For example:
+
+```sh
+uv run trashpanda cognition show-config --recipe latent-core-tiny --config examples/latent-core-tiny.json
+uv run trashpanda cognition train --resume work/train/boundary-01-00000 --stage core --max-updates 2 --output work/core-continuation
+uv run trashpanda cognition evaluate --checkpoint work/train/boundary-11-00000 --data work/data --output work/validation --split validation --protocol smoke
+uv run trashpanda cognition run --bundle work/relocated --input work/episodes.jsonl --output work/swapped.jsonl --swap core --depth 2
+```
+
+Use a **fresh memory directory** when changing a swap or depth. Replacement
+modules are named alternatives inside the artifact; they never overwrite the
+original modules. The ordered stage names and trainable parameter groups are
+listed by `show-config`. The reference calibration corpus is the hashed training
+payload; the anchor stage boundary is saved before subsequent stages. Resolved
+training metadata in `cognition.json` records the fixed loss coefficients under
+`losses`, alongside `config`, `freeze` and `data_payloads`.
+
+`evaluate` accepts `--split validation|test` and `--protocol smoke|research`.
+The default smoke protocol demonstrates execution only. Research evaluation
+requires a completed research-recipe checkpoint, not a tiny or unfinished run:
+
+```sh
+uv run trashpanda cognition evaluate --checkpoint research/boundary-11-00000 --data research/data --output research/report --split test --protocol research
+```
+
+**The current research command is intentionally partial:** it measures modular
+replacement/intervention variants and reports `partial_single_seed`, missing
+comparison evidence, and null aggregate gates. Matched causal-LM baselines,
+their evaluation/report integration, cross-seed uncertainty and complete cost
+accounting remain in [#77](https://github.com/AtA-Systems/trashpanda/issues/77).
+[Milestone 1 reports](../reports/cognition/milestone-1/README.md) are initial
+observations, not evidence that these outstanding comparisons were implemented.
+Checkpoint selection uses validation losses only, never test results.
+
+Common failures:
+
+- Unknown config/episode fields, invalid languages, capacity overflow or
+  nonchronological episodes: correct the input rather than bypass validation.
+  `as_of` is optional (defaults to the one-based input-row number); explicit
+  timestamps are preferable for continued sessions and replay.
+- Missing precursor stage: resume the boundary whose active stage matches
+  `--stage`; a fresh run cannot skip anchor/core training.
+- Missing external memory: provide the exact required `snapshot.json` via
+  `--memory`, or explicitly include a synthetic snapshot at export time.
+- Incompatible module/index or conflicting replay: restore the pinned artifact
+  and index, or use an explicitly rebuilt index and fresh execution namespace.
+  Do not edit hashes to force compatibility.
+- Interrupted publication: retry from the last verified checkpoint/committed
+  episode journal. A lost acknowledgement after commit must replay the stored
+  result, not duplicate writes. Never reuse an incomplete checkpoint directory.
+- CUDA unavailable: CUDA-configured artifacts require CUDA; CPU/GPU bitwise
+  equivalence is not promised. The quickstart above uses CPU defaults.

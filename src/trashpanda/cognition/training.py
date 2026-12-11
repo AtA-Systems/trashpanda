@@ -301,7 +301,8 @@ class Trainer:
 
     def restore(self, state):
         index, update = state['cursor'], state['update']
-        if not 0 <= index <= len(self.stages) or not 0 <= update <= self.config.updates or (index == len(self.stages) and update):
+        if (type(index) is not int or type(update) is not int or not 0 <= index <= len(self.stages)
+                or not 0 <= update <= self.config.updates or (index == len(self.stages) and update)):
             raise ValueError('Invalid stage/update cursor')
         self.index, self.update = index, update
         self.counters = Counters(**state['counters'])

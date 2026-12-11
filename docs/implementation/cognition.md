@@ -69,3 +69,21 @@ wire, frozen anchor, and stage/cursor; `model.safetensors` contains local weight
 `optimizer.pt` for the trusted optimizer/sampler/RNG state. `memory.json` is a
 logical snapshot when present. Neither a native Hugging Face export nor an
 `AutoModel` bundle; the runtime entry point is `trashpanda cognition run`.
+
+## Audit and recovery guarantees
+
+The [Milestone 1 engineering audit](cognition-milestone-1-audit.md) maps each
+child issue to implementation and executable evidence. Snapshot restoration
+validates the complete v1 schema and typed records, then atomically validates
+write references: each must identify an episode in the same session, with
+unique contiguous nonnegative integer ordinals. Supersession identifiers must
+be nonempty strings and cannot point to the record itself. Invalid restoration
+or index rebuild leaves the prior logical state intact. Trainer resume likewise
+requires integer stage/update cursors; booleans and fractional updates are not
+valid progress values. These checks do not change valid v1 artifact formats.
+
+The resolved training manifest stores fixed objective coefficients in `losses`,
+freeze plans in `freeze`, and the calibration/train/validation payload hashes
+in `data_payloads`, alongside `config`. Training and inference continue to use
+the single implementations in `training.py`/`objectives.py`; shared optimizer,
+RNG and boundary-signal helpers remain the existing LM helpers.
