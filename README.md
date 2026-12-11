@@ -84,3 +84,10 @@ policy—not automatically safe, legally cleared, or certified by Trashpanda.
 
 For contributions, start with the [open issues](https://github.com/rawkintrevo/trashpanda/issues)
 and distinguish fixes to current behavior from changes to the proposed designs.
+
+### Experimental latent cognition
+
+The separate [`trashpanda cognition` recipe](docs/getting-started-cognition.md)
+runs a small offline bilingual, recurrent, memory-backed prototype. Tiny
+execution is not a quality result and does not change the existing Qwen3
+`cognitive-core` recipe or native Hugging Face exports.
