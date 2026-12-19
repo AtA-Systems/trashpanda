@@ -20,6 +20,12 @@ Hold the wire at 32 input and 32 answer slots of width 256, with 32 working slot
 
 These are model inventories, not measured peak memory or quality. Check the wiring from the checkout with `OMP_NUM_THREADS=1 PYTHONPATH=src uv run --no-sync python -m pytest -q tests/test_cognition_core.py -k research_core_widths` in a provisioned development environment. The fixture uses random weights and invented inputs, not MS2 artifacts.
 
+## Single-T4 execution
+
+Train all 15 fits concurrently on one T4, not one parent at a time. Use one process with a separate CUDA stream and optimizer per fit. Share only immutable inputs and frozen components within each parent. Synchronize at matched reporting and checkpoint boundaries. Record the actual cohort wall time; GPU scheduling may serialize individual kernels. Do not attribute that shared time to isolated model latency.
+
+Before fitting, exercise all 15 together on disposable inputs through backward and AdamW state creation. Measure peak allocated and reserved GPU memory. If needed, reduce microbatch size across the cohort while accumulating the same examples per update and clipping once per update. Do not silently drop widths, split into sequential groups or allocate a second device. Benchmark inference one model at a time.
+
 ## Readout
 
 - Train with the existing separate-bank structured inputs and frozen answer interface. Evaluate the same fresh examples through structured input and through both language encoders. Decode each result in both languages without repeating reasoning. Use the familiar wording for lookup, one-hop and early/late two-hop tasks. Report both-questions-correct accuracy by task, direction and parent, including paired losses and gains relative to both references.
