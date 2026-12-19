@@ -49,3 +49,27 @@ To distinguish encoding from downstream reasoning, report exact predicted slot-m
 Equal exposure is primary. Also measure forward/backward work by width on the actual padded training shapes, excluding frozen target generation and optimizer. Within each language use the width-64 full-run counted budget; retain the latest whole update not exceeding it per width, determined from the stream before fitting. Capture the exact encoder weights at that update even before step 250 or between saves. Carry them inside the rolling checkpoints, not as extra Drive generations. Label these as early snapshots, not convergence estimates. Record CPU/GPU, software, seeds, recovery decisions and wall time. No isolated throughput claims from concurrent training. A separate inference benchmark can wait for component selection.
 
 **Decision:** identify the quality/cost trade-off and whether any width offers more phrasing flexibility without changing its partners. Retain 256 as a reference if results are mixed; do not require a larger encoder to win or every task to saturate to proceed to 16C. Any downstream fine-tuning is a separate experiment.
+
+## Implementation and preflight
+
+From a checkout with the training dependencies installed, compile a fresh CPU stream and run the offline checks:
+
+```sh
+PYTHONPATH=src uv run --no-sync python scripts/s16b_prepare.py prepared/s16b/stream.pt
+OMP_NUM_THREADS=1 PYTHONPATH=src:. uv run --no-sync python -m pytest -q tests/test_s16*.py tests/test_cognition_language.py tests/test_cognition_core.py
+```
+
+The compiler checks the renderer/inverse, actual word coverage, held-out constructions and limits. Its artifact contains training tensors, validation inputs/targets and a manifest, **not test tensors or scores**. Compare tensor and manifest hashes rather than serialization bytes across environments. The prepared stream has 50,920 distinct training fact sets. Each batch is padded within language to the same measured length (69 EN, 74 ES). No truncation. The implemented grammar in `scripts/s16b_text.py` supersedes the illustrative examples above. For example, the question-only held-out English wording is “What is there in box e3?”; the matched question control is “What is in box e3?” with identical N0 facts. Both subtypes of P are additionally compared against N0, separate from the primary comparison with the balanced N mixture.
+
+| Width | EN parameters | ES parameters | EN matched step | ES matched step |
+|---|---:|---:|---:|---:|
+| 64 | 95,681 | 96,001 | 5,000 | 5,000 |
+| 128 | 321,921 | 322,561 | 1,431 | 1,432 |
+| 256 | 1,167,617 | 1,168,897 | 385 | 386 |
+| 512 | 4,431,873 | 4,434,433 | 100 | 100 |
+
+Total counted forward/backward work for the proposed full run: 2,263,149,895,680,000 FLOPs. This is not a wall-clock measurement. Training time includes routine validation; record checkpoint time separately.
+
+For an authorized run use `PYTHONPATH=src python scripts/run_s16b.py` in a fresh working directory with `prepared.pt`, the verified MS2 `parents.pt` pack and a `plan.json` containing `study` (`s16b`), `base_generation`, `code_sha256`, `prepared_sha256`, `parents_sha256` and an absolute `deadline_epoch` no more than two hours from launch. A supervising process must persist each complete generation before acknowledging it. The worker reuses `run_s16.Saves`: in file mode read `status.json`, verify all declared bytes and write the ASCII generation to `checkpoint-<generation>.ack`; in stream mode (`S16_STREAM=1`) read `S16 ` JSON lines, consume the listed file bytes in sorted filename order at `save`, and reply `ack <generation>` plus newline. The `done` frame precedes the report bytes. On recovery supply the last committed training status as `resume.json` and its listed files. Keep the same plan except for a higher generation base. Never reset the deadline.
+
+The training worker loads only the frozen anchor modules for computing targets. During training C/N/P validation measures encoder loss, exact mask and cosine, **not decoded answer accuracy**. After release use `s16b_eval.evaluate(parents, load, 'val', device)` for the full language routes, where `load(key)` returns the verified fit payload including its `model` and `matched` dictionaries. Only after explicit final approval use `'test'` instead. No score-driven refitting or seed selection.

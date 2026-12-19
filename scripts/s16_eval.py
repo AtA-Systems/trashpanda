@@ -97,7 +97,7 @@ def _score(output, gold, lang):
 
 
 @torch.no_grad()
-def evaluate(core, cached, parts):
+def evaluate(core, cached, parts, sources=_SOURCES):
     """Count correct/form-faithful presentations and both-correct pairs in input order."""
     from s16_core import run_core
 
@@ -105,10 +105,10 @@ def evaluate(core, cached, parts):
     for group, batches in cached.items():
         directions = results[group] = {
             f'{src}->{dst}': dict(pairs=0, both_correct=0, flags=[], correct=0, fidelity=0)
-            for src in _SOURCES for dst in _PREFIX
+            for src in sources for dst in _PREFIX
         }
         for inputs, gold in batches:
-            for src in _SOURCES:
+            for src in sources:
                 answer, _, _ = run_core(core, inputs[src])
                 for dst in _PREFIX:
                     counts = directions[f'{src}->{dst}']
