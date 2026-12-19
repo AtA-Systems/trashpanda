@@ -2,9 +2,12 @@
 import gc
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import random
+import shutil
+import sys
 import time
 import traceback
 
@@ -18,6 +21,8 @@ from s16_train import PARENTS, TARGET, MATCH, FLOPS, advance, inputs, pilot
 
 CHUNK = 32 * 1024**2
 WINDOW = 250
+STREAM = os.getenv('S16_STREAM') == '1'
+WIRE = sys.stdout.buffer if STREAM else None
 
 
 def sha(path):
@@ -32,8 +37,21 @@ def dump(name, obj):
 
 
 def status(state, **details):
-    dump('status.json', dict(state=state, epoch=time.time(), **details))
-    print(state, details.get('step', ''), flush=True)
+    message = dict(state=state, epoch=time.time(), **details)
+    if STREAM:
+        WIRE.write(b'S16 ' + json.dumps(message, allow_nan=False).encode() + b'\n')
+        WIRE.flush()
+        if state == 'done':
+            send('result.json')
+    else:
+        dump('status.json', message)
+        print(state, details.get('step', ''), flush=True)
+
+
+def send(name):
+    with Path(name).open('rb') as f:
+        shutil.copyfileobj(f, WIRE, length=1024**2)
+    WIRE.flush()
 
 
 def chunks(path):
@@ -48,10 +66,14 @@ def chunks(path):
 class Saves:
     def __init__(self, plan):
         self.log, self.plan = [], plan
+        self.generation = plan.get('base_generation', 0)
+        if type(self.generation) is not int or self.generation < 0:
+            raise ValueError('invalid base generation')
 
-    def save(self, step, items):
+    def save(self, step, items, kind='pilot', stable=False):
         start = time.monotonic()
-        generation = 1 + len(self.log)
+        self.generation += 1
+        generation = self.generation
         files, sizes = {}, {}
         for key, obj in items:
             path = Path(f'g{generation}-{key}.pt')
@@ -61,15 +83,47 @@ class Saves:
                 raise ValueError('oversized shard')
             sizes[path.name] = path.stat().st_size
             files[path.name] = sha(path)
-            chunks(path)
-        status('save', generation=generation, step=step, files=files, sizes=sizes)
-        ack = Path(f'checkpoint-{generation}.ack')
-        while not ack.is_file() or ack.read_text().strip() != str(generation):
-            if self.plan['deadline_epoch'] - time.time() < 450:
-                raise TimeoutError('save acknowledgement')
-            time.sleep(.5)
+            if not STREAM:
+                chunks(path)
+        status('save', generation=generation, step=step, files=files, sizes=sizes,
+               kind=kind, stable=stable)
+        if STREAM:
+            for name in sorted(files):
+                send(name)
+            if sys.stdin.buffer.readline() != f'ack {generation}\n'.encode():
+                raise ValueError('invalid save acknowledgement')
+            for name in files:
+                Path(name).unlink()
+        else:
+            ack = Path(f'checkpoint-{generation}.ack')
+            while not ack.is_file() or ack.read_text().strip() != str(generation):
+                if self.plan['deadline_epoch'] - time.time() < 450:
+                    raise TimeoutError('save acknowledgement')
+                time.sleep(.5)
         self.log.append(dict(generation=generation, step=step, files=files,
                              bytes=sum(sizes.values()), seconds=time.monotonic()-start))
+
+    def checkpoint(self, fits, report, terminal):
+        kind = 'terminal' if terminal else 'training'
+        meta = dict(started=time.time(), context=context(report), last=report['last'], kind=kind,
+                    stable=report['stable'], checkpoints=self.log)
+
+        def items():
+            yield 'meta', meta
+            yield from snapshot(fits, report['history'], training=not terminal)
+
+        self.save(report['step'], items(), kind, report['stable'])
+
+
+def context(report):
+    # Memory high-water marks and transient pilot diagnostics can vary by VM.
+    return dict(micro=report['pilot']['micro'], graphs=report['pilot']['graphs'],
+                **{k: report[k] for k in ('torch', 'cuda', 'gpu', 'seeds', 'flops', 'match',
+                                           'validation_hash', 'data_seed')})
+
+
+def study(plan):
+    return {k: v for k, v in plan.items() if k != 'base_generation'}
 
 
 def on_cpu(module):
@@ -111,6 +165,93 @@ def improving(history):
     return False
 
 
+def restore(prior, saves, report, fits):
+    generation, step = prior['generation'], prior['step']
+    terminal = prior['kind'] == 'terminal'
+    if (prior['state'] != 'save' or prior['kind'] not in ('training', 'terminal') or
+            type(generation) is not int or not 0 < generation <= saves.plan['base_generation'] or
+            type(step) is not int or step <= 0 or step % 50 or (terminal and step < TARGET) or
+            type(prior['stable']) is not bool):
+        raise ValueError('invalid resume status')
+    expected = {f'{p}-{w}' for p in PARENTS for w in FLOPS}
+    if len(fits) != len(expected) or {f.key for f in fits} != expected:
+        raise ValueError('incomplete cohort')
+    keys = expected | {'history', 'meta'}
+    for f in fits:
+        if not terminal and f.width == 1024:
+            keys.add(f.key + '-adam')
+        if f.width >= 512 and step >= MATCH[f.width]:
+            keys.add(f.key + '-match')
+    names = {key: f'g{generation}-{key}.pt' for key in keys}
+    files, sizes = prior['files'], prior['sizes']
+    if set(names.values()) != set(files) or files.keys() != sizes.keys():
+        raise ValueError('wrong resume shards')
+    for name, size in sizes.items():
+        if (type(size) is not int or not 0 < size <= 200 * 1024**2 or
+                Path(name).stat().st_size != size or sha(name) != files[name]):
+            raise ValueError(f'invalid resume file: {name}')
+
+    def load(key):
+        obj = torch.load(names[key], weights_only=True, map_location='cpu')
+        if study(obj['plan']) != study(saves.plan) or obj['step'] != step:
+            raise ValueError('resume plan or step mismatch')
+        return obj['payload']
+
+    meta, history = load('meta'), load('history')
+    if (meta['context'] != context(report) or meta['last']['step'] != step or
+            meta['kind'] != prior['kind'] or meta['stable'] != prior['stable']):
+        raise ValueError('resume context mismatch')
+    previous = 0
+    elapsed = 0.
+    for row in history:
+        if (row['step'] != min(previous + WINDOW, step) or previous >= step or
+                set(row['validation']) != expected or set(row['training']) != expected or
+                not math.isfinite(row['elapsed']) or row['elapsed'] < 0 or len(row['stream']) != 64):
+            raise ValueError('invalid history')
+        previous = row['step']
+        elapsed += row['elapsed']
+    if (previous != step or elapsed != meta['last']['training_seconds'] or
+            meta['last']['members'] != len(fits) or meta['last']['target'] != TARGET or
+            prior['stable'] != (step >= TARGET and step % 1000 == 0 and not improving(history))):
+        raise ValueError('history mismatch')
+
+    # Load one fit at a time; no study update until the entire cohort is restored.
+    for f in fits:
+        state = load(f.key)
+        for suffix, field in (('-adam', 'optim'), ('-match', 'matched')):
+            if f.key + suffix in names:
+                if field in state:
+                    raise ValueError('duplicate split field')
+                state[field] = load(f.key + suffix)
+        if ((state['key'], state['seed'], state['micro']) != (f.key, f.seed, f.micro) or
+                (state['matched'] is not None) != (step >= MATCH[f.width])):
+            raise ValueError('wrong fit or matched state')
+        if state['matched'] is not None:
+            f.core.load_state_dict(state['matched'])
+        if terminal:
+            if 'optim' in state:
+                raise ValueError('unexpected terminal optimizer')
+            f.core.load_state_dict(state['core'])
+            f.head.load_state_dict(state['head'])
+            f.matched = state['matched']
+        else:
+            stats = state['optim']['state']
+            if not stats or any(s['step'].item() != step for s in stats.values()):
+                raise ValueError('optimizer step mismatch')
+            f.restore(state)
+            del stats
+        del state
+    # Prior ACK latency was not available at serialization; record time to publication.
+    entry = dict(generation=generation, step=step, files=files, bytes=sum(sizes.values()),
+                 seconds=prior['epoch'] - meta['started'])
+    saves.log[:0] = [*meta['checkpoints'], entry]
+    report.update(history=history, last=meta['last'], step=step, stable=prior['stable'])
+    if STREAM:
+        for name in files:
+            Path(name).unlink()
+    return terminal
+
+
 def check_partners(interfaces, parents):
     for p, (anchor, parts) in interfaces.items():
         for name, module in dict(anchor=anchor, **parts).items():
@@ -121,7 +262,7 @@ def check_partners(interfaces, parents):
                     raise ValueError('partner drift')
 
 
-def train(plan, interfaces, saves, report, val, blocked):
+def train(plan, interfaces, saves, report, val, blocked, prior=None):
     # Disposable data: separate RNG, not a study batch or a held-out score.
     rng = random.Random(1699999)
     dummy = data.encode([data.draw(rng, g) for g in data.GROUPS*2], True).long().cuda()
@@ -131,10 +272,17 @@ def train(plan, interfaces, saves, report, val, blocked):
     saves.save(0, [('pilot', probe)])
     del probe
     torch.cuda.reset_peak_memory_stats()
+    if prior is not None and restore(prior, saves, report, fits):
+        return fits
     history = report['history']
     began = time.monotonic()
-    step = 0
-    training_seconds = 0.
+    step = report.get('step', 0)
+    training_seconds = report['last']['training_seconds'] if step else 0.
+    if step and plan['deadline_epoch'] - time.time() < 3600 + max(
+            training_seconds/step, history[-1]['elapsed']/WINDOW)*WINDOW*1.25:
+        if step >= TARGET:
+            saves.checkpoint(fits, report, terminal=True)
+        return fits
     status('training', step=step, pilot=perf, members=len(fits))
     while True:
         start = time.monotonic()
@@ -179,22 +327,30 @@ def train(plan, interfaces, saves, report, val, blocked):
         ready = step >= TARGET and step % 1000 == 0 and not improving(history)
         typical = max(training_seconds/step, record['elapsed']/WINDOW)
         left = seconds_left - 3600
-        if ready or left < typical*WINDOW*1.25:
-            break
-        if step == 5000 and left > 2400 + typical*WINDOW*1.25:
-            saves.save(step, snapshot(fits, history))
+        report.update(last=metrics, stable=ready, step=step)
+        final = ready or left < typical*WINDOW*1.25
+        if final or step == 250 or step % 500 == 0:
+            saves.checkpoint(fits, report, terminal=final and step >= TARGET)
+            if final:
+                break
             status('training', step=step, members=len(fits), resumed_after_save=True)
+            # If the ACK used up the remaining margin, this step is already durable.
             if plan['deadline_epoch'] - time.time() < 3600 + typical*WINDOW*1.25:
                 break
-    report.update(last=metrics, stable=ready, step=step)
     return fits
 
 
 def main():
     status('loading')
     plan = json.loads(Path('plan.json').read_bytes())
+    prior = None
+    if Path('resume.json').exists():
+        prior = json.loads(Path('resume.json').read_bytes())
+        if not isinstance(prior, dict):
+            raise ValueError('invalid resume manifest')
+    minimum = 1000 if prior and prior['kind'] == 'terminal' else 3600
     if (plan['study'] != 's16a' or sha('parents.pt') != plan['parents_sha256'] or
-            not 3600 < plan['deadline_epoch'] - time.time() <= 43200):
+            not minimum < plan['deadline_epoch'] - time.time() <= 43200):
         raise ValueError('invalid study')
     torch.set_num_threads(1)
     torch.use_deterministic_algorithms(True)
@@ -214,15 +370,14 @@ def main():
     validation, test, blocked = data.panels()
     val = data.encode(pair for pairs in validation.values() for pair in pairs)
     saves = Saves(plan)
-    report = dict(plan=plan, history=[], checkpoints=saves.log, flops=FLOPS, match=MATCH,
+    report = dict(plan=study(plan), history=[], checkpoints=saves.log, flops=FLOPS, match=MATCH,
                   torch=str(torch.__version__), cuda=torch.version.cuda, gpu=torch.cuda.get_device_name(),
                   validation_hash=data.digest(val), data_seed=data.SEED)
     status('pilot')
-    fits = train(plan, interfaces, saves, report, val.cuda().long(), blocked)
+    fits = train(plan, interfaces, saves, report, val.cuda().long(), blocked, prior)
     check_partners(interfaces, parents)
     step = report['step']
     complete = step >= TARGET
-    saves.save(step, snapshot(fits, report['history'], training=not complete))
     report['status'] = 'budget_incomplete'
     if complete and plan['deadline_epoch'] - time.time() > 1000:
         weights = {f.key: (on_cpu(f.core), f.matched) for f in fits}
@@ -247,10 +402,12 @@ def main():
         report['status'] = 'complete' if report['stable'] else 'budget_limited'
     report['finish'] = time.time()
     dump('result.json', report)
-    status('done', digest=sha('result.json'))
+    status('done', digest=sha('result.json'), size=Path('result.json').stat().st_size)
 
 
 if __name__ == '__main__':
+    if STREAM:
+        sys.stdout = sys.stderr
     if Path('status.json').exists() or Path('result.json').exists():
         raise FileExistsError('refusing to repeat 16A')
     try:
