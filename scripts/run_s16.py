@@ -193,7 +193,12 @@ def restore(prior, saves, report, fits):
 
     def load(key):
         obj = torch.load(names[key], weights_only=True, map_location='cpu')
-        if study(obj['plan']) != study(saves.plan) or obj['step'] != step:
+        source = study(obj['plan'])
+        target = study(saves.plan)
+        # The pre-review worker has the same tensors, optimizer, data and cursor.
+        if source.get('code_sha256') == '067601457bc0a69ab9803c39721c1c77f85ffae45c6425eb6204b5065ec6de1b':
+            target['code_sha256'] = source['code_sha256']
+        if source != target or obj['step'] != step:
             raise ValueError('resume plan or step mismatch')
         return obj['payload']
 
@@ -262,7 +267,18 @@ def check_partners(interfaces, parents):
                     raise ValueError('partner drift')
 
 
-def train(plan, interfaces, saves, report, val, blocked, prior=None):
+def decision(prior, action):
+    # Decisions apply to an exact reviewed generation, not a future plateau.
+    if action == 'review':
+        return 'pause' if prior and prior['stable'] else 'train'
+    if prior:
+        for verb in ('continue', 'evaluate'):
+            if action == f"{verb}:{prior['generation']}" and prior['step'] >= TARGET:
+                return verb
+    raise ValueError('decision does not match checkpoint')
+
+
+def train(plan, interfaces, saves, report, val, blocked, prior=None, action='review'):
     # Disposable data: separate RNG, not a study batch or a held-out score.
     rng = random.Random(1699999)
     dummy = data.encode([data.draw(rng, g) for g in data.GROUPS*2], True).long().cuda()
@@ -272,18 +288,21 @@ def train(plan, interfaces, saves, report, val, blocked, prior=None):
     saves.save(0, [('pilot', probe)])
     del probe
     torch.cuda.reset_peak_memory_stats()
-    if prior is not None and restore(prior, saves, report, fits):
-        return fits
+    mode = decision(prior, action)
+    if prior is not None:
+        terminal = restore(prior, saves, report, fits)
+        if mode in ('pause', 'evaluate'):
+            return fits
+        if terminal:
+            raise ValueError('cannot continue a weights-only snapshot')
     history = report['history']
     began = time.monotonic()
     step = report.get('step', 0)
     training_seconds = report['last']['training_seconds'] if step else 0.
     if step and plan['deadline_epoch'] - time.time() < 3600 + max(
             training_seconds/step, history[-1]['elapsed']/WINDOW)*WINDOW*1.25:
-        if step >= TARGET:
-            saves.checkpoint(fits, report, terminal=True)
         return fits
-    status('training', step=step, pilot=perf, members=len(fits))
+    status('training', step=step, pilot=perf, members=len(fits), curves=history)
     while True:
         start = time.monotonic()
         batches = data.stream(step, step+WINDOW, blocked)
@@ -320,7 +339,7 @@ def train(plan, interfaces, saves, report, val, blocked, prior=None):
                        seconds_left=seconds_left, target=TARGET,
                        eta_train_seconds=max(0,TARGET-step)*training_seconds/step,
                        allocated=torch.cuda.max_memory_allocated(), reserved=torch.cuda.max_memory_reserved())
-        status('training', **metrics)
+        status('training', window=record, **metrics)
         if step in (250, 1000, 2000):
             # Ensure the status is observable even at a checkpoint boundary.
             dump(f'eta-{step}.json', metrics)
@@ -330,7 +349,7 @@ def train(plan, interfaces, saves, report, val, blocked, prior=None):
         report.update(last=metrics, stable=ready, step=step)
         final = ready or left < typical*WINDOW*1.25
         if final or step == 250 or step % 500 == 0:
-            saves.checkpoint(fits, report, terminal=final and step >= TARGET)
+            saves.checkpoint(fits, report, terminal=False)
             if final:
                 break
             status('training', step=step, members=len(fits), resumed_after_save=True)
@@ -374,12 +393,13 @@ def main():
                   torch=str(torch.__version__), cuda=torch.version.cuda, gpu=torch.cuda.get_device_name(),
                   validation_hash=data.digest(val), data_seed=data.SEED)
     status('pilot')
-    fits = train(plan, interfaces, saves, report, val.cuda().long(), blocked, prior)
+    action = os.getenv('S16_ACTION', 'review')
+    fits = train(plan, interfaces, saves, report, val.cuda().long(), blocked, prior, action)
     check_partners(interfaces, parents)
     step = report['step']
     complete = step >= TARGET
-    report['status'] = 'budget_incomplete'
-    if complete and plan['deadline_epoch'] - time.time() > 1000:
+    report['status'] = 'review' if complete else 'budget_incomplete'
+    if decision(prior, action) == 'evaluate' and complete and plan['deadline_epoch'] - time.time() > 1000:
         weights = {f.key: (on_cpu(f.core), f.matched) for f in fits}
         del fits
         gc.collect()

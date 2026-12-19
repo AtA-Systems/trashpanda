@@ -103,9 +103,9 @@ def test_resume_progress_and_terminal(worker, monkeypatch):
     gold = w.train(plan, {}, saves, report, None, None)
     assert [s['step'] for s in statuses.values()] == [0, 250, 500, 1000, 1500, 2000]
     assert statuses[4]['kind'] == 'training'  # still improving at target
-    assert statuses[6]['kind'] == 'terminal' and statuses[6]['stable']
-    assert not any('-adam' in name for name in statuses[6]['files'])
-    assert 'optim' not in torch.load('g6-13100-64.pt', weights_only=True)['payload']
+    assert statuses[6]['kind'] == 'training' and statuses[6]['stable']
+    assert any('-adam' in name for name in statuses[6]['files'])
+    assert 'optim' in torch.load('g6-13100-64.pt', weights_only=True)['payload']
     prior = statuses[3]
     plan['base_generation'] = 10
     saves, resumed = attempt(w, plan)
@@ -175,3 +175,14 @@ def test_stream(worker, monkeypatch):
     with pytest.raises(ValueError, match='acknowledgement'):
         saves.save(0, [('pilot', 1)])
     assert Path('g52-pilot.pt').exists()
+
+
+def test_review_requires_explicit_generation_decision(worker):
+    w = worker
+    prior = dict(generation=17, stable=True, step=2000)
+    assert w.decision(prior, 'review') == 'pause'
+    assert w.decision(prior, 'continue:17') == 'continue'
+    assert w.decision(prior, 'evaluate:17') == 'evaluate'
+    for action in ('continue:16', 'evaluate:18', 'evaluate'):
+        with pytest.raises(ValueError):
+            w.decision(prior, action)
