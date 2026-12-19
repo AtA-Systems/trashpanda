@@ -12,7 +12,7 @@ governance protocol.
 | [Model-bound provenance](provenance.md) | Versioned records, portable bundles, offline verify, adopter policy/signing, Sourcelume exchange | Extend optional adapters and retain explicit evidence/governance boundaries |
 | [Selectable models](model-selection.md) | Tiny Llama and GPT-2 selected with `--model`; [catalogue](../models.md) | Add more explicit model adapters without abandoning provenance and recovery contracts |
 | [Federated training](federated-training.md) | Local synthetic CPU multi-process prototype | Extend to cross-organization transport, authentication and validated privacy protections |
-| [Modular cognition](modular-cognition.md) | Integrated bilingual proof of concept on controlled tasks | Measure independent component scaling, then build a bilingual reading-comprehension model. [Research journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) |
+| [Modular cognition](modular-cognition.md) | Integrated bilingual proof of concept on controlled tasks | Measure independent scaling (MS3), build a bilingual reader (MS4), then test interchangeable reasoning cores (MS5). [Research journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) |
 
 ## Sequencing and decisions
 
