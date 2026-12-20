@@ -73,6 +73,8 @@ descriptive. World resampling does not establish transfer to new writers.
 ## 18A · Design the shortcut tests first; execute against 18B
 
 The [realization pilot](cognition-18-synthesis.md) tests generation and QA only.
+The [18A contrast bank](cognition-18-bank.md) implements the synthetic panels;
+human review and reader scoring remain separate.
 The [public human QA bank](cognition-18-human.md) is a separate external diagnostic,
 not a source of prompts, training data or independent 18E certification.
 
