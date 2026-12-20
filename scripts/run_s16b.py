@@ -22,7 +22,7 @@ WINDOW = 250
 
 
 def matches(manifest):
-    return {lang: {w: STEPS * costs[64] // costs[w] for w in WIDTHS}
+    return {lang: {w: manifest.get('steps', STEPS) * costs[64] // costs[w] for w in WIDTHS}
             for lang, costs in manifest['flops'].items()}
 
 
@@ -51,15 +51,19 @@ def pilot(fits, anchors, train):
     # No study batch or optimizer step survives this probe.
     dummy = {k: torch.ones_like(x[:1]) for k, x in train.items()}
     dummy['fields'][:, :, 16:] = 0
+    return replay_pilot(fits, lambda cohort: advance(cohort, anchors, dummy, 0, 1))
+
+
+def replay_pilot(fits, update):
     start = time.monotonic()
-    advance(fits, anchors, dummy, 0, 1)
+    update(fits)
     probe = fits[0]
     state = probe.snapshot()
     norms = {f.key: f.total[1].item() for f in fits}
-    advance(fits, anchors, dummy, 0, 1)
+    update(fits)
     expected = on_cpu(probe.model)
     probe.restore(state)
-    advance([probe], anchors, dummy, 0, 1)
+    update([probe])
     if any(not torch.equal(t.cpu(), expected[k]) for k, t in probe.model.state_dict().items()):
         raise ValueError('pilot restore mismatch')
     for f in fits:
@@ -78,10 +82,11 @@ def checkpoint(saves, fits, matched, history, manifest, hardware):
     saves.save(step, items(), kind='training')
 
 
-def restore(prior, plan, fits, manifest, hardware):
+def restore(prior, plan, fits, manifest, hardware, *, interval=None):
+    interval = interval or WINDOW
     gen, step = prior['generation'], prior['step']
     names = {key: f'g{gen}-{key}.pt' for key in ['meta', *(f.key for f in fits)]}
-    if (prior['kind'] != 'training' or not 0 < step <= STEPS or step % WINDOW or
+    if (prior['kind'] != 'training' or not 0 < step <= manifest.get('steps', STEPS) or step % interval or
             not 0 < gen < plan['base_generation'] or set(prior['files']) != set(names.values())):
         raise ValueError('invalid cohort boundary')
 
@@ -97,7 +102,7 @@ def restore(prior, plan, fits, manifest, hardware):
     meta = load('meta')
     history = meta['history']
     if (meta['manifest'] != manifest or hardware != meta['hardware'] or
-            [row['step'] for row in history] != list(range(WINDOW, step+1, WINDOW))):
+            [row['step'] for row in history] != list(range(interval, step+1, interval))):
         raise ValueError('checkpoint context mismatch')
     matched = {}
     cutoffs = matches(manifest)
@@ -143,10 +148,10 @@ def window(fits, anchors, train, validation, start, matched, cutoffs, *, progres
     return dict(step=end, training=training, validation=scores, elapsed=time.monotonic()-began)
 
 
-def main():
+def setup(study_name, cap):
     status('loading')
     plan = json.loads(Path('plan.json').read_bytes())
-    if (plan['study'] != 's16b' or not 600 < plan['deadline_epoch'] - time.time() <= 7200 or
+    if (plan['study'] != study_name or not 600 < plan['deadline_epoch'] - time.time() <= cap or
             sha('parents.pt') != plan['parents_sha256'] or sha('prepared.pt') != plan['prepared_sha256']):
         raise ValueError('invalid plan or inputs')
     torch.set_num_threads(1)
@@ -161,6 +166,12 @@ def main():
     hardware = dict(gpu=torch.cuda.get_device_name(), cuda=torch.version.cuda, torch=str(torch.__version__),
                     memory=torch.cuda.get_device_properties(0).total_memory)
     pack = torch.load('prepared.pt', weights_only=True, map_location='cpu')
+    parents = torch.load('parents.pt', weights_only=True, map_location='cpu')
+    return plan, hardware, pack, parents
+
+
+def main():
+    plan, hardware, pack, parents = setup('s16b', 7200)
     manifest = pack['manifest']
     tokenizers = {l: Tokenizer(vocab(l)) for l in LANGS}
     if (manifest['steps'] != STEPS or manifest['tokenizers'] != {l: t.identity for l, t in tokenizers.items()}
@@ -169,7 +180,6 @@ def main():
     train = {k: v.to('cuda', dtype=torch.long) for k, v in pack['train'].items()}
     validation = {l: {c: tuple(t.to('cuda', dtype=torch.long) for t in pair) for c, pair in d.items()}
                   for l, d in pack['validation'].items()}
-    parents = torch.load('parents.pt', weights_only=True, map_location='cpu')
     anchors = {}
     for parent in PARENTS:
         anchor = BankedAnchor(resolve('latent-core-research'))
@@ -178,34 +188,43 @@ def main():
     fits = [Fit(p, l, w, tokenizers[l]) for p in PARENTS for l in LANGS for w in WIDTHS]
     status('pilot', hardware=hardware)
     state, perf = pilot(fits, anchors, train)
+    run_cohort(plan, hardware, manifest, parents, anchors, fits, state, perf, WINDOW,
+               lambda step: step == WINDOW or step % 500 == 0,
+               lambda step, matched, cutoffs: window(fits, anchors, train, validation, step, matched,
+                                                     cutoffs, progress=True))
+
+
+def run_cohort(plan, hardware, manifest, parents, anchors, fits, state, perf, interval, save_at, run_window):
+    """Shared 16B/C cohort lifecycle; the task owns the update and measurement policy."""
+    steps = manifest['steps']
     saves = Saves(plan)
     saves.save(0, [('pilot', state)])
     history, matched = [], {}
     if Path('resume.json').exists():
         prior = json.loads(Path('resume.json').read_bytes())
-        history, matched = restore(prior, plan, fits, manifest, hardware)
+        history, matched = restore(prior, plan, fits, manifest, hardware, interval=interval)
     step = history[-1]['step'] if history else 0
     cutoffs = matches(manifest)
     status('training', step=step, members=len(fits), pilot=perf, curves=history)
-    while step < STEPS:
+    while step < steps:
         estimate = max((r['elapsed'] for r in history[-2:]), default=120)
         if plan['deadline_epoch'] - time.time() < 660 + 1.3 * estimate:
-            if history and step % 500 and step != WINDOW:
+            if history and not save_at(step):
                 checkpoint(saves, fits, matched, history, manifest, hardware)
             break
-        row = window(fits, anchors, train, validation, step, matched, cutoffs, progress=True)
+        row = run_window(step, matched, cutoffs)
         history.append(row)
         step = row['step']
-        status('training', step=step, members=len(fits), window=row, target=STEPS,
+        status('training', step=step, members=len(fits), window=row, target=steps,
                training_seconds=sum(r['elapsed'] for r in history), allocated=torch.cuda.max_memory_allocated(),
                reserved=torch.cuda.max_memory_reserved())
-        if step == WINDOW or step % 500 == 0 or step == STEPS:
+        if save_at(step) or step == steps:
             checkpoint(saves, fits, matched, history, manifest, hardware)
             status('training', step=step, members=len(fits), resumed_after_save=True)
     for p, anchor in anchors.items():
         if any(not torch.equal(t.cpu(), parents[p]['anchor'][k]) for k, t in anchor.state_dict().items()):
             raise ValueError('frozen anchor drift')
-    report = dict(status='review', step=step, target=STEPS, plan=plan, hardware=hardware,
+    report = dict(status='review', step=step, target=steps, plan=plan, hardware=hardware,
                   manifest=manifest, matches=cutoffs, history=history, checkpoints=saves.log,
                   parameters={f.key: sum(t.numel() for t in f.model.parameters()) for f in fits},
                   allocated=torch.cuda.max_memory_allocated(), reserved=torch.cuda.max_memory_reserved())
@@ -213,14 +232,18 @@ def main():
     status('done', digest=sha('result.json'), size=Path('result.json').stat().st_size)
 
 
-if __name__ == '__main__':
+def entrypoint(worker):
     if STREAM:
         sys.stdout = sys.stderr
     if Path('result.json').exists():
-        raise FileExistsError('refusing to repeat 16B')
+        raise FileExistsError('refusing to repeat study')
     try:
-        main()
+        worker()
     except Exception:
         traceback.print_exc()
         status('failed')
         raise
+
+
+if __name__ == '__main__':
+    entrypoint(main)
