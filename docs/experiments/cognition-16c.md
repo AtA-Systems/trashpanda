@@ -67,3 +67,7 @@ Preparation freezes both language streams, tokenizers, construction source and w
 | 512 | 4,375,587 | 4,742,840,320 | 22 |
 
 One proposed T4 cohort, 35,463,240 trainable parameters and 38,823,690,240,000 counted FLOPs in total. Use the [16B worker contract](cognition-16b.md#implementation-and-preflight) with `scripts/run_s16c.py`, study `s16c`, the new prepared stream and a separate absolute deadline at most one hour from launch. A resumed generation keeps the original deadline. Save work-matched weights inside the rolling checkpoints; 64 uses its final state. Replay the disposable update before study training. Validation caches frozen upstream outputs and never backpropagates through them. The caller must supply verified parent and checkpoint payloads to `s16c_eval.evaluate(parents, load, 'val', device)`; use `'test'` only after explicit final approval. Do not interpret the common learning rate as optimal for each width.
+
+## Close decision · 2026-12-19 Chicago time, before held-out scoring
+
+All 24 training runs closed at step 1,000 (generation 5). Following validation review the investigator approved one CPU evaluation of the frozen panel, including the withheld R combinations and precomputed matched-work weights. Verify the width-64 matched and terminal tensors are identical, then reuse that prediction set with the appropriate reference for each comparison. No selection by score, further training, or new allocation. Keep samples and per-query flags private.
