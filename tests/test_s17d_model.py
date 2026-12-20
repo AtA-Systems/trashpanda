@@ -31,3 +31,23 @@ def test_independent_objectives(monkeypatch):
         loss = m.objective(k,model,{n:batch[n] for n in need})
         loss.backward()
         assert all(p.grad is not None and torch.isfinite(p.grad).all() for p in model.parameters())
+
+
+def test_flat_field_loss_matches_spatial_reference(monkeypatch):
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[1]/'scripts'))
+    import s17d_model as m
+    import s17d_data as data
+    labels = m.fields(data.batch(1))
+    heads = tuple(torch.randn(32,4,n,dtype=torch.float64,requires_grad=True) for n in (128,8,8))
+    reference = sum(torch.nn.functional.cross_entropy(x.transpose(1,2),y,ignore_index=-1)
+                    for x,y in zip(heads,labels.unbind(-1),strict=True))/3
+    ce = m.F.cross_entropy
+
+    def checked(x,y,**kw):
+        assert x.ndim == 2 and y.ndim == 1
+        return ce(x,y,**kw)
+
+    monkeypatch.setattr(m.F,'cross_entropy',checked)
+    loss = m.objective('enc_en',lambda _:heads,{'enc_en':None,'fields':labels})
+    torch.testing.assert_close(loss,reference)
+    torch.testing.assert_close(torch.autograd.grad(loss,heads),torch.autograd.grad(reference,heads))

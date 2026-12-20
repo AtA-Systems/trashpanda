@@ -1,5 +1,6 @@
 """17D independently optimized bilingual reader. No test execution in the GPU worker."""
 import time
+import sys
 import run_s16b as cohort
 import torch
 import s17d_data as data
@@ -69,7 +70,9 @@ def window(fits, stream, groups, start):
 
 
 def main():
-    plan, hardware, pack, _ = cohort.setup('s17d', 10800)
+    caps = {'s17d': 10800, 's17dr': 7200}
+    study = sys.argv[1] if len(sys.argv) == 2 else 's17d'
+    plan, hardware, pack, _ = cohort.setup(study, caps[study])
     m = pack['manifest']
     if (m['steps'] != data.STEPS or m['cutoffs'] or m['schema'] != cohort.sha(data.__file__)
             or m['renderer'] != cohort.sha(text.__file__) or m['splits'] != digest(data.panels())):

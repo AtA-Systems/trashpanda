@@ -96,3 +96,15 @@ adjudicate answerability and contradictory evidence, and log grammar rejections
 against **all** submissions. Evaluate all four routes and all starts, including
 rejections as end-to-end failures. Do not rewrite rejected items into supported
 templates and present those scores as natural-language coverage.
+
+### Pre-training compatibility amendment
+
+The original T4 dummy pilot failed before its first optimizer update: the CUDA
+spatial NLL mean reduction was unavailable under deterministic algorithms.
+Keep determinism enabled. Flatten only the batch and sentence axes before
+field cross-entropy; preserve each field's denominator and ignored query room.
+Record a distinct worker pin (`scripts/run_s17d.py s17dr`) using byte-identical
+prepared data, the same starts, validation and held-out plan. No training
+snapshot or final evaluation was produced by the first pilot. Charge both
+attempts, limit the replacement to two hours and require its deadline to fall
+inside the original absolute three-hour limit. No change to evaluator or demo.

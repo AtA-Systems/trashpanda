@@ -104,7 +104,8 @@ def objective(module, model, batch):
         return F.cross_entropy(model(input_wire(batch['fields'])),batch['codes'])
     if module.startswith('enc'):
         heads = model(batch[module])
-        return sum(F.cross_entropy(x.transpose(1,2),y,ignore_index=-1)
+        # Flatten rows to avoid CUDA spatial NLL reduction under deterministic mode.
+        return sum(F.cross_entropy(x.flatten(0,1),y.reshape(-1),ignore_index=-1)
                    for x,y in zip(heads,batch['fields'].unbind(-1),strict=True))/3
     target = batch[module]
     logits = model._forward_checked(answer_wire(batch['codes']),target[:,:-1])
