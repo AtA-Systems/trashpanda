@@ -2,7 +2,7 @@
 
 [Roadmap](README.md) · [Historical experiment sequence](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap)
 
-MS1–MS3 are complete within their tested scope. MS4 is next. It does not change earlier results, freeze an experiment protocol or authorize a run.
+MS1–MS3 are complete within their tested scope. MS4 is in progress. This roadmap does not change earlier results, freeze an experiment protocol or authorize a run.
 
 ## MS1 and MS2: working prototype and bilingual integration
 
@@ -57,6 +57,10 @@ The priority is independent scaling followed by reading comprehension. Adding Fr
 - [17V · Vocabulary acquisition](../experiments/cognition-17v.md) separates learning new word meanings from spelling and construction diversity. Start with a feasibility audit before scaling beyond the current bank.
 
 No individual pilot demonstrates reading comprehension. Their results inform passage encoding (17C), evidence-based reasoning (17D) and an independent reader demonstration (17E).
+
+### Next MS4 investigations (proposed)
+
+The [18 series](../experiments/cognition-18.md) starts by designing tests that distinguish meaning from word overlap, including negation and ambiguous words. Compare reusable interfaces against those tests, then check whether a second core can use the same frozen language modules before expanding vocabulary and connected passages. The [17D specialist](../experiments/cognition-17d.md) is a reference, not a replacement for the MS4 acceptance test. Independent writers remain essential.
 
 ## MS5: interchangeable reasoning cores
 
