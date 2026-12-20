@@ -183,3 +183,38 @@ plus 3,000 s. No dropping arms or extending the deadline. No automatic relaunch.
 - No development selection or confirmation scoring during this GPU run. Human
   sanity signoff and scorer calibration remain gates for the separate locked
   readout under the [parent protocol](cognition-18.md). No 18B-S or later stage.
+
+## Development-only diagnostic after verified training
+
+Human judgments are not prerequisites for a literal string comparison.
+This is not the calibrated semantic score or a certification. Do not read the
+confirmation files. Use `scripts.s18b_dev.evaluate(pack, bank, fetch, dest)`
+with the verified grounded-v2 CPU pack, `Path` objects for the bank and fresh
+output directory, and a function returning the restored terminal payload for
+`<seed>-<arm>`. CPU eval mode, math attention, two threads, greedy decoding,
+no repairs or synonym mapping. Compare the complete `decode_text` string with
+the pinned target. Every target must have a training realization. Malformed or
+empty output fails. Restricted predictors use their canonical unit instead of
+a generated answer. Retain the two text matches and two clean-core sensitivities.
+For the main modular outputs record core decisions on the same pass, and run
+the evidence resolver separately on the predicted fields, never as a fallback.
+
+Run `python -m scripts.s18b_dev <dest>` once after the 36 files are complete.
+Require both members correct, average over families and starts per route;
+resample paired worlds within family, not individual examples. For changed bag
+pairs the fraction with two distinct valid outputs bounds accuracy from above
+for a deterministic answer-only meaning map. Identical answers cannot denote
+two different targets. This bound is not the measured semantic accuracy.
+Use `scripts.s18b_boundary.diagnose(model, pack)` only on the last 256 **training**
+rows for component checks. Swapping affects handover facts only and the reported
+row denominator includes unaffected rows. Do not treat this as generalization.
+
+After observing poor development accuracy, isolate the source with the exploratory
+`scripts.s18b_oracle.oracle_inputs(bank, pack)` and `isolate(model, inputs)` for
+both primary arms. On changed bag pairs only, recover both semantic graphs from
+the original world bindings and check every answer with the independent resolver.
+Replace the facts alone, query alone or both before calling the same frozen core.
+Report paired exact **content** IDs, not generated text, and verify the untouched
+prediction reproduces the core accuracy recorded in the first pass. The gold
+conditions are interventions, not deployable readers or evidence of free-form
+reasoning. Exact grid checks ignore fact order but require every field.
