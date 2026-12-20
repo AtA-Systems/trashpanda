@@ -10,6 +10,7 @@ as a specialist reference. Neither is a matched control for a new interface.
 |---|---|---|
 | 18A design | Can the tests defeat simple shortcuts? | Repair the test before fitting models. |
 | 18B + 18A execution | Can independent modules communicate roles, polarity and senses? | Locate the failing boundary; no vocabulary sweep. |
+| [18B2 (proposed)](cognition-18b2.md) | Does explicit composition improve frozen-partner passage extraction? | Separate wording from combination shifts before expansion. |
 | 18B-S | Can a second core use the same language modules? | Record the MS5 risk before expanding; not a veto on a useful reader. |
 | 18C | Can we increase lexical and construction coverage without losing familiar skills? | Keep the smallest supported bank; defer larger tiers. |
 | 18D | Can a reader combine evidence across sentences? | Keep the demonstrated scope; no claim of natural reading. |
@@ -193,6 +194,12 @@ counted training work, breaking ties by active parameters. Keep held-out results
 for confirmation, not reselection. If the nominee fails confirmation, stop rather
 than switching arms. If neither qualifies, report which of clean core, language
 extraction, slot transfer and decoding failed before proposing more work.
+
+### 18B2 · Proposed encoder investigation
+
+See the [four-cell design](cognition-18b2.md). Its proposed additional budget
+is outside the original series ceiling, not a transfer of unused hours. No
+training decision is implied. Keep the original confirmation panel sealed.
 
 ### 18B-S · Small MS5 feasibility check
 
