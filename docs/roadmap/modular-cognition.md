@@ -50,6 +50,13 @@ Demonstrate usefulness on unseen, naturally written passages and independently p
 
 The priority is independent scaling followed by reading comprehension. Adding French, exhaustive partner combinations and optimizing a fixed total parameter split are not prerequisites. Keep the historical questions open rather than treating deferral as a result.
 
+### First MS4 investigations (proposed)
+
+- [17A · Language generalization](../experiments/cognition-17a.md) compares limited and varied wording on Bridge and a conventional bilingual Transformer.
+- [17B · Semantic communication](../experiments/cognition-17b.md) tests whether independent decoders can recover new spellings, known concepts and supplied evidence statuses from the same slots.
+
+Neither pilot demonstrates reading comprehension. Their results inform passage encoding (17C), evidence-based reasoning (17D) and an independent reader demonstration (17E).
+
 ## MS5: interchangeable reasoning cores
 
 Retain the MS4 English and Spanish encoders and decoders. Train three additional cores independently: general reasoning, general knowledge and conversation. Install one core at a time and test whether it can use the existing language components without retraining them. Preserve the reading core as the reference. Automatic routing and simultaneous use of multiple cores are separate questions.
