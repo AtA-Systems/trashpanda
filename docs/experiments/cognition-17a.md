@@ -109,3 +109,39 @@ across starts without losing more than five points on familiar wording. Show
 If only the control improves, examine where encoded slots and core answers
 first diverge. If neither improves, audit the wording, supervision and learning
 curves before blaming scale. Do not silently unfreeze the core or expand the grid.
+
+## Exploratory execution addendum · December 19, 2026 (Chicago)
+
+This **synthetic pilot replaces neither independent writing nor confirmation**.
+No independent authors are available for this run. Reserve the confirmatory
+experiment above for a new split and independent authors. Use `s17a_text.py`
+for 3 vs 12 training frames per domain per language, two validation and four
+synthetic test frames. The bank deliberately includes fragments, dialogue and
+echo questions. Clauses recur; these are held-out combinations of wording,
+not proof of unseen syntax. Familiar N0 matches the question-only fact frame.
+The full and question-only tests use the same new question for each world.
+
+Use the stated training recipe, 5,000 updates per fit, 18 fits total. Match
+question count, not non-padding token count: diverse text is longer. Use fixed
+padded lengths 96 (Bridge) and 97 (control including language tag) for every
+training step. Counted work per step for a bilingual pair of encoders is
+10,472,128,512 FLOPs, versus 59,752,611,840 for the control, excluding optimizer,
+validation and frozen projection. The control's matched snapshot is step 876;
+both encoder snapshots coincide at 5,000. Frozen target projection is shared
+across both arms and languages; training time includes this and routine validation,
+not an isolated speed measurement. Record combined accelerator cost through release.
+
+One T4 at a time under the four-hour **shared** 17B/17A budget. Save every 500
+steps on Drive. Report training every 100. Every 500 evaluate Bridge alignment,
+mask and paired **anchor** answers plus control paired greedy text on validation.
+These diagnostics are not equivalent scores. After integrity review, score
+all terminal and matched fits once on CPU using verified 16C width-64 decoders
+for actual Bridge text; no adaptive tuning. No GPU work for independent-writer
+confirmation or 17V. No inference about human author variation from the bootstrap.
+
+With `PYTHONPATH=.:src:scripts`, `python scripts/s17a_prepare.py PATH` prepares
+`prepared.pt`. Use `scripts/run_s17a.py`, the verified MS2 `parents.pt` and the
+16B stream contract with study `s17a`. Call `s17a_eval.evaluate` once for each
+start using terminal and matched model states; store under `starts` keyed by
+string index. `python scripts/s17a_summary.py INPUT.json OUTPUT.json` checks the
+full paired export and emits aggregates. Do not distribute private per-world flags.
