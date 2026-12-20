@@ -54,8 +54,9 @@ The priority is independent scaling followed by reading comprehension. Adding Fr
 
 - [17A · Language generalization](../experiments/cognition-17a.md) compares limited and varied wording on Bridge and a conventional bilingual Transformer.
 - [17B · Semantic communication](../experiments/cognition-17b.md) tests whether independent decoders can recover new spellings, known concepts and supplied evidence statuses from the same slots.
+- [17V · Vocabulary acquisition](../experiments/cognition-17v.md) separates learning new word meanings from spelling and construction diversity. Start with a feasibility audit before scaling beyond the current bank.
 
-Neither pilot demonstrates reading comprehension. Their results inform passage encoding (17C), evidence-based reasoning (17D) and an independent reader demonstration (17E).
+No individual pilot demonstrates reading comprehension. Their results inform passage encoding (17C), evidence-based reasoning (17D) and an independent reader demonstration (17E).
 
 ## MS5: interchangeable reasoning cores
 
