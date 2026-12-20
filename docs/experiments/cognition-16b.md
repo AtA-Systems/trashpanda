@@ -1,6 +1,6 @@
 # 16B · Independent bilingual encoder scaling
 
-**Design draft, not a run authorization.** MS3 asks whether changing one component buys useful capability at reasonable cost. This study is not a general reading benchmark, a search for a winning seed, or a requirement to solve every reasoning task.
+**Frozen protocol.** MS3 asks whether changing one component buys useful capability at reasonable cost. This study is not a general reading benchmark, a search for a winning seed, or a requirement to solve every reasoning task.
 
 ## Question and controls
 
@@ -73,3 +73,8 @@ Total counted forward/backward work for the proposed full run: 2,263,149,895,680
 For an authorized run use `PYTHONPATH=src python scripts/run_s16b.py` in a fresh working directory with `prepared.pt`, the verified MS2 `parents.pt` pack and a `plan.json` containing `study` (`s16b`), `base_generation`, `code_sha256`, `prepared_sha256`, `parents_sha256` and an absolute `deadline_epoch` no more than two hours from launch. A supervising process must persist each complete generation before acknowledging it. The worker reuses `run_s16.Saves`: in file mode read `status.json`, verify all declared bytes and write the ASCII generation to `checkpoint-<generation>.ack`; in stream mode (`S16_STREAM=1`) read `S16 ` JSON lines, consume the listed file bytes in sorted filename order at `save`, and reply `ack <generation>` plus newline. The `done` frame precedes the report bytes. On recovery supply the last committed training status as `resume.json` and its listed files. Keep the same plan except for a higher generation base. Never reset the deadline.
 
 The training worker loads only the frozen anchor modules for computing targets. During training C/N/P validation measures encoder loss, exact mask and cosine, **not decoded answer accuracy**. After release use `s16b_eval.evaluate(parents, load, 'val', device)` for the full language routes, where `load(key)` returns the verified fit payload including its `model` and `matched` dictionaries. Only after explicit final approval use `'test'` instead. No score-driven refitting or seed selection.
+
+
+## Close decision · 2026-12-19 Chicago time, before held-out scoring
+
+Training closed at the planned 5,000 updates for all 24 fits (generation 12). Comparison with step 4,500 was validation only; no checkpoint or seed was selected by score. Run the final CPU evaluation once using the frozen test constructions and both decoder routes. Include all precomputed matched-work snapshots. At width 64, verify the two weight sets are identical and use the single readout for both comparisons. Keep raw flags private. The [linguistic diversity question](../roadmap/modular-cognition.md#open-research-question-linguistic-diversity) is deferred, not a reason to reopen 16B.

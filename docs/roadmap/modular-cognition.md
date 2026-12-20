@@ -27,6 +27,12 @@ Introduce natural language progressively, but keep the examples and frozen partn
 
 **MS3 deliverable:** measured quality and resource trade-offs, evidence of which sizes work with unchanged partners, and a recommended configuration for MS4. A finished reader is not required.
 
+### Open research question: linguistic diversity
+
+At fixed encoder size and training exposure, does seeing more ways to express the same facts and questions improve bilingual accuracy on **new sentence constructions**, compared with more repetitions of a few constructions? [16B](../experiments/cognition-16b.md) varied width, not linguistic diversity, so it cannot establish the cause of any phrasing gap.
+
+In a future study, vary the number and variety of constructions while keeping the facts, vocabulary coverage, question count and frozen partners matched. Test on fresh, independently authored wording. Separate question-only changes from changes to both passage and question, and check familiar wording for regressions. This informs MS4; it is not a prerequisite for 16C.
+
 ## MS4: first useful model — bilingual reading comprehension
 
 Build an interactive reader using the MS3 findings. A person supplies a passage and asks a question in ordinary English or Spanish without having to learn a template. One shared reasoning core answers from the passage or indicates that the passage does not give enough information. The installed decoder determines the answer language, not the input language.
