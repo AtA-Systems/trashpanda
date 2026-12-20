@@ -2,7 +2,7 @@
 
 [Roadmap](README.md) · [Historical experiment sequence](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap)
 
-MS1 and MS2 are complete within their tested scope. This roadmap sets the direction for MS3–MS5. It does not change earlier results, freeze an experiment protocol or authorize a run.
+MS1–MS3 are complete within their tested scope. MS4 is next. It does not change earlier results, freeze an experiment protocol or authorize a run.
 
 ## MS1 and MS2: working prototype and bilingual integration
 
@@ -25,17 +25,19 @@ Measure task quality, compatibility, training work and data, inference latency, 
 
 Introduce natural language progressively, but keep the examples and frozen partners identical across sizes within each comparison. Report natural-language results separately from the controlled baseline.
 
-**MS3 deliverable:** measured quality and resource trade-offs, evidence of which sizes work with unchanged partners, and a recommended configuration for MS4. A finished reader is not required.
+**MS3 complete.** The [16D composition study](../experiments/cognition-16d.md) established a baseline for MS4 without joint retraining. Compatibility on bounded synthetic tasks does not establish general reading comprehension.
 
 ### Open research question: linguistic diversity
 
 At fixed encoder size and training exposure, does seeing more ways to express the same facts and questions improve bilingual accuracy on **new sentence constructions**, compared with more repetitions of a few constructions? [16B](../experiments/cognition-16b.md) varied width, not linguistic diversity, so it cannot establish the cause of any phrasing gap.
 
-In a future study, vary the number and variety of constructions while keeping the facts, vocabulary coverage, question count and frozen partners matched. Test on fresh, independently authored wording. Separate question-only changes from changes to both passage and question, and check familiar wording for regressions. This informs MS4; it is not a prerequisite for 16C.
+In a future study, vary the number and variety of constructions while keeping the facts, vocabulary coverage, question count and frozen partners matched. Test on fresh, independently authored wording. Separate question-only changes from changes to both passage and question, and check familiar wording for regressions. This remains an open question for MS4.
 
 ## MS4: first useful model — bilingual reading comprehension
 
-Build an interactive reader using the MS3 findings. A person supplies a passage and asks a question in ordinary English or Spanish without having to learn a template. One shared reasoning core answers from the passage or indicates that the passage does not give enough information. The installed decoder determines the answer language, not the input language.
+**Adopted baseline: Bridge** (2,524,362 parameters). Use separate 128-wide English and Spanish encoders, the original shared MS2 reasoning core (width 256), and separate 64-wide English and Spanish decoders. Retain all three parent systems for comparisons.
+
+Build an interactive reader. A person supplies a passage and asks a question in ordinary English or Spanish without having to learn a template. One shared reasoning core answers from the passage or indicates that the passage does not give enough information. The installed decoder determines the answer language, not the input language.
 
 | Input encoder | Shared component | English decoder | Spanish decoder |
 | --- | --- | --- | --- |
