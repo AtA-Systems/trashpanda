@@ -22,6 +22,8 @@ WINDOW = 250
 
 
 def matches(manifest):
+    if 'cutoffs' in manifest:
+        return manifest['cutoffs']
     return {lang: {w: manifest.get('steps', STEPS) * costs[64] // costs[w] for w in WIDTHS}
             for lang, costs in manifest['flops'].items()}
 
@@ -111,7 +113,7 @@ def restore(prior, plan, fits, manifest, hardware, *, interval=None):
         stats = state['optim']['state']
         if not stats or any(t['step'].item() != step for t in stats.values()) or state['total'].any():
             raise ValueError('optimizer cursor mismatch')
-        if (state['matched'] is not None) != (step >= cutoffs[f.lang][f.width]):
+        if (state['matched'] is not None) != (bool(cutoffs) and step >= cutoffs[f.lang][f.width]):
             raise ValueError('wrong matched snapshot')
         if state['matched'] is not None:
             f.model.load_state_dict(state['matched'])

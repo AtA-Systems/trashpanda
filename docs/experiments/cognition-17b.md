@@ -96,3 +96,19 @@ question is whether independently trained components can **produce** those slots
 from a passage and retain them through reasoning. No claim that MS2 weights
 already understand the schema. Defer unconstrained latents, external tables,
 full reading tasks and any permanent interface change pending review.
+
+## Execution freeze · December 19, 2026 (Chicago)
+
+Authorized within one shared four-hour T4 pool with exploratory 17A. First
+allocation capped at one hour; debit through confirmed release, including
+setup and checkpoint time. Use all 2,000 updates as specified. Validation every
+200, resumable saves at 200 and every 400 thereafter. Pilot data are disposable.
+After validation integrity review, score all twelve terminal fits once on CPU,
+regardless of accuracy; no model selection. Retain the final two generations.
+
+From the repository root with `src` and `scripts` on PYTHONPATH, compile using
+`python scripts/s17b_prepare.py PATH`. Supply as `prepared.pt` to the 16B worker
+contract with `scripts/run_s17b.py`, study `s17b`, and an empty torch-saved dict
+as `parents.pt` (no parent weights needed). `s17b_eval.final(load)` takes a
+verified CPU state-dict reader keyed by start, language and arm. Fixture hashes,
+character coverage and inverse checks are in `tests/test_s17b_data.py`.
