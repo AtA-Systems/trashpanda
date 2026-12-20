@@ -45,6 +45,19 @@ def sequence_loss(logits, target):
     return F.cross_entropy(logits.flatten(0, 1), target.flatten(), ignore_index=0)
 
 
+def calibrated_events(fields, calibration, seed):
+    """One quarter affected, equal EN/ES per batch. Never corrupt decoder inputs."""
+    if fields.device.type != 'cpu' or len(fields) % 16 or 'answers' in calibration:
+        raise ValueError('expected bilingual event channels and full CPU batches')
+    result = fields.clone()
+    order = torch.rand((len(fields)//16, 16), generator=torch.Generator().manual_seed(seed)).argsort(1)
+    order += 16 * torch.arange(len(order))[:, None]
+    for i, lang in enumerate(LANGS):
+        rows = order[:, 2*i:2*i+2].flatten()
+        result[rows] = corrupt(fields[rows], calibration[lang], seed+1+i)
+    return result
+
+
 def argmax(logits):
     if not torch.isfinite(logits).all():
         raise FloatingPointError('nonfinite reader output')
@@ -78,14 +91,14 @@ class System(nn.Module):
             else:
                 self.parts = nn.ModuleDict({'restricted': Shortcut(vocab, concepts, arm)})
 
-    def losses(self, batch, step, *, calibration=None, seed=None):
+    def losses(self, batch, step, *, events=None):
         """One exposure step. Separate graphs, no learned module feeds another.
 
         Default is the explicit clean sensitivity control. Calibrated execution
-        requires both train-only corruption tables and a common draw seed.
+        uses precomputed bilingual event draws; decoders always verbalize clean units.
         """
         fields, codes = batch['fields'], batch['codes']
-        if calibration is not None and (self.arm not in MODULAR or seed is None):
+        if events is not None and (self.arm not in MODULAR or events.shape != fields.shape):
             raise ValueError('invalid calibration request')
         if self.arm in SHORTCUTS:
             return {'restricted': sum(sequence_loss(self.parts['restricted'](
@@ -106,12 +119,10 @@ class System(nn.Module):
                                                     text[:, :-1], dst)
                 loss = loss + sequence_loss(logits, text[:, 1:]) + field_loss(aux, fields)
             return {'control': loss / 2}
-        events, units = fields, codes
-        if calibration is not None:
-            events = corrupt(fields, calibration['events'], seed).to(fields.device)
-            units = corrupt(codes, calibration['answers'], seed+1).to(codes.device)
+        if events is None:
+            events = fields
         losses = {'core': sequence_loss(self.parts['core'](self.codec.events(events)), codes)}
-        wire = self.codec.answers(units)
+        wire = self.codec.answers(codes)
         for lang in LANGS:
             enc, dec = 'enc_'+lang, 'dec_'+lang
             logits = predict_fields(self.parts[enc], batch['passage_'+lang], batch['question_'+lang])

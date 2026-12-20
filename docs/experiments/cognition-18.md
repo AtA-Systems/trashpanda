@@ -169,9 +169,10 @@ word-sense dictionary in the primary system.
    codebook learned only on training events; charge all codebook work to that arm. Keep the same field
    labels, answer format, capacity envelope, world schedule and core architecture;
    train independent partners for each representation. No explicit equality in
-   either. Fit downstream modules with matched corruption schedules calibrated
-   on out-of-fold training predictions (encoder → core, core → decoder), never
-   validation/test errors. Keep clean-only downstream fits as a sensitivity check.
+   either. Fit cores with matched event corruption calibrated on out-of-fold training
+   predictions, never validation/test errors. Keep a clean-core sensitivity check.
+   After fidelity review, decoders always learn the meaning supplied to them;
+   do not pair corrupt answer units with gold text. See the 18B training freeze.
    Count all calibration and fitting work; report noise by field and arm.
    As a negative control, swap agent and recipient bindings at the core input
    while holding words fixed; distinguish this from reordering intact facts.

@@ -53,12 +53,22 @@ def test_calibrated_clean_equivalence(fixture):
     make, batch, p = fixture
     groups = p['groups']
     train = {k:{g for g in groups if fold(g) != k} for k in range(3)}
-    calibration = {}
-    for key, name in [('fields','events'), ('codes','answers')]:
-        clean = p['train'][key].flatten(0,1).long()
-        calibration[name] = fit_noise(clean, clean, groups, train, len(p['labels']))
+    from scripts.s18b_system import calibrated_events
+    clean = p['train']['fields'].flatten(0,1).long()
+    noise = fit_noise(clean, clean, groups, train, len(p['labels']))
+    events = calibrated_events(clean, dict(en=noise, es=noise), 91)
+    assert torch.equal(events, clean)
     model = make('categorical')
-    torch.testing.assert_close(model.losses(batch,0), model.losses(batch,0,calibration=calibration,seed=91))
+    base = model.losses(batch,0)
+    with pytest.raises(ValueError):
+        calibrated_events(clean, dict(en=noise, es=noise, answers=noise), 91)
+    blank = {'counts': torch.zeros_like(noise['counts'])}
+    bad = calibrated_events(clean, dict(en=blank, es=noise), 91)
+    assert (bad != clean).flatten(1).any(1).sum() == len(clean)//8
+    changed = model.losses(batch,0,events=bad[:16])
+    assert base['core'] != changed['core']
+    for name in ('dec_en', 'dec_es', 'enc_en', 'enc_es'):
+        assert torch.equal(base[name], changed[name])
 
 
 def test_sense_ablation_retains_other_targets():

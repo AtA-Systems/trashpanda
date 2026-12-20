@@ -7,9 +7,9 @@ from pathlib import Path
 import unicodedata
 
 import torch
-from tokenizers import Tokenizer, decoders, models, pre_tokenizers, trainers
 
 from . import s18b_data as data
+from .s18b_ground import grounded
 from .s18_synthesis import tokens
 from .s18b_noise import fold
 from .s18b_schema import BOUND, END, SEEDS, VERSION, Codec, check_capacity, records, training_codebook
@@ -31,6 +31,7 @@ def source(text):
 
 
 def fit_text(corpus):
+    from tokenizers import Tokenizer, decoders, models, pre_tokenizers, trainers
     tokenizer = Tokenizer(models.BPE())
     tokenizer.pre_tokenizer = pre_tokenizers.ByteLevel(add_prefix_space=True)
     tokenizer.decoder = decoders.ByteLevel()
@@ -137,11 +138,11 @@ def prompt_id(passage, question):
 def prepare(steps=256, bank=None):
     if not 1 <= steps <= 5000:
         raise ValueError('stream length must be 1..5000 batches')
-    rows = [row for step in range(min(steps, 256)) for row in data.batch(step)]
+    rows = [row for step in range(min(steps, 256)) for row in grounded(step)]
     labels, tokenizer = inventory(rows)
     batches, groups, canonical, seen, counts = [], [], {}, {}, Counter()
     for step in range(steps):
-        batch = data.batch(step)
+        batch = grounded(step)
         if len(batch) != 16:
             raise ValueError('wrong training batch size')
         for row in batch:
@@ -170,7 +171,7 @@ def prepare(steps=256, bank=None):
             if (not torch.equal(codec.unpack_events(codec.events(x)), x)
                     or not torch.equal(codec.unpack_answers(codec.answers(y)), y)):
                 raise ValueError('training payload round trip failed')
-    manifest = dict(schema=VERSION, steps=steps, batch=16, families=dict(counts),
+    manifest = dict(schema=VERSION, stream='grounded-v2', steps=steps, batch=16, families=dict(counts),
                     seeds=list(SEEDS), inventory_rows=prefix, labels=labels,
                     folds=dict(Counter(str(fold(group)) for group in groups)),
                     groups_digest=digest(json.dumps(groups).encode()),
