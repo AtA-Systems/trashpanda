@@ -109,7 +109,7 @@ def pools(task, part):
     return worlds
 
 
-def capacity(old, pilot):
+def capacity(old, pilot, *, allocation=None):
     excluded = old | {w for group in pilot.values() for w in group}
     report = {}
     for task in TASKS:
@@ -161,6 +161,8 @@ def capacity(old, pilot):
         test = {w for group in chosen.values() for w in group}
         if len(test)!=128 or test & (excluded|witness) or len(witness)>3000 or min(have[e] for e in seen)<5:
             raise ValueError('invalid support witness')
+        if allocation is not None:
+            allocation[task] = (chosen, sorted(witness), worlds)
         report[task] = dict(worlds=len(test), support_worlds=len(witness),
                             held_edges=len(held), seen_edges=len(seen),
                             fingerprint=digest(json.dumps([chosen,sorted(witness)]).encode()))
