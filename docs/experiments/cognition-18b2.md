@@ -334,3 +334,36 @@ Inspiration: [COGS](https://arxiv.org/abs/2010.05465),
 [structural parsing](https://aclanthology.org/2023.emnlp-main.69/),
 [intermediate representations](https://arxiv.org/abs/2104.07478),
 [HANS](https://arxiv.org/abs/1902.01007). These motivate choices, not expected scores.
+
+## CPU pilot freeze (before reading partner predictions)
+
+This stage is an eligibility screen only, not the four-cell comparison. Run
+`OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m scripts.s18b2_power`,
+`python -m scripts.s18b2_parity` and `python -m pytest -q tests/test_s18b2*.py`
+from the project root with `src` on the import path. The power calculation
+uses simulated differences, not study outcomes. The routing checks use synthetic
+one-hot fixtures; the BPE checks use ten illustrative pilot-only pairs. Neither
+is a substitute for checking the reviewed materials.
+
+Call `scripts.s18b2_pilot.inputs(pack)` on the verified 18B grounded-v2 pack.
+Generate 128 changed pairs per task with seed namespace `18202:pilot:<task>`,
+excluding prior same-shape scenarios via training tensors and prior reservation
+keys. Reserve these pilot keys from all subsequent splits. Location uses two
+objects with opposite supported rooms and compatible negatives, transfer two
+opposite handovers, lexical tasks two swapped people plus a fixed third person
+whose sense is balanced, and study/cook two opposite activity locations. Shuffle
+fact order, keep queries fixed. Each side has one answer unit plus EOS. Exactly
+1,024 distinct pilot pairs: count the two common tasks once, not once per route.
+The abstract allocation witness checks edge capacity only, not maintenance
+leakage, full schedule balance, surface coverage or human signoff.
+
+Use `scripts.s18b2_pilot.evaluate(pack, data, fetch)` once, with `fetch(seed)`
+returning the verified terminal categorical system state dictionary, no fitting,
+no text decoding. CPU deterministic FP32, one thread, math attention, no fast
+path. Require both members' canonical core codes exact. Mean over starts and
+within-family tasks (English/Spanish POS, noun senses and activity pairs), then
+macro-average five families. Report each start and task. Stop if macro <85% or
+any family <75%. No alternate seeds, panel reselection or compensating changes.
+Pin the input receipt before inference: SHA-256
+`11fad7c572aa7a171604467ff25e66b4d39da3e62442c3c18cebeb52496caced` (sorted
+JSON metadata from `inputs` plus `parent` review and `manifest` SHA-256 values).
