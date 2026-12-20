@@ -141,6 +141,9 @@ merely copying a verb. Do not pool language-specific ambiguity as aligned.
 
 ## 18B · Test the interface, not an answer lookup
 
+See the [18B stream, module contracts and CPU preflight](cognition-18b.md).
+This setup is separate from authorization and the final execution freeze.
+
 First define a common graph of events, participating entities, ordered roles,
 attributes, polarity and evidence scope. Reserve support now for names, time,
 quantity, cause, reference and the comparative predicates older/younger and
