@@ -72,6 +72,10 @@ descriptive. World resampling does not establish transfer to new writers.
 
 ## 18A · Design the shortcut tests first; execute against 18B
 
+The [realization pilot](cognition-18-synthesis.md) tests generation and QA only.
+The [public human QA bank](cognition-18-human.md) is a separate external diagnostic,
+not a source of prompts, training data or independent 18E certification.
+
 Begin with **40 hand-audited sanity pairs per input language**, eight per family,
 three to five ambiguous forms per language. Include *study* and *banco*; use
 natural language-specific ambiguity, not literal translations. Never select models
