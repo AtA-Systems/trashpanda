@@ -1,6 +1,9 @@
 # 18Z — How far do width, depth and training time take the same reader?
 
-**Design only. No training, pilot allocation, GPU tier or spend authorized.**
+**Execution amendment after the [T4 benchmark](../../reports/cognition/18z-t4-benchmark.md):**
+One user-authorized Tesla T4, maximum 28,800 seconds including the integrated
+pilot and release. No relaunch, extension, tier change or other allocation.
+Stop before training if the timing gate fails. Earlier design: `81c91c4`.
 Synthetic English/Spanish study following [18Y](cognition-18y.md). No human
 validation, MS4 certification, or scoring of 18A confirmation. No 18Y score is
 fresh evidence. No added concepts, pretraining, joint gradients or larger core.
@@ -31,12 +34,12 @@ of precision or batching between arms. Three starts 18001–18003, Spanish
 +100. Pair start indices and data, not claims of identical initial weights.
 
 Run **18 independent fits**, three shapes × two languages × three starts.
-Use six sequential trios (18001 EN/ES, 18002 ES/EN, 18003 EN/ES). Within
-each trio all three shapes advance together on one approved GPU, round-robin
-one update per active fit per tick, rotating dispatch order. Independent
-optimizer, validation state and stop per fit; no shared gradients, stopping
-votes, or extra updates for survivors. This is interleaving, not hardware
-parallelism. Archive a completed trio before opening the next.
+All 18 advance concurrently using independent CUDA graphs and streams.
+One update per active fit per tick; independent optimizer, device LR scalar,
+validation, selection and stop per fit. Each tick stages two batches from
+resident int16 tensors. No shared gradients, votes or extra updates for
+survivors. Remove stopped fit graphs; no graph shape change needed. Rate
+search likewise uses 18 independent graphs (three rates instead of starts).
 Same-start frozen 18B generation-22 categorical core and both decoders only
 after training. No 5M arm. Any hardware pilot is disposable and fit-free.
 
@@ -167,8 +170,8 @@ statistics. Never use locked outcomes, decoder scores or another fit to stop.
 3. At 60k (four passes) stop regardless; plateau takes precedence on ties.
    Report `plateau`, `step-censored` or `failed` per fit; never call the cap
    convergence. Quarantine a fit with nonfinite loss, parameters or gradients;
-   finish healthy members of the trio only. Stop on shared corruption or before
-   opening another trio after failure. No seed replacement or incomplete primary
+   finish healthy members only within the same cap. Stop on shared corruption.
+   No seed replacement or incomplete primary
    comparison. Preserve selected **and** stopping checkpoints, with cursors.
 
 ## Analysis lock
@@ -197,9 +200,12 @@ examples, counted work, training seconds, peak bytes and cost to selection
 including auxiliary losses; list omitted ops. At common budget `30,000 ×
 min(cost)` save each shape at `floor(budget/cost)` steps; all must reach it.
 Fix training padding at 134 passage / 30 question tokens in all arms; reject
-overflow, never truncate. CPU dummy forward/backward counted S 5,876,686,848,
-W 24,187,232,256 and D 27,035,083,776 FLOPs/update. Recheck in the implemented
-worker. Corresponding cuts: 30,000 / 7,288 / 6,521. Different learning-rate
+overflow, never truncate. Omitting unused inference-only routing in the
+benchmark's direct path changed the CPU counted forward/backward FLOPs to
+S 5,846,962,176, W 24,157,507,584 and D 27,005,359,104 per update. Recheck
+these exact counts in the worker; this counts supported matrix operators,
+not optimizer, elementwise, communication or validation costs.
+Corresponding cuts: 30,000 / 7,261 / 6,495. Different learning-rate
 phases make this a resource comparison, not evidence of equal convergence. Report FS/US/FH/UH, single-member,
 query, joint, broad, stable, status and modifier outcomes, teacher interventions,
 core and both canonical decoded strings from one shared predicted pass.
@@ -212,31 +218,60 @@ terminal-state verification and selection receipt. No reopening for tuning.
 Before requesting allocation: source, bank, tests, timing/stop code, manifests,
 exact parameter and FLOP counts, deterministic resume fixtures, validation and
 CPU readout dry run, storage plan, reviewer receipts and hard spending limits.
-No automatic allocation or upgrade. Separately request a bounded dummy pilot
-on a named tier, then quote the full campaign for approval. Benchmark all shapes,
-monitor passes, checkpoint publication/restore, startup, transfer and release;
-do not assume an A100 speedup. One tier for the cohort. Use controller-side
+One integrated pilot and one conditional training phase under the same approved
+deadline. Benchmark all shapes, monitor passes, checkpoint publication/restore,
+startup, transfer and release. One tier for the cohort. Use controller-side
 verified storage, idle-account and noninteractive storage probes, immutable
 deadline and two latest durable generations, no automatic retries or extensions.
 
-18Y's 240k updates took 11,150 training seconds on one T4, excluding saves.
-Main fits require 540k–1.08M updates plus 90k tuning; even using the small
-model's speed for every shape gives ~8.1–15.1 GPU hours before other costs.
-This is a scale illustration, not a booking estimate. For shape-specific
-seconds/update `t` and seconds/check `v`, budget the worst case as 1.35 ×
-`sum_shapes[6 × (65000 t + 63 v)]` using the slower check time and adding
-measured publication, replay, restart, staging and release reserves separately.
-Save one complete trio every 2,500 steps and at stops, including the current
-best, cursor, RNGs, LR, patience and rolling metrics. **Separately archive**
+Main fits require 540k–1.08M updates plus 90k tuning. Integrated pilot uses
+only dummy inputs, reserves the full training tensor volume plus both monitor
+panels, tests recapture, independent stopping, an eager check across warmup
+and LR reduction, and times three 36-tick windows and a full monitor pass.
+Require remaining time above 1.35 × (65,000 × slowest measured seconds/tick
++ 63 × seconds/full check) plus publication/restoration and operational
+reserves. Use full-size and small restored publications to fit nonnegative
+fixed and byte costs, provisioning 49 transactions and 7×310 + 19×410 +
+4×102 + 410 MiB, plus 900 seconds. This is a safety estimate, not a guarantee.
+Recheck remaining projected work at rolling boundaries; immutable release
+margin and external guard take precedence. Never assume an early plateau.
+Save the active cohort every 2,500 steps, including best weights, cursors,
+RNGs, LR, patience and metrics. At each individual stop separately persist
+final and selected weights, optimizer, cursor and decision receipt. **Separately archive**
 immutable weight-only snapshots at exactly 5k, 15k, 30k, each off-grid FLOP
 cut and at selection and stop. Trigger on the exact optimizer cursor before
 another update; verify each archive with an independent hash and restore.
 These files are exempt from rolling two-generation pruning; deduplicate only
 identical states, retaining all aliases. Reserve up to six FP32 copies per fit
 (~605 MiB total before serialization), plus rolling trios, staging and receipts.
-Prove sharding, two-generation retention, final archive capacity and replay across
-a reduction and an individual stop. A campaign may exceed a single session;
-require explicit tranche limits and verified continuity before any split run.
-Never assume early stopping to fit the budget. If infeasible, return
-a revised design for approval, not selected partial results. Account for prior
-training, authoring, tuning, CPU evaluation and storage separately.
+Sharded storage uses separate rolling and immutable receipts. Selected is
+final only at stop; earlier provisional bests are in rolling saves. No automatic
+campaign recovery. If infeasible, return a revised design for approval, not
+selected partial results. Account for prior training, authoring, tuning, CPU
+evaluation and storage separately.
+
+## CPU reproduction
+
+Use the verified 18B v2 pack and the earlier 18X and 18Y reader panels as
+collision-only inputs. No old panel score enters training. With one CPU thread:
+
+```sh
+python -m scripts.s18z_capacity
+python -m scripts.s18z_prepare prepared/s18z --prior prepared/s18x/frozen prepared/s18y
+python -m pytest -q tests/test_s18*.py tests/test_train_s18*.py tests/test_bench_s18z.py
+```
+
+Worker `scripts/train_s18z.py` follows the 18Y plan/ack interface with empty
+parent, `stream.pt` as prepared.pt and no locked files. Reproduce the one
+CPU readout using `s18z_report.read_locked` after all fit and partner pins
+verify. Fresh AI authors supplied 320 unfamiliar triples. English and Spanish
+AI reviews and second passes informed `s18z_fix_*` and `s18z_reviewed`.
+Preamble edits prevent identical assertion pairs but do not establish syntax
+novelty. The final bench/branch ambiguity fix changed only the Spanish monitor
+passage render and corresponding labels; training and locked tensors matched
+across builds. Normalized prompt and BPE checks passed on 480,000 training
+rows and the new panels against prior reader panels. Earlier canonical keys
+are reserved by metadata only. CPU sensitivity (seed 18043, 1,000 trials per
+cell) selected D for a simulated true 3 pp D−W advantage in 27.1% / 10.5%
+of trials at within-frame difference ICC .05 / .20. These are scenarios, not
+power guarantees.
