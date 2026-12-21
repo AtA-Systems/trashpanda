@@ -1,18 +1,20 @@
 # Modular cognition: five research milestones
 
-[Roadmap](README.md) · [Historical experiment sequence](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap)
+[Current research roadmap](../research/roadmap.md) · [Historical experiment sequence](../research/record/Cognition-Roadmap.md)
+
+These design notes preserve the proposed sequence. See the [study catalogue](../research/experiments.md) for execution status and [findings](../research/findings.md) for outcomes.
 
 MS1–MS3 are complete within their tested scope. MS4 is in progress. This roadmap does not change earlier results, freeze an experiment protocol or authorize a run.
 
 ## MS1 and MS2: working prototype and bilingual integration
 
-[MS1](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Results) delivered a working modular prototype. [MS2](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-002-Results) demonstrated a shared core with separately trained English and Spanish components and successful individual replacements. That demonstration used controlled wording. It did not establish reliable first-attempt replacement or natural-language comprehension.
+[MS1](../research/record/COG-MS-001-Results.md) delivered a working modular prototype. [MS2](../research/record/COG-MS-002-Results.md) demonstrated a shared core with separately trained English and Spanish components and successful individual replacements. That demonstration used controlled wording. It did not establish reliable first-attempt replacement or natural-language comprehension.
 
 ## MS3: independent component scaling
 
 Starting from the integrated MS2 design, change the internal capacity of the reasoning core, an encoder or a decoder, one at a time. Keep the interface and all other component weights fixed. Train the changed component, not its partners. Compare smaller and larger replacements with a fresh same-size replacement so that ordinary refit variation is visible. Report any need for partner retraining as a limitation, not an independent replacement success.
 
-Measure task quality, compatibility, training work and data, inference latency, throughput and memory. Distinguish equal training exposure from equal compute. Use those measurements to choose practical component sizes, not to assume that larger is better. [13C](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C) changed core capacity behind fixed structured endpoints; [13C2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C2) changed interface width. Neither measured the full integrated bilingual trade-off.
+Measure task quality, compatibility, training work and data, inference latency, throughput and memory. Distinguish equal training exposure from equal compute. Use those measurements to choose practical component sizes, not to assume that larger is better. [13C](../research/record/COG-EXP-013C.md) changed core capacity behind fixed structured endpoints; [13C2](../research/record/COG-EXP-013C2.md) changed interface width. Neither measured the full integrated bilingual trade-off.
 
 ### Experiment 16 sequence
 

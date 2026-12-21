@@ -11,6 +11,17 @@
 | Can we trust a new encoder on its first try? | [14F](../../historical/reports/cognition/e14f/results.md) got 40,820/40,960 paired outcomes right. Nine of ten encoders certified. | **Failed.** One English encoder violated four cell limits. The aggregate hides that failure. |
 | Can we repair it? | In [14G](../../historical/reports/cognition/e14g/README.md), substituting one payload recovered 332 prior validation breaks but introduced two new errors. | No qualifying short learned repair. [14H](../../historical/reports/cognition/e14h/README.md) missed exact replay in all 15 terminal records, so it could not advance formally. |
 
+## What changed after MS2?
+
+- **Transfer is not guaranteed.** In the [retrospective 15 record](record/COG-EXP-015.md), perfect French primitive scores did not transfer to the joint task. A direct control also failed. The interrupted mixed study did not answer the question.
+- **Independent scaling worked within a narrow scope.** [16D](record/COG-EXP-016D.md) assembled Bridge with 2,524,362 installed parameters, without joint training. It passed the selection rule on familiar tasks, not an independent test. [MS3 decision](record/COG-J-033.md).
+- **Correct wording matters.** [17A](record/COG-EXP-017A.md) improved full-rewrite accuracy from 10.82% to 28.58% with more varied training. [17D](record/COG-EXP-017D.md) made one shared-input error on a narrower task with explicit equality features. Neither demonstrated ordinary reading. [Decision](record/COG-J-034.md).
+- **The passage is a major source of error.** On [18B development data](record/COG-EXP-018B.md), replacing the categorical reader's facts with correct facts raised paired core accuracy from 16.46% to 80.83%. The [confirmation bank](record/COG-EXP-018A.md) remains sealed. [Decision](record/COG-J-035.md).
+- **Two predicted improvements failed.** Enforcing token links in [18X](record/COG-EXP-018X.md) and adding worlds at fixed exposure in [18Y](record/COG-EXP-018Y.md) both hurt their primary locked contrasts. These studies have different banks and denominators. [Decision](record/COG-J-036.md).
+- **Capacity and compute give different answers.** The [18Z benchmark](record/COG-EXP-018ZB.md) measured speed, not quality. At validation-selected checkpoints [18Z](record/COG-EXP-018Z.md) improved paired fact extraction from 32.34% to 37.76% with width. Small led at equal counted work. [Decision](record/COG-J-037.md) · [Check the counts](evidence/18z.md).
+
+The reading pilots were synthetic. English and Spanish agreement can conceal a wrong answer. No score here substitutes for independent writers, human meaning judgments or a fresh confirmation test. Whether the main limit is capacity, linguistic experience or the interface [remains open](record/COG-J-038.md).
+
 ## What hasn't been measured
 
 There is no validated desktop-versus-frontier result here. A fair [Closet Computer Test](roadmap.md#the-closet-computer-test) needs a present-day baseline, whole-system resource accounting and comparable tasks. Parameter count alone cannot answer it.

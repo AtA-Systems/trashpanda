@@ -1,5 +1,7 @@
 """Validate the research record offline; --write regenerates only the two indexes."""
 import argparse
+import csv
+from itertools import product
 import hashlib
 import json
 from pathlib import Path
@@ -27,6 +29,27 @@ def check_roads():
     if (*scores, count) != ('96.88%', '46.53%', '20/576'):
         raise ValueError('12B measurements disagree with the published finding')
     print(f'12B: {scores[0]} convergent, {scores[1]} fork, {count} both correct')
+
+
+def check_readers():
+    path = ROOT / 'reports/cognition/18z-counts.csv'
+    if hashlib.sha256(path.read_bytes()).hexdigest() != 'd961a3563ae28f42c85d2ca85895dc867ec679e3c8b9d9a4601c1a531e93205b':
+        raise ValueError('18Z aggregate digest mismatch')
+    with path.open(newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    expected = set(product('SWD', ('18001', '18002', '18003'), ('en', 'es'),
+                           ('location', 'transfer', 'pos', 'sense', 'activity')))
+    passage = dict.fromkeys('SWD', 0)
+    answers = dict.fromkeys('SWD', 0)
+    for row in rows:
+        arm = row['arm']
+        expected.remove((arm, row['start'], row['language'], row['family']))
+        passage[arm] += sum(int(row[f'uh_frame_{i}']) for i in range(16))
+        answers[arm] += int(row['answers_selected'])
+    if expected or list(passage.values()) != [621, 725, 731] or list(answers.values()) != [986, 1128, 1151]:
+        raise ValueError('18Z counts disagree with the published finding')
+    print('18Z selected (paired passage / both answers): ' + ', '.join(
+        f'{arm} {passage[arm]}/1920 / {answers[arm]}/1920' for arm in 'SWD'))
 
 
 def indexes():
@@ -67,6 +90,7 @@ def main():
     parser.add_argument('--write', action='store_true')
     args = parser.parse_args()
     check_roads()
+    check_readers()
     for path, content in indexes():
         if args.write:
             path.write_text(content)
