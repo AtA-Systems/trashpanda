@@ -32,6 +32,8 @@ We [accepted the bounded reader for progression](record/COG-MS-004-Results.md) t
 
 [MS5B.2A](../../reports/cognition/ms5b2a.md) confirmed that equivalent wording changed how many records some encoders returned. Both English 18002 fits overcounted every all-younger triple but no equivalent all-older triple. Correct record counts did not guarantee correct premises.
 
+[MS5B.2B](../../reports/cognition/ms5b2b.md) reproduced all six 5k C fits exactly. Repeating the same inputs to 50k raised macro joint extraction from 94.84% to 99.58%; validation selection reached 99.96%. Both policies passed across starts and languages, but only two fits were stable over the last ten checks. The selected encoders preserved every confirmation comparison pair; the frozen reader still failed indirect abstention. [Decision 046](record/COG-J-046.md).
+
 ## What hasn't been measured
 
 There is no validated desktop-versus-frontier result here. A fair [Closet Computer Test](roadmap.md#the-closet-computer-test) needs a present-day baseline, whole-system resource accounting and comparable tasks. Parameter count alone cannot answer it.

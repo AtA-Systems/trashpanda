@@ -6,7 +6,7 @@
 
 | ID | Question | Next decision |
 |---|---|---|
-| COG-RQ-019 | Can independently trained reading, reasoning, tool-use and conversation cores reuse one frozen set of bilingual language components? | [MS5 handoff](../ms5.md) · [Decision 040](COG-J-040.md). [Decision 041](COG-J-041.md): external knowledge through one known tool. [MS5A](COG-J-042.md) stopped the first comparison; [MS5B.1](COG-J-043.md) ruled out global sentence splitting for these parents. [MS5B.2](COG-J-044.md) improved extraction but did not establish reliable reuse. |
+| COG-RQ-019 | Can independently trained reading, reasoning, tool-use and conversation cores reuse one frozen set of bilingual language components? | [MS5 handoff](../ms5.md) · [Decision 040](COG-J-040.md). [Decision 041](COG-J-041.md): external knowledge through one known tool. [MS5A](COG-J-042.md) stopped the first comparison; [MS5B.1](COG-J-043.md) ruled out global sentence splitting for these parents. [MS5B.2](COG-J-044.md) improved extraction at 5k. [MS5B.2B](COG-J-046.md) qualified the longer-trained encoders; the direct reader remains open. |
 | COG-RQ-018 | How much linguistic experience does an independent reader need? | [18Z follow-up](COG-J-038.md) · [Deferred through MS4](COG-J-039.md). Reconsider [natural, synthetic and combined education](../language-acquisition.md) against concrete MS5 requirements. Separate word exposure from novel constructions. |
 
 ## Earlier reviews

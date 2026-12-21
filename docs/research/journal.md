@@ -2,6 +2,7 @@
 
 Newest decision first. Entries preserve what we knew at the time, including failed controls and superseded plans. [Questions](record/Cognition-Questions.md) · [Findings](findings.md) · [Experiments](experiments.md)
 
+- [Journal 046 · Keep the selected language encoders and separate the reader failure](record/COG-J-046.md)
 - [Journal 045 · Check wording and premise retention separately](record/COG-J-045.md)
 - [Journal 044 · Keep the comparison gains, do not pick a winning start](record/COG-J-044.md)
 - [Journal 043 · Keep the comparison result, reject global sentence splitting](record/COG-J-043.md)

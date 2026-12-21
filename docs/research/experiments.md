@@ -75,3 +75,4 @@ Start with [the two roads](understand.md) or [check the results offline](reprodu
 | [COG-EXP-019B1](record/COG-EXP-019B1.md) | Can sentence splitting rescue the frozen encoders without losing familiar skills? | Reported |
 | [COG-EXP-019B2](record/COG-EXP-019B2.md) | Does seeing directed chains during encoder training improve comparison extraction? | Reported |
 | [COG-EXP-019B2A](record/COG-EXP-019B2A.md) | Does equivalent comparison wording change the number of extracted records? | Reported |
+| [COG-EXP-019B2B](record/COG-EXP-019B2B.md) | Can more training on the same inputs resolve the comparison failures? | Reported |
