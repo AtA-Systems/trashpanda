@@ -1,18 +1,22 @@
 # Trashpanda
 
-**Open-weight models with an accountable supply chain.**
+**Research into modular language models and reasoning.**
 
-Trashpanda is being built for organizations that need models trained on known,
-organization-approved data—and evidence of what went into them. The goal is a
-practical workflow for selecting a model, training it, and delivering weights
-with inspectable provenance, not another PyTorch or Hugging Face replacement.
+Can independently trained language components share a reasoning core?
+Can we replace one component without retraining the others? Start with the
+[research roadmap](docs/roadmap/modular-cognition.md), [experiment protocols](docs/experiments/)
+and [literature register](docs/literature/README.md).
 
-**Today:** an experimental single-machine causal-LM training foundation with
+Most of the original project’s software and supply-chain goals have moved to
+[Apache FrontRange](https://github.com/apache/frontrange/). They no longer
+define the scope of research here.
+
+**Existing training infrastructure:** an experimental single-machine causal-LM training foundation with
 CLI-selectable Llama, GPT-2, and Qwen3 architectures (including a deep-and-thin
 `cognitive-core` recipe), plus an offline-first, inspectable provenance bundle
 and a local, synthetic-data federated training prototype. Provenance records
 are evidence mechanisms, not a delivered certification, legal conclusion,
-safety verdict, or privacy guarantee. [Read the vision and boundaries →](docs/vision.md)
+safety verdict, or privacy guarantee. [Original vision and boundaries →](docs/vision.md)
 
 ## Research and development
 
@@ -21,7 +25,7 @@ The [Research Wiki](https://github.com/AtA-Systems/trashpanda/wiki) records what
 we tried, why we changed direction and which questions are worth revisiting.
 Use [Discussions](https://github.com/AtA-Systems/trashpanda/discussions/85) for
 ideas and interpretations, [issues](https://github.com/AtA-Systems/trashpanda/issues)
-for agreed work. [Trashpanda Research](https://github.com/AtA-Systems/trashpanda-research) holds experiment protocols, runners and evidence; [software benchmarks](reports/README.md) stay here.
+for agreed work. This repository includes [runners](scripts/), [tests](tests/) and [reports](reports/). See also [earlier research records](https://github.com/AtA-Systems/trashpanda-research).
 
 ## What is implemented
 
@@ -40,7 +44,7 @@ milestone, not the whole project. Historical A100 records describe bounded
 experiments; **the configured 6B-target training and final-artifact delivery are
 not established as complete**. [Evidence and artifact availability →](docs/experiments.md)
 
-## What is next
+## Earlier software proposals (historical, not research commitments)
 
 | Direction | Proposed implementation |
 | --- | --- |
@@ -52,14 +56,14 @@ Additional model families and cross-organization/privacy-protected federation re
 The provenance CLI is a working local feature; it does not publish implicitly.
 The [roadmap](docs/roadmap/README.md) tracks remaining first-model work.
 
-## Where Trashpanda fits
+## Original software comparisons
 
 - **Apache Sourcelume Sample** demonstrates training-data provenance records and
   registry exchange. Trashpanda includes an optional, explicitly invoked
   Sourcelume exchange adapter; local provenance and verification remain
   independent of any registry.
 - **OLMo / OLMo-core** provide open models and research training infrastructure.
-  Trashpanda's intended focus is the organization's approved inputs and evidence
+  Trashpanda's original focus was the organization's approved inputs and evidence
   for *its* model, rather than another model family or general training framework.
 
 [Detailed comparison, current gaps, and upstream sources →](docs/comparisons.md)

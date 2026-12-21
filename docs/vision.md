@@ -1,4 +1,8 @@
-# Vision: model supply-chain assurance
+# Original vision: model supply-chain assurance
+
+> Historical context. Most of these aims moved to [Apache FrontRange](https://github.com/apache/frontrange/).
+> For current research, see the [modular cognition roadmap](roadmap/modular-cognition.md).
+> The product requirements below do not constrain new research.
 
 [Executive summary](../README.md) · [Roadmap](roadmap/README.md)
 

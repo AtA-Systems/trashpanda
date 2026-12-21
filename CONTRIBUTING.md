@@ -13,9 +13,12 @@ with a question, not a training run.
 | Challenge a claim, share a paper, propose a test or describe a use case | [Discussions](https://github.com/AtA-Systems/trashpanda/discussions/85) |
 | Track agreed work and completion criteria | [Issues](https://github.com/AtA-Systems/trashpanda/issues) and milestones |
 | Explain the implementation and planned engineering | [Technical docs](docs/README.md) and [software roadmap](docs/roadmap/README.md) |
-| Preserve methods, code, tests and measurements | [Trashpanda Research](https://github.com/AtA-Systems/trashpanda-research): versioned protocols, experimental code, reproducibility tests and measurements |
+| Preserve methods, code, tests and measurements | This repository: `docs/experiments/`, `src/`, `scripts/`, `tests/` and `reports/` |
+| Track relevant papers and projects | [Literature register](docs/literature/README.md): citation, review depth, timing and connection to our work |
 
-Open software PRs here and experimental PRs in `trashpanda-research`. Research pins the software revision it uses; the software must never require a research checkout. Keep Discussions, issues and milestones here, using fully qualified references such as `AtA-Systems/trashpanda#81` in the research repository.
+Open research and software PRs here. Pin the revision used for each experiment.
+[Earlier research records](https://github.com/AtA-Systems/trashpanda-research)
+are useful context, not a required checkout.
 
 The Wiki is a separate Git repository. A normal checkout does not include it
 or the Discussion threads. To read its history offline:
@@ -42,11 +45,14 @@ actually completed. Delete merged topic branches, not shared integration branche
 1. **Find the question.** Read the relevant hypothesis, journal and roadmap.
    Search deferred and previously rejected alternatives, not just open issues.
    What did earlier work establish? What would this investigation add?
+   Check the [literature register](docs/literature/README.md). When reviewing
+   relevant work, add or update its citation and notes. Distinguish design
+   influences from comparisons discovered after the protocol was frozen.
 2. **Discuss the design.** Link the question ID, alternatives and observations
    that would distinguish them. Use the [research issue template](.github/ISSUE_TEMPLATE/research.md)
    when there is actionable work. A proposal does not authorize compute.
 3. **Before execution**, agree on scope, data rights, budget and stopping rules.
-   Version the protocol under `docs/experiments/` in `trashpanda-research`. Freeze the inputs, split
+   Version the protocol under `docs/experiments/` here. Freeze the inputs, split
    identities, baselines, controls, metrics, seeds, selection rules and analysis
    before training. Do not tune on a held-out result.
 4. **Publish evidence**, including negative outcomes, deviations and failed
