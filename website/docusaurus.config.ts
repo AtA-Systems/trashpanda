@@ -1,14 +1,15 @@
 import type {Config} from '@docusaurus/types';
 import type {Options, ThemeConfig} from '@docusaurus/preset-classic';
-import {brandFor, defaultBrand, deployment, organization} from './site';
+import {deployment} from './site';
 import repoLinks from './repoLinks';
 
 const {url, baseUrl, repository} = deployment;
-const brand = brandFor(defaultBrand);
+const logo = 'img/trashpanda/logo.svg';
 
 export default {
-  title: brand.name,
-  tagline: 'Open-weight models with an accountable supply chain',
+  title: 'Trashpanda',
+  tagline: 'Research into modular cognition on desktop computers',
+  favicon: logo,
   url, baseUrl,
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
@@ -29,24 +30,47 @@ export default {
   ],
   themeConfig: {
     colorMode: {respectPrefersColorScheme: true},
-    ...(organization.announcement && {announcementBar: {
-      id: 'project-status', content: organization.announcement,
-    }}),
-    navbar: {items: [
-      {to: '/docs/', label: 'Docs', position: 'left'},
-      {to: '/docs/roadmap/', label: 'Roadmap', position: 'left'},
-      {href: `${repository}/wiki`, label: 'Research', position: 'left'},
-      {href: repository, label: 'GitHub', position: 'right'},
-    ]},
-    footer: {
-      links: [
-        {label: 'Documentation', to: '/docs/'},
-        {label: 'Contributing', href: `${repository}/blob/main/CONTRIBUTING.md`},
-        {label: 'Discussions', href: `${repository}/discussions`},
-        {label: 'Apache-2.0 license', href: `${repository}/blob/main/LICENSE`},
-        ...organization.links,
+    navbar: {
+      title: 'Trashpanda',
+      logo: {alt: '', src: logo},
+      items: [
+        {to: '/docs/research/understand', label: 'Understand', position: 'left'},
+        {to: '/docs/', activeBaseRegex: '/docs/?$', label: 'Research', position: 'left'},
+        {to: '/docs/research/experiments', label: 'Experiments', position: 'left'},
+        {to: '/docs/research/publications', label: 'Publications', position: 'left'},
+        {to: '/docs/research/journal', label: 'Journal', position: 'left'},
+        {to: '/docs/research/contribute', label: 'Contribute', position: 'left'},
+        {href: repository, label: 'GitHub', position: 'right'},
       ],
-      copyright: brand.name,
+    },
+    footer: {
+      style: 'dark',
+      links: [
+        {title: 'Trashpanda', items: [
+          {label: 'Start here', to: '/docs/start-here'},
+          {label: 'Research brief', to: '/docs/'},
+          {label: 'Research roadmap', to: '/docs/research/roadmap'},
+          {label: 'Project history', to: '/docs/research/history'},
+        ]},
+        {title: 'Check the evidence', items: [
+          {label: 'Findings', to: '/docs/research/findings'},
+          {label: 'Experiments', to: '/docs/research/experiments'},
+          {label: 'Reproduction guide', to: '/docs/research/reproduce'},
+          {label: 'Publications', to: '/docs/research/publications'},
+        ]},
+        {title: 'Technical reference', items: [
+          {label: 'Architecture', to: '/docs/research/architecture'},
+          {label: 'Getting started', to: '/docs/getting-started'},
+          {label: 'Implementation roadmap', to: '/docs/roadmap/'},
+          {label: 'Wiki', href: `${repository}/wiki`},
+        ]},
+        {title: 'Participate', items: [
+          {label: 'Contribute', to: '/docs/research/contribute'},
+          {label: 'Discussions', href: `${repository}/discussions`},
+          {label: 'Contributor guide', href: `${repository}/blob/main/CONTRIBUTING.md`},
+          {label: 'Code license', href: `${repository}/blob/main/LICENSE`},
+        ]},
+      ],
     },
   } satisfies ThemeConfig,
 } satisfies Config;
