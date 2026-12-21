@@ -1,11 +1,13 @@
-# Research and technical documentation
+# Research and technical reference
 
-- [Research roadmap](roadmap/modular-cognition.md) · [Literature register](literature/README.md) · [Experiment protocols](experiments/) · [Reports](../reports/)
+[Start with the research brief](start-here.md) or [meet the two roads](research/understand.md). If you have a particular job to do:
 
-- [Start here](getting-started.md) · [Models](models.md) · [Local federation](getting-started-federation.md)
-- [Implementation map](implementation/README.md) · [Testing and CI](testing.md) · [Software roadmap](roadmap/README.md)
-- [Experiment examples](experiments.md) · [Software benchmarks](../reports/README.md) · [Earlier research evidence](https://github.com/AtA-Systems/trashpanda-research) · [Contributing](../CONTRIBUTING.md)
+| I want to… | Go to |
+| --- | --- |
+| Understand what worked and what failed | [Findings](research/findings.md) · [Journal](research/journal.md) · [Roadmap](research/roadmap.md) |
+| Evaluate a claim | [Experiments](research/experiments.md) · [Evidence checks](research/reproduce.md) · [Publications](research/publications.md) |
+| Try modular cognition | [Architecture](research/architecture.md) · [Tiny CPU run](getting-started-cognition.md) · [Wire contract](implementation/cognition.md) |
+| Work with the code | [Implementation map](implementation/README.md) · [Testing](testing.md) · [Contribution guide](research/contribute.md) |
+| Investigate an earlier training run | [Models](models.md) · [Training](getting-started.md) · [Local federation](getting-started-federation.md) · [Software benchmarks](../reports/README.md) |
 
-For the questions behind a design, consult the [Research Wiki](https://github.com/AtA-Systems/trashpanda/wiki).
-The journal explains earlier decisions; a programme's research roadmap describes
-current proposals, not a software release schedule.
+The original [software roadmap](roadmap/README.md) explains historical engineering decisions. For current model supply-chain development, visit [Apache FrontRange](https://github.com/apache/frontrange/).

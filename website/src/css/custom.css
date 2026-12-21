@@ -1,0 +1,83 @@
+:root {
+  --paper: #faf6e9;
+  --ink: #293630;
+  --teal: #39776d;
+  --sky: #344e60;
+  --ifm-background-color: var(--paper);
+  --ifm-background-surface-color: #fffdf6;
+  --ifm-font-color-base: var(--ink);
+  --ifm-color-primary: var(--teal);
+  --ifm-color-primary-dark: color-mix(in srgb, var(--ifm-color-primary), black 10%);
+  --ifm-color-primary-darker: color-mix(in srgb, var(--ifm-color-primary), black 16%);
+  --ifm-color-primary-darkest: color-mix(in srgb, var(--ifm-color-primary), black 25%);
+  --ifm-color-primary-light: color-mix(in srgb, var(--ifm-color-primary), white 10%);
+  --ifm-color-primary-lighter: color-mix(in srgb, var(--ifm-color-primary), white 16%);
+  --ifm-color-primary-lightest: color-mix(in srgb, var(--ifm-color-primary), white 25%);
+  --ifm-font-family-base: system-ui, sans-serif;
+  --ifm-heading-font-family: Georgia, 'Times New Roman', serif;
+  --ifm-heading-color: var(--ink);
+  --ifm-line-height-base: 1.7;
+  --ifm-navbar-background-color: var(--ifm-background-color);
+  --ifm-navbar-shadow: 0 1px color-mix(in srgb, currentColor 15%, transparent);
+  --ifm-menu-color: var(--sky);
+  --ifm-toc-link-color: var(--sky);
+}
+
+html[data-theme='dark'] {
+  --ifm-background-color: #182321;
+  --ifm-background-surface-color: #22302e;
+  --ifm-font-color-base: var(--paper);
+  --ifm-heading-color: var(--paper);
+  --ifm-color-primary: #8ad4c4;
+  --ifm-menu-color: #cedbd8;
+  --ifm-toc-link-color: #cedbd8;
+}
+
+.navbar__title, .footer__title {
+  font: bold 1.25rem/1.3 var(--ifm-heading-font-family);
+}
+
+.navbar__link {
+  font-size: .92rem;
+  font-weight: 600;
+}
+
+.navbar__link--active, .markdown a:not(.hash-link, .card) {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.markdown :is(p, ul, ol, blockquote) {
+  max-width: 72ch;
+}
+
+.markdown h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  text-wrap: balance;
+}
+
+.footer.footer--dark {
+  --ifm-footer-background-color: var(--sky);
+  --ifm-footer-title-color: var(--paper);
+  --ifm-footer-link-color: var(--paper);
+  --ifm-footer-link-hover-color: #ffdb79;
+  --ifm-footer-padding-vertical: 3rem;
+  font-size: .94rem;
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* Leave space for local search before the mobile menu takes over. */
+@media (min-width: 997px) and (max-width: 1199px) {
+  .navbar__link { padding-inline: .4rem; font-size: .85rem; }
+  .navbar__brand { margin-right: .25rem; }
+  .navbar__search-input { width: 8rem; }
+}
+
+@media (max-width: 480px) {
+  .navbar__brand { margin-right: 0; }
+  .navbar__title { font-size: 1.1rem; }
+}

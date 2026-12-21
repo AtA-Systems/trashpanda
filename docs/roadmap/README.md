@@ -1,10 +1,6 @@
-# Roadmap and proposed implementations
+# Engineering roadmap archive
 
-[Executive summary](../../README.md) · [Current implementation](../implementation/README.md)
-
-These are directions confirmed by the maintainer, with a mix of shipped and
-proposed technical designs. They are not a release schedule or approved final
-governance protocol.
+The proposals below predate the transition to [Apache FrontRange](https://github.com/apache/frontrange/). They explain historical work, not current commitments. See the [modular cognition roadmap](../research/roadmap.md) and [publication plan](research-publication-plan.md).
 
 | Workstream | Starting point | Proposed next step |
 | --- | --- | --- |
@@ -12,7 +8,7 @@ governance protocol.
 | [Model-bound provenance](provenance.md) | Versioned records, portable bundles, offline verify, adopter policy/signing, Sourcelume exchange | Extend optional adapters and retain explicit evidence/governance boundaries |
 | [Selectable models](model-selection.md) | Tiny Llama and GPT-2 selected with `--model`; [catalogue](../models.md) | Add more explicit model adapters without abandoning provenance and recovery contracts |
 | [Federated training](federated-training.md) | Local synthetic CPU multi-process prototype | Extend to cross-organization transport, authentication and validated privacy protections |
-| [Modular cognition](modular-cognition.md) | Integrated bilingual proof of concept on controlled tasks | Measure independent scaling (MS3), build a bilingual reader (MS4), then test interchangeable reasoning cores (MS5). [Research journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) |
+| [Modular cognition](../research/roadmap.md) | Bilingual research prototype and controlled component studies | Test interface fidelity before an integrated language POC. [Research journal](../research/journal.md) |
 
 ## Sequencing and decisions
 

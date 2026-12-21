@@ -97,8 +97,8 @@ uv run trashpanda cognition evaluate --checkpoint research/boundary-11-00000 --d
 **The current research command is intentionally partial:** it measures modular
 replacement/intervention variants and reports `partial_single_seed`, missing
 comparison evidence, and null aggregate gates. For multi-seed analysis, see the
-[comparison findings](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Comparison)
-and [pinned reproduction environment](https://github.com/AtA-Systems/trashpanda-research).
+[comparison findings](research/record/COG-MS-001-Comparison.md)
+and [pinned reproduction environment](../historical/README.md).
 The historical `cognition compare` command belongs to that environment, not
 this software CLI.
 Checkpoint selection uses validation losses only, never test results.

@@ -1,0 +1,356 @@
+{
+  "source": "https://github.com/AtA-Systems/trashpanda.wiki.git",
+  "revision": "eb18f4d109d692165a11a1583956ea0953fa29cb",
+  "pages": {
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-001": {
+      "sha256": "9f743ad998fd8e5c439cfd6e8c5eb9ac61fa637ccc7fc344256fc6c6de707365",
+      "destination": "docs/research/record/COG-EXP-001.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-002": {
+      "sha256": "0168ecf9a0a2a50458fb6904c9978b181f85a871291e697c81213c6208811e4d",
+      "destination": "docs/research/record/COG-EXP-002.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-003": {
+      "sha256": "976598c9caf1a2dbb9c81a906e24db8e10d214349aeae844b8a637316d569d4f",
+      "destination": "docs/research/record/COG-EXP-003.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-004": {
+      "sha256": "6d1aa37a5e563d67947758d8a5e7fe4e4f51b1b44e184da453684ebdbfd11994",
+      "destination": "docs/research/record/COG-EXP-004.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-005": {
+      "sha256": "2a315f1885f067a0bb84737c5fc573cfe5e6937aca0a440363450dcf2f83d166",
+      "destination": "docs/research/record/COG-EXP-005.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-006": {
+      "sha256": "890505a80a19f90d2368bc59c021a9a927b339a3b208aa780f8246aa05fb02b8",
+      "destination": "docs/research/record/COG-EXP-006.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-007": {
+      "sha256": "2ef357ad9b4675609a6739a17ddc20ee73fa97a07b8916c7c90cb0444c5884f1",
+      "destination": "docs/research/record/COG-EXP-007.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-008": {
+      "sha256": "582d3c8d17fbd35b10fa7808e7b8bbcc4e4fda26b0dd0aec31059a546be961f4",
+      "destination": "docs/research/record/COG-EXP-008.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-009": {
+      "sha256": "6965d34306a22d7e580380e5ffeab7deb22c757d9481297f8af03efd0e796294",
+      "destination": "docs/research/record/COG-EXP-009.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010": {
+      "sha256": "b19302e8b2674f349facfda6450325d32aa122699a980fd0277746e32818c10d",
+      "destination": "docs/research/record/COG-EXP-010.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010B": {
+      "sha256": "2f7451bd80f78c321585cfb77a117126bd326ff5c386ae1b98e2666514ebd23f",
+      "destination": "docs/research/record/COG-EXP-010B.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010C": {
+      "sha256": "e8a88286111a8c4b0de009f5cdbef40034f49838f0a36fdb952aa920dc936244",
+      "destination": "docs/research/record/COG-EXP-010C.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010D": {
+      "sha256": "2a841e3a111cf965cff5c2cbe47c8789434e55e97287848e8a5d4267083c14c6",
+      "destination": "docs/research/record/COG-EXP-010D.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-011": {
+      "sha256": "5a0c42bd7fccfe0ff27796b2273bf13ed958aef951a205252f3c3f50743e017c",
+      "destination": "docs/research/record/COG-EXP-011.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012": {
+      "sha256": "75c453c284a88592731179c3ece14ef7194c9457d6c4954d8dd0e8d492b6fcf4",
+      "destination": "docs/research/record/COG-EXP-012.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B": {
+      "sha256": "a9a5ef61b9e1b57b2f4043bc4f4b00b2676478c461b1ac0be88097c7f1e1d996",
+      "destination": "docs/research/record/COG-EXP-012B.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013A": {
+      "sha256": "0a90d0353780eb89a5479057f6a7cd759e24286fee41e5a1b96533cdb9bba7a6",
+      "destination": "docs/research/record/COG-EXP-013A.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B": {
+      "sha256": "a86e1ab89cd53f626168976f57d29e3a94ea824f6fd7834e9d77f68cdcb3f8b9",
+      "destination": "docs/research/record/COG-EXP-013B.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2": {
+      "sha256": "1b5a3cc1fca69ef0f1db217f1bd1f10ff0f0081fbed2a5d08f2af10e6437a5df",
+      "destination": "docs/research/record/COG-EXP-013B2.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C": {
+      "sha256": "1072ea507156d03d6bda7140b810d441619791159c4aabfec2e806d1a9f54368",
+      "destination": "docs/research/record/COG-EXP-013C.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C2": {
+      "sha256": "3f622fc1ef7c012832aa624ec53c07d616e187ec14a6570dfe9bfd8fe5970ecc",
+      "destination": "docs/research/record/COG-EXP-013C2.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D": {
+      "sha256": "31ef20877fd1408402e32412533f858670a3810ed574e90b999ee7a8f66f5791",
+      "destination": "docs/research/record/COG-EXP-013D.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013E": {
+      "sha256": "78df4ae629f62ddaf2dd60d79ad95a961d24cbf5fe09627bc974fcab26a19759",
+      "destination": "docs/research/record/COG-EXP-013E.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-014": {
+      "sha256": "e304143b100e83a3735fe24176f7f45b4a8d9835d9db455b265c96475c2cdc37",
+      "destination": "docs/research/record/COG-EXP-014.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-001": {
+      "sha256": "193ff5cc8cd153a27e4a105bc180790018a363ea3a8b7a16617e05061298566a",
+      "destination": "docs/research/record/COG-J-001.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-002": {
+      "sha256": "9e137ea978577f1d0f9d86f1ca23f64d59841db26ad314e8c3fac270bc3d027c",
+      "destination": "docs/research/record/COG-J-002.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-003": {
+      "sha256": "05ec0f176493b7db2d697ce303beaf31304b9893e973ef9d49e73107e1ce408c",
+      "destination": "docs/research/record/COG-J-003.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-004": {
+      "sha256": "0376d06e971d056f7bdc765c4d0e5617f64b25851bace00c877037c79f77fc2d",
+      "destination": "docs/research/record/COG-J-004.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-005": {
+      "sha256": "e015f380f4182c2d60da7af615f8d4b3645e4f05ff41e5d9a8d29f93437ad01f",
+      "destination": "docs/research/record/COG-J-005.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-006": {
+      "sha256": "877505b88d3e39c63a326cf762e13565182d75ec9053746ad949ec496dca8e80",
+      "destination": "docs/research/record/COG-J-006.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-007": {
+      "sha256": "a6d52b28cdc670531a7f7e654056d6f1ac6bf07a55d23224666e684ca9566b4f",
+      "destination": "docs/research/record/COG-J-007.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-008": {
+      "sha256": "801ea074519a13e4e33cde614dd1fd9f87d73e75efe0ac864c292a739c0f91e4",
+      "destination": "docs/research/record/COG-J-008.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-009": {
+      "sha256": "4455ccf772798a93e0df56dc291e6200642b7ac7694bed48eab3935a599f2018",
+      "destination": "docs/research/record/COG-J-009.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-010": {
+      "sha256": "68631e9b2857e25c3c963788d1d904cf8412af9bf3a2b7cef2b36730bbc79839",
+      "destination": "docs/research/record/COG-J-010.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-011": {
+      "sha256": "16897f5264229c0ae8dbe2163f42737f1d55d5a2d28ad56aa6041a1b56af21b4",
+      "destination": "docs/research/record/COG-J-011.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-012": {
+      "sha256": "3f96f43d385f6984d3f8558cb9df550d75163acfcfc2efdf5611f059669b04cc",
+      "destination": "docs/research/record/COG-J-012.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-013": {
+      "sha256": "daf3a20c533f06be02240054757f6db3f42e58ca978aa0c163ac2d55b60f6785",
+      "destination": "docs/research/record/COG-J-013.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-014": {
+      "sha256": "5a4985c5cf40d1f8e1828d5a6af2987eea2802f2949ef7149a293a5ce156b154",
+      "destination": "docs/research/record/COG-J-014.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-015": {
+      "sha256": "ac20bd61758950d9a537a912fe8c7ccb347037823c41cb8c2ff2d845d5ab548c",
+      "destination": "docs/research/record/COG-J-015.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016": {
+      "sha256": "93457b5d2a8178e072f04c5e5f27e6663a2ccef734f46873e517edd56396dfe6",
+      "destination": "docs/research/record/COG-J-016.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-017": {
+      "sha256": "e8137d704c09f11d8f0c7fde36689577dfea15bc8486a800e956716c841caf44",
+      "destination": "docs/research/record/COG-J-017.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-018": {
+      "sha256": "dea9f14ec6eed2877791a7c4f9e351e86d5ba53387f95b81419e50320ad57fa3",
+      "destination": "docs/research/record/COG-J-018.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-019": {
+      "sha256": "538d3290cecf2290f85ca5359cb477d25e2553ac9901530c7b01047910ec297b",
+      "destination": "docs/research/record/COG-J-019.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-020": {
+      "sha256": "79d5008b7d143db17f7b605d5b6398630925758a716780ee5ea3b09e320133f5",
+      "destination": "docs/research/record/COG-J-020.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-021": {
+      "sha256": "28918ddbc5a86ae540ab3956dd3fde2ba237416ac72cb66fa0b1a1105d3fa35e",
+      "destination": "docs/research/record/COG-J-021.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-022": {
+      "sha256": "fe774fedae2fbd68b118a1ca47e243fa567aaad7335e73cbfabf3e312efe1a22",
+      "destination": "docs/research/record/COG-J-022.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-023": {
+      "sha256": "c5246879f8772cee781a88bb7f1a294e2ea231215794282ff00efb846f416625",
+      "destination": "docs/research/record/COG-J-023.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-024": {
+      "sha256": "3a8311fc48d1b993c7470dfcab5bdd67a02a40eb43b720922a3405b2ffc1105d",
+      "destination": "docs/research/record/COG-J-024.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-025": {
+      "sha256": "379405ff029ab3f338cf95f21f78ec70de809af58f2fb254de0fab348ab51ce4",
+      "destination": "docs/research/record/COG-J-025.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-026": {
+      "sha256": "f3eb80d34d0cd70896642acd588886ee2eae16d2f0e06b1be10e4279207e4e18",
+      "destination": "docs/research/record/COG-J-026.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-027": {
+      "sha256": "f73570a35c516b2f2d73b33a20a200443136a1c190bd1734dcd9ccbea29f3547",
+      "destination": "docs/research/record/COG-J-027.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-028": {
+      "sha256": "92e15238547a6925176b85aa866acb373d1b9a2ed6abeeefcf7e196b9c2ffb87",
+      "destination": "docs/research/record/COG-J-028.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-029": {
+      "sha256": "58553538f64947185eda51667353b5cefb3f75283ee37b41c837e24aae45bba3",
+      "destination": "docs/research/record/COG-J-029.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-030": {
+      "sha256": "4fae1b5c44ff32a02ff9e4d563e2af0f81d201538022abe692f6013c8aad6245",
+      "destination": "docs/research/record/COG-J-030.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-031": {
+      "sha256": "7dd66e2aecf5a9b80bfee267277a2f9f5cf74af3d1d23f0c1250db55bb2adf5a",
+      "destination": "docs/research/record/COG-J-031.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-J-032": {
+      "sha256": "f58d204c6fd0b6aada6f38c49d5aabef19f261eca3a8f735e7beda551503a386",
+      "destination": "docs/research/record/COG-J-032.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Comparison": {
+      "sha256": "4f3e391fc0d94df003c824944981d1c433cac1151fcf47f47e929842dc5b4ae9",
+      "destination": "docs/research/record/COG-MS-001-Comparison.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Results": {
+      "sha256": "f9166783fb68ff838fc9608763009f9e6823f79fb02b196fc7fefbe665f9de1b",
+      "destination": "docs/research/record/COG-MS-001-Results.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-002-Results": {
+      "sha256": "ad4e6e87de130ee91b497ed7fc08ea07e902aaff5cb91e6302939a8c509ed248",
+      "destination": "docs/research/record/COG-MS-002-Results.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Component-Studies": {
+      "sha256": "873cfeb9cf3e5f671824387bf2cdeb7d2b17dd7b492c3e0ba27992269b506d42",
+      "destination": "docs/research/record/Cognition-Component-Studies.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Experiments": {
+      "sha256": "38ca178cd7deb053282148a2ccb9348f647e39cb77cf1ec15c35ab851437bbb9",
+      "destination": "docs/research/experiments.md",
+      "action": "replace navigation"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal": {
+      "sha256": "43bf2d8bbdc65738fed2626c75046060911bc401f6264d897ac2cc5eac2f784e",
+      "destination": "docs/research/journal.md",
+      "action": "replace navigation"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions": {
+      "sha256": "59c4f71876436513a00c2626fb3c69b55ab4f23615edd69d8234500add3ee56a",
+      "destination": "docs/research/record/Cognition-Questions.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Reasoning-Studies": {
+      "sha256": "da6c1658f2c3eff3e1992aead90d5d2d9949a359985c5b16ecdbb5c90fa186c8",
+      "destination": "docs/research/record/Cognition-Reasoning-Studies.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap": {
+      "sha256": "4df2639aaf040f12f6151070c04803ba3c395ef437d57677267015061bba301c",
+      "destination": "docs/research/record/Cognition-Roadmap.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Cognition": {
+      "sha256": "43ad30a81befe36facb79728e0df824e6e3e7cf24d9332569410a4fcdcf14984",
+      "destination": "docs/research/record/Cognition.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Home": {
+      "sha256": "81e25f9dbb587df636a70e2771cf63a37444ed029b242d6787fc6039651b4b71",
+      "destination": "docs/start-here.md",
+      "action": "replace navigation"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Research-Connections": {
+      "sha256": "47d5b09ebc9a924f98136f30e76ae867c261f9f16153d19d92efbc86c96b5732",
+      "destination": "docs/research/record/Research-Connections.md",
+      "action": "import"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/Research-Workflow": {
+      "sha256": "19b139bd378b3df645eb8ea4cb3e83eec62acb71ac80f5125330b6afc569f978",
+      "destination": "docs/research/contribute.md",
+      "action": "replace navigation"
+    },
+    "https://github.com/AtA-Systems/trashpanda/wiki/_Sidebar": {
+      "sha256": "a7446e5c9f459558ff552527fbbfe18051812507493cc56a704e78831a4f943c",
+      "destination": "docs/README.md",
+      "action": "replace navigation"
+    }
+  }
+}
