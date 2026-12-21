@@ -1,0 +1,15 @@
+# Journal 015 · More coordinates did not fix branching
+
+[COG-J-015 · Journal](../journal.md) · [Research questions](Cognition-Questions.md)
+
+2026-12-14 · COG-MS-002 · [Why vary the two widths?](COG-J-014.md) · [13C2 evidence](COG-EXP-013C2.md) · [Discussion #86](https://github.com/AtA-Systems/trashpanda/discussions/86)
+
+**Question.** Did the 256-dimensional interface prevent the wider core from using the query? We trained fresh 256- and 512-dimensional representations from the original symbols, rather than expanding compressed vectors. All reference endpoints passed calibration. The core body, number of slots, question pairs and update budgets were held fixed. The weight counts of boundary adapters necessarily changed.
+
+**What changed our decision.** On these structured tasks, 256/256 had the highest mean paired graph accuracy in every group. Both primary input effects were negative. More output dimensions did not consistently help either. The wider input did better on variable lookup with the narrow output, but that cell had only 57 successful pairs and one seed accounted for 45. A single global claim about width would miss that interaction. The one-hop control shows that something was learnable, while two-hop branching and lookup were still poor. This does not support making the software wire wider.
+
+**What is not ruled out.** Training geometry, a fixed learning rate and duration, or the way supervised fields and queries are combined may matter. A native width change modifies the projection, answer targets and adapter optimization. It is not a pure bit-capacity intervention. Do not infer that 256 is optimal, that richer text has no use for a wider channel, or that correct anchor recovery guarantees the reader can bind a requested label to a destination. If a reproducible width benefit appears, revisit the expanded-256 control before attributing it to information content.
+
+**Proposed next: bounded 13C3 training sufficiency.** Keep 256/256 and the same 512-wide body. Compare fixed checkpoints along longer training curves, with repeated training worlds versus additional fresh worlds at equal updates. Keep a separate validation set, define the stopping budget before fitting and evaluate all declared checkpoints without choosing on the test set. Include one-hop and lookup controls, disjoint two-hop pairs, and a control with familiar versus held-out label combinations. If both train and validation continue improving, budget rather than width remains plausible. If training succeeds but validation stalls, prioritize generalization. If even training pairs remain poor while one-hop lookup works, compare query-conditioned recurrence in 13C4 rather than automatically increasing model size. A 25M core is not yet the next intervention.
+
+**Bound the detour.** The provisional Milestone 2 sequence is a proposal: establish a useful multi-task control in 13C5 and return to learned language in 13D. Do not require every synthetic benchmark to be solved first. Further fits and larger models remain unstarted.

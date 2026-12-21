@@ -1,0 +1,19 @@
+# COG-J-032 · Successful swaps are not a manufacturing guarantee
+
+[COG-J-032 · Journal](../journal.md) · [Research questions](Cognition-Questions.md)
+
+Recorded: 2026-12-17 UTC · Results and milestone decision · Follows [031](COG-J-031.md) and the [demonstration versus reliability decision](COG-J-021.md) · COG-RQ-001, 002, 003, 006, 013, 016, 017 · [#69](https://github.com/AtA-Systems/trashpanda/issues/69)
+
+**Decision: close [MS2](https://github.com/AtA-Systems/trashpanda/milestone/2) as an integrated proof of concept.** We observed successful single swaps of both input and output components with fixed partners. We also observed failed swaps. The original milestone required a minimal replacement check, not reliable production of a new component on demand. [Results and limits](COG-MS-002-Results.md) · [Research package](https://github.com/AtA-Systems/trashpanda-research/blob/294ea57bf02eac8c28ed1210bcb13bc440013d0d/reports/cognition/ms2/README.md).
+
+## What changed after 14D?
+
+[14E](https://github.com/AtA-Systems/trashpanda-research/blob/294ea57bf02eac8c28ed1210bcb13bc440013d0d/reports/cognition/e14e/README.md) suggested a longer high-learning-rate phase improved alignment. [14F](https://github.com/AtA-Systems/trashpanda-research/blob/294ea57bf02eac8c28ed1210bcb13bc440013d0d/reports/cognition/e14f/results.md) then tested a fixed recipe on five new bilingual parents. Its prospective rule required **every** attempt to succeed and said any other outcome would leave MS2 open. It failed, and MS2 stayed open. Today's review explicitly departs from that stronger milestone rule after seeing the evidence. We retain the experiment's failed verdict, including the rejected encoder, and accept only the narrower capability claim. Keeping MS2 open would be appropriate if dependable manufacture were the deliverable.
+
+[14G](https://github.com/AtA-Systems/trashpanda-research/blob/294ea57bf02eac8c28ed1210bcb13bc440013d0d/reports/cognition/e14g/README.md) traced the Spanish failures to fact row 1 and the English failure to query row 17. Payload substitutions worked; [short updates](https://github.com/AtA-Systems/trashpanda-research/blob/294ea57bf02eac8c28ed1210bcb13bc440013d0d/reports/cognition/e14g/repair.md) did not. [14H](https://github.com/AtA-Systems/trashpanda-research/blob/294ea57bf02eac8c28ed1210bcb13bc440013d0d/reports/cognition/e14h/README.md) tested whether longer training could escape these plateaus. With restored optimizer state and a held learning rate, the three encoders first crossed the local screen after 4,608, 1,024 and 4,864 extra updates. This supports delayed convergence on selected examples, not a fitted tail law or a general stopping policy.
+
+**Numerical footnote.** Trainable and frozen weights can dispatch different matrix operations even without gradient recording. CPU profiling demonstrated that switch, but CPU tensor differences were confined to unused rows. It did not identify the T4 kernel. No decision was sensitive to the observed differences; the frozen zero-tolerance check nevertheless failed. We exclude 14H from formal acceptance. Use one canonical frozen scoring path and rehearse exact round trips before any future study.
+
+## Deferred review
+
+Reliability across partners and seeds belongs with proposed M3 work. Before testing an adaptive recipe, freeze a cost cap and stopping rule, count rejected attempts, and audit new panel support including 14F. COG-RQ-017 tracks why failures localize; hybrid evolutionary search followed by gradient refinement remains deferred. COG-RQ-016 stays separate until diversity versus repetition would change a resource decision. The present evidence does not resolve adaptive control, tool transfer, retrieval or traversal depth (005, 012, 014, 015); retain their existing triggers. No new experiment or compute allocation follows from this review.

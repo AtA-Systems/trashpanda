@@ -1,4 +1,6 @@
-# Vision: model supply-chain assurance
+# Original vision: model supply-chain assurance
+
+> **Historical document.** This describes the project before the donation to [Apache FrontRange](https://github.com/apache/frontrange/). For Trashpanda today, see the [research brief](start-here.md).
 
 [Executive summary](../README.md) · [Roadmap](roadmap/README.md)
 

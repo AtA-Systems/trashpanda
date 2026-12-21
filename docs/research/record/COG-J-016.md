@@ -1,0 +1,11 @@
+# Journal 016 · A useful control without a convergence claim
+
+[COG-J-016 · Journal](../journal.md) · [Research questions](Cognition-Questions.md)
+
+2026-12-15 UTC · Result and decision, retrospective · COG-MS-002 · COG-RQ-002, COG-RQ-006, COG-RQ-008, COG-RQ-015 · [Follows 015](COG-J-015.md) · [13B2 findings](COG-EXP-013B2.md) · [#95](https://github.com/AtA-Systems/trashpanda/issues/95) · [Discussion #86](https://github.com/AtA-Systems/trashpanda/discussions/86)
+
+**What changed?** We needed a competent reference to measure what language interfaces lose. [13B](COG-EXP-013B.md) could not distinguish poor binding from short training and compatibility with frozen M1 endpoints. If both layouts could learn the same tasks at original width, larger models would not be a prerequisite for this milestone. The [archived protocols and measurements](https://github.com/AtA-Systems/trashpanda-research/tree/fde3f5af8f25854b9e36e93e03ae5f2522422afc/reports/cognition/query-roles-redo) include the failed stopping rule, two post-validation budget decisions, and the distinct terminal-budget test. They were not publicly preregistered.
+
+**What did we learn?** Mixed learned faster initially, but the terminal two-hop paired scores on new label combinations were 98–100% for both layouts. Only one primary interval excluded zero. This establishes feasibility on those tasks, not equivalence, convergence, or the cause of the improvement. More training, fresh interfaces, supervision, position coverage and exposure changed together. [13C](COG-EXP-013C.md) and [13C2](COG-EXP-013C2.md) still describe their own width comparisons. The new evidence weakens the case for increasing capacity as a prerequisite, not the value of those measurements.
+
+**Decision.** Move directly to [the 13D proposal](COG-J-017.md). Retain 256-wide interfaces. Using the separate layout is a pragmatic choice after observing results, not a universal winner; use fresh evaluation worlds. Defer 13C3's coverage factorial unless control reliability blocks interpretation. Defer 13C4 and the new COG-RQ-015 length question unless longer paths become an integration requirement. The three-hop drop is real but the design changed more than depth. Fold 13C5's multi-task controls into the language comparison rather than claiming 13C3–5 ran. This is not a milestone transition.

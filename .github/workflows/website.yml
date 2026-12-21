@@ -17,6 +17,8 @@ jobs:
         working-directory: website
     steps:
       - uses: actions/checkout@v4
+      - name: Check publication indexes and archived measurements
+        run: python3 ../ci/check_publication.py
       - uses: actions/setup-node@v4
         with:
           node-version-file: website/.node-version
