@@ -6,7 +6,7 @@
 
 | ID | Question | Next decision |
 |---|---|---|
-| COG-RQ-019 | Can independently trained reading, reasoning, knowledge and conversation cores reuse one frozen set of bilingual language components? | [MS5 handoff](../ms5.md) · [Decision 040](COG-J-040.md). Identify representable distinctions and answer types before comparing literal swaps with a redesigned contract. |
+| COG-RQ-019 | Can independently trained reading, reasoning, tool-use and conversation cores reuse one frozen set of bilingual language components? | [MS5 handoff](../ms5.md) · [Decision 040](COG-J-040.md). [Decision 041](COG-J-041.md): external knowledge through one known tool. [MS5A](COG-J-042.md) stopped the first comparison; [MS5B.1](COG-J-043.md) ruled out global sentence splitting for these parents. [MS5B.2](COG-J-044.md) improved extraction but did not establish reliable reuse. |
 | COG-RQ-018 | How much linguistic experience does an independent reader need? | [18Z follow-up](COG-J-038.md) · [Deferred through MS4](COG-J-039.md). Reconsider [natural, synthetic and combined education](../language-acquisition.md) against concrete MS5 requirements. Separate word exposure from novel constructions. |
 
 ## Earlier reviews
@@ -37,6 +37,8 @@
 
 | ID | Question | Why wait? What would reopen it? |
 |---|---|---|
+| COG-RQ-020 | Can a frozen core follow tool descriptions across multiple familiar tools, then use unseen tool families without retraining? | After MS5, separate mastery of schema-guided calls from transfer to held-out APIs. Compare informative and scrambled descriptions with identical permissions and budgets. The [MS5 known-tool probe](../ms5.md#external-knowledge-through-one-known-tool) cannot establish either. Unlike COG-RQ-012 this asks about constructing calls, not predictive control. |
+| COG-RQ-021 | Can a shared encoder preserve references across sentences while composing independently expressed facts? | Beyond the [MS5B.1 segmentation check](../../experiments/cognition-ms5b1.md), compare contextual and whole-passage encoding with matched boundary information, exposure and cost. Reopen for cross-sentence references or corrections, not as an MS5 architecture requirement. |
 | COG-RQ-005 | Can the core learn when to simulate an action and how far ahead to look? | [10D](COG-J-007.md) supplied the filtering rule. **10E** waits until inference cost or loops constrain the integrated POC. |
 | COG-RQ-012 | Does predictive control transfer to unfamiliar tools? | [10D](COG-J-007.md) reused the 10C benchmark. Revisit with new tools, uncertain outcomes and useful state revisits before claiming transfer. |
 | COG-RQ-014 | Can the core decide when to retrieve evidence and use it correctly? | [M1](COG-J-002.md) made no memory reads. Persistent memory is outside M2; revisit [#80](https://github.com/AtA-Systems/trashpanda/issues/80) if a use case requires durable updates rather than stateless tools. |

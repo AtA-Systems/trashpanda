@@ -10,11 +10,11 @@
 | MS2 · Bilingual integration | Fit English and Spanish interfaces to a shared core and demonstrate individual swaps. | [Demonstrated within scope](record/COG-MS-002-Results.md). Reliable first attempts remain open. |
 | MS3 · Independent scaling | Vary one component at a time, control for refit variation, then test the assembled system. | [Demonstrated in 16A–D](record/COG-J-033.md). Bridge met the composition rule without joint retraining, not an independent reliability test. |
 | MS4 · Bilingual reading | Assemble an interactive reader with separately trained components and switch answer language without rerunning the core. | [Accepted within a restricted domain](record/COG-MS-004-Results.md). This narrows the original goal. [Independent natural reading](record/COG-EXP-017E.md) remains unverified. |
-| MS5 · Core interchange | Retain reading and independently install reasoning, knowledge and conversation cores, one at a time, behind fixed English and Spanish language components. | **[Design stage](ms5.md)**. Test literal reuse separately from reuse after a shared interface redesign. No new core has qualified. |
+| MS5 · Core interchange | Retain reading and independently install reasoning, tool-use (one known tool for external knowledge) and conversation cores, one at a time, behind fixed English and Spanish language components. | **[Encoder comparison reported](ms5.md)**. Test literal reuse separately from reuse after a shared interface redesign. No new core has qualified. |
 
 ## What comes next
 
-1. Compare what [17D](record/COG-EXP-017D.md) and [18B](record/COG-EXP-018B.md) can express on both sides of the core. Find a reading and reasoning pair where swapping the operation matters.
+1. Review the [paired encoder comparison](../../reports/cognition/ms5b2.md) after [MS5A](../../reports/cognition/ms5a.md) and [MS5B.1](../../reports/cognition/ms5b1.md). Separate loss of premises from failure to abstain on correct graphs before proposing training.
 2. Decide whether to retain the existing language components or propose a new generation. The [language education alternatives](language-acquisition.md) are available for review now that the [MS4 decision](record/COG-J-040.md) is recorded. The [18Z results](record/COG-EXP-018Z.md) do not select a training source.
 3. Establish reuse for each additional core separately. Automatic routing and multiple cores working together are not MS5 requirements. See the [handoff](ms5.md#start-the-next-session-here) before designing a study.
 

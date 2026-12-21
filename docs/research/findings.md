@@ -22,6 +22,14 @@
 
 We [accepted the bounded reader for progression](record/COG-MS-004-Results.md) to [MS5](ms5.md). That decision adds no new measurements. The reading pilots were synthetic. English and Spanish agreement can conceal a wrong answer. No score here substitutes for independent writers, human meaning judgments or a fresh confirmation test. Whether the main limit is capacity, linguistic experience or the interface [remains open](record/COG-J-038.md).
 
+## MS5 preflight
+
+[MS5A](../../reports/cognition/ms5a.md) found two independent limits: neither 18B encoder preserved all premises in multi-comparison passages, and the installed core never abstained on indirect comparisons with correct records. All tested meanings decoded correctly. [No new core was fitted](record/COG-J-042.md).
+
+[MS5B.1](../../reports/cognition/ms5b1.md) recovered comparison premises with the same weights and changed inference, but every language and start lost familiar reading capabilities. [Decision 043](record/COG-J-043.md).
+
+[MS5B.2](../../reports/cognition/ms5b2.md) recovered 95.4% of the designated paired readings with directed chains in education and 95.6% without. Both arms failed the per-start requirements. This is premise extraction, not learned reasoning. [Decision 044](record/COG-J-044.md).
+
 ## What hasn't been measured
 
 There is no validated desktop-versus-frontier result here. A fair [Closet Computer Test](roadmap.md#the-closet-computer-test) needs a present-day baseline, whole-system resource accounting and comparable tasks. Parameter count alone cannot answer it.

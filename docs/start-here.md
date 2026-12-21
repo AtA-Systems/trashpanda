@@ -1,6 +1,6 @@
 # Join the research in 15 minutes
 
-**Research brief · 21 December 2026.** [MS1–MS2](research/history.md) established the prototype and bilingual integration. [MS3](research/record/COG-J-033.md) tested independent scaling. We [accepted MS4 within a restricted domain](research/record/COG-MS-004-Results.md), not as proof of ordinary reading. [MS5](research/ms5.md) asks whether different cores can reuse the same language components. [Latest decision](research/record/COG-J-040.md).
+**Research brief · 21 December 2026.** [MS1–MS2](research/history.md) established the prototype and bilingual integration. [MS3](research/record/COG-J-033.md) tested independent scaling. We [accepted MS4 within a restricted domain](research/record/COG-MS-004-Results.md), not as proof of ordinary reading. [MS5](research/ms5.md) asks whether different cores can reuse the same language components. [Latest decision](research/record/COG-J-044.md).
 
 ## Minutes 0–3 · The bet
 

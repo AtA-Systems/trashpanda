@@ -2,6 +2,10 @@
 
 Newest decision first. Entries preserve what we knew at the time, including failed controls and superseded plans. [Questions](record/Cognition-Questions.md) · [Findings](findings.md) · [Experiments](experiments.md)
 
+- [Journal 044 · Keep the comparison gains, do not pick a winning start](record/COG-J-044.md)
+- [Journal 043 · Keep the comparison result, reject global sentence splitting](record/COG-J-043.md)
+- [Journal 042 · Do not train a new core behind a reader that loses the premises](record/COG-J-042.md)
+- [Journal 041 · Keep the core swap central and use one known tool for knowledge](record/COG-J-041.md)
 - [Journal 040 · Accept the bounded reader and ask what survives a core swap](record/COG-J-040.md)
 - [Journal 039 · Defer broad language acquisition, keep independent reading in scope](record/COG-J-039.md)
 - [Journal 038 · What language experience did the readers actually have?](record/COG-J-038.md)

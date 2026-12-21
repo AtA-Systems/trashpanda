@@ -66,3 +66,11 @@ Start with [the two roads](understand.md) or [check the results offline](reprodu
 | [COG-EXP-018Y](record/COG-EXP-018Y.md) | Do more distinct situations help at fixed wording and exposure? | Reported |
 | [COG-EXP-018Z](record/COG-EXP-018Z.md) | Does a wider or deeper reader recover more facts from unfamiliar wording? | Reported |
 | [COG-EXP-018ZB](record/COG-EXP-018ZB.md) | Can one T4 advance 18 independent readers faster without sharing gradients? | Reported |
+
+## MS5
+
+| Study | Question | Status |
+| --- | --- | --- |
+| [COG-EXP-019A](record/COG-EXP-019A.md) | Can the frozen 18B reader support a transitive comparison swap? | Reported |
+| [COG-EXP-019B1](record/COG-EXP-019B1.md) | Can sentence splitting rescue the frozen encoders without losing familiar skills? | Reported |
+| [COG-EXP-019B2](record/COG-EXP-019B2.md) | Does seeing directed chains during encoder training improve comparison extraction? | Reported |

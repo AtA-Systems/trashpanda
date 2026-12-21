@@ -7,7 +7,7 @@ export default {
       'research/understand', 'research/architecture', 'research/findings',
       'research/experiments', 'research/reproduce', 'research/journal',
       'research/publications', 'research/roadmap', 'research/ms5', 'research/contribute',
-      'research/history',
+      'research/history', 'research/evidence/ms5',
       {type: 'category', label: 'Related work', items: [
         'literature/README', 'literature/compositional-generalization',
         'literature/latent-communication', 'literature/modular-neural-architectures',
