@@ -2,6 +2,12 @@
 
 Newest decision first. Entries preserve what we knew at the time, including failed controls and superseded plans. [Questions](record/Cognition-Questions.md) · [Findings](findings.md) · [Experiments](experiments.md)
 
+- [Journal 038 · What language experience did the readers actually have?](record/COG-J-038.md)
+- [Journal 037 · Width helped at selection; the smaller reader led at equal work](record/COG-J-037.md)
+- [Journal 036 · Keep unfamiliar reading separate from familiar accuracy](record/COG-J-036.md)
+- [Journal 035 · Test passage extraction before changing the reasoning core](record/COG-J-035.md)
+- [Journal 034 · Separate spelling, reference resolution and evidence judgments](record/COG-J-034.md)
+- [Journal 033 · Keep the installed core when shrinking the bilingual system](record/COG-J-033.md)
 - [COG-J-032 · Successful swaps are not a manufacturing guarantee](record/COG-J-032.md)
 - [Journal 031 · Matched compute helped S; two Spanish encoder swaps failed](record/COG-J-031.md)
 - [Journal 030 · What five paired blocks can establish](record/COG-J-030.md)

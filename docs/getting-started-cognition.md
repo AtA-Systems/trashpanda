@@ -5,7 +5,7 @@ Spanish encoders and decoders to a tokenizer-free recurrent transformer through
 masked, normalized tensors. It uses no downloaded model, network service or
 remote code. Tiny is a wiring check, not evidence of accuracy or general
 language ability. See the [wire contract](implementation/cognition.md) and the
-[research protocol and status](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/docs/experiments/latent-core-protocol.md).
+[research protocol and status](../historical/docs/experiments/latent-core-protocol.md).
 
 ```sh
 uv run trashpanda cognition show-config --recipe latent-core-tiny

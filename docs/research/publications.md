@@ -11,6 +11,8 @@ No manuscript accompanies this release. Cite a specific [experiment](experiments
 
 ## Reading alongside the experiments
 
+Use the [literature register and BibTeX](../literature/README.md) for source versions, limitations, review depth and links to our experiments. The register separates design influences from retrospective comparisons.
+
 These are starting points for comparing test designs, not claims of replication or historical influence.
 
 - McCoy, Pavlick and Linzen (2019), [Right for the Wrong Reasons](https://aclanthology.org/P19-1334/). Compare the use of counterexamples to expose a shortcut with [12B](record/COG-EXP-012B.md). Different tasks; a graph is not natural language inference.

@@ -1,0 +1,4801 @@
+{
+  "bank": {
+    "audit": {
+      "first_correct": {
+        "en/confirm/combined": 64,
+        "en/confirm/polarity": 64,
+        "en/confirm/roles": 64,
+        "en/dev/combined": 32,
+        "en/dev/polarity": 32,
+        "en/dev/roles": 32,
+        "en/sanity/combined": 4,
+        "en/sanity/polarity": 4,
+        "en/sanity/roles": 4,
+        "es/confirm/combined": 64,
+        "es/confirm/polarity": 64,
+        "es/confirm/roles": 64,
+        "es/dev/combined": 32,
+        "es/dev/polarity": 32,
+        "es/dev/roles": 32,
+        "es/sanity/combined": 4,
+        "es/sanity/polarity": 4,
+        "es/sanity/roles": 4
+      },
+      "pairs": 3920,
+      "unique_prompts": 7840,
+      "world_groups": 500
+    },
+    "batches": 8,
+    "seconds": 96.69122851298016,
+    "seed": 18042,
+    "usage": {
+      "input_tokens": 112072,
+      "output_tokens": 4405
+    }
+  },
+  "boundary": {
+    "18001-categorical": {
+      "clean_core": 0.984375,
+      "core_en": 0.9609375,
+      "core_es": 0.9609375,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 0.94140625,
+      "grid_es": 0.9140625,
+      "nonblank_en": 0.9959590517241379,
+      "nonblank_es": 0.9924568965517241,
+      "rule_en": 0.9765625,
+      "rule_es": 0.9765625,
+      "swapped_core_en": 0.83984375,
+      "swapped_core_es": 0.83984375,
+      "swapped_rule_en": 0.8515625,
+      "swapped_rule_es": 0.8515625
+    },
+    "18001-equality": {
+      "clean_core": 1,
+      "core_en": 0.9765625,
+      "core_es": 0.98046875,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 0.94140625,
+      "grid_es": 0.9140625,
+      "nonblank_en": 0.9959590517241379,
+      "nonblank_es": 0.9924568965517241,
+      "rule_en": 0.9765625,
+      "rule_es": 0.9765625,
+      "swapped_core_en": 0.8515625,
+      "swapped_core_es": 0.85546875,
+      "swapped_rule_en": 0.8515625,
+      "swapped_rule_es": 0.8515625
+    },
+    "18001-hybrid": {
+      "clean_core": 0.9765625,
+      "core_en": 0.95703125,
+      "core_es": 0.9609375,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 0.94140625,
+      "grid_es": 0.9140625,
+      "nonblank_en": 0.9959590517241379,
+      "nonblank_es": 0.9924568965517241,
+      "rule_en": 0.9765625,
+      "rule_es": 0.9765625,
+      "swapped_core_en": 0.83203125,
+      "swapped_core_es": 0.8359375,
+      "swapped_rule_en": 0.8515625,
+      "swapped_rule_es": 0.8515625
+    },
+    "18001-no_sense": {
+      "clean_core": 0.96875,
+      "core_en": 0.91796875,
+      "core_es": 0.90234375,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 0.93359375,
+      "grid_es": 0.890625,
+      "nonblank_en": 0.9911099137931034,
+      "nonblank_es": 0.9873383620689655,
+      "rule_en": 0.9375,
+      "rule_es": 0.91015625,
+      "swapped_core_en": 0.796875,
+      "swapped_core_es": 0.78125,
+      "swapped_rule_en": 0.8125,
+      "swapped_rule_es": 0.78515625
+    },
+    "18002-categorical": {
+      "clean_core": 0.96484375,
+      "core_en": 0.9609375,
+      "core_es": 0.9609375,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 0.984375,
+      "grid_es": 0.99609375,
+      "nonblank_en": 0.9989224137931034,
+      "nonblank_es": 0.9997306034482759,
+      "rule_en": 0.9921875,
+      "rule_es": 0.99609375,
+      "swapped_core_en": 0.87109375,
+      "swapped_core_es": 0.87109375,
+      "swapped_rule_en": 0.8671875,
+      "swapped_rule_es": 0.87109375
+    },
+    "18002-equality": {
+      "clean_core": 1,
+      "core_en": 0.9921875,
+      "core_es": 1,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 0.984375,
+      "grid_es": 0.99609375,
+      "nonblank_en": 0.9989224137931034,
+      "nonblank_es": 0.9997306034482759,
+      "rule_en": 0.9921875,
+      "rule_es": 0.99609375,
+      "swapped_core_en": 0.8671875,
+      "swapped_core_es": 0.875,
+      "swapped_rule_en": 0.8671875,
+      "swapped_rule_es": 0.87109375
+    },
+    "18002-hybrid": {
+      "clean_core": 0.98046875,
+      "core_en": 0.9765625,
+      "core_es": 0.98046875,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 0.984375,
+      "grid_es": 0.99609375,
+      "nonblank_en": 0.9989224137931034,
+      "nonblank_es": 0.9997306034482759,
+      "rule_en": 0.9921875,
+      "rule_es": 0.99609375,
+      "swapped_core_en": 0.85546875,
+      "swapped_core_es": 0.859375,
+      "swapped_rule_en": 0.8671875,
+      "swapped_rule_es": 0.87109375
+    },
+    "18002-no_sense": {
+      "clean_core": 0.953125,
+      "core_en": 0.890625,
+      "core_es": 0.90625,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 0.9296875,
+      "grid_es": 0.9296875,
+      "nonblank_en": 0.9911099137931034,
+      "nonblank_es": 0.9908405172413793,
+      "rule_en": 0.93359375,
+      "rule_es": 0.9375,
+      "swapped_core_en": 0.81640625,
+      "swapped_core_es": 0.828125,
+      "swapped_rule_en": 0.8125,
+      "swapped_rule_es": 0.8125
+    },
+    "18003-categorical": {
+      "clean_core": 0.9609375,
+      "core_en": 0.9609375,
+      "core_es": 0.953125,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 1,
+      "grid_es": 0.95703125,
+      "nonblank_en": 1,
+      "nonblank_es": 0.9970366379310345,
+      "rule_en": 1,
+      "rule_es": 0.98828125,
+      "swapped_core_en": 0.83984375,
+      "swapped_core_es": 0.83203125,
+      "swapped_rule_en": 0.875,
+      "swapped_rule_es": 0.86328125
+    },
+    "18003-equality": {
+      "clean_core": 1,
+      "core_en": 1,
+      "core_es": 0.9921875,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 1,
+      "grid_es": 0.95703125,
+      "nonblank_en": 1,
+      "nonblank_es": 0.9970366379310345,
+      "rule_en": 1,
+      "rule_es": 0.98828125,
+      "swapped_core_en": 0.875,
+      "swapped_core_es": 0.8671875,
+      "swapped_rule_en": 0.875,
+      "swapped_rule_es": 0.86328125
+    },
+    "18003-hybrid": {
+      "clean_core": 0.83984375,
+      "core_en": 0.83984375,
+      "core_es": 0.8359375,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 1,
+      "grid_es": 0.95703125,
+      "nonblank_en": 1,
+      "nonblank_es": 0.9970366379310345,
+      "rule_en": 1,
+      "rule_es": 0.98828125,
+      "swapped_core_en": 0.734375,
+      "swapped_core_es": 0.73046875,
+      "swapped_rule_en": 0.875,
+      "swapped_rule_es": 0.86328125
+    },
+    "18003-no_sense": {
+      "clean_core": 0.98046875,
+      "core_en": 0.92578125,
+      "core_es": 0.8984375,
+      "decoder_en": 1,
+      "decoder_es": 1,
+      "grid_en": 0.9375,
+      "grid_es": 0.88671875,
+      "nonblank_en": 0.9913793103448276,
+      "nonblank_es": 0.9380387931034483,
+      "rule_en": 0.9375,
+      "rule_es": 0.91796875,
+      "swapped_core_en": 0.80859375,
+      "swapped_core_es": 0.78515625,
+      "swapped_rule_en": 0.8125,
+      "swapped_rule_es": 0.796875
+    }
+  },
+  "dev": {
+    "diagnostics": {
+      "bag/en-en": {
+        "conflict": 0.4166666666666667,
+        "distinct_valid": 0,
+        "false_refusal": 0.5208333333333334,
+        "invalid": 0,
+        "missing": 0.041666666666666664,
+        "unsupported_room": 0.4791666666666667,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "bag/en-es": {
+        "both_outputs_pair": 0,
+        "conflict": 0.4166666666666667,
+        "distinct_valid": 0,
+        "false_refusal": 0.5208333333333334,
+        "invalid": 0,
+        "missing": 0.041666666666666664,
+        "unsupported_room": 0.4791666666666667,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "bag/es-en": {
+        "conflict": 0,
+        "distinct_valid": 0,
+        "false_refusal": 0.0625,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.9375,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "bag/es-es": {
+        "both_outputs_pair": 0,
+        "conflict": 0,
+        "distinct_valid": 0,
+        "false_refusal": 0.0625,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.9375,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "categorical/en-en": {
+        "conflict": 0.25,
+        "core_pair": 0.19583333333333333,
+        "distinct_valid": 0.5604166666666667,
+        "false_refusal": 0.6979166666666666,
+        "invalid": 0,
+        "missing": 0.4375,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.21875,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "categorical/en-es": {
+        "both_outputs_pair": 0.19583333333333333,
+        "conflict": 0.25,
+        "core_pair": 0.19583333333333333,
+        "distinct_valid": 0.5604166666666667,
+        "false_refusal": 0.6979166666666666,
+        "invalid": 0,
+        "missing": 0.4375,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.21875,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "categorical/es-en": {
+        "conflict": 0.16666666666666666,
+        "core_pair": 0.13333333333333333,
+        "distinct_valid": 0.6541666666666667,
+        "false_refusal": 0.5104166666666666,
+        "invalid": 0,
+        "missing": 0.4583333333333333,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.4270833333333333,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "categorical/es-es": {
+        "both_outputs_pair": 0.13333333333333333,
+        "conflict": 0.16666666666666666,
+        "core_pair": 0.13333333333333333,
+        "distinct_valid": 0.6541666666666667,
+        "false_refusal": 0.5104166666666666,
+        "invalid": 0,
+        "missing": 0.4583333333333333,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.4270833333333333,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "categorical_clean/en-en": {
+        "conflict": 0.2916666666666667,
+        "core_pair": 0.17083333333333334,
+        "distinct_valid": 0.5541666666666667,
+        "false_refusal": 0.71875,
+        "invalid": 0.00026041666666666666,
+        "missing": 0.5208333333333334,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.23958333333333334,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "categorical_clean/en-es": {
+        "both_outputs_pair": 0.17083333333333334,
+        "conflict": 0.2916666666666667,
+        "core_pair": 0.17083333333333334,
+        "distinct_valid": 0.5541666666666667,
+        "false_refusal": 0.71875,
+        "invalid": 0.00026041666666666666,
+        "missing": 0.5208333333333334,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.23958333333333334,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "categorical_clean/es-en": {
+        "conflict": 0.1875,
+        "core_pair": 0.11875,
+        "distinct_valid": 0.5979166666666667,
+        "false_refusal": 0.3958333333333333,
+        "invalid": 0,
+        "missing": 0.3958333333333333,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.5416666666666666,
+        "word_banco": 0,
+        "word_cocina": 0.041666666666666664,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "categorical_clean/es-es": {
+        "both_outputs_pair": 0.11875,
+        "conflict": 0.1875,
+        "core_pair": 0.11875,
+        "distinct_valid": 0.5979166666666667,
+        "false_refusal": 0.3958333333333333,
+        "invalid": 0,
+        "missing": 0.3958333333333333,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.5416666666666666,
+        "word_banco": 0,
+        "word_cocina": 0.041666666666666664,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "equality/en-en": {
+        "conflict": 0.6458333333333334,
+        "core_pair": 0.1625,
+        "distinct_valid": 0.6291666666666667,
+        "false_refusal": 0.6979166666666666,
+        "invalid": 0,
+        "missing": 0.20833333333333334,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.2604166666666667,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "equality/en-es": {
+        "both_outputs_pair": 0.1625,
+        "conflict": 0.6458333333333334,
+        "core_pair": 0.1625,
+        "distinct_valid": 0.6291666666666667,
+        "false_refusal": 0.6979166666666666,
+        "invalid": 0,
+        "missing": 0.20833333333333334,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.2604166666666667,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "equality/es-en": {
+        "conflict": 0.3958333333333333,
+        "core_pair": 0.10208333333333333,
+        "distinct_valid": 0.6770833333333334,
+        "false_refusal": 0.625,
+        "invalid": 0.0018229166666666667,
+        "missing": 0.25,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.3854166666666667,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "equality/es-es": {
+        "both_outputs_pair": 0.10208333333333333,
+        "conflict": 0.3958333333333333,
+        "core_pair": 0.10208333333333333,
+        "distinct_valid": 0.6770833333333334,
+        "false_refusal": 0.625,
+        "invalid": 0.0018229166666666667,
+        "missing": 0.25,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.3854166666666667,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "hybrid/en-en": {
+        "conflict": 0.4166666666666667,
+        "core_pair": 0.19791666666666666,
+        "distinct_valid": 0.5416666666666666,
+        "false_refusal": 0.5625,
+        "invalid": 0.0020833333333333333,
+        "missing": 0.125,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.3645833333333333,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "hybrid/en-es": {
+        "both_outputs_pair": 0.19791666666666666,
+        "conflict": 0.4166666666666667,
+        "core_pair": 0.19791666666666666,
+        "distinct_valid": 0.5416666666666666,
+        "false_refusal": 0.5625,
+        "invalid": 0.0020833333333333333,
+        "missing": 0.125,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.3645833333333333,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "hybrid/es-en": {
+        "conflict": 0.20833333333333334,
+        "core_pair": 0.13541666666666666,
+        "distinct_valid": 0.6125,
+        "false_refusal": 0.3854166666666667,
+        "invalid": 0.0010416666666666667,
+        "missing": 0.1875,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.5729166666666666,
+        "word_banco": 0,
+        "word_cocina": 0.020833333333333332,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "hybrid/es-es": {
+        "both_outputs_pair": 0.13541666666666666,
+        "conflict": 0.20833333333333334,
+        "core_pair": 0.13541666666666666,
+        "distinct_valid": 0.6125,
+        "false_refusal": 0.3854166666666667,
+        "invalid": 0.0010416666666666667,
+        "missing": 0.1875,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.5729166666666666,
+        "word_banco": 0,
+        "word_cocina": 0.020833333333333332,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "hybrid_clean/en-en": {
+        "conflict": 0.22916666666666666,
+        "core_pair": 0.18125,
+        "distinct_valid": 0.5291666666666667,
+        "false_refusal": 0.53125,
+        "invalid": 0.00078125,
+        "missing": 0.3333333333333333,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.4375,
+        "word_bank": 0.020833333333333332,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "hybrid_clean/en-es": {
+        "both_outputs_pair": 0.18125,
+        "conflict": 0.22916666666666666,
+        "core_pair": 0.18125,
+        "distinct_valid": 0.5291666666666667,
+        "false_refusal": 0.53125,
+        "invalid": 0.00078125,
+        "missing": 0.3333333333333333,
+        "rule_pair": 0.05416666666666667,
+        "unsupported_room": 0.4375,
+        "word_bank": 0.020833333333333332,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "hybrid_clean/es-en": {
+        "conflict": 0.08333333333333333,
+        "core_pair": 0.12291666666666666,
+        "distinct_valid": 0.5625,
+        "false_refusal": 0.23958333333333334,
+        "invalid": 0.0005208333333333333,
+        "missing": 0.25,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.59375,
+        "word_banco": 0,
+        "word_cocina": 0.041666666666666664,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "hybrid_clean/es-es": {
+        "both_outputs_pair": 0.12291666666666666,
+        "conflict": 0.08333333333333333,
+        "core_pair": 0.12291666666666666,
+        "distinct_valid": 0.5625,
+        "false_refusal": 0.23958333333333334,
+        "invalid": 0.0005208333333333333,
+        "missing": 0.25,
+        "rule_pair": 0.025,
+        "unsupported_room": 0.59375,
+        "word_banco": 0,
+        "word_cocina": 0.041666666666666664,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "no_sense/en-en": {
+        "conflict": 0.20833333333333334,
+        "core_pair": 0.18958333333333333,
+        "distinct_valid": 0.6270833333333333,
+        "false_refusal": 0.5625,
+        "invalid": 0,
+        "missing": 0.4583333333333333,
+        "rule_pair": 0.03333333333333333,
+        "unsupported_room": 0.3958333333333333,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "no_sense/en-es": {
+        "both_outputs_pair": 0.18958333333333333,
+        "conflict": 0.20833333333333334,
+        "core_pair": 0.18958333333333333,
+        "distinct_valid": 0.6270833333333333,
+        "false_refusal": 0.5625,
+        "invalid": 0,
+        "missing": 0.4583333333333333,
+        "rule_pair": 0.03333333333333333,
+        "unsupported_room": 0.3958333333333333,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "no_sense/es-en": {
+        "conflict": 0.0625,
+        "core_pair": 0.10833333333333334,
+        "distinct_valid": 0.6125,
+        "false_refusal": 0.5104166666666666,
+        "invalid": 0.00026041666666666666,
+        "missing": 0.3333333333333333,
+        "rule_pair": 0.035416666666666666,
+        "unsupported_room": 0.5104166666666666,
+        "word_banco": 0.0625,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "no_sense/es-es": {
+        "both_outputs_pair": 0.10833333333333334,
+        "conflict": 0.0625,
+        "core_pair": 0.10833333333333334,
+        "distinct_valid": 0.6125,
+        "false_refusal": 0.5104166666666666,
+        "invalid": 0.00026041666666666666,
+        "missing": 0.3333333333333333,
+        "rule_pair": 0.035416666666666666,
+        "unsupported_room": 0.5104166666666666,
+        "word_banco": 0.0625,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "position/en-en": {
+        "conflict": 0.7083333333333334,
+        "distinct_valid": 0,
+        "false_refusal": 0.7916666666666666,
+        "invalid": 0,
+        "missing": 0.041666666666666664,
+        "unsupported_room": 0.25,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "position/en-es": {
+        "both_outputs_pair": 0,
+        "conflict": 0.7083333333333334,
+        "distinct_valid": 0,
+        "false_refusal": 0.7916666666666666,
+        "invalid": 0,
+        "missing": 0.041666666666666664,
+        "unsupported_room": 0.25,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "position/es-en": {
+        "conflict": 0.5833333333333334,
+        "distinct_valid": 0,
+        "false_refusal": 0.6041666666666666,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.4166666666666667,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "position/es-es": {
+        "both_outputs_pair": 0,
+        "conflict": 0.5833333333333334,
+        "distinct_valid": 0,
+        "false_refusal": 0.6041666666666666,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.4166666666666667,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "question/en-en": {
+        "conflict": 0.25,
+        "distinct_valid": 0,
+        "false_refusal": 0.2916666666666667,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.0625,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "question/en-es": {
+        "both_outputs_pair": 0,
+        "conflict": 0.25,
+        "distinct_valid": 0,
+        "false_refusal": 0.2916666666666667,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.0625,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "question/es-en": {
+        "conflict": 0.3333333333333333,
+        "distinct_valid": 0,
+        "false_refusal": 0.3333333333333333,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.4791666666666667,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "question/es-es": {
+        "both_outputs_pair": 0,
+        "conflict": 0.3333333333333333,
+        "distinct_valid": 0,
+        "false_refusal": 0.3333333333333333,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.4791666666666667,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "text/en-en": {
+        "conflict": 0,
+        "distinct_valid": 0.3854166666666667,
+        "false_refusal": 0,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 1,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "text/en-es": {
+        "both_outputs_pair": 0.12083333333333333,
+        "conflict": 0.0625,
+        "distinct_valid": 0.375,
+        "false_refusal": 0.052083333333333336,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.9375,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0.020833333333333332,
+        "word_watch": 0
+      },
+      "text/es-en": {
+        "conflict": 0,
+        "distinct_valid": 0.3416666666666667,
+        "false_refusal": 0,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.9895833333333334,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "text/es-es": {
+        "both_outputs_pair": 0.17083333333333334,
+        "conflict": 0.041666666666666664,
+        "distinct_valid": 0.3375,
+        "false_refusal": 0.0625,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.96875,
+        "word_banco": 0,
+        "word_cocina": 0.0625,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "text_2087/en-en": {
+        "conflict": 0.9791666666666666,
+        "distinct_valid": 0.35625,
+        "false_refusal": 0.96875,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.020833333333333332,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "text_2087/en-es": {
+        "both_outputs_pair": 0.11041666666666666,
+        "conflict": 0.8541666666666666,
+        "distinct_valid": 0.3729166666666667,
+        "false_refusal": 0.8645833333333334,
+        "invalid": 0.00026041666666666666,
+        "missing": 0,
+        "unsupported_room": 0.16666666666666666,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0.020833333333333332,
+        "word_watch": 0
+      },
+      "text_2087/es-en": {
+        "conflict": 0.9583333333333334,
+        "distinct_valid": 0.30625,
+        "false_refusal": 0.96875,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.03125,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "text_2087/es-es": {
+        "both_outputs_pair": 0.10833333333333334,
+        "conflict": 0.7291666666666666,
+        "distinct_valid": 0.275,
+        "false_refusal": 0.65625,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.34375,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "text_4556/en-en": {
+        "conflict": 0,
+        "distinct_valid": 0.3770833333333333,
+        "false_refusal": 0.07291666666666667,
+        "invalid": 0,
+        "missing": 0.041666666666666664,
+        "unsupported_room": 0.9166666666666666,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "text_4556/en-es": {
+        "both_outputs_pair": 0.1,
+        "conflict": 0,
+        "distinct_valid": 0.35,
+        "false_refusal": 0.3645833333333333,
+        "invalid": 0,
+        "missing": 0.3958333333333333,
+        "unsupported_room": 0.6354166666666666,
+        "word_bank": 0,
+        "word_book": 0,
+        "word_study": 0,
+        "word_watch": 0
+      },
+      "text_4556/es-en": {
+        "conflict": 0,
+        "distinct_valid": 0.27708333333333335,
+        "false_refusal": 0.041666666666666664,
+        "invalid": 0,
+        "missing": 0,
+        "unsupported_room": 0.9895833333333334,
+        "word_banco": 0,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      },
+      "text_4556/es-es": {
+        "both_outputs_pair": 0.14791666666666667,
+        "conflict": 0,
+        "distinct_valid": 0.28958333333333336,
+        "false_refusal": 0.3229166666666667,
+        "invalid": 0,
+        "missing": 0.3125,
+        "unsupported_room": 0.6666666666666666,
+        "word_banco": 0.020833333333333332,
+        "word_cocina": 0,
+        "word_vela": 0,
+        "word_vino": 0
+      }
+    },
+    "rows": 92160,
+    "scope": "development exact only",
+    "scores": {
+      "bag": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.3854166666666667,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.020833333333333332,
+              "pos": 0.020833333333333332,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.321875,
+            "pair": 0.008333333333333333,
+            "starts": {
+              "18001": 0.025,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.25,
+              "polarity": 0.3177083333333333,
+              "pos": 0.18229166666666666,
+              "roles": 0.421875,
+              "sense": 0.20833333333333334
+            },
+            "member": 0.3541666666666667,
+            "pair": 0.2760416666666667,
+            "starts": {
+              "18001": 0.3,
+              "18002": 0.25625,
+              "18003": 0.271875
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.3854166666666667,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.020833333333333332,
+              "pos": 0.020833333333333332,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.321875,
+            "pair": 0.008333333333333333,
+            "starts": {
+              "18001": 0.025,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.25,
+              "polarity": 0.3177083333333333,
+              "pos": 0.18229166666666666,
+              "roles": 0.421875,
+              "sense": 0.20833333333333334
+            },
+            "member": 0.3541666666666667,
+            "pair": 0.2760416666666667,
+            "starts": {
+              "18001": 0.3,
+              "18002": 0.25625,
+              "18003": 0.271875
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.29791666666666666,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0.020833333333333332,
+              "sense": 0
+            },
+            "member": 0.22395833333333334,
+            "pair": 0.004166666666666667,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0.0125
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.5,
+              "polarity": 0.296875,
+              "pos": 0.005208333333333333,
+              "roles": 0.4166666666666667,
+              "sense": 0
+            },
+            "member": 0.26510416666666664,
+            "pair": 0.24375,
+            "starts": {
+              "18001": 0.234375,
+              "18002": 0.253125,
+              "18003": 0.24375
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.29791666666666666,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0.020833333333333332,
+              "sense": 0
+            },
+            "member": 0.22395833333333334,
+            "pair": 0.004166666666666667,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0.0125
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.5,
+              "polarity": 0.296875,
+              "pos": 0.005208333333333333,
+              "roles": 0.4166666666666667,
+              "sense": 0
+            },
+            "member": 0.26510416666666664,
+            "pair": 0.24375,
+            "starts": {
+              "18001": 0.234375,
+              "18002": 0.253125,
+              "18003": 0.24375
+            }
+          }
+        }
+      },
+      "categorical": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0.16666666666666669,
+              0.2229166666666667
+            ],
+            "families": {
+              "combined": 0.08333333333333333,
+              "polarity": 0.20833333333333334,
+              "pos": 0,
+              "roles": 0.6875,
+              "sense": 0
+            },
+            "interval": [
+              0.16666666666666669,
+              0.2229166666666667
+            ],
+            "member": 0.30416666666666664,
+            "pair": 0.19583333333333333,
+            "starts": {
+              "18001": 0.13125,
+              "18002": 0.25,
+              "18003": 0.20625
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.020833333333333332,
+              "pos": 0,
+              "roles": 0.23958333333333334,
+              "sense": 0
+            },
+            "member": 0.23229166666666667,
+            "pair": 0.058333333333333334,
+            "starts": {
+              "18001": 0.0625,
+              "18002": 0.075,
+              "18003": 0.0375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.125,
+              "polarity": 0.08333333333333333,
+              "pos": 0,
+              "roles": 0.3385416666666667,
+              "sense": 0
+            },
+            "member": 0.2421875,
+            "pair": 0.109375,
+            "starts": {
+              "18001": 0.1125,
+              "18002": 0.13125,
+              "18003": 0.084375
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0.16666666666666669,
+              0.2229166666666667
+            ],
+            "families": {
+              "combined": 0.08333333333333333,
+              "polarity": 0.20833333333333334,
+              "pos": 0,
+              "roles": 0.6875,
+              "sense": 0
+            },
+            "interval": [
+              0.16666666666666669,
+              0.2229166666666667
+            ],
+            "member": 0.30416666666666664,
+            "pair": 0.19583333333333333,
+            "starts": {
+              "18001": 0.13125,
+              "18002": 0.25,
+              "18003": 0.20625
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.020833333333333332,
+              "pos": 0,
+              "roles": 0.23958333333333334,
+              "sense": 0
+            },
+            "member": 0.23229166666666667,
+            "pair": 0.058333333333333334,
+            "starts": {
+              "18001": 0.0625,
+              "18002": 0.075,
+              "18003": 0.0375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.125,
+              "polarity": 0.08333333333333333,
+              "pos": 0,
+              "roles": 0.3385416666666667,
+              "sense": 0
+            },
+            "member": 0.2421875,
+            "pair": 0.109375,
+            "starts": {
+              "18001": 0.1125,
+              "18002": 0.13125,
+              "18003": 0.084375
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0.10625,
+              0.16041666666666668
+            ],
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.041666666666666664,
+              "pos": 0,
+              "roles": 0.59375,
+              "sense": 0
+            },
+            "interval": [
+              0.10625,
+              0.16041666666666668
+            ],
+            "member": 0.23229166666666667,
+            "pair": 0.13333333333333333,
+            "starts": {
+              "18001": 0.14375,
+              "18002": 0.1125,
+              "18003": 0.14375
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.041666666666666664,
+              "pos": 0.010416666666666666,
+              "roles": 0.17708333333333334,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.21041666666666667,
+            "pair": 0.04791666666666667,
+            "starts": {
+              "18001": 0.075,
+              "18002": 0.03125,
+              "18003": 0.0375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.0625,
+              "pos": 0.020833333333333332,
+              "roles": 0.3489583333333333,
+              "sense": 0
+            },
+            "member": 0.21614583333333334,
+            "pair": 0.09270833333333334,
+            "starts": {
+              "18001": 0.084375,
+              "18002": 0.10625,
+              "18003": 0.0875
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0.10625,
+              0.16041666666666668
+            ],
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.041666666666666664,
+              "pos": 0,
+              "roles": 0.59375,
+              "sense": 0
+            },
+            "interval": [
+              0.10625,
+              0.16041666666666668
+            ],
+            "member": 0.23229166666666667,
+            "pair": 0.13333333333333333,
+            "starts": {
+              "18001": 0.14375,
+              "18002": 0.1125,
+              "18003": 0.14375
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.041666666666666664,
+              "pos": 0.010416666666666666,
+              "roles": 0.17708333333333334,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.21041666666666667,
+            "pair": 0.04791666666666667,
+            "starts": {
+              "18001": 0.075,
+              "18002": 0.03125,
+              "18003": 0.0375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.0625,
+              "pos": 0.020833333333333332,
+              "roles": 0.3489583333333333,
+              "sense": 0
+            },
+            "member": 0.21614583333333334,
+            "pair": 0.09270833333333334,
+            "starts": {
+              "18001": 0.084375,
+              "18002": 0.10625,
+              "18003": 0.0875
+            }
+          }
+        }
+      },
+      "categorical_clean": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0.14583333333333331,
+              0.1958333333333333
+            ],
+            "families": {
+              "combined": 0.07291666666666667,
+              "polarity": 0.11458333333333333,
+              "pos": 0,
+              "roles": 0.6666666666666666,
+              "sense": 0
+            },
+            "interval": [
+              0.14583333333333331,
+              0.1958333333333333
+            ],
+            "member": 0.26875,
+            "pair": 0.17083333333333334,
+            "starts": {
+              "18001": 0.10625,
+              "18002": 0.25625,
+              "18003": 0.15
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.052083333333333336,
+              "polarity": 0.020833333333333332,
+              "pos": 0,
+              "roles": 0.22916666666666666,
+              "sense": 0
+            },
+            "member": 0.22395833333333334,
+            "pair": 0.06041666666666667,
+            "starts": {
+              "18001": 0.0625,
+              "18002": 0.0875,
+              "18003": 0.03125
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.08854166666666667,
+              "polarity": 0.08854166666666667,
+              "pos": 0,
+              "roles": 0.375,
+              "sense": 0
+            },
+            "member": 0.21458333333333332,
+            "pair": 0.11041666666666666,
+            "starts": {
+              "18001": 0.084375,
+              "18002": 0.16875,
+              "18003": 0.078125
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0.14583333333333331,
+              0.1958333333333333
+            ],
+            "families": {
+              "combined": 0.07291666666666667,
+              "polarity": 0.11458333333333333,
+              "pos": 0,
+              "roles": 0.6666666666666666,
+              "sense": 0
+            },
+            "interval": [
+              0.14583333333333331,
+              0.1958333333333333
+            ],
+            "member": 0.26875,
+            "pair": 0.17083333333333334,
+            "starts": {
+              "18001": 0.10625,
+              "18002": 0.25625,
+              "18003": 0.15
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.052083333333333336,
+              "polarity": 0.020833333333333332,
+              "pos": 0,
+              "roles": 0.22916666666666666,
+              "sense": 0
+            },
+            "member": 0.22395833333333334,
+            "pair": 0.06041666666666667,
+            "starts": {
+              "18001": 0.0625,
+              "18002": 0.0875,
+              "18003": 0.03125
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.08854166666666667,
+              "polarity": 0.08854166666666667,
+              "pos": 0,
+              "roles": 0.375,
+              "sense": 0
+            },
+            "member": 0.21458333333333332,
+            "pair": 0.11041666666666666,
+            "starts": {
+              "18001": 0.084375,
+              "18002": 0.16875,
+              "18003": 0.078125
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0.09583333333333333,
+              0.14375
+            ],
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.03125,
+              "pos": 0.020833333333333332,
+              "roles": 0.5208333333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.09583333333333333,
+              0.14375
+            ],
+            "member": 0.209375,
+            "pair": 0.11875,
+            "starts": {
+              "18001": 0.125,
+              "18002": 0.11875,
+              "18003": 0.1125
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.0625,
+              "pos": 0.020833333333333332,
+              "roles": 0.22916666666666666,
+              "sense": 0
+            },
+            "member": 0.21979166666666666,
+            "pair": 0.06666666666666667,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.05,
+              "18003": 0.09375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.06770833333333333,
+              "pos": 0.010416666666666666,
+              "roles": 0.2916666666666667,
+              "sense": 0.005208333333333333
+            },
+            "member": 0.18958333333333333,
+            "pair": 0.08125,
+            "starts": {
+              "18001": 0.071875,
+              "18002": 0.1,
+              "18003": 0.071875
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0.09583333333333333,
+              0.14375
+            ],
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.03125,
+              "pos": 0.020833333333333332,
+              "roles": 0.5208333333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.09583333333333333,
+              0.14375
+            ],
+            "member": 0.209375,
+            "pair": 0.11875,
+            "starts": {
+              "18001": 0.125,
+              "18002": 0.11875,
+              "18003": 0.1125
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.0625,
+              "pos": 0.020833333333333332,
+              "roles": 0.22916666666666666,
+              "sense": 0
+            },
+            "member": 0.21979166666666666,
+            "pair": 0.06666666666666667,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.05,
+              "18003": 0.09375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.06770833333333333,
+              "pos": 0.010416666666666666,
+              "roles": 0.2916666666666667,
+              "sense": 0.005208333333333333
+            },
+            "member": 0.18958333333333333,
+            "pair": 0.08125,
+            "starts": {
+              "18001": 0.071875,
+              "18002": 0.1,
+              "18003": 0.071875
+            }
+          }
+        }
+      },
+      "equality": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0.13541666666666666,
+              0.1875
+            ],
+            "families": {
+              "combined": 0.125,
+              "polarity": 0.2916666666666667,
+              "pos": 0,
+              "roles": 0.3958333333333333,
+              "sense": 0
+            },
+            "interval": [
+              0.13541666666666666,
+              0.1875
+            ],
+            "member": 0.29583333333333334,
+            "pair": 0.1625,
+            "starts": {
+              "18001": 0.125,
+              "18002": 0.20625,
+              "18003": 0.15625
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.08333333333333333,
+              "polarity": 0.0625,
+              "pos": 0,
+              "roles": 0.19791666666666666,
+              "sense": 0
+            },
+            "member": 0.24270833333333333,
+            "pair": 0.06875,
+            "starts": {
+              "18001": 0.08125,
+              "18002": 0.0375,
+              "18003": 0.0875
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.24479166666666666,
+              "polarity": 0.18229166666666666,
+              "pos": 0,
+              "roles": 0.17708333333333334,
+              "sense": 0
+            },
+            "member": 0.25104166666666666,
+            "pair": 0.12083333333333333,
+            "starts": {
+              "18001": 0.140625,
+              "18002": 0.125,
+              "18003": 0.096875
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0.13541666666666666,
+              0.1875
+            ],
+            "families": {
+              "combined": 0.125,
+              "polarity": 0.2916666666666667,
+              "pos": 0,
+              "roles": 0.3958333333333333,
+              "sense": 0
+            },
+            "interval": [
+              0.13541666666666666,
+              0.1875
+            ],
+            "member": 0.29583333333333334,
+            "pair": 0.1625,
+            "starts": {
+              "18001": 0.125,
+              "18002": 0.20625,
+              "18003": 0.15625
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.08333333333333333,
+              "polarity": 0.0625,
+              "pos": 0,
+              "roles": 0.19791666666666666,
+              "sense": 0
+            },
+            "member": 0.24270833333333333,
+            "pair": 0.06875,
+            "starts": {
+              "18001": 0.08125,
+              "18002": 0.0375,
+              "18003": 0.0875
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.24479166666666666,
+              "polarity": 0.18229166666666666,
+              "pos": 0,
+              "roles": 0.17708333333333334,
+              "sense": 0
+            },
+            "member": 0.25104166666666666,
+            "pair": 0.12083333333333333,
+            "starts": {
+              "18001": 0.140625,
+              "18002": 0.125,
+              "18003": 0.096875
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0.07708333333333332,
+              0.12708333333333335
+            ],
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.020833333333333332,
+              "pos": 0,
+              "roles": 0.4583333333333333,
+              "sense": 0
+            },
+            "interval": [
+              0.07708333333333332,
+              0.12708333333333335
+            ],
+            "member": 0.19895833333333332,
+            "pair": 0.10208333333333333,
+            "starts": {
+              "18001": 0.14375,
+              "18002": 0.0625,
+              "18003": 0.1
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.010416666666666666,
+              "polarity": 0.020833333333333332,
+              "pos": 0.020833333333333332,
+              "roles": 0.16666666666666666,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.17395833333333333,
+            "pair": 0.04583333333333333,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.01875,
+              "18003": 0.0625
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.052083333333333336,
+              "pos": 0.010416666666666666,
+              "roles": 0.203125,
+              "sense": 0
+            },
+            "member": 0.16666666666666666,
+            "pair": 0.057291666666666664,
+            "starts": {
+              "18001": 0.078125,
+              "18002": 0.040625,
+              "18003": 0.053125
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0.07708333333333332,
+              0.12708333333333335
+            ],
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.020833333333333332,
+              "pos": 0,
+              "roles": 0.4583333333333333,
+              "sense": 0
+            },
+            "interval": [
+              0.07708333333333332,
+              0.12708333333333335
+            ],
+            "member": 0.19895833333333332,
+            "pair": 0.10208333333333333,
+            "starts": {
+              "18001": 0.14375,
+              "18002": 0.0625,
+              "18003": 0.1
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.010416666666666666,
+              "polarity": 0.020833333333333332,
+              "pos": 0.020833333333333332,
+              "roles": 0.16666666666666666,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.17395833333333333,
+            "pair": 0.04583333333333333,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.01875,
+              "18003": 0.0625
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.052083333333333336,
+              "pos": 0.010416666666666666,
+              "roles": 0.203125,
+              "sense": 0
+            },
+            "member": 0.16666666666666666,
+            "pair": 0.057291666666666664,
+            "starts": {
+              "18001": 0.078125,
+              "18002": 0.040625,
+              "18003": 0.053125
+            }
+          }
+        }
+      },
+      "hybrid": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0.16875,
+              0.22708333333333336
+            ],
+            "families": {
+              "combined": 0.07291666666666667,
+              "polarity": 0.3020833333333333,
+              "pos": 0,
+              "roles": 0.6145833333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.16875,
+              0.22708333333333336
+            ],
+            "member": 0.34375,
+            "pair": 0.19791666666666666,
+            "starts": {
+              "18001": 0.11875,
+              "18002": 0.3,
+              "18003": 0.175
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.041666666666666664,
+              "polarity": 0.03125,
+              "pos": 0,
+              "roles": 0.14583333333333334,
+              "sense": 0
+            },
+            "member": 0.23125,
+            "pair": 0.04375,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.075,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.13020833333333334,
+              "polarity": 0.19270833333333334,
+              "pos": 0,
+              "roles": 0.3020833333333333,
+              "sense": 0.005208333333333333
+            },
+            "member": 0.2677083333333333,
+            "pair": 0.12604166666666666,
+            "starts": {
+              "18001": 0.121875,
+              "18002": 0.153125,
+              "18003": 0.103125
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0.16875,
+              0.22708333333333336
+            ],
+            "families": {
+              "combined": 0.07291666666666667,
+              "polarity": 0.3020833333333333,
+              "pos": 0,
+              "roles": 0.6145833333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.16875,
+              0.22708333333333336
+            ],
+            "member": 0.34375,
+            "pair": 0.19791666666666666,
+            "starts": {
+              "18001": 0.11875,
+              "18002": 0.3,
+              "18003": 0.175
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.041666666666666664,
+              "polarity": 0.03125,
+              "pos": 0,
+              "roles": 0.14583333333333334,
+              "sense": 0
+            },
+            "member": 0.23125,
+            "pair": 0.04375,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.075,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.13020833333333334,
+              "polarity": 0.19270833333333334,
+              "pos": 0,
+              "roles": 0.3020833333333333,
+              "sense": 0.005208333333333333
+            },
+            "member": 0.2677083333333333,
+            "pair": 0.12604166666666666,
+            "starts": {
+              "18001": 0.121875,
+              "18002": 0.153125,
+              "18003": 0.103125
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0.11041666666666665,
+              0.16041666666666665
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0.052083333333333336,
+              "pos": 0.010416666666666666,
+              "roles": 0.6145833333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.11041666666666665,
+              0.16041666666666665
+            ],
+            "member": 0.23125,
+            "pair": 0.13541666666666666,
+            "starts": {
+              "18001": 0.125,
+              "18002": 0.13125,
+              "18003": 0.15
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.010416666666666666,
+              "polarity": 0.020833333333333332,
+              "pos": 0.020833333333333332,
+              "roles": 0.21875,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.20520833333333333,
+            "pair": 0.05625,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.075,
+              "18003": 0.0375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.052083333333333336,
+              "polarity": 0.041666666666666664,
+              "pos": 0.010416666666666666,
+              "roles": 0.2708333333333333,
+              "sense": 0
+            },
+            "member": 0.2,
+            "pair": 0.075,
+            "starts": {
+              "18001": 0.08125,
+              "18002": 0.071875,
+              "18003": 0.071875
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0.11041666666666665,
+              0.16041666666666665
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0.052083333333333336,
+              "pos": 0.010416666666666666,
+              "roles": 0.6145833333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.11041666666666665,
+              0.16041666666666665
+            ],
+            "member": 0.23125,
+            "pair": 0.13541666666666666,
+            "starts": {
+              "18001": 0.125,
+              "18002": 0.13125,
+              "18003": 0.15
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.010416666666666666,
+              "polarity": 0.020833333333333332,
+              "pos": 0.020833333333333332,
+              "roles": 0.21875,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.20520833333333333,
+            "pair": 0.05625,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.075,
+              "18003": 0.0375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.052083333333333336,
+              "polarity": 0.041666666666666664,
+              "pos": 0.010416666666666666,
+              "roles": 0.2708333333333333,
+              "sense": 0
+            },
+            "member": 0.2,
+            "pair": 0.075,
+            "starts": {
+              "18001": 0.08125,
+              "18002": 0.071875,
+              "18003": 0.071875
+            }
+          }
+        }
+      },
+      "hybrid_clean": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0.15625,
+              0.20416666666666666
+            ],
+            "families": {
+              "combined": 0.09375,
+              "polarity": 0.23958333333333334,
+              "pos": 0,
+              "roles": 0.5625,
+              "sense": 0.010416666666666666
+            },
+            "interval": [
+              0.15625,
+              0.20416666666666666
+            ],
+            "member": 0.3072916666666667,
+            "pair": 0.18125,
+            "starts": {
+              "18001": 0.075,
+              "18002": 0.29375,
+              "18003": 0.175
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.07291666666666667,
+              "polarity": 0.03125,
+              "pos": 0,
+              "roles": 0.16666666666666666,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.23645833333333333,
+            "pair": 0.05625,
+            "starts": {
+              "18001": 0.03125,
+              "18002": 0.09375,
+              "18003": 0.04375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.15104166666666666,
+              "polarity": 0.15104166666666666,
+              "pos": 0,
+              "roles": 0.2864583333333333,
+              "sense": 0
+            },
+            "member": 0.25416666666666665,
+            "pair": 0.11770833333333333,
+            "starts": {
+              "18001": 0.09375,
+              "18002": 0.16875,
+              "18003": 0.090625
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0.15625,
+              0.20416666666666666
+            ],
+            "families": {
+              "combined": 0.09375,
+              "polarity": 0.23958333333333334,
+              "pos": 0,
+              "roles": 0.5625,
+              "sense": 0.010416666666666666
+            },
+            "interval": [
+              0.15625,
+              0.20416666666666666
+            ],
+            "member": 0.3072916666666667,
+            "pair": 0.18125,
+            "starts": {
+              "18001": 0.075,
+              "18002": 0.29375,
+              "18003": 0.175
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.07291666666666667,
+              "polarity": 0.03125,
+              "pos": 0,
+              "roles": 0.16666666666666666,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.23645833333333333,
+            "pair": 0.05625,
+            "starts": {
+              "18001": 0.03125,
+              "18002": 0.09375,
+              "18003": 0.04375
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.15104166666666666,
+              "polarity": 0.15104166666666666,
+              "pos": 0,
+              "roles": 0.2864583333333333,
+              "sense": 0
+            },
+            "member": 0.25416666666666665,
+            "pair": 0.11770833333333333,
+            "starts": {
+              "18001": 0.09375,
+              "18002": 0.16875,
+              "18003": 0.090625
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0.09791666666666667,
+              0.14791666666666664
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0.041666666666666664,
+              "pos": 0.020833333333333332,
+              "roles": 0.5520833333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.09791666666666667,
+              0.14791666666666664
+            ],
+            "member": 0.20416666666666666,
+            "pair": 0.12291666666666666,
+            "starts": {
+              "18001": 0.09375,
+              "18002": 0.1375,
+              "18003": 0.1375
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.052083333333333336,
+              "pos": 0.052083333333333336,
+              "roles": 0.2708333333333333,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.20416666666666666,
+            "pair": 0.07708333333333334,
+            "starts": {
+              "18001": 0.075,
+              "18002": 0.09375,
+              "18003": 0.0625
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.026041666666666668,
+              "polarity": 0.041666666666666664,
+              "pos": 0.005208333333333333,
+              "roles": 0.2604166666666667,
+              "sense": 0
+            },
+            "member": 0.18541666666666667,
+            "pair": 0.06666666666666667,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.08125,
+              "18003": 0.0625
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0.09791666666666667,
+              0.14791666666666664
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0.041666666666666664,
+              "pos": 0.020833333333333332,
+              "roles": 0.5520833333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.09791666666666667,
+              0.14791666666666664
+            ],
+            "member": 0.20416666666666666,
+            "pair": 0.12291666666666666,
+            "starts": {
+              "18001": 0.09375,
+              "18002": 0.1375,
+              "18003": 0.1375
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.052083333333333336,
+              "pos": 0.052083333333333336,
+              "roles": 0.2708333333333333,
+              "sense": 0.010416666666666666
+            },
+            "member": 0.20416666666666666,
+            "pair": 0.07708333333333334,
+            "starts": {
+              "18001": 0.075,
+              "18002": 0.09375,
+              "18003": 0.0625
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.026041666666666668,
+              "polarity": 0.041666666666666664,
+              "pos": 0.005208333333333333,
+              "roles": 0.2604166666666667,
+              "sense": 0
+            },
+            "member": 0.18541666666666667,
+            "pair": 0.06666666666666667,
+            "starts": {
+              "18001": 0.05625,
+              "18002": 0.08125,
+              "18003": 0.0625
+            }
+          }
+        }
+      },
+      "no_sense": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0.15416666666666665,
+              0.22291666666666665
+            ],
+            "families": {
+              "combined": 0.10416666666666667,
+              "polarity": 0.2604166666666667,
+              "pos": 0,
+              "roles": 0.5833333333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.15416666666666665,
+              0.22291666666666665
+            ],
+            "member": 0.3229166666666667,
+            "pair": 0.18958333333333333,
+            "starts": {
+              "18001": 0.1375,
+              "18002": 0.2625,
+              "18003": 0.16875
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.07291666666666667,
+              "polarity": 0.041666666666666664,
+              "pos": 0,
+              "roles": 0.20833333333333334,
+              "sense": 0
+            },
+            "member": 0.2552083333333333,
+            "pair": 0.06458333333333334,
+            "starts": {
+              "18001": 0.08125,
+              "18002": 0.05625,
+              "18003": 0.05625
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.140625,
+              "polarity": 0.125,
+              "pos": 0.03125,
+              "roles": 0.2604166666666667,
+              "sense": 0
+            },
+            "member": 0.25052083333333336,
+            "pair": 0.11145833333333334,
+            "starts": {
+              "18001": 0.10625,
+              "18002": 0.14375,
+              "18003": 0.084375
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0.15416666666666665,
+              0.22291666666666665
+            ],
+            "families": {
+              "combined": 0.10416666666666667,
+              "polarity": 0.2604166666666667,
+              "pos": 0,
+              "roles": 0.5833333333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.15416666666666665,
+              0.22291666666666665
+            ],
+            "member": 0.3260416666666667,
+            "pair": 0.18958333333333333,
+            "starts": {
+              "18001": 0.1375,
+              "18002": 0.2625,
+              "18003": 0.16875
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.08333333333333333,
+              "polarity": 0.041666666666666664,
+              "pos": 0,
+              "roles": 0.20833333333333334,
+              "sense": 0
+            },
+            "member": 0.25625,
+            "pair": 0.06666666666666667,
+            "starts": {
+              "18001": 0.0875,
+              "18002": 0.05625,
+              "18003": 0.05625
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.16145833333333334,
+              "polarity": 0.125,
+              "pos": 0.03125,
+              "roles": 0.2604166666666667,
+              "sense": 0
+            },
+            "member": 0.25364583333333335,
+            "pair": 0.115625,
+            "starts": {
+              "18001": 0.11875,
+              "18002": 0.14375,
+              "18003": 0.084375
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0.08541666666666667,
+              0.13125
+            ],
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.08333333333333333,
+              "pos": 0,
+              "roles": 0.40625,
+              "sense": 0.03125
+            },
+            "interval": [
+              0.08541666666666667,
+              0.13125
+            ],
+            "member": 0.18645833333333334,
+            "pair": 0.10833333333333334,
+            "starts": {
+              "18001": 0.1,
+              "18002": 0.16875,
+              "18003": 0.05625
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.041666666666666664,
+              "pos": 0,
+              "roles": 0.16666666666666666,
+              "sense": 0.020833333333333332
+            },
+            "member": 0.178125,
+            "pair": 0.04583333333333333,
+            "starts": {
+              "18001": 0.075,
+              "18002": 0.05,
+              "18003": 0.0125
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.052083333333333336,
+              "polarity": 0.06770833333333333,
+              "pos": 0,
+              "roles": 0.2708333333333333,
+              "sense": 0.015625
+            },
+            "member": 0.17604166666666668,
+            "pair": 0.08125,
+            "starts": {
+              "18001": 0.096875,
+              "18002": 0.1,
+              "18003": 0.046875
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0.08541666666666667,
+              0.13125
+            ],
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.08333333333333333,
+              "pos": 0,
+              "roles": 0.40625,
+              "sense": 0.03125
+            },
+            "interval": [
+              0.08541666666666667,
+              0.13125
+            ],
+            "member": 0.18645833333333334,
+            "pair": 0.10833333333333334,
+            "starts": {
+              "18001": 0.1,
+              "18002": 0.16875,
+              "18003": 0.05625
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.041666666666666664,
+              "pos": 0,
+              "roles": 0.16666666666666666,
+              "sense": 0.020833333333333332
+            },
+            "member": 0.178125,
+            "pair": 0.04583333333333333,
+            "starts": {
+              "18001": 0.075,
+              "18002": 0.05,
+              "18003": 0.0125
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.052083333333333336,
+              "polarity": 0.06770833333333333,
+              "pos": 0,
+              "roles": 0.2708333333333333,
+              "sense": 0.015625
+            },
+            "member": 0.17604166666666668,
+            "pair": 0.08125,
+            "starts": {
+              "18001": 0.096875,
+              "18002": 0.1,
+              "18003": 0.046875
+            }
+          }
+        }
+      },
+      "position": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.03958333333333333,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.05416666666666667,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.08333333333333333,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0.020833333333333332
+            },
+            "member": 0.042708333333333334,
+            "pair": 0.020833333333333332,
+            "starts": {
+              "18001": 0.009375,
+              "18002": 0.025,
+              "18003": 0.028125
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.03958333333333333,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.05416666666666667,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.08333333333333333,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0.020833333333333332
+            },
+            "member": 0.042708333333333334,
+            "pair": 0.020833333333333332,
+            "starts": {
+              "18001": 0.009375,
+              "18002": 0.025,
+              "18003": 0.028125
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.06666666666666667,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.090625,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.09375,
+              "polarity": 0.078125,
+              "pos": 0.041666666666666664,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.06354166666666666,
+            "pair": 0.042708333333333334,
+            "starts": {
+              "18001": 0.025,
+              "18002": 0.046875,
+              "18003": 0.05625
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.06666666666666667,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.090625,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.09375,
+              "polarity": 0.078125,
+              "pos": 0.041666666666666664,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.06354166666666666,
+            "pair": 0.042708333333333334,
+            "starts": {
+              "18001": 0.025,
+              "18002": 0.046875,
+              "18003": 0.05625
+            }
+          }
+        }
+      },
+      "question": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.022916666666666665,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.027083333333333334,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.020833333333333332,
+              "pos": 0.005208333333333333,
+              "roles": 0,
+              "sense": 0.020833333333333332
+            },
+            "member": 0.027083333333333334,
+            "pair": 0.013541666666666667,
+            "starts": {
+              "18001": 0.01875,
+              "18002": 0.00625,
+              "18003": 0.015625
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.022916666666666665,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.027083333333333334,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.020833333333333332,
+              "pos": 0.005208333333333333,
+              "roles": 0,
+              "sense": 0.020833333333333332
+            },
+            "member": 0.027083333333333334,
+            "pair": 0.013541666666666667,
+            "starts": {
+              "18001": 0.01875,
+              "18002": 0.00625,
+              "18003": 0.015625
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.052083333333333336,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.07291666666666667,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.026041666666666668,
+              "polarity": 0.057291666666666664,
+              "pos": 0.041666666666666664,
+              "roles": 0.010416666666666666,
+              "sense": 0.07291666666666667
+            },
+            "member": 0.065625,
+            "pair": 0.041666666666666664,
+            "starts": {
+              "18001": 0.04375,
+              "18002": 0.059375,
+              "18003": 0.021875
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0,
+              0
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "interval": [
+              0,
+              0
+            ],
+            "member": 0.052083333333333336,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.07291666666666667,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.026041666666666668,
+              "polarity": 0.057291666666666664,
+              "pos": 0.041666666666666664,
+              "roles": 0.010416666666666666,
+              "sense": 0.07291666666666667
+            },
+            "member": 0.065625,
+            "pair": 0.041666666666666664,
+            "starts": {
+              "18001": 0.04375,
+              "18002": 0.059375,
+              "18003": 0.021875
+            }
+          }
+        }
+      },
+      "text": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0.09791666666666668,
+              0.18755208333333306
+            ],
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.2916666666666667,
+              "pos": 0,
+              "roles": 0.3958333333333333,
+              "sense": 0
+            },
+            "interval": [
+              0.09791666666666668,
+              0.18755208333333306
+            ],
+            "member": 0.3072916666666667,
+            "pair": 0.14166666666666666,
+            "starts": {
+              "18001": 0.11875,
+              "18002": 0.16875,
+              "18003": 0.1375
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0.020833333333333332,
+              "roles": 0.010416666666666666,
+              "sense": 0
+            },
+            "member": 0.234375,
+            "pair": 0.00625,
+            "starts": {
+              "18001": 0.00625,
+              "18002": 0.0125,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.16666666666666666,
+              "polarity": 0.21354166666666666,
+              "pos": 0.078125,
+              "roles": 0.24479166666666666,
+              "sense": 0.0625
+            },
+            "member": 0.26614583333333336,
+            "pair": 0.153125,
+            "starts": {
+              "18001": 0.159375,
+              "18002": 0.16875,
+              "18003": 0.13125
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0.11041666666666665,
+              0.19166666666666665
+            ],
+            "families": {
+              "combined": 0.041666666666666664,
+              "polarity": 0.28125,
+              "pos": 0,
+              "roles": 0.4166666666666667,
+              "sense": 0.010416666666666666
+            },
+            "interval": [
+              0.11041666666666665,
+              0.19166666666666665
+            ],
+            "member": 0.33541666666666664,
+            "pair": 0.15,
+            "starts": {
+              "18001": 0.1,
+              "18002": 0.2125,
+              "18003": 0.1375
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.010416666666666666,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.25625,
+            "pair": 0.0020833333333333333,
+            "starts": {
+              "18001": 0.00625,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.3072916666666667,
+              "polarity": 0.22916666666666666,
+              "pos": 0.052083333333333336,
+              "roles": 0.2552083333333333,
+              "sense": 0.16145833333333334
+            },
+            "member": 0.3072916666666667,
+            "pair": 0.20104166666666667,
+            "starts": {
+              "18001": 0.2125,
+              "18002": 0.259375,
+              "18003": 0.13125
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0.1625,
+              0.225
+            ],
+            "families": {
+              "combined": 0.010416666666666666,
+              "polarity": 0.4375,
+              "pos": 0,
+              "roles": 0.5104166666666666,
+              "sense": 0
+            },
+            "interval": [
+              0.1625,
+              0.225
+            ],
+            "member": 0.3770833333333333,
+            "pair": 0.19166666666666668,
+            "starts": {
+              "18001": 0.10625,
+              "18002": 0.25625,
+              "18003": 0.2125
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.25,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.265625,
+              "polarity": 0.28125,
+              "pos": 0.08854166666666667,
+              "roles": 0.4635416666666667,
+              "sense": 0.09895833333333333
+            },
+            "member": 0.31927083333333334,
+            "pair": 0.23958333333333334,
+            "starts": {
+              "18001": 0.15,
+              "18002": 0.34375,
+              "18003": 0.225
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0.15416666666666667,
+              0.2166666666666667
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0.3854166666666667,
+              "pos": 0.03125,
+              "roles": 0.5104166666666666,
+              "sense": 0
+            },
+            "interval": [
+              0.15416666666666667,
+              0.2166666666666667
+            ],
+            "member": 0.38958333333333334,
+            "pair": 0.18541666666666667,
+            "starts": {
+              "18001": 0.1125,
+              "18002": 0.24375,
+              "18003": 0.2
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.010416666666666666,
+              "polarity": 0,
+              "pos": 0.010416666666666666,
+              "roles": 0.010416666666666666,
+              "sense": 0
+            },
+            "member": 0.26875,
+            "pair": 0.00625,
+            "starts": {
+              "18001": 0.00625,
+              "18002": 0,
+              "18003": 0.0125
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.3125,
+              "polarity": 0.265625,
+              "pos": 0.10416666666666667,
+              "roles": 0.4791666666666667,
+              "sense": 0.057291666666666664
+            },
+            "member": 0.3260416666666667,
+            "pair": 0.24375,
+            "starts": {
+              "18001": 0.165625,
+              "18002": 0.296875,
+              "18003": 0.26875
+            }
+          }
+        }
+      },
+      "text_2087": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0.08958333333333333,
+              0.16458333333333333
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0.2708333333333333,
+              "pos": 0,
+              "roles": 0.3645833333333333,
+              "sense": 0
+            },
+            "interval": [
+              0.08958333333333333,
+              0.16458333333333333
+            ],
+            "member": 0.325,
+            "pair": 0.12708333333333333,
+            "starts": {
+              "18001": 0.0875,
+              "18002": 0.18125,
+              "18003": 0.1125
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.010416666666666666,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.240625,
+            "pair": 0.0020833333333333333,
+            "starts": {
+              "18001": 0,
+              "18002": 0.00625,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.22916666666666666,
+              "polarity": 0.21354166666666666,
+              "pos": 0.026041666666666668,
+              "roles": 0.1875,
+              "sense": 0.22395833333333334
+            },
+            "member": 0.26197916666666665,
+            "pair": 0.17604166666666668,
+            "starts": {
+              "18001": 0.146875,
+              "18002": 0.2375,
+              "18003": 0.14375
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0.1270833333333333,
+              0.18958333333333335
+            ],
+            "families": {
+              "combined": 0.03125,
+              "polarity": 0.23958333333333334,
+              "pos": 0,
+              "roles": 0.5104166666666666,
+              "sense": 0.010416666666666666
+            },
+            "interval": [
+              0.1270833333333333,
+              0.18958333333333335
+            ],
+            "member": 0.359375,
+            "pair": 0.15833333333333333,
+            "starts": {
+              "18001": 0.1125,
+              "18002": 0.2125,
+              "18003": 0.15
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0.03125,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.25625,
+            "pair": 0.00625,
+            "starts": {
+              "18001": 0.00625,
+              "18002": 0.0125,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.328125,
+              "polarity": 0.22395833333333334,
+              "pos": 0.010416666666666666,
+              "roles": 0.28125,
+              "sense": 0.109375
+            },
+            "member": 0.2911458333333333,
+            "pair": 0.190625,
+            "starts": {
+              "18001": 0.15625,
+              "18002": 0.246875,
+              "18003": 0.16875
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0.11041666666666665,
+              0.1833333333333333
+            ],
+            "families": {
+              "combined": 0.010416666666666666,
+              "polarity": 0.34375,
+              "pos": 0,
+              "roles": 0.375,
+              "sense": 0
+            },
+            "interval": [
+              0.11041666666666665,
+              0.1833333333333333
+            ],
+            "member": 0.3416666666666667,
+            "pair": 0.14583333333333334,
+            "starts": {
+              "18001": 0.13125,
+              "18002": 0.15,
+              "18003": 0.15625
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.010416666666666666,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0.020833333333333332,
+              "sense": 0
+            },
+            "member": 0.24583333333333332,
+            "pair": 0.00625,
+            "starts": {
+              "18001": 0,
+              "18002": 0.0125,
+              "18003": 0.00625
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.2916666666666667,
+              "polarity": 0.23958333333333334,
+              "pos": 0.015625,
+              "roles": 0.375,
+              "sense": 0.0625
+            },
+            "member": 0.2786458333333333,
+            "pair": 0.196875,
+            "starts": {
+              "18001": 0.115625,
+              "18002": 0.259375,
+              "18003": 0.215625
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0.08958333333333332,
+              0.14375
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0.20833333333333334,
+              "pos": 0,
+              "roles": 0.375,
+              "sense": 0
+            },
+            "interval": [
+              0.08958333333333332,
+              0.14375
+            ],
+            "member": 0.34479166666666666,
+            "pair": 0.11666666666666667,
+            "starts": {
+              "18001": 0.1125,
+              "18002": 0.1375,
+              "18003": 0.1
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0.010416666666666666,
+              "sense": 0
+            },
+            "member": 0.2677083333333333,
+            "pair": 0.0020833333333333333,
+            "starts": {
+              "18001": 0,
+              "18002": 0.00625,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.34375,
+              "polarity": 0.234375,
+              "pos": 0.005208333333333333,
+              "roles": 0.4166666666666667,
+              "sense": 0.0625
+            },
+            "member": 0.3046875,
+            "pair": 0.2125,
+            "starts": {
+              "18001": 0.184375,
+              "18002": 0.221875,
+              "18003": 0.23125
+            }
+          }
+        }
+      },
+      "text_4556": {
+        "en-en": {
+          "bag": {
+            "advantage_interval": [
+              0.08333333333333334,
+              0.14791666666666664
+            ],
+            "families": {
+              "combined": 0.041666666666666664,
+              "polarity": 0.3020833333333333,
+              "pos": 0,
+              "roles": 0.22916666666666666,
+              "sense": 0
+            },
+            "interval": [
+              0.08333333333333334,
+              0.14791666666666664
+            ],
+            "member": 0.2791666666666667,
+            "pair": 0.11458333333333333,
+            "starts": {
+              "18001": 0.1125,
+              "18002": 0.11875,
+              "18003": 0.1125
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.184375,
+            "pair": 0.004166666666666667,
+            "starts": {
+              "18001": 0.00625,
+              "18002": 0.00625,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.15625,
+              "polarity": 0.265625,
+              "pos": 0.07291666666666667,
+              "roles": 0.109375,
+              "sense": 0.08854166666666667
+            },
+            "member": 0.23020833333333332,
+            "pair": 0.13854166666666667,
+            "starts": {
+              "18001": 0.171875,
+              "18002": 0.165625,
+              "18003": 0.078125
+            }
+          }
+        },
+        "en-es": {
+          "bag": {
+            "advantage_interval": [
+              0.09375,
+              0.16041666666666668
+            ],
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.375,
+              "pos": 0,
+              "roles": 0.23958333333333334,
+              "sense": 0
+            },
+            "interval": [
+              0.09375,
+              0.16041666666666668
+            ],
+            "member": 0.31354166666666666,
+            "pair": 0.12708333333333333,
+            "starts": {
+              "18001": 0.1,
+              "18002": 0.18125,
+              "18003": 0.1
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0,
+              "sense": 0
+            },
+            "member": 0.221875,
+            "pair": 0,
+            "starts": {
+              "18001": 0,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.3333333333333333,
+              "polarity": 0.3125,
+              "pos": 0.026041666666666668,
+              "roles": 0.16145833333333334,
+              "sense": 0.11458333333333333
+            },
+            "member": 0.27395833333333336,
+            "pair": 0.18958333333333333,
+            "starts": {
+              "18001": 0.175,
+              "18002": 0.278125,
+              "18003": 0.115625
+            }
+          }
+        },
+        "es-en": {
+          "bag": {
+            "advantage_interval": [
+              0.14161458333333332,
+              0.2125
+            ],
+            "families": {
+              "combined": 0,
+              "polarity": 0.4583333333333333,
+              "pos": 0,
+              "roles": 0.4166666666666667,
+              "sense": 0
+            },
+            "interval": [
+              0.14161458333333332,
+              0.2125
+            ],
+            "member": 0.41458333333333336,
+            "pair": 0.175,
+            "starts": {
+              "18001": 0.1625,
+              "18002": 0.225,
+              "18003": 0.1375
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0.020833333333333332,
+              "sense": 0
+            },
+            "member": 0.27708333333333335,
+            "pair": 0.004166666666666667,
+            "starts": {
+              "18001": 0.00625,
+              "18002": 0,
+              "18003": 0.00625
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.4322916666666667,
+              "polarity": 0.3020833333333333,
+              "pos": 0.010416666666666666,
+              "roles": 0.4375,
+              "sense": 0.078125
+            },
+            "member": 0.3380208333333333,
+            "pair": 0.2520833333333333,
+            "starts": {
+              "18001": 0.253125,
+              "18002": 0.31875,
+              "18003": 0.184375
+            }
+          }
+        },
+        "es-es": {
+          "bag": {
+            "advantage_interval": [
+              0.1375,
+              0.2125
+            ],
+            "families": {
+              "combined": 0.020833333333333332,
+              "polarity": 0.375,
+              "pos": 0,
+              "roles": 0.4583333333333333,
+              "sense": 0.010416666666666666
+            },
+            "interval": [
+              0.1375,
+              0.2125
+            ],
+            "member": 0.3958333333333333,
+            "pair": 0.17291666666666666,
+            "starts": {
+              "18001": 0.1625,
+              "18002": 0.2125,
+              "18003": 0.14375
+            }
+          },
+          "broad": {
+            "families": {
+              "combined": 0,
+              "polarity": 0,
+              "pos": 0,
+              "roles": 0.010416666666666666,
+              "sense": 0
+            },
+            "member": 0.275,
+            "pair": 0.0020833333333333333,
+            "starts": {
+              "18001": 0.00625,
+              "18002": 0,
+              "18003": 0
+            }
+          },
+          "stable": {
+            "families": {
+              "combined": 0.453125,
+              "polarity": 0.2864583333333333,
+              "pos": 0.041666666666666664,
+              "roles": 0.4635416666666667,
+              "sense": 0.0625
+            },
+            "member": 0.33125,
+            "pair": 0.26145833333333335,
+            "starts": {
+              "18001": 0.26875,
+              "18002": 0.3,
+              "18003": 0.215625
+            }
+          }
+        }
+      }
+    }
+  },
+  "human": {
+    "en": {
+      "contexts": 97,
+      "eligible": 10570,
+      "rejected": 0,
+      "selected": 100,
+      "sha256": "e524287db883f05c129eb818fc0e9a3eec4a71b7676617ffbce6fddd338a6100",
+      "sources": {
+        "wikipedia": 100
+      },
+      "spans": 326,
+      "total": 10570
+    },
+    "es": {
+      "contexts": 92,
+      "eligible": 1864,
+      "rejected": 0,
+      "selected": 100,
+      "sha256": "b2a0779f4e1089be4169a46f87d9e271643d4962ed623c419d31a1adec2b38c9",
+      "sources": {
+        "ancora": 22,
+        "wikinews": 36,
+        "wikipedia": 42
+      },
+      "spans": 100,
+      "total": 1864
+    }
+  },
+  "oracle": {
+    "18001-categorical": {
+      "en/combined": {
+        "fact_set": 0,
+        "gold": 0.9375,
+        "gold_facts": 0.8125,
+        "gold_query": 0.03125,
+        "predicted": 0.03125,
+        "query": 0.0625
+      },
+      "en/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.25,
+        "gold_query": 0.5,
+        "predicted": 0.15625,
+        "query": 0
+      },
+      "en/pos": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.9375,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.4375
+      },
+      "en/roles": {
+        "fact_set": 0.1875,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0.46875,
+        "predicted": 0.46875,
+        "query": 0.5
+      },
+      "en/sense": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.6875,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.4375
+      },
+      "es/combined": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.5625,
+        "gold_query": 0.0625,
+        "predicted": 0,
+        "query": 0
+      },
+      "es/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.875,
+        "gold_query": 0.0625,
+        "predicted": 0.0625,
+        "query": 0.125
+      },
+      "es/pos": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.8125,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.375
+      },
+      "es/roles": {
+        "fact_set": 0.5625,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0.6875,
+        "predicted": 0.65625,
+        "query": 0.25
+      },
+      "es/sense": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.9375,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.5
+      }
+    },
+    "18001-hybrid": {
+      "en/combined": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.875,
+        "gold_query": 0,
+        "predicted": 0.0625,
+        "query": 0.0625
+      },
+      "en/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.5625,
+        "gold_query": 0.40625,
+        "predicted": 0.1875,
+        "query": 0
+      },
+      "en/pos": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.4375
+      },
+      "en/roles": {
+        "fact_set": 0.1875,
+        "gold": 1,
+        "gold_facts": 0.75,
+        "gold_query": 0.4375,
+        "predicted": 0.34375,
+        "query": 0.5
+      },
+      "en/sense": {
+        "fact_set": 0,
+        "gold": 0.9375,
+        "gold_facts": 0.75,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.4375
+      },
+      "es/combined": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.6875,
+        "gold_query": 0.03125,
+        "predicted": 0,
+        "query": 0
+      },
+      "es/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0.09375,
+        "predicted": 0.0625,
+        "query": 0.125
+      },
+      "es/pos": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.8125,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.375
+      },
+      "es/roles": {
+        "fact_set": 0.5625,
+        "gold": 1,
+        "gold_facts": 0.8125,
+        "gold_query": 0.75,
+        "predicted": 0.5625,
+        "query": 0.25
+      },
+      "es/sense": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.9375,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.5
+      }
+    },
+    "18002-categorical": {
+      "en/combined": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0.15625,
+        "predicted": 0.1875,
+        "query": 0.5
+      },
+      "en/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.5,
+        "gold_query": 0.5625,
+        "predicted": 0.28125,
+        "query": 0
+      },
+      "en/pos": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 1
+      },
+      "en/roles": {
+        "fact_set": 0.125,
+        "gold": 1,
+        "gold_facts": 0.9375,
+        "gold_query": 0.84375,
+        "predicted": 0.78125,
+        "query": 0.125
+      },
+      "en/sense": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.75
+      },
+      "es/combined": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.9375,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.0625
+      },
+      "es/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.8125,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0
+      },
+      "es/pos": {
+        "fact_set": 0,
+        "gold": 0.9375,
+        "gold_facts": 0.625,
+        "gold_query": 0.03125,
+        "predicted": 0,
+        "query": 0.5625
+      },
+      "es/roles": {
+        "fact_set": 0.53125,
+        "gold": 1,
+        "gold_facts": 0.9375,
+        "gold_query": 0.625,
+        "predicted": 0.5625,
+        "query": 0
+      },
+      "es/sense": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.6875,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.5
+      }
+    },
+    "18002-hybrid": {
+      "en/combined": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0.15625,
+        "predicted": 0.15625,
+        "query": 0.5
+      },
+      "en/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.625,
+        "gold_query": 0.5625,
+        "predicted": 0.46875,
+        "query": 0
+      },
+      "en/pos": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 1
+      },
+      "en/roles": {
+        "fact_set": 0.125,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0.875,
+        "predicted": 0.875,
+        "query": 0.125
+      },
+      "en/sense": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.75
+      },
+      "es/combined": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.0625
+      },
+      "es/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0.03125,
+        "predicted": 0,
+        "query": 0
+      },
+      "es/pos": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.6875,
+        "gold_query": 0.09375,
+        "predicted": 0.03125,
+        "query": 0.5625
+      },
+      "es/roles": {
+        "fact_set": 0.53125,
+        "gold": 1,
+        "gold_facts": 0.9375,
+        "gold_query": 0.65625,
+        "predicted": 0.625,
+        "query": 0
+      },
+      "es/sense": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.5625,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.5
+      }
+    },
+    "18003-categorical": {
+      "en/combined": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.9375,
+        "gold_query": 0.125,
+        "predicted": 0.03125,
+        "query": 0
+      },
+      "en/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.8125,
+        "gold_query": 0.21875,
+        "predicted": 0.1875,
+        "query": 0
+      },
+      "en/pos": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 1
+      },
+      "en/roles": {
+        "fact_set": 0.125,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0.84375,
+        "predicted": 0.8125,
+        "query": 0
+      },
+      "en/sense": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 1,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.625
+      },
+      "es/combined": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.75,
+        "gold_query": 0.15625,
+        "predicted": 0.09375,
+        "query": 0
+      },
+      "es/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.875,
+        "gold_query": 0.0625,
+        "predicted": 0.0625,
+        "query": 0.0625
+      },
+      "es/pos": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.4375,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0
+      },
+      "es/roles": {
+        "fact_set": 0.15625,
+        "gold": 1,
+        "gold_facts": 0.75,
+        "gold_query": 0.65625,
+        "predicted": 0.5625,
+        "query": 0.5
+      },
+      "es/sense": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.375,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0
+      }
+    },
+    "18003-hybrid": {
+      "en/combined": {
+        "fact_set": 0,
+        "gold": 0,
+        "gold_facts": 0,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0
+      },
+      "en/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.75,
+        "gold_query": 0.25,
+        "predicted": 0.25,
+        "query": 0
+      },
+      "en/pos": {
+        "fact_set": 0,
+        "gold": 0.625,
+        "gold_facts": 0.625,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 1
+      },
+      "en/roles": {
+        "fact_set": 0.125,
+        "gold": 1,
+        "gold_facts": 0.75,
+        "gold_query": 0.78125,
+        "predicted": 0.625,
+        "query": 0
+      },
+      "en/sense": {
+        "fact_set": 0,
+        "gold": 0.25,
+        "gold_facts": 0.375,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0.625
+      },
+      "es/combined": {
+        "fact_set": 0,
+        "gold": 0,
+        "gold_facts": 0,
+        "gold_query": 0.0625,
+        "predicted": 0,
+        "query": 0
+      },
+      "es/polarity": {
+        "fact_set": 0,
+        "gold": 1,
+        "gold_facts": 0.9375,
+        "gold_query": 0.09375,
+        "predicted": 0.09375,
+        "query": 0.0625
+      },
+      "es/pos": {
+        "fact_set": 0,
+        "gold": 0.5625,
+        "gold_facts": 0.25,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0
+      },
+      "es/roles": {
+        "fact_set": 0.15625,
+        "gold": 1,
+        "gold_facts": 0.75,
+        "gold_query": 0.65625,
+        "predicted": 0.65625,
+        "query": 0.5
+      },
+      "es/sense": {
+        "fact_set": 0,
+        "gold": 0.4375,
+        "gold_facts": 0.3125,
+        "gold_query": 0,
+        "predicted": 0,
+        "query": 0
+      }
+    }
+  },
+  "parity": {
+    "failures": {},
+    "ok": true,
+    "pairs": {
+      "combined/en": {
+        "passage_tokens": 26,
+        "question_tokens": 7
+      },
+      "combined/es": {
+        "passage_tokens": 28,
+        "question_tokens": 9
+      },
+      "location/en": {
+        "passage_tokens": 30,
+        "question_tokens": 9
+      },
+      "location/es": {
+        "passage_tokens": 31,
+        "question_tokens": 10
+      },
+      "pos/en": {
+        "passage_tokens": 29,
+        "question_tokens": 23
+      },
+      "pos/es": {
+        "passage_tokens": 25,
+        "question_tokens": 21
+      },
+      "same_pos/en": {
+        "passage_tokens": 32,
+        "question_tokens": 22
+      },
+      "same_pos/es": {
+        "passage_tokens": 39,
+        "question_tokens": 22
+      },
+      "transfer/en": {
+        "passage_tokens": 26,
+        "question_tokens": 12
+      },
+      "transfer/es": {
+        "passage_tokens": 29,
+        "question_tokens": 14
+      }
+    },
+    "scope": "pilot-only",
+    "tokenizer_sha256": "ced25144705d3b1c3734936c2861cb5d662f664c9b57a7bbd942a2c97c897cbc"
+  },
+  "pilot": {
+    "decision": {
+      "families": {
+        "combined": 0.9895833333333334,
+        "location": 0.8880208333333334,
+        "pos": 0.9908854166666666,
+        "sense": 0.9752604166666666,
+        "transfer": 0.859375
+      },
+      "macro": 0.940625,
+      "passed": true
+    },
+    "device": "cpu",
+    "inputs": "11fad7c572aa7a171604467ff25e66b4d39da3e62442c3c18cebeb52496caced",
+    "scores": {
+      "18001": {
+        "at": 105,
+        "banco": 128,
+        "book": 125,
+        "cocina": 128,
+        "cook": 128,
+        "give": 127,
+        "study": 127,
+        "study-noun": 123
+      },
+      "18002": {
+        "at": 123,
+        "banco": 118,
+        "book": 127,
+        "cocina": 127,
+        "cook": 128,
+        "give": 88,
+        "study": 127,
+        "study-noun": 125
+      },
+      "18003": {
+        "at": 113,
+        "banco": 127,
+        "book": 127,
+        "cocina": 127,
+        "cook": 126,
+        "give": 115,
+        "study": 124,
+        "study-noun": 128
+      }
+    },
+    "torch": "2.15.0+cpu"
+  },
+  "power": {
+    "assumptions": [
+      "5 families x 32 paired blocks x 2 input languages x 3 starts; equal weights.",
+      "Illustrative, not fitted. Paired differences +1/-1 have probabilities (discordance +/- effect)/2.",
+      "Gaussian latent correlations (not binary): block/2 across languages, block + frame across starts within language, frame across distinct blocks sharing a language-specific construction.",
+      "Four balanced passage frames per family and language, eight blocks each. All random effects redrawn each trial. Common random numbers across scenarios.",
+      "Paired percentile 95% intervals resample blocks within family, retaining all six outcomes. Same bootstrap plan each trial; MCSE bound conditional on plan."
+    ],
+    "bootstrap_seed": 18042,
+    "draws": 2000,
+    "limitations": [
+      "Intervals condition on frames and starts; across-trial SD includes new frames. Null positive rates are not calibrated tests for new frames.",
+      "Homogeneous marginal effects; no global fit, writer or start shocks, frame deletion analysis or distinct lexical difficulty model.",
+      "Sign checks require both languages and >=2 starts positive. FS regression not simulated: UH pass probability is an upper bound, not full decision power or qualification."
+    ],
+    "max_probability_mcse": 0.015811388300841896,
+    "protocol_draw_count": true,
+    "scenarios": [
+      {
+        "across_trial_sd_pp": 2.639133982809681,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 8.492627604166664,
+        "mean_pp": -0.04479166666666667,
+        "p_at_least_5pp": 0.03,
+        "p_both": 0.03,
+        "p_both_and_sign_checks": 0.029,
+        "p_lower_above_zero": 0.051,
+        "true_pp": 0
+      },
+      {
+        "across_trial_sd_pp": 2.6369037874118018,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 8.469203124999996,
+        "mean_pp": 2.933854166666667,
+        "p_at_least_5pp": 0.221,
+        "p_both": 0.221,
+        "p_both_and_sign_checks": 0.219,
+        "p_lower_above_zero": 0.292,
+        "true_pp": 3
+      },
+      {
+        "across_trial_sd_pp": 2.6257843788630786,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 8.439835937499998,
+        "mean_pp": 4.9434375,
+        "p_at_least_5pp": 0.481,
+        "p_both": 0.481,
+        "p_both_and_sign_checks": 0.477,
+        "p_lower_above_zero": 0.596,
+        "true_pp": 5
+      },
+      {
+        "across_trial_sd_pp": 2.6359195281390506,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 8.34856770833333,
+        "mean_pp": 7.950104166666666,
+        "p_at_least_5pp": 0.878,
+        "p_both": 0.878,
+        "p_both_and_sign_checks": 0.876,
+        "p_lower_above_zero": 0.921,
+        "true_pp": 8
+      },
+      {
+        "across_trial_sd_pp": 2.61656785106871,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 8.277065104166665,
+        "mean_pp": 9.9546875,
+        "p_at_least_5pp": 0.973,
+        "p_both": 0.973,
+        "p_both_and_sign_checks": 0.972,
+        "p_lower_above_zero": 0.988,
+        "true_pp": 10
+      },
+      {
+        "across_trial_sd_pp": 3.3720868658009966,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 8.70416927083333,
+        "mean_pp": -0.029895833333333333,
+        "p_at_least_5pp": 0.073,
+        "p_both": 0.073,
+        "p_both_and_sign_checks": 0.067,
+        "p_lower_above_zero": 0.095,
+        "true_pp": 0
+      },
+      {
+        "across_trial_sd_pp": 3.3768163936857745,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 8.681007812499997,
+        "mean_pp": 2.9935416666666668,
+        "p_at_least_5pp": 0.277,
+        "p_both": 0.276,
+        "p_both_and_sign_checks": 0.269,
+        "p_lower_above_zero": 0.336,
+        "true_pp": 3
+      },
+      {
+        "across_trial_sd_pp": 3.379613886109751,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 8.652096354166664,
+        "mean_pp": 4.9904166666666665,
+        "p_at_least_5pp": 0.503,
+        "p_both": 0.501,
+        "p_both_and_sign_checks": 0.49,
+        "p_lower_above_zero": 0.579,
+        "true_pp": 5
+      },
+      {
+        "across_trial_sd_pp": 3.36134629255369,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 8.570463541666665,
+        "mean_pp": 7.9790625,
+        "p_at_least_5pp": 0.808,
+        "p_both": 0.808,
+        "p_both_and_sign_checks": 0.79,
+        "p_lower_above_zero": 0.869,
+        "true_pp": 8
+      },
+      {
+        "across_trial_sd_pp": 3.3133601547074534,
+        "block_variance": 0.35,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 8.506041666666665,
+        "mean_pp": 9.969895833333334,
+        "p_at_least_5pp": 0.936,
+        "p_both": 0.936,
+        "p_both_and_sign_checks": 0.926,
+        "p_lower_above_zero": 0.957,
+        "true_pp": 10
+      },
+      {
+        "across_trial_sd_pp": 3.63927808720874,
+        "block_variance": 0.6,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 10.037682291666664,
+        "mean_pp": -0.04770833333333334,
+        "p_at_least_5pp": 0.095,
+        "p_both": 0.08,
+        "p_both_and_sign_checks": 0.077,
+        "p_lower_above_zero": 0.084,
+        "true_pp": 0
+      },
+      {
+        "across_trial_sd_pp": 3.6738844484863327,
+        "block_variance": 0.6,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 10.021736979166665,
+        "mean_pp": 2.96,
+        "p_at_least_5pp": 0.302,
+        "p_both": 0.28,
+        "p_both_and_sign_checks": 0.269,
+        "p_lower_above_zero": 0.284,
+        "true_pp": 3
+      },
+      {
+        "across_trial_sd_pp": 3.6511513302305856,
+        "block_variance": 0.6,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 9.985158854166663,
+        "mean_pp": 4.9660416666666665,
+        "p_at_least_5pp": 0.492,
+        "p_both": 0.473,
+        "p_both_and_sign_checks": 0.464,
+        "p_lower_above_zero": 0.484,
+        "true_pp": 5
+      },
+      {
+        "across_trial_sd_pp": 3.6005951483852434,
+        "block_variance": 0.6,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 9.877533854166666,
+        "mean_pp": 8.003958333333333,
+        "p_at_least_5pp": 0.802,
+        "p_both": 0.794,
+        "p_both_and_sign_checks": 0.779,
+        "p_lower_above_zero": 0.804,
+        "true_pp": 8
+      },
+      {
+        "across_trial_sd_pp": 3.55499794132055,
+        "block_variance": 0.6,
+        "discordance": 0.25,
+        "frame_variance": 0.15,
+        "mean_interval_width_pp": 9.78605989583333,
+        "mean_pp": 10.033541666666668,
+        "p_at_least_5pp": 0.929,
+        "p_both": 0.921,
+        "p_both_and_sign_checks": 0.912,
+        "p_lower_above_zero": 0.927,
+        "true_pp": 10
+      },
+      {
+        "across_trial_sd_pp": 3.5383225771902147,
+        "block_variance": 0.35,
+        "discordance": 0.4,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 11.127213541666665,
+        "mean_pp": -0.020520833333333332,
+        "p_at_least_5pp": 0.09,
+        "p_both": 0.066,
+        "p_both_and_sign_checks": 0.063,
+        "p_lower_above_zero": 0.066,
+        "true_pp": 0
+      },
+      {
+        "across_trial_sd_pp": 3.5218183152900693,
+        "block_variance": 0.35,
+        "discordance": 0.4,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 11.115453124999997,
+        "mean_pp": 2.9766666666666666,
+        "p_at_least_5pp": 0.286,
+        "p_both": 0.227,
+        "p_both_and_sign_checks": 0.224,
+        "p_lower_above_zero": 0.227,
+        "true_pp": 3
+      },
+      {
+        "across_trial_sd_pp": 3.522732512656511,
+        "block_variance": 0.35,
+        "discordance": 0.4,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 11.083424479166665,
+        "mean_pp": 4.969479166666667,
+        "p_at_least_5pp": 0.494,
+        "p_both": 0.426,
+        "p_both_and_sign_checks": 0.416,
+        "p_lower_above_zero": 0.426,
+        "true_pp": 5
+      },
+      {
+        "across_trial_sd_pp": 3.4925718189238277,
+        "block_variance": 0.35,
+        "discordance": 0.4,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 11.025174479166663,
+        "mean_pp": 7.972291666666667,
+        "p_at_least_5pp": 0.804,
+        "p_both": 0.756,
+        "p_both_and_sign_checks": 0.748,
+        "p_lower_above_zero": 0.756,
+        "true_pp": 8
+      },
+      {
+        "across_trial_sd_pp": 3.4505273172089224,
+        "block_variance": 0.35,
+        "discordance": 0.4,
+        "frame_variance": 0.05,
+        "mean_interval_width_pp": 10.968296874999998,
+        "mean_pp": 9.978020833333334,
+        "p_at_least_5pp": 0.928,
+        "p_both": 0.904,
+        "p_both_and_sign_checks": 0.903,
+        "p_lower_above_zero": 0.905,
+        "true_pp": 10
+      }
+    ],
+    "scope": "Synthetic UH B2 minus A2 paired passage exact; CPU; no observations",
+    "seed": 18203,
+    "trials": 1000
+  },
+  "setup": {
+    "arms": {
+      "bag": {
+        "components": {
+          "restricted": 256846
+        },
+        "counted_flops": 189874176,
+        "parameters": 256846
+      },
+      "categorical": {
+        "components": {
+          "core": 260182,
+          "dec_en": 159936,
+          "dec_es": 159936,
+          "enc_en": 368470,
+          "enc_es": 368470
+        },
+        "counted_flops": 7456184320,
+        "parameters": 1316994
+      },
+      "equality": {
+        "components": {
+          "core": 266326,
+          "dec_en": 159936,
+          "dec_es": 159936,
+          "enc_en": 368470,
+          "enc_es": 368470
+        },
+        "counted_flops": 7461427200,
+        "parameters": 1323138
+      },
+      "hybrid": {
+        "components": {
+          "core": 260182,
+          "dec_en": 159936,
+          "dec_es": 159936,
+          "enc_en": 368470,
+          "enc_es": 368470
+        },
+        "counted_flops": 7456184320,
+        "parameters": 1316994
+      },
+      "no_sense": {
+        "components": {
+          "core": 260182,
+          "dec_en": 159936,
+          "dec_es": 159936,
+          "enc_en": 368470,
+          "enc_es": 368470
+        },
+        "counted_flops": 7456184320,
+        "parameters": 1316994
+      },
+      "position": {
+        "components": {
+          "restricted": 117198
+        },
+        "counted_flops": 19742720,
+        "parameters": 117198
+      },
+      "question": {
+        "components": {
+          "restricted": 158542
+        },
+        "counted_flops": 170999808,
+        "parameters": 158542
+      },
+      "text": {
+        "components": {
+          "control": 1340192
+        },
+        "counted_flops": 17856875520,
+        "parameters": 1340192
+      }
+    },
+    "independent_inputs": {
+      "codes_en": 67,
+      "codes_es": 67,
+      "passage_en": 53430,
+      "passage_es": 53430,
+      "question_en": 2044,
+      "question_es": 2044
+    },
+    "manifest_sha256": "64c03a047c1889523dd9b0b1261ef26aafab76421e745dbe02f6036ec85311d8",
+    "rebuilt": true,
+    "scope": "CPU dummy replay only",
+    "seeds": [
+      18001,
+      18002,
+      18003
+    ],
+    "torch": "2.15.0+cpu"
+  },
+  "source_sha256": {
+    "runs/s18-bank/provenance.json": "9b01b9bd6743bbdc6516527c462c85e2630fab3ddac4d51484aa69c17cc80e1b",
+    "runs/s18-human/manifest.json": "6f94d39c32a10a2806126c2a7948a8eff2a5e2620cea2bd44c79da0154b8a00b",
+    "runs/s18-luna/audit.json": "b78a03003c96c7cecfd12ac7abd43ba16068e8fe3902ed13b955ff544d1340ab",
+    "runs/s18b-setup/v2.json": "085bac0a5452907a91b3f5b746e596d533948fc9ed4fd4135c271dd6c4a9a9b3",
+    "runs/s18b/allocation.json": "b24a1abce6117ebef04b44a084db59ee8f420973f14507ca3d2d379671df4363",
+    "runs/s18b/dev/boundary.json": "2ceb6e5e49fd9a98326bb7a2bfc2c130f6045bed71f78b7ca3b2ff8c9f80814c",
+    "runs/s18b/dev/oracle.json": "bbd0128d29fd35ff3c650395548e1815ad779d8c18e2973b0740e524bc2a2525",
+    "runs/s18b/dev/summary.json": "488982503d59a81b2a7557b52a3d426a5833294a41cd2412939405c6753d9bc9",
+    "runs/s18b/dev/verified.json": "f026a348b11d96348206ab5bc75c6edce38b607c2c5f16811a393052476ba694",
+    "runs/s18b/plan.json": "653820aeed356cdc9044ecf30bc1312cef8562a91ab4584399a0a5679490fb0b",
+    "runs/s18b/review.json": "e22f9237b102162e5e9fd8d47408147316667f71f9ab18fda7220b95ab59308a",
+    "runs/s18b/verified.json": "dd6e4d58a392c31f56dc5d03bd2da3152e152d2e47b8df2bfde3ebc2097de874",
+    "runs/s18b2-pilot/inputs.json": "11fad7c572aa7a171604467ff25e66b4d39da3e62442c3c18cebeb52496caced",
+    "runs/s18b2-pilot/parity.json": "99dd73756a847ed13d4be1116f4f02b3e05d021e83018f457053386225eb413e",
+    "runs/s18b2-pilot/power.json": "73c3be9664a583988fb64fb14f247a680a09870afc9a1618f85eedf8a76f72fd",
+    "runs/s18b2-pilot/result.json": "9f9816dfaa23f4970968d20a9c6f60c5ba0d995178d54ade8766191a466ded58"
+  },
+  "synthesis": {
+    "summary": {
+      "gpt-5.6-luna": {
+        "en": 8,
+        "es": 10,
+        "format": 19,
+        "input": 24574,
+        "output": 1781,
+        "retained": 18,
+        "seconds": 37.24185313501221
+      },
+      "gpt-6-luna": {
+        "en": 8,
+        "es": 10,
+        "format": 20,
+        "input": 28551,
+        "output": 880,
+        "retained": 18,
+        "seconds": 21.514917244989192
+      }
+    },
+    "unique": 29,
+    "worlds": 18
+  },
+  "training": {
+    "attempts": 1,
+    "bank_pin": "7d99c9da4cd8b6a01bf36119789256f2a862bee3bf61ece90f545f6a03d74bfc",
+    "calibration_seconds": 2141.9867190700015,
+    "checkpoint_bytes": 3328861494,
+    "checkpoint_seconds": 1473.5870796189988,
+    "counted_flops": {
+      "fit": 6905585664,
+      "predict": 2301861888,
+      "reader": 7456184320,
+      "text": 17856875520
+    },
+    "cursor": 15000,
+    "hardware": {
+      "cuda": "13.0",
+      "gpu": "Tesla T4",
+      "memory": 15637086208,
+      "torch": "2.14.1+cu130"
+    },
+    "pilot": {
+      "projected_seconds": 9211.285420800363,
+      "required_seconds": 15435.235318080491,
+      "seconds_per_batch": {
+        "bag": 0.006703305333341329,
+        "categorical": 0.09956150216665567,
+        "equality": 0.09155483783333314,
+        "fold": 0.058512409333332016,
+        "hybrid": 0.1030808583333472,
+        "no_sense": 0.09020642833333643,
+        "position": 0.0031086664999975255,
+        "predict": 0.020048212166670965,
+        "question": 0.00633609216667234,
+        "text": 0.06358824316667248
+      }
+    },
+    "states": {
+      "done": 1,
+      "durable": 22,
+      "loading": 1,
+      "pilot": 2,
+      "ready": 1,
+      "save": 22,
+      "training": 549
+    },
+    "verified": {
+      "generation": 22,
+      "matches": [
+        2087,
+        4556
+      ],
+      "review": "e22f9237b102162e5e9fd8d47408147316667f71f9ab18fda7220b95ab59308a",
+      "seconds": 10986,
+      "seeds": [
+        18001,
+        18002,
+        18003
+      ]
+    }
+  }
+}

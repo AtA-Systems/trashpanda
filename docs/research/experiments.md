@@ -42,3 +42,27 @@ Start with [the two roads](understand.md) or [check the results offline](reprodu
 | Study | Question | Status |
 | --- | --- | --- |
 | [COG-EXP-013E](record/COG-EXP-013E.md) | Can a new language component replace an old one without retraining its partners? | Deferred |
+| [COG-EXP-015](record/COG-EXP-015.md) | Can a new input interface inherit a frozen system’s skills? | Retrospective |
+| [COG-EXP-016A](record/COG-EXP-016A.md) | Does a wider reasoning core improve bilingual answers at fixed exposure? | Reported |
+| [COG-EXP-016B](record/COG-EXP-016B.md) | Can encoder width protect meaning when sentence structure changes? | Reported |
+| [COG-EXP-016C](record/COG-EXP-016C.md) | How small can a decoder be for short bilingual answers? | Reported |
+| [COG-EXP-016D](record/COG-EXP-016D.md) | Which independently trained components work together without adaptation? | Reported |
+
+## MS4
+
+| Study | Question | Status |
+| --- | --- | --- |
+| [COG-EXP-017A](record/COG-EXP-017A.md) | Does varied wording help Bridge answer rewritten questions about rewritten facts? | Reported |
+| [COG-EXP-017B](record/COG-EXP-017B.md) | Can two independent decoders spell an unfamiliar name from the same answer slots? | Reported |
+| [COG-EXP-017B2](record/COG-EXP-017B2.md) | Does training on longer names repair spelling transfer? | Reported |
+| [COG-EXP-017D](record/COG-EXP-017D.md) | Can a bounded bilingual reader distinguish missing from conflicting evidence? | Reported |
+| [COG-EXP-017E](record/COG-EXP-017E.md) | Can the bounded reader answer independently written passages? | Open |
+| [COG-EXP-017V](record/COG-EXP-017V.md) | Can a larger reviewed vocabulary preserve familiar comprehension? | Proposed |
+| [COG-EXP-017VC](record/COG-EXP-017VC.md) | Does doubling the object bank improve grounded reference resolution? | Reported |
+| [COG-EXP-018A](record/COG-EXP-018A.md) | Can a bilingual reading test rule out answers based on word counts alone? | Reported |
+| [COG-EXP-018B](record/COG-EXP-018B.md) | Does changing the representation of facts fix bilingual reading errors? | Reported |
+| [COG-EXP-018B2](record/COG-EXP-018B2.md) | Would explicit mention binding help a reader extract unfamiliar facts? | Deferred |
+| [COG-EXP-018X](record/COG-EXP-018X.md) | Does routing through predicted token links improve unfamiliar reading? | Reported |
+| [COG-EXP-018Y](record/COG-EXP-018Y.md) | Do more distinct situations help at fixed wording and exposure? | Reported |
+| [COG-EXP-018Z](record/COG-EXP-018Z.md) | Does a wider or deeper reader recover more facts from unfamiliar wording? | Reported |
+| [COG-EXP-018ZB](record/COG-EXP-018ZB.md) | Can one T4 advance 18 independent readers faster without sharing gradients? | Reported |

@@ -107,6 +107,10 @@ class TextDecoder(nn.Module):
 
     def forward(self, answer: Slots, tokens: Tensor) -> Tensor:
         answer = answer.checked(self.wire.answer_slots, self.wire.width, device=tokens.device)
+        return self._forward_checked(answer, tokens)
+
+    def _forward_checked(self, answer: Slots, tokens: Tensor) -> Tensor:
+        """Shared decoder computation for validated, masked answer slots."""
         n = tokens.shape[1]
         if n < 1 or n > self.MAX_OUTPUT:
             raise ValueError('Decoder token budget exceeded')
@@ -117,14 +121,18 @@ class TextDecoder(nn.Module):
 
     @torch.no_grad()
     def decode(self, answer: Slots) -> list[Decoded]:
+        return self._decode(answer, self.tokenizer.BOS, (self.tokenizer.PAD, self.tokenizer.BOS))
+
+    @torch.no_grad()
+    def _decode(self, answer: Slots, start: int, suppress: tuple[int, ...]) -> list[Decoded]:
         size = answer.values.shape[0]
-        tokens = torch.full((size, 1), self.tokenizer.BOS, device=answer.values.device)
+        tokens = torch.full((size, 1), start, device=answer.values.device)
         finished = torch.zeros(size, dtype=torch.bool, device=tokens.device)
         for _ in range(self.MAX_OUTPUT):
             logits = self(answer, tokens)[:, -1]
             if not torch.isfinite(logits).all():
                 raise ValueError('Nonfinite decoder output')
-            logits[:, [self.tokenizer.PAD, self.tokenizer.BOS]] = -torch.inf
+            logits[:, list(suppress)] = -torch.inf
             next_token = logits.argmax(dim=-1)
             tokens = torch.cat((tokens, next_token[:, None]), dim=-1)
             finished |= next_token == self.tokenizer.EOS

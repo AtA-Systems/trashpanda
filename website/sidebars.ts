@@ -8,6 +8,12 @@ export default {
       'research/experiments', 'research/reproduce', 'research/journal',
       'research/publications', 'research/roadmap', 'research/contribute',
       'research/history',
+      {type: 'category', label: 'Related work', items: [
+        'literature/README', 'literature/compositional-generalization',
+        'literature/latent-communication', 'literature/modular-neural-architectures',
+        'literature/multilingual-representations', 'literature/reasoning-and-grounding',
+        'literature/scaling-and-efficiency',
+      ]},
     ]},
     'vision', 'comparisons',
     {type: 'category', label: 'Getting started', items: [

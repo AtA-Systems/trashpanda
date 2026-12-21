@@ -3,10 +3,12 @@ from dataclasses import replace
 import pytest
 import torch
 
-from trashpanda.cognition.config import Config
+from trashpanda.cognition.config import Config, resolve
 from trashpanda.cognition.interfaces import Context, Retrieval, Slots, Step
+from trashpanda.cognition.language import TextDecoder, TextEncoder, Tokenizer
 from trashpanda.cognition.model import Core
 from trashpanda.cognition.runtime import unroll
+from trashpanda.cognition.training import weight_hash
 
 pytestmark = pytest.mark.unit
 
@@ -107,3 +109,31 @@ def test_invalid_depth_rejected_before_initialization(depth):
     inputs = Slots(torch.ones(1, 8, 32), torch.ones(1, 8, dtype=torch.bool))
     with pytest.raises(ValueError, match='budget'):
         unroll(Unused(), Config(), inputs, [Context('s', 'e', 1)], fixed_depth=depth)
+
+
+@torch.inference_mode()
+@torch.random.fork_rng(devices=[])
+def test_research_core_widths_preserve_bilingual_wire():
+    """16A wiring only: random weights and invented inputs, not task accuracy."""
+    torch.manual_seed(16001)
+    base = resolve('latent-core-research')
+    vocab = ['<pad>', '<bos>', '<eos>', '<unk>']
+    tokenizers = [Tokenizer(vocab + [word]) for word in ('river', 'río')]
+    encoders = [TextEncoder(base, t).eval().requires_grad_(False) for t in tokenizers]
+    decoders = [TextDecoder(base, t).eval().requires_grad_(False) for t in tokenizers]
+    before = [weight_hash(m) for m in encoders + decoders]
+    inputs = [e.encode([t.words[-1]]) for e, t in zip(encoders, tokenizers)]
+    contexts = [Context('fixture', 'reading', 0)]
+    for width in (64, 128, 256, 512, 1024):
+        # Change the core's configuration only. Partners keep their original FFN.
+        baseline = width == base.internal_width
+        cfg = base if baseline else replace(base, replacement_width=width, ffn_width=4 * width)
+        core = Core(cfg, replacement=not baseline).eval()
+        for slots in inputs:
+            result = unroll(core, cfg, slots, contexts, fixed_depth=8)
+            assert result.steps[-1].state.shape == (1, 32, width)
+            assert result.answer.values.shape == (1, 32, 256)
+            for decoder in decoders:
+                logits = decoder(result.answer, torch.tensor([[Tokenizer.BOS]]))
+                assert logits.isfinite().all()
+    assert [weight_hash(m) for m in encoders + decoders] == before

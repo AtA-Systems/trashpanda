@@ -8,7 +8,7 @@ Use [Discussions](https://github.com/AtA-Systems/trashpanda/discussions) for ide
 
 ## Research checklist
 
-1. Consult the [questions](docs/research/record/Cognition-Questions.md), [journal](docs/research/journal.md) and [roadmap](docs/research/roadmap.md). Discuss alternatives and what would distinguish them. Open a [research issue](.github/ISSUE_TEMPLATE/research.md) only for agreed work.
+1. Consult the [questions](docs/research/record/Cognition-Questions.md), [journal](docs/research/journal.md) and [roadmap](docs/research/roadmap.md). Discuss alternatives and what would distinguish them. Record relevant papers and software in the [literature register](docs/literature/README.md), distinguishing prior design influences from later interpretation. Open a [research issue](.github/ISSUE_TEMPLATE/research.md) only for agreed work.
 2. Confirm the study owner, base branch, input rights, compute approval and stopping rules. Freeze a protocol under `docs/experiments/` with data identities, controls, split, budgets, seeds, selection and analysis. Do not tune against held-out results.
 3. Give each experiment a stable `docs/research/record/COG-EXP-….md` page. Start with an H1 question, then a metadata line like `**COG-EXP-012B · MS2 · Reported**`. Use `Deferred` for deferred work. Link a new evidence index under `docs/research/evidence/` to the pinned protocol, code, tests and reviewed reports. Do not modify `historical/`, active output paths or records covered by manifests.
 4. Include uncertainty, negative results, costs, limits, recovery decisions and exact reproduction commands. Distinguish checks of stored measurements from rerunning training. No credentials, private panels, personal infrastructure, unreviewed weights or unlicensed data.
