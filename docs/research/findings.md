@@ -30,6 +30,8 @@ We [accepted the bounded reader for progression](record/COG-MS-004-Results.md) t
 
 [MS5B.2](../../reports/cognition/ms5b2.md) recovered 95.4% of the designated paired readings with directed chains in education and 95.6% without. Both arms failed the per-start requirements. This is premise extraction, not learned reasoning. [Decision 044](record/COG-J-044.md).
 
+[MS5B.2A](../../reports/cognition/ms5b2a.md) confirmed that equivalent wording changed how many records some encoders returned. Both English 18002 fits overcounted every all-younger triple but no equivalent all-older triple. Correct record counts did not guarantee correct premises.
+
 ## What hasn't been measured
 
 There is no validated desktop-versus-frontier result here. A fair [Closet Computer Test](roadmap.md#the-closet-computer-test) needs a present-day baseline, whole-system resource accounting and comparable tasks. Parameter count alone cannot answer it.

@@ -9,6 +9,7 @@ Each report records the frozen source hashes, resource limits, actual hardware a
 | [019A](../record/COG-EXP-019A.md) | [Preflight](../ms5-preflight.md) · [Worlds](../../../scripts/ms5_worlds.py) · [Runner](../../../scripts/run_ms5a.py) · [Reduction](../../../scripts/ms5a_report.py) | [Report](../../../reports/cognition/ms5a.md) · [Counts](../../../reports/cognition/ms5a.json) · [Tests](../../../tests/test_run_ms5a.py) |
 | [019B1](../record/COG-EXP-019B1.md) | [Protocol](../../experiments/cognition-ms5b1.md) · [Panels](../../../scripts/ms5b_worlds.py) · [Runner](../../../scripts/run_ms5b1.py) | [Report](../../../reports/cognition/ms5b1.md) · [Counts](../../../reports/cognition/ms5b1.json) · [Verifier](../../../scripts/verify_ms5b1.py) · [Tests](../../../tests/test_run_ms5b1.py) · [Retrospective audit](../../../reports/cognition/ms5b1-audit.md) |
 | [019B2](../record/COG-EXP-019B2.md) | [Protocol](../../experiments/cognition-ms5b2.md) · [Amendment](../../experiments/cognition-ms5b2-recovery.md) · [Data](../../../scripts/ms5b2_data.py) · [Trainer](../../../scripts/train_ms5b2.py) · [Readout](../../../scripts/ms5b2_eval.py) | [Report](../../../reports/cognition/ms5b2.md) · [Counts](../../../reports/cognition/ms5b2.json) · [Verifier](../../../scripts/ms5b2_report.py) · [Tests](../../../tests/test_ms5b2_report.py) |
+| [019B2A](../record/COG-EXP-019B2A.md) | [Protocol](../../experiments/cognition-ms5b2a.md) · [Worlds](../../../scripts/ms5b2a_worlds.py) · [Readout](../../../scripts/run_ms5b2a.py) | [Report](../../../reports/cognition/ms5b2a.md) · [Counts](../../../reports/cognition/ms5b2a.json) · [Tests](../../../tests/test_run_ms5b2a.py) |
 
 Offline checks from the repository root in the research environment:
 
@@ -17,4 +18,5 @@ export PYTHONPATH=.:src OMP_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
 uv run --no-sync python -B -m pytest -q tests/*ms5*.py
 uv run --no-sync python -B -m scripts.verify_ms5b1 reports/cognition/ms5b1.json
 uv run --no-sync python -B -m scripts.ms5b2_report reports/cognition/ms5b2.json
+uv run --no-sync python -B -m scripts.run_ms5b2a verify reports/cognition/ms5b2a.json
 ```
