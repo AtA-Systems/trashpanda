@@ -1,0 +1,8 @@
+# Preserve byte-for-byte Git exports even on checkouts using autocrlf.
+/docs/** -text
+/reports/** -text
+/LICENSE -text
+/history-map.txt -text
+/research.bundle binary
+/SHA256SUMS text eol=lf
+/verify.sh text eol=lf

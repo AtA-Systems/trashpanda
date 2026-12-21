@@ -1,14 +1,26 @@
-# Project website
+# Trashpanda research website
 
-Docusaurus reads [../docs](../docs/) directly. Edit those Markdown files, not a
-copy. Keep relative `.md` links and GitHub-compatible Mermaid fences. For files
-outside `docs/`, `repoLinks.ts` checks the target and links to the corresponding
-GitHub file or directory on `main`. Add new top-level guides to `sidebars.ts`;
-implementation and roadmap entries are generated from their directories.
+Docusaurus renders [the research record](../docs/) directly. Edit Markdown there,
+not a website copy. Keep relative `.md` links and GitHub-compatible Mermaid
+fences. For links outside `docs/`, `repoLinks.ts` checks the local target and
+links to the corresponding GitHub file or directory on `main`. Check that the
+published revision will contain those targets before release.
 
-## Preview from a clean checkout
+## Navigation and design
 
-From the repository root, using Node as pinned in `.node-version`:
+- `docusaurus.config.ts` defines the site identity, navbar and footer. Research
+  opens `docs/README.md`; the other navbar links lead to individual guides.
+- List research pages explicitly by document ID in `sidebars.ts`. Only the
+  implementation and technical roadmap directories generate sidebar entries.
+  Keep existing technical URLs usable when changing navigation.
+- `src/pages/` contains the illustrated homepage. `src/css/custom.css` sets
+  typography and theme colors. Keep measurements and technical pages readable
+  in both themes. The navbar and favicon use `static/img/trashpanda/logo.svg`.
+  Record artwork provenance, permissions and required credits before release.
+
+## Local preview
+
+From the repository root, use the Node version pinned in `website/.node-version`:
 
 ```sh
 cd website
@@ -18,34 +30,27 @@ npm ci
 npm start
 ```
 
-Run `npm run typecheck && npm run build` before submitting. The build checks
-links and anchors and generates the local search index. Run `npm run serve`
-for the production preview, including search. No Python setup or search account
-is needed. Restart after changing configuration.
+Restart after configuration changes. For a production preview, stop the dev
+server and run:
 
-## Identity
+```sh
+npm run typecheck
+npm run build
+npm run serve
+```
 
-In `site.ts`, set `defaultBrand` to `trashpanda` or `frontrange`. It determines
-the static HTML and sharing title. Set `enableBrandSwitcher` to `false` to hide
-the selector and ignore saved browser preferences. The selector changes display
-branding, never technical docs, commands or repository URLs.
-
-Each key in `brands` has its own `static/img/<key>/` directory. Replace `logo.svg`
-(square, also used for the favicon) and `hero.svg` (4:3) without renaming them.
-Use transparent artwork without lettering; check both themes and mobile widths.
-The initial geometric SVGs were created for this project under the repository
-license. Include provenance and any required notices with replacement art.
-
-Use `organization` for approved status announcements, legal text and footer
-links. No foundation affiliation is implied by the brand preview.
+The build checks links and anchors and generates the local search index. No
+search account or Python environment is required. At `/trashpanda/`, check
+search, navigation, keyboard focus, reduced motion, narrow screens and contrast
+in both themes. Follow research links through to evidence and repository files.
 
 ## Publishing
 
-The website workflow builds PRs without deployment permissions. To publish,
-select **Settings → Pages → GitHub Actions**, then set the repository Actions
-variable `PUBLISH_PAGES` to `true`. Push to `main` or run **Website** manually
-on `main`. The default target is `https://ata-systems.github.io/trashpanda/`.
+Keep `PUBLISH_PAGES` disabled for previews. After release approval, select
+**Settings → Pages → GitHub Actions**, set the repository Actions variable
+`PUBLISH_PAGES` to `true`, then push to `main` or run **Website** manually on
+`main`. The configured target is `https://ata-systems.github.io/trashpanda/`.
 
-To move hosts, change `deployment.url` (origin), `baseUrl` (path with leading
-and trailing slashes) and `repository` in `site.ts`, then rebuild and serve the
-contents of `build/` at that path. Leave publishing disabled on other hosts.
+For another host, update `deployment` in `site.ts` (origin, base path with
+leading and trailing slashes, and repository), rebuild and serve `build/` at
+that path. Leave Pages publishing disabled on other hosts.
