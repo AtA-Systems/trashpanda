@@ -10,6 +10,8 @@ from scripts.s18b_prepare import (BANK_PIN, BOS, EOS, decode_text, encode_text,
                                   inventory, prepare, verify_bank)
 from scripts.s18b_data import batch
 
+pytestmark = pytest.mark.acceptance
+
 
 def test_text_is_train_only_reversible_and_position_neutral():
     _, tok = inventory(batch(0))

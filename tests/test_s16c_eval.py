@@ -9,6 +9,8 @@ torch = pytest.importorskip('torch')
 from trashpanda.cognition.interfaces import Decoded, Slots
 from trashpanda.cognition.tasks import ANSWERS
 
+pytestmark = pytest.mark.acceptance
+
 
 class Anchor:
     def answers(self, ids):

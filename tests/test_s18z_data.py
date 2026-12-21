@@ -18,6 +18,8 @@ from scripts.s18z_locked_es import FRAMES as ES
 from scripts.s18z_monitor import FRAMES as MONITOR
 from scripts.s18z_rate import FRAMES as RATE
 
+pytestmark = pytest.mark.acceptance
+
 
 def test_balanced_lexical_positions_and_foil_senses():
     world = key('book', ('A', 'B', 'C', 'D'))

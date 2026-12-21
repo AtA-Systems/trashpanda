@@ -2,6 +2,8 @@ import pytest
 import torch
 from scripts.s18b_schema import BOUND, Codec, check_capacity, records, training_codebook
 
+pytestmark = pytest.mark.unit
+
 
 def test_masks_and_terminator_cannot_convey_hidden_content():
     codec = Codec(12)

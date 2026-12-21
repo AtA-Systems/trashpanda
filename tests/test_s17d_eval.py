@@ -16,6 +16,8 @@ finally:
 
 from trashpanda.cognition.interfaces import Decoded
 
+pytestmark = pytest.mark.acceptance
+
 
 def test_one_pass_controls_and_eos(monkeypatch):
     calls = Counter()

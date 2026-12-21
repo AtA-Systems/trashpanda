@@ -4,6 +4,8 @@ from scripts.s18b_system import ARMS, SEEDS, System, count, field_loss
 from scripts.s18b_prepare import prepare
 from scripts.s18b_noise import fit_noise, fold
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture(scope='module')
 def fixture():

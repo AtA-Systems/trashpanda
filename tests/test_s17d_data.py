@@ -7,6 +7,8 @@ import pytest
 from scripts import s17d_data as data
 from scripts import s17vc_text as text
 
+pytestmark = pytest.mark.unit
+
 
 def _check(example, held=None):
     facts, query, frame = example

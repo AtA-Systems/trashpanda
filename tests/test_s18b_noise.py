@@ -6,6 +6,8 @@ import torch
 
 from scripts.s18b_noise import corrupt, fit_noise, fold
 
+pytestmark = pytest.mark.unit
+
 
 GROUPS = ['0', '5', '3', '0']
 TRAINED = {0: {'5', '3'}, 1: {'0', '3'}, 2: {'0', '5'}}

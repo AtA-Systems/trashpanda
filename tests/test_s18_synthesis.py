@@ -4,6 +4,8 @@ from collections import Counter
 import pytest
 from scripts import s18_synthesis as gen
 
+pytestmark = pytest.mark.unit
+
 
 @pytest.mark.parametrize('lang', ['en','es'])
 def test_bank_and_prompt(lang):

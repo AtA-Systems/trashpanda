@@ -9,6 +9,8 @@ from tokenizers import Tokenizer, models
 from scripts import s18z_report as r
 from scripts.s18x_eval import evaluate
 
+pytestmark = pytest.mark.acceptance
+
 
 def _tokenizer():
     return Tokenizer(models.WordLevel({str(i):i for i in range(768)}))

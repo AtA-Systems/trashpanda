@@ -6,6 +6,8 @@ import torch
 
 from scripts import train_s18z as z
 
+pytestmark = pytest.mark.acceptance
+
 
 def test_work_budget_and_windows():
     torch.set_num_threads(1)

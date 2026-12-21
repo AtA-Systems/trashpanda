@@ -11,6 +11,8 @@ from scripts.s18b2_alloc import pools as prior_candidates
 from scripts.s18x_data import allocation as allocate_18x
 from scripts.s18y_alloc import allocate
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture(scope='module')
 def portable_pack():

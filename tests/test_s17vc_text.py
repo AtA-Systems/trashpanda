@@ -6,6 +6,8 @@ import pytest
 from scripts.s17vc_text import COLORS, OBJECTS, ROOMS, answer, render, vocab
 from trashpanda.cognition.language import Tokenizer
 
+pytestmark = pytest.mark.unit
+
 
 def test_inventory():
     assert (len(OBJECTS), len(COLORS), len(ROOMS)) == (128, 8, 8)

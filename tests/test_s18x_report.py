@@ -5,6 +5,8 @@ import pytest
 
 from scripts.s18x_report import ARMS, SEEDS, LANGS, TASKS, PANELS, KINDS, effect, summary
 
+pytestmark = pytest.mark.acceptance
+
 
 def test_effect_requires_signs_and_retention():
     d=np.ones((3,2,5,32))

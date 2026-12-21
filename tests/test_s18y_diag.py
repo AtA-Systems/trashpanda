@@ -5,9 +5,13 @@ from importlib.util import find_spec
 import re
 import unicodedata
 
+import pytest
+
 from scripts.s18x_train1 import FRAMES as T1
 from scripts.s18x_train2 import FRAMES as T2
 from scripts.s18y_diag import FRAMES, NOVEL
+
+pytestmark = pytest.mark.unit
 
 
 # Only these two review edits affect first frames. Import training sources

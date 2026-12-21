@@ -6,6 +6,10 @@ import sys
 import tempfile
 import unittest
 
+import pytest
+
+pytestmark = pytest.mark.acceptance
+
 SCRIPT = Path(__file__).resolve().parents[1] / 'scripts' / 's17a_summary.py'
 sys.path.insert(0, str(SCRIPT.parent))
 try:

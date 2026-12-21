@@ -1,7 +1,11 @@
+import pytest
+
 from scripts.s18z_reviewed import banks, signature, prior
 from scripts.s18x_data import annotated, ROLES
 from scripts.s18y_data import render
 from scripts.s18b2_alloc import NAMES, ITEMS, PLACES, WORDS, key
+
+pytestmark = pytest.mark.acceptance
 
 
 def test_reviewed_bank_and_roles():

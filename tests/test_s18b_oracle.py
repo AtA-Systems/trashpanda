@@ -1,4 +1,8 @@
+import pytest
+
 from scripts.s18b_oracle import graph, bank, resolve
+
+pytestmark = pytest.mark.acceptance
 
 
 def test_every_dev_bag_projection_agrees_with_bank():

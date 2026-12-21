@@ -11,6 +11,8 @@ import torch
 from scripts import train_s18x as baseline
 from scripts import train_s18y as worker
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture
 def train(monkeypatch):

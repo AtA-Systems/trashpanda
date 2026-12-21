@@ -5,6 +5,8 @@ import pytest
 
 from scripts import s17b_data as wire, s17b2_data as data
 
+pytestmark = pytest.mark.acceptance
+
 
 def check_lengths(names, count, lengths):
     assert len(names) == len(set(names)) == count

@@ -6,6 +6,8 @@ import pytest
 from scripts import s17vc_data as data
 from trashpanda.cognition.tasks import execute
 
+pytestmark = pytest.mark.unit
+
 
 def _check_pair(pair, index):
     (facts, first, frame), (same, second, other_frame) = pair

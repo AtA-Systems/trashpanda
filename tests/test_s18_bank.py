@@ -9,6 +9,8 @@ import pytest
 from scripts import s18_bank as bank
 from scripts import s18_frames as f
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture(scope='module')
 def rows():

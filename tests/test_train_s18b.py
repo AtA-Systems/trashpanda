@@ -1,7 +1,10 @@
+import pytest
 import torch
 from scripts.train_s18b import (ARMS, CAL_COST, COST, MATCHES, STEPS, Trial, prefix,
                                  rehearse, sdpa_kernel, SDPBackend, weights)
 from scripts.s18b_prepare import prepare, training_batch
+
+pytestmark = pytest.mark.acceptance
 
 
 def test_timing_replay_and_accounting():

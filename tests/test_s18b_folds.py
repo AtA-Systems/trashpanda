@@ -8,6 +8,8 @@ from scripts.s18b_noise import fold
 from scripts.s18b_prepare import LANGS, prepare
 from scripts.s18b_system import SEEDS, System
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture(scope='module')
 def tiny():

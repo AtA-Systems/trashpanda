@@ -5,6 +5,8 @@ import torch
 from scripts.s18b2_model import Encoder, loss
 from scripts.s18b2_route import POLARITY, route
 
+pytestmark = pytest.mark.acceptance
+
 
 def fixture(query):
     tokens = torch.tensor([[1, 13, 23, 2, 0], [1, 34, 45, 53, 2]])

@@ -11,6 +11,8 @@ from scripts.s17b_data import (
     ALPHABET, KNOWN, LANGS, NAME_CHARS, STEPS, batch, inverse, pairs, render, slots, splits,
 )
 
+pytestmark = pytest.mark.acceptance
+
 
 def digest(obj):
     return sha256(json.dumps(obj, ensure_ascii=False).encode()).hexdigest()

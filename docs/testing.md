@@ -31,3 +31,19 @@ make this a non-vacuous mechanics test, not an accuracy result. Memory fault
 tests cover transaction rollback, index rebuild rollback and malformed replay
 references. All of these retain the existing `unit` CI marker; no separate
 workflow or verifier is introduced.
+
+## Independent scaling and bilingual reading
+
+The series 16–18 CPU fixtures use the existing unit and acceptance markers.
+Run them without allocating a GPU, downloading corpora or preparing checkpoints:
+
+```sh
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m pytest -q -rs -m 'unit or acceptance' tests/test_s1[678]*.py tests/test_read_s17d.py tests/test_train_s18*.py tests/test_bench_s18z.py
+```
+
+On a clean checkout, optional integration cases in `test_s18b2_parity.py`,
+`test_s18y_alloc.py` and `test_s18z_data.py` skip without the verified 18B v2
+pack. `test_s18_human.py` skips the pinned external-data check without the
+inputs and PyArrow. Do not fetch those inputs for routine CI. Test fixtures
+are not training runs. [Check reported measurements](research/reproduce.md)
+separately.

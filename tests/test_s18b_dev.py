@@ -3,6 +3,8 @@ import torch
 from scripts.s18b_dev import canonical, panel, predict, System, SEEDS, Tokenizer
 from scripts.s18b_prepare import prepare, training_batch
 
+pytestmark = pytest.mark.acceptance
+
 
 def test_restricted_is_unordered_and_no_confirmation(tmp_path):
     with pytest.raises(ValueError):

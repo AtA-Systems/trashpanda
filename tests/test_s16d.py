@@ -5,6 +5,8 @@ import pytest
 pytest.importorskip('torch')
 from trashpanda.cognition.interfaces import Decoded
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture
 def s16d(monkeypatch):

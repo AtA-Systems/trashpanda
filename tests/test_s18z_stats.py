@@ -5,6 +5,8 @@ import pytest
 
 from scripts import s18z_stats as stats
 
+pytestmark = pytest.mark.unit
+
 
 def test_paired_intervals_and_omissions():
     uh = np.zeros(stats.SHAPE)

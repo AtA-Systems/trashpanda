@@ -13,6 +13,8 @@ from trashpanda.cognition.language import Anchor, TextDecoder, TextEncoder, Toke
 from trashpanda.cognition.model import Core
 from trashpanda.cognition.training import pad_fields
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture
 def evaluation(monkeypatch):

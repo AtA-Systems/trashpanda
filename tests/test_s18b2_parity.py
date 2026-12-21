@@ -3,7 +3,10 @@ import pytest
 
 from scripts import s18b2_parity as parity
 
-pytestmark = pytest.mark.skipif(not parity.STREAM.is_file(), reason='requires prepared v2 stream')
+pytestmark = [
+    pytest.mark.acceptance,
+    pytest.mark.skipif(not parity.STREAM.is_file(), reason='requires prepared v2 stream'),
+]
 
 
 @pytest.fixture(scope='module')

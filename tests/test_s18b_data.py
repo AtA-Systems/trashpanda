@@ -8,6 +8,8 @@ import pytest
 from scripts import s18_bank, s18_frames as f
 from scripts.s18b_data import batch, resolve
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture(scope='module')
 def rows():

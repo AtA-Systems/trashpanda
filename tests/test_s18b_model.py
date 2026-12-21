@@ -6,6 +6,8 @@ from torch.nn import functional as F
 from scripts.s18b_model import Core, Decoder, Encoder
 from trashpanda.cognition.interfaces import Slots
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture(autouse=True)
 def seed():

@@ -1,3 +1,4 @@
+import pytest
 import torch
 from torch import nn
 from torch.nn import functional as F
@@ -6,6 +7,8 @@ from scripts.s18b_prepare import BOS, EOS
 from scripts.s18b_schema import SEEDS
 from scripts.s18b_system import System
 from scripts.s18x_eval import evaluate
+
+pytestmark = pytest.mark.acceptance
 
 
 def fixture():

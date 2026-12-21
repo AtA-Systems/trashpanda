@@ -6,6 +6,8 @@ import pytest
 
 from scripts import s18b2_power as power
 
+pytestmark = pytest.mark.unit
+
 
 def test_resampling_keeps_family_sizes_and_pairs():
     weights = power.bootstrap_weights(2000)

@@ -9,6 +9,8 @@ from scripts.s18b2_model import Encoder
 from scripts.s18z_graph import Fit, Reader, SHAPES, predict
 from scripts.train_s18x import NAMES, objective
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture(autouse=True, scope='module')
 def one_thread():

@@ -1,8 +1,12 @@
 from collections import Counter
 
+import pytest
+
 from scripts.s18_frames import SENSES
 from scripts.s18b_data import batch, resolve
 from scripts.s18b_ground import grounded
+
+pytestmark = pytest.mark.unit
 
 
 WORDS = ('book', 'study', 'cocina', 'banco')

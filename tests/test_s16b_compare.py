@@ -6,6 +6,8 @@ import sys
 
 import pytest
 
+pytestmark = pytest.mark.acceptance
+
 
 SCRIPT = Path(__file__).resolve().parents[1] / 'scripts' / 's16b_compare.py'
 

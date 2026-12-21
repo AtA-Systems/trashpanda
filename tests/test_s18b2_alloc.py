@@ -1,4 +1,8 @@
+import pytest
+
 from scripts.s18b2_alloc import TASKS, WORDS, pools, edges, pilot_worlds
+
+pytestmark = pytest.mark.unit
 
 
 def test_disjoint_edge_pools():

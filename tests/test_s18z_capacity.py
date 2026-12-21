@@ -5,6 +5,8 @@ import pytest
 
 from scripts.s18z_capacity import NAMES, PLACES, activity, edges, key, reserve
 
+pytestmark = pytest.mark.unit
+
 
 def test_support_is_distinct_and_not_exhausted():
     deck = [key('book', group) for group in combinations(NAMES[:7], 4)]

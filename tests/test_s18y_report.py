@@ -1,10 +1,13 @@
 from itertools import product
 import json
 
+import pytest
 import numpy as np
 
 from scripts.s18y_report import (DIAG, KINDS, LANGS, PANELS, SEEDS, TASKS,
                                  VERSIONS, contrast, summary)
+
+pytestmark = pytest.mark.acceptance
 
 
 def test_primary_excludes_unchanged_families():

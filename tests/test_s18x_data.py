@@ -5,6 +5,8 @@ from scripts.s18x_data import TASKS, LANGS, example, realize, annotated, ROLES, 
 from scripts.s18x_prepare import TRAIN, HELD, tensorize, blank
 from scripts.s18b2_alloc import pilot_worlds
 
+pytestmark = pytest.mark.unit
+
 
 def test_all_final_frame_bindings():
     worlds=pilot_worlds(set(),2)

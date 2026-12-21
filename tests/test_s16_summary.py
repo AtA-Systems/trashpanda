@@ -8,6 +8,8 @@ import pytest
 
 from scripts import s16_summary
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture
 def frozen():

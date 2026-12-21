@@ -8,6 +8,8 @@ import pytest
 
 from scripts import s18_human as human
 
+pytestmark = pytest.mark.acceptance
+
 
 def row(key):
     return dict(id=str(key), source='wikipedia', question='¿Dónde?', context='📚 café',

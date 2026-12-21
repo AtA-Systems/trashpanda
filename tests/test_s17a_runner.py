@@ -1,6 +1,8 @@
 from pathlib import Path
 import pytest
 
+pytestmark = pytest.mark.acceptance
+
 torch = pytest.importorskip('torch')
 
 

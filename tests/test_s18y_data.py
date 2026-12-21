@@ -1,10 +1,14 @@
 from collections import Counter
 from itertools import islice
 
+import pytest
+
 from scripts.s18b2_alloc import key, NAMES, ITEMS, PLACES, WORDS, TASKS
 from scripts.s18x_data import annotated, ROLES
 from scripts.s18x_reviewed import TRAIN
 from scripts.s18y_data import graphs, render, stream, STREAMS
+
+pytestmark = pytest.mark.unit
 
 
 def world(k):

@@ -2,6 +2,8 @@ from collections import Counter
 import pytest
 from scripts.s18b2_pilot import pair, decision, SEEDS, TASKS, pilot_worlds
 
+pytestmark = pytest.mark.unit
+
 
 def test_all_pilot_graphs_are_contrasts():
     for task,worlds in pilot_worlds(set()).items():

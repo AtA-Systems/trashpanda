@@ -11,6 +11,8 @@ from trashpanda.cognition.config import resolve
 from trashpanda.cognition.interfaces import Decoded, Slots
 from trashpanda.cognition.language import Anchor, TextDecoder, TextEncoder, Tokenizer
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture
 def evaluation(monkeypatch):

@@ -6,6 +6,8 @@ torch = pytest.importorskip('torch')
 from scripts import s17d_data as data, s17d_text as text, s17vc_text as vc
 from trashpanda.cognition.language import TextDecoder, Tokenizer
 
+pytestmark = pytest.mark.unit
+
 
 def example(obj=0, frame=0):
     return ((obj, 0, 0), (1, 1, 2), (88, 2, 3)), (obj, 0), frame

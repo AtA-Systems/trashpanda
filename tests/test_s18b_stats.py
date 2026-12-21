@@ -5,6 +5,8 @@ import pytest
 
 from scripts.s18b_stats import summarize
 
+pytestmark = pytest.mark.unit
+
 
 def bank():
     for arm, seed, src, dst, family, kind, world, order in product(

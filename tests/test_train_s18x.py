@@ -3,6 +3,8 @@ import torch
 
 from scripts import train_s18x as worker
 
+pytestmark = pytest.mark.acceptance
+
 
 def mock_train():
     stream = {}

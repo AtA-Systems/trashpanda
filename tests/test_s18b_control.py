@@ -3,6 +3,8 @@ import torch
 
 from scripts.s18b_control import Shortcut, make_control
 
+pytestmark = pytest.mark.acceptance
+
 
 @pytest.fixture(scope='module', autouse=True)
 def cpu():

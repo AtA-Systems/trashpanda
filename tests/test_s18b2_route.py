@@ -5,6 +5,8 @@ import torch.nn.functional as F
 
 from scripts.s18b2_route import check_one_hot, field_mask, hard_ids, mask_links, route
 
+pytestmark = pytest.mark.unit
+
 C, PLUS, NEG = 40, 2, 3
 A, B, D, X, Y, RED, BLUE, R, S = range(4, 13)
 AT, GIVE, SENSE, STUDY, COOK, OLDER, YOUNGER, DO, NOTE, CONTEXT = range(13, 23)

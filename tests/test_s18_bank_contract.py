@@ -9,6 +9,8 @@ import pytest
 
 from scripts.s18_bank import build
 
+pytestmark = pytest.mark.acceptance
+
 
 LANGS = ("en", "es")
 FAMILIES = ("polarity", "roles", "pos", "sense", "combined")

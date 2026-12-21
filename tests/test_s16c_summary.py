@@ -7,6 +7,8 @@ import sys
 
 import pytest
 
+pytestmark = pytest.mark.acceptance
+
 SCRIPT = Path(__file__).resolve().parents[1] / 'scripts' / 's16c_summary.py'
 SYMBOLS = [f'{k}{i}' for k in 'ev' for i in range(8)]
 TASKS = ('one', 'early', 'late', 'variables')

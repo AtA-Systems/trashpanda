@@ -7,6 +7,8 @@ import torch
 from scripts import s18z_check as check
 from scripts.bench_s18z import Direct
 
+pytestmark = pytest.mark.acceptance
+
 
 def _panel(keys):
     n = 2 * len(keys)

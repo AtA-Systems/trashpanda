@@ -1,8 +1,11 @@
+import pytest
 import torch
 from torch.nn.attention import SDPBackend, sdpa_kernel
 from scripts.bench_s18z import Direct, Group, COUNTS, SEEDS, SHAPES, dummy, finite, parity, stack
 from scripts.s18b2_model import Encoder
 from scripts.train_s18x import objective, NAMES
+
+pytestmark = pytest.mark.acceptance
 
 
 def test_reference():
