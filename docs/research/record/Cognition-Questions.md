@@ -2,6 +2,15 @@
 
 [Historical context](../history.md) · [Current brief](../../start-here.md)
 
+## MS5 · Design questions
+
+| ID | Question | Next decision |
+|---|---|---|
+| COG-RQ-019 | Can independently trained reading, reasoning, knowledge and conversation cores reuse one frozen set of bilingual language components? | [MS5 handoff](../ms5.md) · [Decision 040](COG-J-040.md). Identify representable distinctions and answer types before comparing literal swaps with a redesigned contract. |
+| COG-RQ-018 | How much linguistic experience does an independent reader need? | [18Z follow-up](COG-J-038.md) · [Deferred through MS4](COG-J-039.md). Reconsider [natural, synthetic and combined education](../language-acquisition.md) against concrete MS5 requirements. Separate word exposure from novel constructions. |
+
+## Earlier reviews
+
 **MS2 review:** [Journal 032](COG-J-032.md) · [MS2 results](COG-MS-002-Results.md). Successful single swaps demonstrated; reliable repeated manufacture remains open. Deferred triggers below remain in effect.
 
 **At the M1 → M2 review:** start with interface fidelity. Keep 10E and memory on record rather than making them prerequisites. These are questions, not assigned work. Search by permanent ID and link any new evidence or counterargument in [Discussions](https://github.com/AtA-Systems/trashpanda/discussions/85).
@@ -34,7 +43,6 @@
 | COG-RQ-015 | Does a learned traversal operation transfer beyond training depth? | [13B2](COG-EXP-013B2.md) showed a three-hop drop, but graph size and prefix changed too. Defer until longer reasoning is a milestone requirement or integration fails by depth. Then isolate size, occupied positions, depth and supervision before changing recurrence. [016](COG-J-016.md) |
 | COG-RQ-016 | Does separately trained S need more distinct training examples than M+, or more passes over the same examples? | [Experiment 14](COG-EXP-014.md) (COG-RQ-013) matches presentations or compute, not data diversity. Not needed for the M2 integration decision. Still deferred after M2 review; revisit when the trade-off would affect resource choices. Vary distinct worlds and repetitions, control schedule effects and measure compute to common quality across seeds. [Discussion #103](https://github.com/AtA-Systems/trashpanda/discussions/103) |
 | COG-RQ-017 | Why do encoder errors concentrate in one latent row? | [Mechanism note](../../../historical/docs/experiments/cognition-localized-slot-failure.md) · [Journal 032](COG-J-032.md). Payload causality is not optimizer causality. Defer until bounded training still leaves costly failures or scaling changes their frequency. |
-| COG-RQ-018 | How much linguistic experience does an independent reader need? | [18Z follow-up](COG-J-038.md) · [Deferred after review](COG-J-039.md). Revisit [natural, synthetic and combined education](../language-acquisition.md) after MS4. Separate word exposure from novel constructions. |
 
 ## Unexplored — candidates, not commitments
 

@@ -6,7 +6,7 @@ export default {
     {type: 'category', label: 'Research', collapsed: false, items: [
       'research/understand', 'research/architecture', 'research/findings',
       'research/experiments', 'research/reproduce', 'research/journal',
-      'research/publications', 'research/roadmap', 'research/contribute',
+      'research/publications', 'research/roadmap', 'research/ms5', 'research/contribute',
       'research/history',
       {type: 'category', label: 'Related work', items: [
         'literature/README', 'literature/compositional-generalization',

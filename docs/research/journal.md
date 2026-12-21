@@ -2,6 +2,7 @@
 
 Newest decision first. Entries preserve what we knew at the time, including failed controls and superseded plans. [Questions](record/Cognition-Questions.md) · [Findings](findings.md) · [Experiments](experiments.md)
 
+- [Journal 040 · Accept the bounded reader and ask what survives a core swap](record/COG-J-040.md)
 - [Journal 039 · Defer broad language acquisition, keep independent reading in scope](record/COG-J-039.md)
 - [Journal 038 · What language experience did the readers actually have?](record/COG-J-038.md)
 - [Journal 037 · Width helped at selection; the smaller reader led at equal work](record/COG-J-037.md)

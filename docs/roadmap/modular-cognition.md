@@ -4,7 +4,7 @@
 
 These design notes preserve the proposed sequence. See the [study catalogue](../research/experiments.md) for execution status and [findings](../research/findings.md) for outcomes.
 
-MS1–MS3 are complete within their tested scope. MS4 is in progress. This roadmap does not change earlier results, freeze an experiment protocol or authorize a run.
+MS1–MS3 are complete within their tested scope. [MS4 was accepted within a narrower scope](../research/record/COG-MS-004-Results.md). [MS5 is in design](../research/ms5.md). See the [current roadmap](../research/roadmap.md). This roadmap does not change earlier results, freeze an experiment protocol or authorize a run.
 
 ## MS1 and MS2: working prototype and bilingual integration
 
@@ -37,6 +37,8 @@ In a future study, vary the number and variety of constructions while keeping th
 
 ## MS4: first useful model — bilingual reading comprehension
 
+**Original objective, retained for comparison.** The 21 December 2026 [decision](../research/record/COG-J-040.md) accepts the bounded demonstration for progression, not the independent reading requirement below. The investigations listed here describe the earlier plan; see [reported studies](../research/experiments.md) for outcomes.
+
 **Adopted baseline: Bridge** (2,524,362 parameters). Use separate 128-wide English and Spanish encoders, the original shared MS2 reasoning core (width 256), and separate 64-wide English and Spanish decoders. Retain all three parent systems for comparisons.
 
 Build an interactive reader. A person supplies a passage and asks a question in ordinary English or Spanish without having to learn a template. One shared reasoning core answers from the passage or indicates that the passage does not give enough information. The installed decoder determines the answer language, not the input language.
@@ -68,4 +70,4 @@ The [18 series](../experiments/cognition-18.md) starts by designing tests that d
 
 Retain the MS4 English and Spanish encoders and decoders. Train three additional cores independently: general reasoning, general knowledge and conversation. Install one core at a time and test whether it can use the existing language components without retraining them. Preserve the reading core as the reference. Automatic routing and simultaneous use of multiple cores are separate questions.
 
-During MS3 and MS4, document the interface and keep task-specific answer choices out of the language-component contract. Compatibility with future cores is a hypothesis for MS5, not a claim about the reading model.
+The original design called for avoiding task-specific answer choices. In practice 17D emits only ten answer codes. [MS5 design](../research/ms5.md) therefore separates compatibility with the original language components from compatibility after redesign. Neither has been established for the three additional cores.

@@ -1,6 +1,8 @@
 # How should an independent reader learn a language?
 
-**COG-RQ-018 · Deferred until after MS4 · 21 December 2026**
+**COG-RQ-018 · Eligible for MS5 design review · 21 December 2026**
+
+[MS4 has since been accepted within a restricted domain](record/COG-J-040.md). The original rationale below explains the deferral. [MS5](ms5.md) reopens the design question without selecting a training programme.
 
 [Decision 039](record/COG-J-039.md) · [Original question](record/COG-J-038.md) · [Complete Antigravity reviews](language-reviews.md) · [18Z counts](evidence/18z.md)
 
