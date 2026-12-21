@@ -2,13 +2,21 @@
 
 **Question:** How little model can we run without giving up the capabilities a person actually uses? We test that through modular cognition. The stages below describe research questions, not a release schedule.
 
+**Current stage · [MS5: interchangeable cores](ms5.md)** · 21 December 2026. The first design question is whether existing encoders and decoders can carry what a second core needs. A more general language encoder is a working hypothesis, not a decision to start pretraining.
+
 | Stage | What counts | Evidence boundary |
 | --- | --- | --- |
 | MS1 · Prototype | Make the pieces work together and compare with a causal LM. | [Demonstrated](record/COG-MS-001-Results.md); [comparison](record/COG-MS-001-Comparison.md) did not isolate a general advantage. |
 | MS2 · Bilingual integration | Fit English and Spanish interfaces to a shared core and demonstrate individual swaps. | [Demonstrated within scope](record/COG-MS-002-Results.md). Reliable first attempts remain open. |
 | MS3 · Independent scaling | Vary one component at a time, control for refit variation, then test the assembled system. | [Demonstrated in 16A–D](record/COG-J-033.md). Bridge met the composition rule without joint retraining, not an independent reliability test. |
-| MS4 · Reading | Give the same passage and question to a reader, choose the answer language independently and test unsupported questions. | **Open.** [17](record/COG-J-034.md) and [18](record/COG-J-037.md) expose a wording gap. Require changed evidence, independent writers and all four directions. [Broader language acquisition](language-acquisition.md) is deferred until after MS4. |
-| MS5 · Core interchange | Hold the language components fixed and try different reasoning cores. | A common interface doesn't guarantee common semantics. Test each pairing before considering routing. |
+| MS4 · Bilingual reading | Assemble an interactive reader with separately trained components and switch answer language without rerunning the core. | [Accepted within a restricted domain](record/COG-MS-004-Results.md). This narrows the original goal. [Independent natural reading](record/COG-EXP-017E.md) remains unverified. |
+| MS5 · Core interchange | Retain reading and independently install reasoning, knowledge and conversation cores, one at a time, behind fixed English and Spanish language components. | **[Design stage](ms5.md)**. Test literal reuse separately from reuse after a shared interface redesign. No new core has qualified. |
+
+## What comes next
+
+1. Compare what [17D](record/COG-EXP-017D.md) and [18B](record/COG-EXP-018B.md) can express on both sides of the core. Find a reading and reasoning pair where swapping the operation matters.
+2. Decide whether to retain the existing language components or propose a new generation. The [language education alternatives](language-acquisition.md) are available for review now that the [MS4 decision](record/COG-J-040.md) is recorded. The [18Z results](record/COG-EXP-018Z.md) do not select a training source.
+3. Establish reuse for each additional core separately. Automatic routing and multiple cores working together are not MS5 requirements. See the [handoff](ms5.md#start-the-next-session-here) before designing a study.
 
 The [MS2 planning snapshot](record/Cognition-Roadmap.md) and [deferred questions](record/Cognition-Questions.md) record why earlier choices were made. For the original [MS3–MS5 design notes](../roadmap/modular-cognition.md) and [current findings](findings.md), distinguish proposals from results; see the [brief](../start-here.md) for the publication boundary.
 

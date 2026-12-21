@@ -20,7 +20,7 @@
 - **Two predicted improvements failed.** Enforcing token links in [18X](record/COG-EXP-018X.md) and adding worlds at fixed exposure in [18Y](record/COG-EXP-018Y.md) both hurt their primary locked contrasts. These studies have different banks and denominators. [Decision](record/COG-J-036.md).
 - **Capacity and compute give different answers.** The [18Z benchmark](record/COG-EXP-018ZB.md) measured speed, not quality. At validation-selected checkpoints [18Z](record/COG-EXP-018Z.md) improved paired fact extraction from 32.34% to 37.76% with width. Small led at equal counted work. [Decision](record/COG-J-037.md) · [Check the counts](evidence/18z.md).
 
-The reading pilots were synthetic. English and Spanish agreement can conceal a wrong answer. No score here substitutes for independent writers, human meaning judgments or a fresh confirmation test. Whether the main limit is capacity, linguistic experience or the interface [remains open](record/COG-J-038.md).
+We [accepted the bounded reader for progression](record/COG-MS-004-Results.md) to [MS5](ms5.md). That decision adds no new measurements. The reading pilots were synthetic. English and Spanish agreement can conceal a wrong answer. No score here substitutes for independent writers, human meaning judgments or a fresh confirmation test. Whether the main limit is capacity, linguistic experience or the interface [remains open](record/COG-J-038.md).
 
 ## What hasn't been measured
 
