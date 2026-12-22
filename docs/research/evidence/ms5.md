@@ -2,7 +2,7 @@
 
 [Scope](../ms5.md) · [Question register](../record/Cognition-Questions.md) · [Decisions](../journal.md)
 
-Each report records the frozen source hashes, resource limits, actual hardware and reproduction boundary. An aggregate check is not an inference replay. No new reasoning core has been fitted.
+Each report records the frozen source hashes, resource limits, actual hardware and reproduction boundary. An aggregate check is not an inference replay. MS5D fitted reasoning cores. MS5E.0 and E.0b check language boundaries without a tool core.
 
 | Study | Protocol and code | Measurements and checks |
 |---|---|---|
@@ -17,6 +17,8 @@ Each report records the frozen source hashes, resource limits, actual hardware a
 | [019C3](../record/COG-EXP-019C3.md) | [A](../../experiments/cognition-ms5c3-probe.md) · [B/C](../../experiments/cognition-ms5c3.md) · [Panels](../../../scripts/ms5c3_data.py) · [Resampling](../../../scripts/ms5c3_balance.py) · [Trainer](../../../scripts/train_ms5c3.py) | [Report](../../../reports/cognition/ms5c3.md) · [Probe](../../../reports/cognition/ms5c3-probe.json) · [Masks](../../../reports/cognition/ms5c3.json) · [Tables](../../../scripts/ms5c3_tables.py) |
 | [019D](../record/COG-EXP-019D.md) | [Design](../../experiments/cognition-ms5d.md) · [Preflight](../../experiments/cognition-ms5d-preflight.md) · [Execution](../../experiments/cognition-ms5d-run.md) · [Trainer](../../../scripts/train_ms5d.py) · [Swap](../../../scripts/ms5d_eval.py) | [Report](../../../reports/cognition/ms5d.md) · [Observations](../../../reports/cognition/ms5d.json) · [Custody](../../../reports/cognition/ms5d-run.json) · [Verifier](../../../scripts/ms5d_report.py) |
 | [019C4](../record/COG-EXP-019C4.md) | [Option A](../../experiments/cognition-ms5c4.md) · [Panel](../../../scripts/ms5c4_data.py) · [Readout](../../../scripts/ms5c4_eval.py) | [Report](../../../reports/cognition/ms5c4.md) · [Masks](../../../reports/cognition/ms5c4.json) · [Verifier](../../../scripts/ms5c4_report.py) · [Tests](../../../tests/test_ms5c4.py) |
+| [019E0](../record/COG-EXP-019E0.md) | [Protocol](../../experiments/cognition-ms5e0.md) · [Runner](../../../scripts/ms5e0.py) · [Tests](../../../tests/test_ms5e0.py) | [Report](../../../reports/cognition/ms5e0.md) · [Fields](../../../reports/cognition/ms5e0.json) · [Review](../../../reports/cognition/ms5e0-review.md) · [Recombination](../../../scripts/ms5e0_review.py) · [Replay data](../../../reports/cognition/ms5e0-review.json) |
+| [019E0B](../record/COG-EXP-019E0B.md) | [Protocol](../../experiments/cognition-ms5e0b.md) · [Runner](../../../scripts/ms5e0b.py) · [Tests](../../../tests/test_ms5e0b.py) | [Report](../../../reports/cognition/ms5e0b.md) · [Fields and counts](../../../reports/cognition/ms5e0b.json) |
 
 **MS5C.4 inventory (no scoring):** [Frozen identity and group audit](../../../reports/cognition/ms5c4-inventory.md) · [Counts](../../../reports/cognition/ms5c4-inventory.json) · [Code](../../../scripts/ms5c4_inventory.py) · [Tests](../../../tests/test_ms5c4_inventory.py).
 
@@ -32,4 +34,7 @@ uv run --no-sync python -B -m scripts.verify_ms5b2b reports/cognition/ms5b2b.jso
 uv run --no-sync python -B -m scripts.ms5c1_report verify reports/cognition/ms5c1.json
 uv run --no-sync python -B -m scripts.ms5c2_tables reports/cognition/ms5c2.json
 uv run --no-sync python -B -m scripts.ms5d_report verify reports/cognition/ms5d.json
+uv run --no-sync python -B -m scripts.ms5e0 verify reports/cognition/ms5e0.json
+uv run --no-sync python -B -m scripts.ms5e0_review reports/cognition/ms5e0.json reports/cognition/ms5e0-review.json
+uv run --no-sync python -B -m scripts.ms5e0b verify reports/cognition/ms5e0b.json
 ```

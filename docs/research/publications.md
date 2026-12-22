@@ -4,6 +4,8 @@
 
 No manuscript accompanies this release. Cite a specific [experiment](experiments.md), its evidence revision and the [milestone decision](record/COG-J-032.md) rather than implying peer review. For new papers, record authors, title, version, date, venue or preprint server, DOI or canonical URL, and the exact studies and code used. Include a local copy only when redistribution is permitted.
 
+[When a second fact appears](../../reports/cognition/ms5e0-review.md) records a paper candidate on unsupported location facts and the limits of answer-only evaluation.
+
 [Potential papers from experimental results](findings.md#potential-papers) tracks questions to revisit, not manuscripts or peer-reviewed claims.
 
 ## Writing by Trevor Grant

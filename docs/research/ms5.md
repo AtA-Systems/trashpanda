@@ -63,6 +63,6 @@ Start with **reading versus one reasoning operation**, not four new training pro
 
 ## Start the next session here
 
-Review [MS5D](../../reports/cognition/ms5d.md) and [decision 053](record/COG-J-053.md). The 22 standalone groups and both 320-group swap splits are spent. Preserve the qualified readers, selected reasoning cores and frozen partners. Next, propose a feasibility audit for one known read-only tool. Distinguish a new shared runtime from the original one-pass interface. No further training is authorized.
+Preserve [MS5D](../../reports/cognition/ms5d.md) and its locked components. The 22 standalone comparison groups and both 320-group swap splits are spent. Read [E.0](../../reports/cognition/ms5e0.md), the [hallucination review](../../reports/cognition/ms5e0-review.md) and [E.0b](../../reports/cognition/ms5e0b.md). Both sets of 16 diagnostic location keys are retired. [Decision 055](record/COG-J-055.md) supports proposing MS5E.1: a shared bounded runtime with a question-only path, genuine paired statements and six-fact controls that separate mention from evidence. Do not claim singleton reliability or silently repair inputs. No runtime change or tool training has been authorized.
 
 Follow the [contribution process](contribute.md) before execution. Do not reopen spent panels, unseal confirmation data or resume completed allocations.

@@ -2,6 +2,8 @@
 
 Newest decision first. Entries preserve what we knew at the time, including failed controls and superseded plans. [Questions](record/Cognition-Questions.md) · [Findings](findings.md) · [Experiments](experiments.md)
 
+- [Journal 055 · Require evidence, not just a mentioned item](record/COG-J-055.md)
+- [Journal 054 · Separate an invented premise from a wrong answer](record/COG-J-054.md)
 - [Journal 053 · Accept the first reversible bilingual core swap](record/COG-J-053.md)
 - [Journal 052 · Accept the bilingual reading reference under Option A](record/COG-J-052.md)
 - [Journal 051 · Choose explicit equality for reader qualification](record/COG-J-051.md)

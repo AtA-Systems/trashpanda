@@ -44,6 +44,12 @@ We [accepted the bounded reader for progression](record/COG-MS-004-Results.md) t
 
 ## Potential papers
 
+### When a second fact appears
+
+**Paper candidate · 22 December 2026.** [MS5E.0](../../reports/cognition/ms5e0.md) found that the Spanish encoders could preserve the only stated location while inventing another. Exact extraction, answer accuracy and the need for external evidence diverged. A cyclic test missed all false room answers on one start; crossing the saved questions and passages exposed seven. The [review and research design](../../reports/cognition/ms5e0-review.md) preserves the error taxonomy, rival explanations, examples and replication controls. [Decision 054](record/COG-J-054.md) · [COG-RQ-024](record/Cognition-Questions.md). This is not evidence of a general Spanish-language deficit or observed tool misuse.
+
+**Follow-up:** [MS5E.0b](../../reports/cognition/ms5e0b.md) also found the error in English on one start. On positive Spanish singleton passages, 18002 had 0/128 exact grids but 2,048/2,048 correct symbolic lookups. All 71 well-typed inventions involved keys outside the 16 queried combinations. Report representation fidelity and query coverage alongside answer accuracy. Both tested orders and the six-fact support swaps passed on every language/start. [Decision 055](record/COG-J-055.md).
+
 ### Can explicit equality make a small reader more reliable on unfamiliar name pairs?
 
 **Revisit for mechanism controls · 22 December 2026.** In [MS5C.3](../../reports/cognition/ms5c3.md), adding explicit field-to-query matches improved all three starts. At 200k updates the reader solved 1,726/1,728 comparison pairs, versus 1,539 for the original and 1,544 for rebalanced practice. Only the equality readers met the late stability rule (3/3). The three starts shared 576 assignments. [Decision 051](record/COG-J-051.md) chose C for qualification, not deployment.

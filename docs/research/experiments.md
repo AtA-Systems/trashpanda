@@ -82,3 +82,5 @@ Start with [the two roads](understand.md) or [check the results offline](reprodu
 | [COG-EXP-019C3](record/COG-EXP-019C3.md) | Does rebalancing practice or exposing equality improve the reader? | Reported |
 | [COG-EXP-019C4](record/COG-EXP-019C4.md) | Can the locked equality readers qualify across all four bilingual routes? | Reported |
 | [COG-EXP-019D](record/COG-EXP-019D.md) | Can swapping only the core change a bilingual answer from direct reading to two-hop inference? | Reported |
+| [COG-EXP-019E0](record/COG-EXP-019E0.md) | Can a frozen bilingual interface support a structured location lookup? | Reported |
+| [COG-EXP-019E0B](record/COG-EXP-019E0B.md) | Can frozen encoders distinguish an item being mentioned from its location being supported? | Reported |
