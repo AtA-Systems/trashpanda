@@ -19,6 +19,7 @@ Each report records the frozen source hashes, resource limits, actual hardware a
 | [019C4](../record/COG-EXP-019C4.md) | [Option A](../../experiments/cognition-ms5c4.md) · [Panel](../../../scripts/ms5c4_data.py) · [Readout](../../../scripts/ms5c4_eval.py) | [Report](../../../reports/cognition/ms5c4.md) · [Masks](../../../reports/cognition/ms5c4.json) · [Verifier](../../../scripts/ms5c4_report.py) · [Tests](../../../tests/test_ms5c4.py) |
 | [019E0](../record/COG-EXP-019E0.md) | [Protocol](../../experiments/cognition-ms5e0.md) · [Runner](../../../scripts/ms5e0.py) · [Tests](../../../tests/test_ms5e0.py) | [Report](../../../reports/cognition/ms5e0.md) · [Fields](../../../reports/cognition/ms5e0.json) · [Review](../../../reports/cognition/ms5e0-review.md) · [Recombination](../../../scripts/ms5e0_review.py) · [Replay data](../../../reports/cognition/ms5e0-review.json) |
 | [019E0B](../record/COG-EXP-019E0B.md) | [Protocol](../../experiments/cognition-ms5e0b.md) · [Runner](../../../scripts/ms5e0b.py) · [Tests](../../../tests/test_ms5e0b.py) | [Report](../../../reports/cognition/ms5e0b.md) · [Fields and counts](../../../reports/cognition/ms5e0b.json) |
+| [019E1](../record/COG-EXP-019E1.md) | [Lock](../../experiments/cognition-ms5e1-run.md) · [Runtime](../../../src/trashpanda/cognition/lookup.py) · [Runner](../../../scripts/ms5e1.py) | [Report](../../../reports/cognition/ms5e1.md) · [Inventory](../../../reports/cognition/ms5e1-inventory.md) · [Replay](../../../scripts/ms5e1_report.py) · [Review](../../../reports/cognition/ms5e1-review.md) |
 
 **MS5C.4 inventory (no scoring):** [Frozen identity and group audit](../../../reports/cognition/ms5c4-inventory.md) · [Counts](../../../reports/cognition/ms5c4-inventory.json) · [Code](../../../scripts/ms5c4_inventory.py) · [Tests](../../../tests/test_ms5c4_inventory.py).
 
@@ -37,4 +38,5 @@ uv run --no-sync python -B -m scripts.ms5d_report verify reports/cognition/ms5d.
 uv run --no-sync python -B -m scripts.ms5e0 verify reports/cognition/ms5e0.json
 uv run --no-sync python -B -m scripts.ms5e0_review reports/cognition/ms5e0.json reports/cognition/ms5e0-review.json
 uv run --no-sync python -B -m scripts.ms5e0b verify reports/cognition/ms5e0b.json
+uv run --no-sync python -B -m scripts.ms5e1_report reports/cognition/ms5e1-traces.json.gz reports/cognition/ms5e1.json
 ```

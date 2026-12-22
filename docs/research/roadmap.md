@@ -15,7 +15,7 @@
 ## What comes next
 
 1. Preserve the [MS5D result](../../reports/cognition/ms5d.md) and locked components. Both comparison splits are spent.
-2. Use the [language audit](record/COG-J-055.md) to propose a shared runtime for one read-only tool. Separate mention from sufficient evidence. Keep the failed singleton tests visible.
+2. The [scripted lookup passed](record/COG-J-056.md). Resolve historical key reuse before designing tool training. Keep the failed singleton tests visible.
 3. Establish reuse for each additional core separately. Automatic routing and multiple cores working together are not MS5 requirements. See the [handoff](ms5.md#start-the-next-session-here) before designing a study.
 
 The [MS2 planning snapshot](record/Cognition-Roadmap.md) and [deferred questions](record/Cognition-Questions.md) record why earlier choices were made. For the original [MS3–MS5 design notes](../roadmap/modular-cognition.md) and [current findings](findings.md), distinguish proposals from results; see the [brief](../start-here.md) for the publication boundary.

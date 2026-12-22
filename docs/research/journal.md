@@ -2,6 +2,7 @@
 
 Newest decision first. Entries preserve what we knew at the time, including failed controls and superseded plans. [Questions](record/Cognition-Questions.md) · [Findings](findings.md) · [Experiments](experiments.md)
 
+- [Journal 056 · Separate runtime conformance from key novelty](record/COG-J-056.md)
 - [Journal 055 · Require evidence, not just a mentioned item](record/COG-J-055.md)
 - [Journal 054 · Separate an invented premise from a wrong answer](record/COG-J-054.md)
 - [Journal 053 · Accept the first reversible bilingual core swap](record/COG-J-053.md)

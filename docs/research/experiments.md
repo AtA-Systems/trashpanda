@@ -84,3 +84,4 @@ Start with [the two roads](understand.md) or [check the results offline](reprodu
 | [COG-EXP-019D](record/COG-EXP-019D.md) | Can swapping only the core change a bilingual answer from direct reading to two-hop inference? | Reported |
 | [COG-EXP-019E0](record/COG-EXP-019E0.md) | Can a frozen bilingual interface support a structured location lookup? | Reported |
 | [COG-EXP-019E0B](record/COG-EXP-019E0B.md) | Can frozen encoders distinguish an item being mentioned from its location being supported? | Reported |
+| [COG-EXP-019E1](record/COG-EXP-019E1.md) | Can a bounded lookup preserve both legacy endpoints and restore the reader exactly? | Reported |
