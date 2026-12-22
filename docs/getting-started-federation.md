@@ -1,5 +1,7 @@
 # Local federated training quickstart
 
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
 After installing the project and its test dependencies, run the complete
 synthetic fixture without a GPU, account, download or runtime network access:
 

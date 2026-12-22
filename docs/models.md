@@ -1,5 +1,7 @@
 # Supported models
 
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
 Trashpanda supports a small, explicit model catalogue. A model is supported
 only when its architecture adapter, tokenizer/data contract, checkpoint resume,
 evaluation, sampling, native Hugging Face export, and offline CPU test path are

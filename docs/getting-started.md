@@ -1,5 +1,7 @@
 # CPU quickstart
 
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
 [Executive summary](../README.md) · [Implementation details](implementation/README.md)
 
 This exercises the plumbing with a generated 32-token vocabulary. It is not a

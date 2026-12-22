@@ -1,5 +1,7 @@
 # Try the experimental latent core offline
 
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
 This is not the Qwen3 `cognitive-core` recipe. It connects separate English and
 Spanish encoders and decoders to a tokenizer-free recurrent transformer through
 masked, normalized tensors. It uses no downloaded model, network service or
@@ -9,13 +11,13 @@ language ability. See the [wire contract](implementation/cognition.md) and the
 
 ```sh
 uv run trashpanda cognition show-config --recipe latent-core-tiny
-uv run trashpanda cognition prepare --recipe latent-core-tiny --output work/data
-uv run trashpanda cognition train --recipe latent-core-tiny --data work/data --output work/train --max-updates 2
-uv run trashpanda cognition train --resume work/train/boundary-00-00002
-uv run trashpanda cognition evaluate --checkpoint work/train/boundary-11-00000 --data work/data --output work/report --split test
-uv run trashpanda cognition export --checkpoint work/train/boundary-11-00000 --output work/bundle --include-synthetic-memory
-mv work/bundle work/relocated
-uv run trashpanda provenance verify work/relocated
+uv run trashpanda cognition prepare --recipe latent-core-tiny --output runs/data
+uv run trashpanda cognition train --recipe latent-core-tiny --data runs/data --output runs/train --max-updates 2
+uv run trashpanda cognition train --resume runs/train/boundary-00-00002
+uv run trashpanda cognition evaluate --checkpoint runs/train/boundary-11-00000 --data runs/data --output runs/report --split test
+uv run trashpanda cognition export --checkpoint runs/train/boundary-11-00000 --output runs/bundle --include-synthetic-memory
+mv runs/bundle runs/relocated
+uv run trashpanda provenance verify runs/relocated
 ```
 
 `prepare` and new `train` accept a strict JSON `--config FILE`; they must agree
@@ -31,7 +33,7 @@ Resume from the last directory whose `provenance-manifest.json` verifies, not a
 partially published directory. Use a fresh `--output` for a fork or a retry
 that would otherwise reuse an incomplete boundary name.
 
-Write `work/episodes.jsonl` (one JSON object per line):
+Write `runs/episodes.jsonl` (one JSON object per line):
 
 ```jsonl
 {"session_id":"demo","episode_id":"observe","as_of":1,"input_language":"en","output_language":"en","text":"observe key e0 value v2"}
@@ -39,7 +41,7 @@ Write `work/episodes.jsonl` (one JSON object per line):
 ```
 
 ```sh
-uv run trashpanda cognition run --bundle work/relocated --input work/episodes.jsonl --output work/answers.jsonl --memory work/session --depth 2
+uv run trashpanda cognition run --bundle runs/relocated --input runs/episodes.jsonl --output runs/answers.jsonl --memory runs/session --depth 2
 ```
 
 Omit `--depth` for learned adaptive execution. Each record reports status,
@@ -73,9 +75,9 @@ Inspect resolved stages/budgets with `show-config`; both recipe names are
 
 ```sh
 uv run trashpanda cognition show-config --recipe latent-core-tiny --config examples/latent-core-tiny.json
-uv run trashpanda cognition train --resume work/train/boundary-01-00000 --stage core --max-updates 2 --output work/core-continuation
-uv run trashpanda cognition evaluate --checkpoint work/train/boundary-11-00000 --data work/data --output work/validation --split validation --protocol smoke
-uv run trashpanda cognition run --bundle work/relocated --input work/episodes.jsonl --output work/swapped.jsonl --swap core --depth 2
+uv run trashpanda cognition train --resume runs/train/boundary-01-00000 --stage core --max-updates 2 --output runs/core-continuation
+uv run trashpanda cognition evaluate --checkpoint runs/train/boundary-11-00000 --data runs/data --output runs/validation --split validation --protocol smoke
+uv run trashpanda cognition run --bundle runs/relocated --input runs/episodes.jsonl --output runs/swapped.jsonl --swap core --depth 2
 ```
 
 Use a **fresh memory directory** when changing a swap or depth. Replacement

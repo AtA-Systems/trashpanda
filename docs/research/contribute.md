@@ -1,10 +1,14 @@
 # Bring a question, a counterexample or a result
 
-A useful first contribution needs no GPU. Find a claim in the [question register](record/Cognition-Questions.md), read the [study](experiments.md) and [decision](journal.md), then describe a case where a simpler system could pass the test. Would the same case distinguish two proposed explanations?
+The most useful first contribution needs no GPU. Read the [question register](record/Cognition-Questions.md), [experiment catalogue](experiments.md) and [journal](journal.md), then bring a case where a simpler alternative could pass the test—or a control that would distinguish two explanations.
 
-1. **Discuss.** Post a concrete example in [Discussions](https://github.com/AtA-Systems/trashpanda/discussions). For papers and related software, update the [literature register](../literature/README.md). Include the primary citation, what you read, its limitations and the experiment it could change.
-2. **Agree on work.** Use the [research issue template](../../.github/ISSUE_TEMPLATE/research.md). Confirm base branch and ownership. A proposal is not a compute authorization.
-3. **Freeze before running.** Record the question, comparison, data rights and splits, seeds, selection and stopping rules, compute cap, checks, failure handling and decision thresholds. Don't edit a protocol after seeing held-out results. Record amendments separately.
-4. **Publish together.** Use the [contributor checklist](../../CONTRIBUTING.md). Include failed attempts, private dependencies, links to code and evidence, and how to reproduce the claim. Add a journal entry explaining what would change your mind. Correct earlier interpretations with a linked follow-up.
+1. **Make the question concrete.** Post an example in [Discussions](https://github.com/AtA-Systems/trashpanda/discussions), or update the [literature register](../literature/README.md) with the source, version, limitations and experiment it could change.
+2. **Agree on the work.** Use the [research issue template](../../.github/ISSUE_TEMPLATE/research.md). Confirm the study owner, base branch, data rights and compute approval. A proposal is not compute authorization.
+3. **Freeze before running.** Record the question, alternatives, data rights and splits, seeds, selection and stopping rules, compute cap, checks, failure handling and decision thresholds. Do not edit a protocol after seeing held-out results; record amendments separately.
+4. **Leave a usable record.** Include failures, private dependencies, costs, evidence links and exact reproduction boundaries. Follow the [research documentation rules](publishing.md) for filenames and templates.
 
-For a software fix, start with [tests](../testing.md) and a small regression case. For an evidence check, follow [Reproduce](reproduce.md). For illustrations, document the source, permissions and accessible text; keep figures legible without color.
+## GPU execution default
+
+Run independent starts, arms and benchmark configurations **concurrently on the same accelerator** when they fit. Follow the [MS4 18Z precedent](../experiments/cognition-18z.md): keep weights, optimizers, graph buffers, streams, checkpoints and stopping rules independent. Synchronize only at dependencies and evidence boundaries. Measure actual overlap, throughput, memory and numerical agreement; busy time is not arithmetic efficiency. Document an exception before allocation rather than silently serializing work. A compute cap includes setup, verification and release.
+
+For a software fix, start with [tests](../testing.md) and a small regression case. For an evidence check, use [Reproduce](reproduce.md). For illustrations, record the source, permissions and accessible text; keep figures legible without color. See [CONTRIBUTING.md](../../CONTRIBUTING.md) for the repository workflow.

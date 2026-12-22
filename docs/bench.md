@@ -1,5 +1,7 @@
 # Benchmarking checkpoints: `trashpanda bench`
 
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
 `trashpanda bench` scores trashpanda checkpoints and public models with the same
 code, and reports every number with a 95% interval. It keeps every scored item,
 so two results can be compared item by item later.

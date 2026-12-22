@@ -1,6 +1,6 @@
 # Trashpanda research, documentation and website plan
 
-**Proposal for review.** This is a publishing plan, not a change to the scientific milestones, a frozen protocol or authorization to run an experiment. Approval precedes creating milestones and issues.
+> **Archived.** For current work, see the [publishing conventions](../research/publishing.md).
 
 ## 1. What we're trying to find out
 

@@ -1,8 +1,7 @@
 # Experimental evidence
 
-A report records observations, not a release promise. Read the [artifact guide](../docs/experiments.md)
-for the scope and limitations of the [first-model benchmark](first-model-a100-benchmark.json).
+This directory stores experiment artifacts. A report is an observation with a defined protocol and evidence boundary, not a reviewed finding. The [experiment catalogue](../docs/research/experiments.md) is the generated entry point; the [reproduction guide](../docs/research/reproduce.md) explains what can be checked from stored files.
 
-The [experiment catalogue](../docs/research/experiments.md) links current studies to reviewed reports here. See the [reproduction guide](../docs/research/reproduce.md) for stored measurements, checks and limits. The [historical evidence](../historical/README.md) is immutable.
+Read [the research brief](../docs/start-here.md) for the architectural question, [the roadmap](../docs/research/roadmap.md) for the milestones, and [limits and negative results](../docs/research/findings.md) for failures and unresolved alternatives. See the [historical evidence](../historical/README.md) for archived studies.
 
-For new reports, follow [CONTRIBUTING.md](../CONTRIBUTING.md). Keep the protocol, inputs, source revision, verification steps, recovery decisions and limitations traceable. Record later interpretations in the [journal](../docs/research/journal.md). Never replace a measurement with a new run under the same identity.
+For a new artifact, keep the protocol, inputs, source revision, verification steps, recovery decisions, resource accounting and limitations traceable. Follow [the research conventions](../docs/research/publishing.md) and [CONTRIBUTING.md](../CONTRIBUTING.md); never replace a measurement with a new run under the same identity.

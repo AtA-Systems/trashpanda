@@ -1,5 +1,7 @@
 # Containers: build, run, test, publish, serve
 
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
 [Quickstart](getting-started.md) · [Small GPUs](small-gpu.md) · [Export](implementation/export.md)
 
 trashpanda ships as two Docker images built from one Dockerfile. Training runs in

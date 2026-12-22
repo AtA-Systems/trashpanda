@@ -1,5 +1,7 @@
 # How Trashpanda relates to Sourcelume and OLMo
 
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
 [Executive summary](../README.md) · [Vision](vision.md)
 
 These projects overlap in useful ways. Trashpanda's differentiation is its

@@ -1,5 +1,7 @@
 # Running on a GPU workstation: training, benchmarking and fans
 
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
 [Small GPU guide](small-gpu.md) · [Benchmarks](bench.md)
 
 Three scripts in `scripts/` wrap the `trashpanda` commands for a machine you

@@ -1,5 +1,7 @@
 # Proposal: federated training across organizations
 
+> **Archived.** For current work, see the [research roadmap](../research/roadmap.md).
+
 **Status: local synthetic CPU prototype implemented; cross-organization federation remains proposed.**
 
 [Roadmap](README.md) · [Provenance proposal](provenance.md)

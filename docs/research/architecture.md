@@ -1,25 +1,27 @@
 # What crosses the interface?
 
-A reader turns language into numeric messages. A shared core works on those messages, and a writer turns the answer into language. The input and output languages need not match.
+Trashpanda gives three parts distinct jobs: a language-facing reader, a shared reasoning core and a writer. We use English and Spanish to test whether the same interface can be reused across tasks and cores.
 
 ```mermaid
 flowchart LR
-  E[English encoder] --> I[Input slots]
-  S[Spanish encoder] --> I
+  R[Reader / encoder] --> I[Input slots]
   I --> C[Shared reasoning core]
   C --> A[Answer slots]
-  A --> D[English decoder]
-  A --> T[Spanish decoder]
+  A --> W[Writer / decoder]
+  R2[Second reader] -. controlled swap .-> I
+  W2[Second writer] -. controlled swap .-> A
 ```
 
-In the [v1 implementation](../implementation/cognition.md), tokenization stays in the language modules. The wire carries a floating-point tensor indexed by example, slot and coordinate, plus a Boolean mask marking valid slots. Invalid positions are zeroed. Each partner needs the agreed slot layout and anchor, not just the correct number of coordinates. The monolithic Qwen3 `cognitive-core` recipe is a different model.
+In the [v1 implementation contract](../implementation/cognition.md), tokenization stays in the language modules. The wire carries a finite floating-point tensor indexed by example, slot and coordinate, plus a Boolean mask marking valid slots. Invalid positions are zeroed. Each partner needs the agreed slot layout and frozen anchor, not just the correct number of coordinates.
+
+## What performance means here
+
+Performance asks two questions at once: does the complete system give the right answer, and what does that answer cost? A study should pre-specify a panel for task quality by route and failure type, uncertainty, end-to-end latency (how long one answer takes), throughput (how many answers finish per second), peak RAM/VRAM, active and installed parameters, training work, data exposure and total compute. When alternatives are evaluated, hold the task, hardware and accounting fixed across a same-size monolith, a translation-plus-core pipeline and a same-size modular refit. Report adaptation cost when a replacement needs partner retraining; that is not a drop-in swap.
 
 ## Test an exchange
 
-1. Record answers from a working combination. Keep the core and decoder weights fixed and train a new encoder against the same interface.
-2. Compare on paired inputs. Count retained answers, newly broken answers and repairs separately. Test changed facts, changed requests and unfamiliar wording. Check each language direction, not only the pooled mean.
-3. Compare with a fresh same-size refit before attributing changes to capacity. Track training work, data, peak memory and latency. If partners need retraining, report that cost rather than calling it a drop-in replacement.
+1. Freeze the core, writer and wire. Train one new reader against the same interface, or freeze the reader and core while training a new writer. Record the exact anchor, data identity, split, seed, stopping rule and resource cap.
+2. Evaluate paired inputs that change facts, requests and wording. Count retained answers, newly broken answers and repairs separately; report every route, not only the pooled mean.
+3. If the study includes alternatives, use a fresh same-size refit and the named non-modular alternatives. Track training work, data exposure, peak memory, latency and throughput. If the partners need retraining, include that cost and state the boundary it crossed.
 
-[14F](../../historical/reports/cognition/e14f/results.md) illustrates why looking at individual failures matters. The [question register](record/Cognition-Questions.md) separates interface compatibility from actual task performance. Persistent memory appeared in the [original design](record/COG-J-001.md); its role in a useful model is still open.
-
-[Try the tiny implementation](../getting-started-cognition.md) · [Browse the source](../../src/trashpanda/cognition/) · [Compare findings](findings.md)
+An interface-compatible tensor is not proof of useful reasoning. The [two-roads failure](understand.md) shows why counterfactuals and per-case failures matter. See [limits and negative results](findings.md), then follow the [roadmap](roadmap.md) through the planned progression.
