@@ -14,7 +14,7 @@ def test_resolved_config_roundtrip():
     for recipe in RECIPES:
         original = resolve(recipe)
         assert resolve(recipe, json.loads(json.dumps(original.to_dict()))) == original
-    assert json.loads(Path('examples/latent-core-tiny.json').read_text()) == resolve(RECIPES[0]).to_dict()
+    assert json.loads((Path(__file__).parent / 'fixtures/latent-core-tiny.json').read_text()) == resolve(RECIPES[0]).to_dict()
 
 
 @pytest.mark.parametrize('override', [

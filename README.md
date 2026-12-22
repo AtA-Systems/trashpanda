@@ -20,7 +20,7 @@ These are preliminary experiment records. We have no reviewed or published findi
 From the repository root with Python 3.11 or newer:
 
 ```sh
-python3 ci/check_publication.py
+python3 scripts/check_publication.py
 ```
 
 This checks archived measurements from studies 12B and 18Z, along with the research indexes and links. It runs offline without a GPU and does not repeat training or inference.

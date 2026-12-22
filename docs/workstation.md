@@ -69,9 +69,13 @@ It needs `nvidia-ml-py` in that Python (`uv pip install nvidia-ml-py`).
 ```bash
 cd /data/src/trashpanda && screen -S train
 scripts/tp-run.sh --size 40m --tokens 100M --data mix --runner venv --name trial-40m
-scripts/tp-run.sh --name trial-40m          # resume after a stop
-scripts/tp-run.sh --size 40m ... --train-seed 2 --name trial-40m-seed2   # same recipe, another seed
+scripts/tp-run.sh --runner venv --name trial-40m          # resume after a stop
+scripts/tp-run.sh --runner venv --size 40m ... --train-seed 2 --name trial-40m-seed2   # same recipe, another seed
 ```
+
+The examples use the checkout's virtual environment. The historical Docker
+runner and `--image` option remain available for hosts with an existing image;
+the current Website workflow does not build or refresh those images.
 
 Every stage leaves a marker, so rerunning with the same `--name` picks up where
 it stopped. It keeps the newest five checkpoints plus every 10,000th step
@@ -91,8 +95,8 @@ repositories of an earlier one, point `--apache-from` at that folder, or at the
 raw collection itself for runs made before runs kept a copy:
 
 ```bash
-scripts/tp-run.sh --size cogcore --data apache --apache-from /data/datasets/raw/apache-300-s1 --name cogcore-apache
-scripts/tp-run.sh --size 110m --data apache --apache-from /data/runs/cogcore-apache/apache-source --name apache-110m-again
+scripts/tp-run.sh --runner venv --size cogcore --data apache --apache-from /data/datasets/raw/apache-300-s1 --name cogcore-apache
+scripts/tp-run.sh --runner venv --size 110m --data apache --apache-from /data/runs/cogcore-apache/apache-source --name apache-110m-again
 ```
 
 `--apache-from` sets `--apache-repos` and `--seed` from it, stops if the raw
@@ -110,7 +114,7 @@ are 1 GB and a 12 GB card runs out). Try 50 steps first and watch memory in
 `nvidia-smi`:
 
 ```bash
-scripts/tp-run.sh --size cogcore --data apache --apache-from /data/datasets/raw/apache-300-s1 \
+scripts/tp-run.sh --runner venv --size cogcore --data apache --apache-from /data/datasets/raw/apache-300-s1 \
   --max-steps 50 --bench off --name cogcore-probe
 ```
 

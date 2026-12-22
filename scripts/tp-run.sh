@@ -31,8 +31,8 @@
 #                              a run's saved copy (/data/runs/NAME/apache-source). Sets
 #                              --apache-repos and --seed, and rebuilds the raw folder if missing.
 #   --dataset DIR              use an already prepared dataset, skip the data stages
-#   --runner docker|venv       where trashpanda runs                   [docker]
-#   --image REF                [ghcr.io/ata-systems/trashpanda:main-pascal]
+#   --runner docker|venv       where trashpanda runs [docker; venv recommended for current checkouts]
+#   --image REF                existing image for the legacy Docker runner (may be unavailable)
 #   --gpus N                   [all GPUs nvidia-smi sees]
 #   --microbatch N             per-GPU microbatch                      [recipe default]
 #   --max-steps N              stop training after N optimizer steps (quick tests)
@@ -46,7 +46,8 @@
 #   --dry-run                  print the plan and exit
 #
 # Paths can be moved with environment variables: TP_REPO, TP_PY, TP_RUNS,
-# TP_DATASETS, HF_HOME, DOCKER (e.g. DOCKER="sudo docker").
+# TP_DATASETS, HF_HOME, DOCKER (e.g. DOCKER="sudo docker"). Docker options are
+# retained for existing images; use --runner venv for the current checkout.
 set -euo pipefail
 
 REPO=${TP_REPO:-/data/src/trashpanda}
@@ -238,10 +239,10 @@ fi
 if [[ $RUNNER == docker ]]; then
   if ! is_done pull; then
     say "pull $IMAGE"
-    $DOCKER pull "$IMAGE" || die "docker pull failed (logged in to ghcr? try: DOCKER='sudo docker')"
+    $DOCKER pull "$IMAGE" || die "docker pull failed for $IMAGE; provide an existing image or use --runner venv"
     $DOCKER image inspect -f 'image {{index .RepoDigests 0}}  built {{.Created}}' "$IMAGE"
     tp show-config --recipe "$RECIPE" > /dev/null \
-      || die "image doesn't know recipe $RECIPE: push the trashpanda changes and let CI rebuild the image, or use --runner venv"
+      || die "image doesn't know recipe $RECIPE: use a compatible existing image or --runner venv"
     done_mark pull
   fi
 else

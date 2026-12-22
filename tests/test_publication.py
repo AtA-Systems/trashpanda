@@ -8,7 +8,7 @@ import pytest
 
 pytestmark = pytest.mark.unit
 
-CHECKER = Path(__file__).parents[1] / "ci/check_publication.py"
+CHECKER = Path(__file__).parents[1] / "scripts/check_publication.py"
 SPEC = spec_from_file_location("publication_checker", CHECKER)
 publication = module_from_spec(SPEC)
 assert SPEC.loader is not None

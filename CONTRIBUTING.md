@@ -13,8 +13,8 @@ Use [Discussions](https://github.com/AtA-Systems/trashpanda/discussions) for exp
 5. Regenerate the indexes and run the checks (uv may need to download pytest):
 
 ```sh
-uv run --no-project python ci/check_publication.py --write
-uv run --no-project python ci/check_publication.py
+uv run --no-project python scripts/check_publication.py --write
+uv run --no-project python scripts/check_publication.py
 uv run --no-project --with pytest python -m pytest -q -m unit tests/test_publication.py
 ```
 

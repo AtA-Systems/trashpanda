@@ -45,10 +45,10 @@ contract is implemented.
 checkpoint the way a Hugging Face consumer would load it: `AutoModelForCausalLM` and
 `AutoTokenizer` from the export folder only, then logits on a prompt (within 1e-4)
 and greedy generation (token for token). [`scripts/run_export.py`](../../scripts/run_export.py)
-uses it for `--check`, and the container end-to-end test uses it as its last stage.
+uses it for `--check`.
 [`scripts/publish_export.py`](../../scripts/publish_export.py) verifies an export,
-adds a model card and uploads it to a Hugging Face repository; see
-[Containers](../containers.md).
+adds a model card and uploads it to a Hugging Face repository. The historical
+container workflow is preserved in the [container archive](../containers.md).
 
 An exported model can be used for inference; it is not by itself a faithful
 training-resume checkpoint. See [training/recovery](training.md) and

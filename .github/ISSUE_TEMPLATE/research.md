@@ -29,8 +29,8 @@ authorize compute. -->
 <!-- Planned report, evidence and COG-J-### follow-up paths, with the canonical
 owner. Keep observed metrics/runtime in the report, replay in evidence and the
 decision in the journal. After the work, run:
-uv run --no-project python ci/check_publication.py --write
-uv run --no-project python ci/check_publication.py
+uv run --no-project python scripts/check_publication.py --write
+uv run --no-project python scripts/check_publication.py
 uv run --no-project --with pytest python -m pytest -q -m unit tests/test_publication.py
 Do not modify frozen protocols, historical evidence, manifests or active output paths. -->
 

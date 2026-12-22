@@ -1,4 +1,4 @@
-# Baseline CPU CI environment. Refresh deliberately and review the resulting
+# Baseline CPU replay environment. Refresh deliberately and review the resulting
 # test evidence; this file is not a security or GPU compatibility lock.
 numpy==2.2.6
 torch==2.14.1

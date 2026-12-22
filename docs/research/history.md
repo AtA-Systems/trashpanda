@@ -6,7 +6,7 @@ Trashpanda began with training, provenance, export and collaboration tooling. Mu
 
 | Source | What is here | How to audit it |
 | --- | --- | --- |
-| [Original Wiki](https://github.com/AtA-Systems/trashpanda/wiki) at `eb18f4d109d692165a11a1583956ea0953fa29cb` | Study reports, journal, decisions, questions and the roadmap at MS2. The old navigation, indexes and workflow are replaced. | [Page map and original SHA-256 digests](../../ci/wiki-import.json). Contributions by rawkintrevo, Trevor Grant and Research Assistant. Clone `https://github.com/AtA-Systems/trashpanda.wiki.git` for full attribution and diffs. |
+| [Original Wiki](https://github.com/AtA-Systems/trashpanda/wiki) at `eb18f4d109d692165a11a1583956ea0953fa29cb` | Study reports, journal, decisions, questions and the roadmap at MS2. The old navigation, indexes and workflow are replaced. | [Page map and original SHA-256 digests](../../scripts/wiki-import.json). Contributions by rawkintrevo, Trevor Grant and Research Assistant. Clone `https://github.com/AtA-Systems/trashpanda.wiki.git` for full attribution and diffs. |
 | [Earlier evidence repository](https://github.com/AtA-Systems/trashpanda-research/tree/294ea57bf02eac8c28ed1210bcb13bc440013d0d) | [Original protocols](../../historical/docs/experiments/) and [published measurements](../../historical/reports/cognition/README.md) through the revision cited by journal 032. | [Historical checkout and verification](../../historical/README.md). Preserve the original report bytes, including embedded Wiki links. |
 | This repository | The [brief](../start-here.md), [research record](experiments.md), [journal](journal.md) and software. | Use the commit of the page you read. New records and corrections go through review here. |
 

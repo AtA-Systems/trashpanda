@@ -130,7 +130,7 @@ A journal file can start with this paste-ready header:
 3. Run only the agreed scope. Record negative or inconclusive results, uncertainty, cost, limits and reproduction boundaries.
 4. Link the study to its report, evidence index and dated journal decision. Link existing diagnostics; do not mint a second study ID for a diagnostic.
 5. When the agreed work and replay are complete, update the study metadata explicitly from `Proposed` to `Complete`. Completion records the experiment state; it is not a reviewed or published finding.
-6. Run `uv run --no-project python ci/check_publication.py --write`, inspect the generated pages, then run `uv run --no-project python ci/check_publication.py` and `uv run --no-project --with pytest python -m pytest -q -m unit tests/test_publication.py`.
+6. Run `uv run --no-project python scripts/check_publication.py --write`, inspect the generated pages, then run `uv run --no-project python scripts/check_publication.py` and `uv run --no-project --with pytest python -m pytest -q -m unit tests/test_publication.py`.
 7. For a correction, preserve the original page and add the linked evidence correction or amendment plus a dated journal follow-up. Do not alter frozen protocols, manifests, historical evidence or active output paths.
 
 The checker validates names, links, ownership and stored receipts. It does not review a result or certify a model.

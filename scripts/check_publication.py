@@ -505,8 +505,8 @@ def main():
         if args.write:
             path.write_text(content)
         elif not path.exists() or path.read_text() != content:
-            raise ValueError(f"Stale {path.name}: run uv run --no-project python ci/check_publication.py --write")
-    inventory = json.loads((ROOT / "ci/wiki-import.json").read_text())
+            raise ValueError(f"Stale {path.name}: run uv run --no-project python scripts/check_publication.py --write")
+    inventory = json.loads((ROOT / "scripts/wiki-import.json").read_text())
     for entry in inventory["pages"].values():
         if not (ROOT / entry["destination"]).is_file():
             raise ValueError(f"Missing migrated page: {entry['destination']}")
