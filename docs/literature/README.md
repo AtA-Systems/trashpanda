@@ -6,21 +6,41 @@ collection, not a systematic review or a claim of novelty. Import
 [bibliography.bib](bibliography.bib) for full titles, authors and source URLs.
 Preprint years refer to first posting. Cite software separately from a paper.
 
+[What might Trashpanda contribute?](positioning.md) · [Short MS6 brief](positioning.md#ms6-priorities)
+
 ## Index
 
 | Citation key | Source and reading notes | Encounter evidence | Review depth |
 | --- | --- | --- | --- |
-| `kim2020cogs` | [COGS: generalization across constructions](compositional-generalization.md#cogs) | 18B2 design | Abstract |
-| `keysers2019cfq` | [CFQ: separating atoms from compounds](compositional-generalization.md#cfq) | 18B2 design | Abstract |
-| `mccoy2019hans` | [HANS: shortcut counterexamples](compositional-generalization.md#hans) | 18B2 design | Abstract |
-| `petit2023structural` | [Structural parsing on COGS](compositional-generalization.md#structural-parsing) | 18B2 design | Abstract |
-| `herzig2021intermediate` | [Intermediate representations](modular-neural-architectures.md#intermediate-representations) | 18B2 design | Abstract |
-| `mao2019nscl` | [Neuro-Symbolic Concept Learner](modular-neural-architectures.md#concept-learning) | Background | Abstract |
-| `pfeiffer2020madx` | [MAD-X: cross-lingual adapters](multilingual-representations.md#mad-x) | Background | Abstract |
-| `pilehvar2018wic` | [WiC: context-sensitive meaning](reasoning-and-grounding.md#wic) | Background | Abstract |
-| `yang2024drt` | [DRT: scope and binding](reasoning-and-grounding.md#scope-and-binding) | Background | Abstract |
-| `qiu2022scale` | [Scaling semantic parsers](scaling-and-efficiency.md#model-scale) | Background | Abstract |
+| `kim2020cogs` | [COGS: generalization across constructions](compositional-generalization.md#cogs) | 18B2 design | Full text |
+| `keysers2019cfq` | [CFQ: separating atoms from compounds](compositional-generalization.md#cfq) | 18B2 design | Full text |
+| `mccoy2019hans` | [HANS: shortcut counterexamples](compositional-generalization.md#hans) | 18B2 design | Full text |
+| `petit2023structural` | [Structural parsing on COGS](compositional-generalization.md#structural-parsing) | 18B2 design | Full text |
+| `herzig2021intermediate` | [Intermediate representations](modular-neural-architectures.md#intermediate-representations) | 18B2 design | Full text |
+| `mao2019nscl` | [Neuro-Symbolic Concept Learner](modular-neural-architectures.md#concept-learning) | Background | Full text |
+| `pfeiffer2020madx` | [MAD-X: cross-lingual adapters](multilingual-representations.md#mad-x) | Background | Full text |
+| `pilehvar2018wic` | [WiC: context-sensitive meaning](reasoning-and-grounding.md#wic) | Background | Full text |
+| `yang2024drt` | [DRT: scope and binding](reasoning-and-grounding.md#scope-and-binding) | Background | Full text |
+| `qiu2022scale` | [Scaling semantic parsers](scaling-and-efficiency.md#model-scale) | Background | Full text |
 | `zengLatentAudit` | [Latent channel utility](latent-communication.md#latent-audit) | After 18Z freeze | Code review |
+| `pfeiffer2023modular` | [Modular deep learning survey](modular-neural-architectures.md#modular-deep-learning) | Review list | Full text |
+| `duquenne2022tmodules` | [T-Modules](interoperability.md#translation-modules) | Review list | Full text |
+| `gygli2020compatible` | [Compatible representations](interoperability.md#compatible-features) | Review list | Full text |
+| `castillobolado2021composable` | [Independent training and typed interfaces](interoperability.md#typed-interfaces) | Review list | Full text |
+| `moschella2022relative` | [Relative representations](interoperability.md#relative-representations) | Review list | Full text |
+| `bansal2021stitching` | [Model stitching](interoperability.md#model-stitching) | Review list | Full text |
+| `zhong2023reasonformer` | [ReasonFormer](modular-reasoning.md#reasonformer) | Review list | Full text |
+| `kim2026unir` | [Universal Reasoner](modular-reasoning.md#universal-reasoner) | Review list | Full text |
+| `olausson2023linc` | [LINC](modular-reasoning.md#linc) | Review list | Full text |
+| `dong2019nlm` | [Neural Logic Machines](modular-reasoning.md#neural-logic-machines) | Review list | Full text |
+| `andreas2015nmn` | [Neural Module Networks](modular-reasoning.md#neural-module-networks) | Review list | Full text |
+| `tao2026latentcommbench` | [LatentCommBench](latent-communication.md#latentcommbench) | Review list | Full text |
+
+**Review list, 2026-12-22.** Retrospective comparisons, not evidence of earlier
+influence. The ten papers previously marked abstract were revisited in full
+text, including MAD-X, also on the new list. Full text means the paper was
+consulted for methods, results and limitations, not independently reproduced.
+Latent Audit remains a separate software review.
 
 **Backfill, 2026-12-21.** The five design sources were cited by
 [18B2](../experiments/cognition-18b2.md) at revision `a80b05c` (2026-12-20).

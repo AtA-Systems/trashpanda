@@ -11,7 +11,9 @@ export default {
       'research/findings', 'research/experiments', 'research/journal',
       {type: 'doc', id: 'research/record/Cognition-Questions', label: 'Open questions'},
       {type: 'category', label: 'Related literature', items: [
-        'literature/README', 'literature/compositional-generalization',
+        'literature/README', 'literature/positioning',
+        'literature/compositional-generalization', 'literature/interoperability',
+        'literature/modular-reasoning',
         'literature/latent-communication', 'literature/modular-neural-architectures',
         'literature/multilingual-representations', 'literature/reasoning-and-grounding',
         'literature/scaling-and-efficiency',
