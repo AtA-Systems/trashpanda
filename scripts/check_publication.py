@@ -44,11 +44,25 @@ LEGACY_EXPERIMENT_FILES = {
     "cognition-18-synthesis.md", "cognition-18.md", "cognition-18b.md", "cognition-18b2.md",
     "cognition-18x.md", "cognition-18y.md", "cognition-18z-benchmark.md", "cognition-18z.md",
     "cognition-ms5b1.md", "cognition-ms5b2-recovery.md", "cognition-ms5b2.md",
-    "cognition-ms5b2a.md", "cognition-ms5b2b.md",
+    "cognition-ms5b2a.md", "cognition-ms5b2b.md", "cognition-ms5c.md",
+    "cognition-ms5c1-fit.md", "cognition-ms5c1-run.md", "cognition-ms5c1.md",
+    "cognition-ms5c2.md", "cognition-ms5c3-probe.md", "cognition-ms5c3.md",
+    "cognition-ms5c4.md", "cognition-ms5d-preflight.md", "cognition-ms5d-run.md",
+    "cognition-ms5d.md", "cognition-ms5e0.md", "cognition-ms5e0b.md",
+    "cognition-ms5e1-run.md", "cognition-ms5e1.md", "cognition-ms5e2-context.md",
+    "cognition-ms5e2-language.md", "cognition-ms5e2-review.md", "cognition-ms5e2-symbolic.md",
+    "cognition-ms5e2.md", "cognition-ms5ew.md", "cognition-ms5ew0.md",
+    "cognition-ms5ew1.md", "cognition-ms5ew2.md", "cognition-ms5ew3-data.md",
+    "cognition-ms5ew3-run.md", "cognition-ms5ew3.md",
 }
 LEGACY_REPORT_FILES = {
     "15.md", "16.md", "17.md", "18ab.md", "18xy.md", "18z-t4-benchmark.md", "18z.md",
     "ms5a.md", "ms5b1-audit.md", "ms5b1.md", "ms5b2.md", "ms5b2a.md", "ms5b2b.md",
+    "ms5c-preflight.md", "ms5c1.md", "ms5c2.md", "ms5c3.md", "ms5c4-inventory.md",
+    "ms5c4.md", "ms5d.md", "ms5e0-review.md", "ms5e0.md", "ms5e0b.md",
+    "ms5e1-inventory.md", "ms5e1-review.md", "ms5e1.md", "ms5e2-context.md",
+    "ms5e2-forensics.md", "ms5e2-language.md", "ms5e2-symbolic.md", "ms5ew-capacity.md",
+    "ms5ew1.md", "ms5ew2.md",
 }
 LEGACY_REPORT_DIRS = {"16", "17", "18ab"}
 LEGACY_REPORT_CHILDREN = {

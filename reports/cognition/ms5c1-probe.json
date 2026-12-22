@@ -1,0 +1,402 @@
+{
+  "plan": "165610a040cdf0d07e63821470d6c1ad42dae207307d7ec0f2241366b28bdf01",
+  "panel": "4a0f4acbfb3d81df3211822fffb9748c6b2a5a96d13a5cf808d1b5bd487d71fd",
+  "torch": "2.15.0+cpu",
+  "python": "3.12.3",
+  "threads": 2,
+  "seconds": 19.91364325300674,
+  "grids": {
+    "18001-en": "c220346e08fc641085b054f62bf5ec8d6d338194d33bb8acca16000cb255eb6b",
+    "18001-es": "ea8de7e2a52a37a315be3dacb96c24f4218b89bf92df3fe889374112d720eaa1",
+    "18002-en": "962a12882c99be333eb80e449f069bad6e316b117288965906fbf0317f12135c",
+    "18002-es": "c220346e08fc641085b054f62bf5ec8d6d338194d33bb8acca16000cb255eb6b",
+    "18003-en": "c220346e08fc641085b054f62bf5ec8d6d338194d33bb8acca16000cb255eb6b",
+    "18003-es": "c220346e08fc641085b054f62bf5ec8d6d338194d33bb8acca16000cb255eb6b"
+  },
+  "results": {
+    "18001-en": {
+      "repeat": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        }
+      },
+      "scope": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "scope3": {
+          "joint": 32,
+          "lookup": 32
+        },
+        "scope4": {
+          "joint": 32,
+          "lookup": 32
+        }
+      }
+    },
+    "18001-es": {
+      "repeat": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        }
+      },
+      "scope": {
+        "joint": {
+          "pairs": 63,
+          "conflict": 63,
+          "supported": 63
+        },
+        "facts": {
+          "pairs": 63,
+          "conflict": 63,
+          "supported": 63
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "scope3": {
+          "joint": 32,
+          "lookup": 32
+        },
+        "scope4": {
+          "joint": 31,
+          "lookup": 32
+        }
+      }
+    },
+    "18002-en": {
+      "repeat": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        }
+      },
+      "scope": {
+        "joint": {
+          "pairs": 63,
+          "conflict": 63,
+          "supported": 63
+        },
+        "facts": {
+          "pairs": 63,
+          "conflict": 63,
+          "supported": 63
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 63,
+          "conflict": 63,
+          "supported": 64
+        },
+        "scope3": {
+          "joint": 32,
+          "lookup": 32
+        },
+        "scope4": {
+          "joint": 31,
+          "lookup": 31
+        }
+      }
+    },
+    "18002-es": {
+      "repeat": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        }
+      },
+      "scope": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "scope3": {
+          "joint": 32,
+          "lookup": 32
+        },
+        "scope4": {
+          "joint": 32,
+          "lookup": 32
+        }
+      }
+    },
+    "18003-en": {
+      "repeat": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        }
+      },
+      "scope": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "scope3": {
+          "joint": 32,
+          "lookup": 32
+        },
+        "scope4": {
+          "joint": 32,
+          "lookup": 32
+        }
+      }
+    },
+    "18003-es": {
+      "repeat": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        }
+      },
+      "scope": {
+        "joint": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "facts": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "query": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "count": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "lookup": {
+          "pairs": 64,
+          "conflict": 64,
+          "supported": 64
+        },
+        "scope3": {
+          "joint": 32,
+          "lookup": 32
+        },
+        "scope4": {
+          "joint": 32,
+          "lookup": 32
+        }
+      }
+    }
+  }
+}

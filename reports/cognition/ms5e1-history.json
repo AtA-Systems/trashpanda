@@ -1,0 +1,128 @@
+{
+  "keys_checked": 176,
+  "ordered_rows_match": true,
+  "pair_scope": "both passage rooms charged to each mentioned item",
+  "panels": {
+    "B.1": {
+      "full_sha256": [
+        "09cb069897f6fe428deb818502a2a9c6b1aefe8b32b0a26c186251292e9b810a"
+      ],
+      "polarity_sha256": "2fd16983bc06efd879ee63ef36534cc16744f79d6713b552da813ace39e7271a",
+      "rows": 128
+    },
+    "B.2": {
+      "full_sha256": [
+        "31d7cacc1968e6b09f7e76c5af13f4fd9e7d9b6dad2024487db944309fbb13ce"
+      ],
+      "polarity_sha256": "11f617faf7531719265403406cbca6a4047a2243a15864c785b7e099d51a3f7c",
+      "rows": 128
+    },
+    "B.2b": {
+      "full_sha256": [
+        "16885c293da9f4d42aae61ebee05faa2ebe9938cd3a8665ddfbf818170830d9b",
+        "92e4eff953fa37842c6cdfe7a707667f1ca918e121d9b0feac632c325f21ae43"
+      ],
+      "polarity_sha256": "227a54f086a7e1e16f7f45e834b6eb40936e9baf601818c15c8678c07e0677c4",
+      "rows": 256
+    },
+    "C.1": {
+      "full_sha256": [
+        "0b59eb1d07d0fd947a6f3aacdecc1b5ff7eb85031bd37fbce1dc7a8ce70184b3",
+        "1e3aa5c53dcb9c872d758bd4e2eb2d2ff193555f74f1a1aa8fdf6e4b1ebb650f"
+      ],
+      "polarity_sha256": "b520d477d56621aea20c749d5f7495e1d0e58c87b8b9503f85a494f12751f017",
+      "rows": 256
+    },
+    "C.2": {
+      "full_sha256": [
+        "1febf5aa4100120b804f3caddc5feda23ed08dbff4929129dbea1d274da509c7",
+        "2b30d3c1e65b6fdfbb7e0e3b05a9865322e65175c8ced192d51d488d7126436c"
+      ],
+      "polarity_sha256": "586dc10e137f8dbc735aeb5dd2f11ac6c8bec7b9003d7705f8c385a575ba9c3e",
+      "rows": 256
+    },
+    "C.3": {
+      "full_sha256": [
+        "899b5a180aaf9e4903929f20616c6908ad739bba37f8b89dd48dc273dcb32197",
+        "d2fbca1bbebb625987ee53675e31804aec14c4c534cb9cdef9fa007d51bc5c2e"
+      ],
+      "polarity_sha256": "11ac43434c52854434188419517ef2a45ae69e9741dc3c3940d7ba709476435f",
+      "rows": 256
+    },
+    "C.4": {
+      "full_sha256": [
+        "879895b960656469a84c3cfa28265122861719da7791291a60f2285e7fca488b"
+      ],
+      "polarity_sha256": "9ef644e48cb1c2322b8182c868b5b92de887a168848895943bad57b3f5f06d15",
+      "rows": 128
+    }
+  },
+  "retention_stats": {
+    "groups": {
+      "1": 205,
+      "3": 709
+    },
+    "key_pairs": 2235,
+    "mentioned_keys": 208,
+    "panel_hashes": {
+      "B.1": "2fd16983bc06efd879ee63ef36534cc16744f79d6713b552da813ace39e7271a",
+      "B.2": "11f617faf7531719265403406cbca6a4047a2243a15864c785b7e099d51a3f7c",
+      "B.2b": "227a54f086a7e1e16f7f45e834b6eb40936e9baf601818c15c8678c07e0677c4",
+      "C.1": "b520d477d56621aea20c749d5f7495e1d0e58c87b8b9503f85a494f12751f017",
+      "C.2": "586dc10e137f8dbc735aeb5dd2f11ac6c8bec7b9003d7705f8c385a575ba9c3e",
+      "C.3": "11ac43434c52854434188419517ef2a45ae69e9741dc3c3940d7ba709476435f",
+      "C.4": "9ef644e48cb1c2322b8182c868b5b92de887a168848895943bad57b3f5f06d15"
+    },
+    "passages": 2816,
+    "prompts": 2816,
+    "query_keys": 208,
+    "questions": 416,
+    "rows": 1408,
+    "training_groups": {
+      "1": 205,
+      "3": 5
+    },
+    "training_prompts": 476
+  },
+  "source_sha256": {
+    "18ab/aggregates": "185ed892efe955e09c6ec8a7e851177160c31dc2b31383c645e26da4b89fa879",
+    "ms5b1": "a4ba775f5f202f85cf2cdf2ff7f14f622af66f6257f71768d2c81642c37f7b41",
+    "ms5b2": "7624ad85933653b96251b9a87db813c89242cadf03aaebda222dacd364d34942",
+    "ms5b2b": "2eae7c80ade9135768ba9c5a7ff7c955a77a86532c95c21e6bc76b4336b19a1c",
+    "ms5c1-plan": "165610a040cdf0d07e63821470d6c1ad42dae207307d7ec0f2241366b28bdf01",
+    "ms5c2": "caf7430833054affd877912d6336977edb932de760092748948ea926154490e0",
+    "ms5c3": "332603d406b423cffd735934b16c831f153e047ee85e5171d2f7f449eef02654",
+    "ms5c3-probe": "20770d5a9c239cb9f0dd31826f4947814039dee48a1de7a622b6551df43d83ac",
+    "ms5c4": "83ed15d09b1d6a91bc7a807ffd10d72de0e15454957a994a00f20752443aba49",
+    "ms5e1-inventory": "670b9eca788ba74bef4a2af6af39cd8fd7831c99480792a0acc3db3637a83474"
+  },
+  "training": {
+    "bank_fields_restored": {
+      "bag_pairs": 1000,
+      "inputs": 7840
+    },
+    "bank_pin": "7d99c9da4cd8b6a01bf36119789256f2a862bee3bf61ece90f545f6a03d74bfc",
+    "bank_rechecked": false,
+    "batch": 16,
+    "groups_digest": "546a8f5879eebe6bfdc2c898862f9c82723993ab6b2affef291b132de20ffee5",
+    "manifest_sha256": "64c03a047c1889523dd9b0b1261ef26aafab76421e745dbe02f6036ec85311d8",
+    "polarity_sha256": "c886a65b04f2b0e162cd0ee8f60f0a47be0d8f4e26501b79024cde7f63d9e436",
+    "rows": 20000,
+    "steps": 5000
+  },
+  "training_stats": {
+    "groups": {
+      "1": 208,
+      "3": 9969
+    },
+    "key_pairs": 5619,
+    "mentioned_keys": 208,
+    "passages": 36094,
+    "prompts": 36094,
+    "query_keys": 208,
+    "questions": 416,
+    "rows": 20000
+  },
+  "unseen_after_retention": 2,
+  "unseen_after_training": 5
+}

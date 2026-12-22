@@ -3,7 +3,7 @@
 The programme studies performant modular architecture; bilingual inputs are test cases.
 All entries are provisional experiment records; none is a reviewed finding.
 
-Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](milestones/ms03.md) · [MS4](milestones/ms04.md) · [MS5](milestones/ms05.md)
+Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](milestones/ms03.md) · [MS4](milestones/ms04.md) · [MS5](milestones/ms05.md) · [MS6](milestones/ms06.md) · [MS7](milestones/ms07.md)
 
 [Publishing conventions](publishing.md) · [Reproduce](reproduce.md) · [Journal](journal.md) · [Limits](findings.md)
 
@@ -79,3 +79,27 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-019B2](record/COG-EXP-019B2.md) | Does seeing directed chains during encoder training improve comparison extraction? | Reported | [ms5](evidence/ms5.md) |
 | [COG-EXP-019B2A](record/COG-EXP-019B2A.md) | Does equivalent comparison wording change the number of extracted records? | Reported | [ms5](evidence/ms5.md) |
 | [COG-EXP-019B2B](record/COG-EXP-019B2B.md) | Can more training on the same inputs resolve the comparison failures? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019C0](record/COG-EXP-019C0.md) | Can the frozen language components preserve and express contradictory evidence? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019C1](record/COG-EXP-019C1.md) | Can an independently trained direct reader qualify behind the frozen encoders? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019C2](record/COG-EXP-019C2.md) | Does learning-rate decay help a longer-trained reader? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019C3](record/COG-EXP-019C3.md) | Does rebalancing practice or exposing equality improve the reader? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019C4](record/COG-EXP-019C4.md) | Can the locked equality readers qualify across all four bilingual routes? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019D](record/COG-EXP-019D.md) | Can swapping only the core change a bilingual answer from direct reading to two-hop inference? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019E0](record/COG-EXP-019E0.md) | Can a frozen bilingual interface support a structured location lookup? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019E0B](record/COG-EXP-019E0B.md) | Can frozen encoders distinguish an item being mentioned from its location being supported? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019E1](record/COG-EXP-019E1.md) | Can a bounded lookup preserve both legacy endpoints and restore the reader exactly? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019E2L](record/COG-EXP-019E2L.md) | Can the frozen languages preserve the revised lookup contrasts? | Reported | [ms5](evidence/ms5.md) |
+| [COG-EXP-019EB1](record/COG-EXP-019EB1.md) | Can the frozen bilingual endpoint use a learned lookup core without remapping objects? | Complete | [COG-EXP-019EB1-evidence](evidence/COG-EXP-019EB1-evidence.md) |
+| [COG-EXP-019EQ1](record/COG-EXP-019EQ1.md) | Can a frozen lookup core qualify behind both languages on new evidence combinations? | Proposed | — |
+| [COG-EXP-019EW3](record/COG-EXP-019EW3.md) | Can a core learn when to look up a fact and how to use the reply? | Complete | [COG-EXP-019EW3-evidence](evidence/COG-EXP-019EW3-evidence.md)<br>[ms5](evidence/ms5.md) |
+| [COG-EXP-019F0](record/COG-EXP-019F0.md) | Can the frozen bilingual interface carry a conversation one fragment at a time? | Complete | [COG-EXP-019F0-evidence](evidence/COG-EXP-019F0-evidence.md) |
+
+## [MS6](milestones/ms06.md)
+
+| Study | Question | Status | Evidence |
+| --- | --- | --- | --- |
+
+## [MS7](milestones/ms07.md)
+
+| Study | Question | Status | Evidence |
+| --- | --- | --- | --- |
