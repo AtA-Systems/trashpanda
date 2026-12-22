@@ -1,0 +1,1423 @@
+{
+  "result": {
+    "aliases": {
+      "absent": {
+        "literal": [
+          [
+            [
+              [
+                "o1",
+                "c1",
+                "r0",
+                "+"
+              ],
+              [
+                "o0",
+                "c1",
+                "r1",
+                "-"
+              ],
+              [
+                "o1",
+                "c1",
+                "r1",
+                "-"
+              ],
+              [
+                "o1",
+                "c0",
+                "r0",
+                "-"
+              ],
+              [
+                "o0",
+                "c1",
+                "r0",
+                "-"
+              ],
+              [
+                "o1",
+                "c0",
+                "r0",
+                "+"
+              ]
+            ],
+            [
+              "o0",
+              "c0"
+            ]
+          ],
+          [
+            [
+              [
+                "o2",
+                "c1",
+                "r1",
+                "-"
+              ],
+              [
+                "o2",
+                "c0",
+                "r0",
+                "-"
+              ],
+              [
+                "o1",
+                "c1",
+                "r0",
+                "-"
+              ],
+              [
+                "o2",
+                "c0",
+                "r0",
+                "+"
+              ],
+              [
+                "o2",
+                "c1",
+                "r0",
+                "+"
+              ],
+              [
+                "o1",
+                "c1",
+                "r1",
+                "-"
+              ]
+            ],
+            [
+              "o1",
+              "c0"
+            ]
+          ]
+        ],
+        "normalized": [
+          [
+            [
+              0,
+              "c0",
+              "r0",
+              "+"
+            ],
+            [
+              0,
+              "c0",
+              "r0",
+              "-"
+            ],
+            [
+              0,
+              "c1",
+              "r0",
+              "+"
+            ],
+            [
+              0,
+              "c1",
+              "r1",
+              "-"
+            ],
+            [
+              1,
+              "c1",
+              "r0",
+              "-"
+            ],
+            [
+              1,
+              "c1",
+              "r1",
+              "-"
+            ]
+          ],
+          [
+            1,
+            "c0"
+          ]
+        ]
+      },
+      "bare": {
+        "literal": [
+          [
+            [],
+            [
+              "o0",
+              "c0"
+            ]
+          ],
+          [
+            [],
+            [
+              "o1",
+              "c0"
+            ]
+          ]
+        ],
+        "normalized": [
+          [],
+          [
+            0,
+            "c0"
+          ]
+        ]
+      },
+      "same_color": {
+        "literal": [
+          [
+            [
+              [
+                "o0",
+                "c0",
+                "r0",
+                "+"
+              ],
+              [
+                "o1",
+                "c0",
+                "r1",
+                "-"
+              ],
+              [
+                "o0",
+                "c0",
+                "r1",
+                "-"
+              ],
+              [
+                "o0",
+                "c2",
+                "r0",
+                "-"
+              ],
+              [
+                "o1",
+                "c0",
+                "r0",
+                "-"
+              ],
+              [
+                "o0",
+                "c2",
+                "r0",
+                "+"
+              ]
+            ],
+            [
+              "o0",
+              "c0"
+            ]
+          ],
+          [
+            [
+              [
+                "o1",
+                "c0",
+                "r1",
+                "-"
+              ],
+              [
+                "o1",
+                "c2",
+                "r0",
+                "-"
+              ],
+              [
+                "o2",
+                "c0",
+                "r0",
+                "-"
+              ],
+              [
+                "o1",
+                "c2",
+                "r0",
+                "+"
+              ],
+              [
+                "o1",
+                "c0",
+                "r0",
+                "+"
+              ],
+              [
+                "o2",
+                "c0",
+                "r1",
+                "-"
+              ]
+            ],
+            [
+              "o1",
+              "c0"
+            ]
+          ]
+        ],
+        "normalized": [
+          [
+            [
+              0,
+              "c0",
+              "r0",
+              "+"
+            ],
+            [
+              0,
+              "c0",
+              "r1",
+              "-"
+            ],
+            [
+              0,
+              "c2",
+              "r0",
+              "+"
+            ],
+            [
+              0,
+              "c2",
+              "r0",
+              "-"
+            ],
+            [
+              1,
+              "c0",
+              "r0",
+              "-"
+            ],
+            [
+              1,
+              "c0",
+              "r1",
+              "-"
+            ]
+          ],
+          [
+            0,
+            "c0"
+          ]
+        ]
+      },
+      "same_object": {
+        "literal": [
+          [
+            [
+              [
+                "o0",
+                "c0",
+                "r0",
+                "+"
+              ],
+              [
+                "o0",
+                "c1",
+                "r1",
+                "-"
+              ],
+              [
+                "o0",
+                "c0",
+                "r1",
+                "-"
+              ],
+              [
+                "o1",
+                "c0",
+                "r0",
+                "-"
+              ],
+              [
+                "o0",
+                "c1",
+                "r0",
+                "-"
+              ],
+              [
+                "o1",
+                "c0",
+                "r0",
+                "+"
+              ]
+            ],
+            [
+              "o0",
+              "c0"
+            ]
+          ],
+          [
+            [
+              [
+                "o1",
+                "c0",
+                "r1",
+                "-"
+              ],
+              [
+                "o2",
+                "c0",
+                "r0",
+                "-"
+              ],
+              [
+                "o1",
+                "c1",
+                "r0",
+                "-"
+              ],
+              [
+                "o2",
+                "c0",
+                "r0",
+                "+"
+              ],
+              [
+                "o1",
+                "c0",
+                "r0",
+                "+"
+              ],
+              [
+                "o1",
+                "c1",
+                "r1",
+                "-"
+              ]
+            ],
+            [
+              "o1",
+              "c0"
+            ]
+          ]
+        ],
+        "normalized": [
+          [
+            [
+              0,
+              "c0",
+              "r0",
+              "+"
+            ],
+            [
+              0,
+              "c0",
+              "r0",
+              "-"
+            ],
+            [
+              1,
+              "c0",
+              "r0",
+              "+"
+            ],
+            [
+              1,
+              "c0",
+              "r1",
+              "-"
+            ],
+            [
+              1,
+              "c1",
+              "r0",
+              "-"
+            ],
+            [
+              1,
+              "c1",
+              "r1",
+              "-"
+            ]
+          ],
+          [
+            1,
+            "c0"
+          ]
+        ]
+      }
+    },
+    "balanced_orbits_by_room_offset": {
+      "absent": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2
+      },
+      "same_color": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2
+      },
+      "same_object": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2
+      }
+    },
+    "canonical_triples": {
+      "absent": 16,
+      "same_color": 16,
+      "same_object": 16
+    },
+    "costs": {
+      "expanded": {
+        "groups": 1568,
+        "initial": 589856,
+        "invocations": 13370176,
+        "requests": 6947232,
+        "returned": 6422944
+      },
+      "original": {
+        "groups": 128,
+        "initial": 36896,
+        "invocations": 836416,
+        "requests": 434592,
+        "returned": 401824
+      }
+    },
+    "fixed_copy_pairs": 6422944,
+    "groups_lost": {
+      "absent": {
+        "blind_copy": 512,
+        "color_only": 512,
+        "never_call": 512,
+        "object_only": 512,
+        "wrong_key_right_room": 512
+      },
+      "bare": {
+        "blind_copy": 32,
+        "color_only": 32,
+        "never_call": 32,
+        "object_only": 32,
+        "wrong_key_right_room": 32
+      },
+      "same_color": {
+        "always_call": 512,
+        "blind_copy": 512,
+        "color_only": 512,
+        "finish_one_negative": 512,
+        "mention_only": 512,
+        "never_call": 512,
+        "object_only": 512,
+        "opposite_z_negative": 512,
+        "passage_room_if_mentioned": 512,
+        "repeat_room_conflict": 512,
+        "wrong_key_right_room": 512
+      },
+      "same_object": {
+        "always_call": 512,
+        "blind_copy": 512,
+        "color_only": 512,
+        "finish_one_negative": 512,
+        "mention_only": 512,
+        "never_call": 512,
+        "object_only": 512,
+        "opposite_z_negative": 512,
+        "passage_room_if_mentioned": 512,
+        "repeat_room_conflict": 512,
+        "wrong_key_right_room": 512
+      }
+    },
+    "shortcut_witnesses": {
+      "always_call": {
+        "call": false,
+        "edit": "S1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "+"
+          ]
+        ],
+        "kind": "empty",
+        "query": [
+          "o0",
+          "c0"
+        ],
+        "reply": null,
+        "target": "r0"
+      },
+      "blind_copy": {
+        "call": true,
+        "edit": "S1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "+"
+          ]
+        ],
+        "kind": "excluded",
+        "query": [
+          "o0",
+          "c1"
+        ],
+        "reply": [
+          "o0",
+          "c1",
+          "r0"
+        ],
+        "target": "conflicting information"
+      },
+      "color_only": {
+        "call": true,
+        "edit": "S1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "+"
+          ]
+        ],
+        "kind": "outside_object",
+        "query": [
+          "o0",
+          "c1"
+        ],
+        "reply": [
+          "o3",
+          "c1",
+          "r0"
+        ],
+        "target": "not specified"
+      },
+      "finish_one_negative": {
+        "call": true,
+        "edit": "A1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r1",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "+"
+          ],
+          [
+            "o1",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ]
+        ],
+        "kind": "miss",
+        "query": [
+          "o0",
+          "c0"
+        ],
+        "reply": null,
+        "target": "not specified"
+      },
+      "mention_only": {
+        "call": true,
+        "edit": "S1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "+"
+          ]
+        ],
+        "kind": "miss",
+        "query": [
+          "o0",
+          "c1"
+        ],
+        "reply": null,
+        "target": "not specified"
+      },
+      "never_call": {
+        "call": true,
+        "edit": "S1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "+"
+          ]
+        ],
+        "kind": "miss",
+        "query": [
+          "o0",
+          "c1"
+        ],
+        "reply": null,
+        "target": "not specified"
+      },
+      "object_only": {
+        "call": true,
+        "edit": "S1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "+"
+          ]
+        ],
+        "kind": "outside_color",
+        "query": [
+          "o0",
+          "c1"
+        ],
+        "reply": [
+          "o0",
+          "c2",
+          "r0"
+        ],
+        "target": "not specified"
+      },
+      "opposite_z_negative": {
+        "call": true,
+        "edit": "CPP",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r1",
+            "+"
+          ]
+        ],
+        "kind": "excluded",
+        "query": [
+          "o0",
+          "c0"
+        ],
+        "reply": [
+          "o0",
+          "c0",
+          "r0"
+        ],
+        "target": "conflicting information"
+      },
+      "passage_room_if_mentioned": {
+        "call": true,
+        "edit": "A1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r1",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "+"
+          ],
+          [
+            "o1",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ]
+        ],
+        "kind": "hit",
+        "query": [
+          "o0",
+          "c0"
+        ],
+        "reply": [
+          "o0",
+          "c0",
+          "r1"
+        ],
+        "target": "r1"
+      },
+      "repeat_room_conflict": {
+        "call": false,
+        "edit": "B1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c0",
+            "r1",
+            "+"
+          ],
+          [
+            "o1",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "+"
+          ]
+        ],
+        "kind": "empty",
+        "query": [
+          "o0",
+          "c0"
+        ],
+        "reply": null,
+        "target": "conflicting information"
+      },
+      "wrong_key_right_room": {
+        "call": true,
+        "edit": "S1",
+        "facts": [
+          [
+            "o0",
+            "c0",
+            "r0",
+            "+"
+          ],
+          [
+            "o0",
+            "c1",
+            "r1",
+            "-"
+          ],
+          [
+            "o0",
+            "c0",
+            "r1",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "-"
+          ],
+          [
+            "o0",
+            "c1",
+            "r0",
+            "-"
+          ],
+          [
+            "o1",
+            "c0",
+            "r0",
+            "+"
+          ]
+        ],
+        "kind": "miss",
+        "query": [
+          "o0",
+          "c1"
+        ],
+        "reply": null,
+        "target": "not specified"
+      }
+    },
+    "totals": {
+      "expanded": {
+        "absent": {
+          "groups": 512,
+          "initial": 98304,
+          "invocations": 4128768,
+          "literal/initial/components_size_1": 512,
+          "literal/initial/distinct": 98304,
+          "literal/initial/memberships": 98304,
+          "literal/initial/shared": 0,
+          "literal/returned/components_size_1": 512,
+          "literal/returned/distinct": 2064384,
+          "literal/returned/memberships": 2064384,
+          "literal/returned/shared": 0,
+          "renamed/initial/components_size_1": 256,
+          "renamed/initial/components_size_2": 128,
+          "renamed/initial/distinct": 73728,
+          "renamed/initial/memberships": 98304,
+          "renamed/initial/shared": 24576,
+          "renamed/returned/components_size_1": 256,
+          "renamed/returned/components_size_2": 128,
+          "renamed/returned/distinct": 1548288,
+          "renamed/returned/memberships": 2064384,
+          "renamed/returned/shared": 516096,
+          "requests": 2064384,
+          "returned": 2064384,
+          "unordered/initial/components_size_4": 128,
+          "unordered/initial/distinct": 7168,
+          "unordered/initial/memberships": 28672,
+          "unordered/initial/shared": 7168,
+          "unordered/returned/components_size_4": 128,
+          "unordered/returned/distinct": 150528,
+          "unordered/returned/memberships": 602112,
+          "unordered/returned/shared": 150528
+        },
+        "bare": {
+          "groups": 32,
+          "initial": 32,
+          "invocations": 832,
+          "literal/initial/components_size_1": 32,
+          "literal/initial/distinct": 32,
+          "literal/initial/memberships": 32,
+          "literal/initial/shared": 0,
+          "literal/returned/components_size_1": 32,
+          "literal/returned/distinct": 416,
+          "literal/returned/memberships": 416,
+          "literal/returned/shared": 0,
+          "renamed/initial/components_size_4": 8,
+          "renamed/initial/distinct": 8,
+          "renamed/initial/memberships": 32,
+          "renamed/initial/shared": 8,
+          "renamed/returned/components_size_4": 8,
+          "renamed/returned/distinct": 104,
+          "renamed/returned/memberships": 416,
+          "renamed/returned/shared": 104,
+          "requests": 416,
+          "returned": 416,
+          "unordered/initial/components_size_4": 8,
+          "unordered/initial/distinct": 8,
+          "unordered/initial/memberships": 32,
+          "unordered/initial/shared": 8,
+          "unordered/returned/components_size_4": 8,
+          "unordered/returned/distinct": 104,
+          "unordered/returned/memberships": 416,
+          "unordered/returned/shared": 104
+        },
+        "same_color": {
+          "groups": 512,
+          "initial": 245760,
+          "invocations": 4620288,
+          "literal/initial/components_size_1": 512,
+          "literal/initial/distinct": 245760,
+          "literal/initial/memberships": 245760,
+          "literal/initial/shared": 0,
+          "literal/returned/components_size_1": 512,
+          "literal/returned/distinct": 2179072,
+          "literal/returned/memberships": 2179072,
+          "literal/returned/shared": 0,
+          "renamed/initial/components_size_1": 256,
+          "renamed/initial/components_size_2": 128,
+          "renamed/initial/distinct": 184320,
+          "renamed/initial/memberships": 245760,
+          "renamed/initial/shared": 61440,
+          "renamed/returned/components_size_1": 256,
+          "renamed/returned/components_size_2": 128,
+          "renamed/returned/distinct": 1634304,
+          "renamed/returned/memberships": 2179072,
+          "renamed/returned/shared": 544768,
+          "requests": 2441216,
+          "returned": 2179072,
+          "unordered/initial/components_size_4": 128,
+          "unordered/initial/distinct": 18432,
+          "unordered/initial/memberships": 73728,
+          "unordered/initial/shared": 18432,
+          "unordered/returned/components_size_4": 128,
+          "unordered/returned/distinct": 155648,
+          "unordered/returned/memberships": 622592,
+          "unordered/returned/shared": 155648
+        },
+        "same_object": {
+          "groups": 512,
+          "initial": 245760,
+          "invocations": 4620288,
+          "literal/initial/components_size_1": 512,
+          "literal/initial/distinct": 245760,
+          "literal/initial/memberships": 245760,
+          "literal/initial/shared": 0,
+          "literal/returned/components_size_1": 512,
+          "literal/returned/distinct": 2179072,
+          "literal/returned/memberships": 2179072,
+          "literal/returned/shared": 0,
+          "renamed/initial/components_size_1": 256,
+          "renamed/initial/components_size_2": 128,
+          "renamed/initial/distinct": 184320,
+          "renamed/initial/memberships": 245760,
+          "renamed/initial/shared": 61440,
+          "renamed/returned/components_size_1": 256,
+          "renamed/returned/components_size_2": 128,
+          "renamed/returned/distinct": 1634304,
+          "renamed/returned/memberships": 2179072,
+          "renamed/returned/shared": 544768,
+          "requests": 2441216,
+          "returned": 2179072,
+          "unordered/initial/components_size_4": 128,
+          "unordered/initial/distinct": 18432,
+          "unordered/initial/memberships": 73728,
+          "unordered/initial/shared": 18432,
+          "unordered/returned/components_size_4": 128,
+          "unordered/returned/distinct": 155648,
+          "unordered/returned/memberships": 622592,
+          "unordered/returned/shared": 155648
+        }
+      },
+      "original": {
+        "absent": {
+          "groups": 32,
+          "initial": 6144,
+          "invocations": 258048,
+          "literal/initial/components_size_1": 32,
+          "literal/initial/distinct": 6144,
+          "literal/initial/memberships": 6144,
+          "literal/initial/shared": 0,
+          "literal/returned/components_size_1": 32,
+          "literal/returned/distinct": 129024,
+          "literal/returned/memberships": 129024,
+          "literal/returned/shared": 0,
+          "renamed/initial/components_size_1": 16,
+          "renamed/initial/components_size_2": 8,
+          "renamed/initial/distinct": 4608,
+          "renamed/initial/memberships": 6144,
+          "renamed/initial/shared": 1536,
+          "renamed/returned/components_size_1": 16,
+          "renamed/returned/components_size_2": 8,
+          "renamed/returned/distinct": 96768,
+          "renamed/returned/memberships": 129024,
+          "renamed/returned/shared": 32256,
+          "requests": 129024,
+          "returned": 129024,
+          "unordered/initial/components_size_4": 8,
+          "unordered/initial/distinct": 448,
+          "unordered/initial/memberships": 1792,
+          "unordered/initial/shared": 448,
+          "unordered/returned/components_size_4": 8,
+          "unordered/returned/distinct": 9408,
+          "unordered/returned/memberships": 37632,
+          "unordered/returned/shared": 9408
+        },
+        "bare": {
+          "groups": 32,
+          "initial": 32,
+          "invocations": 832,
+          "literal/initial/components_size_1": 32,
+          "literal/initial/distinct": 32,
+          "literal/initial/memberships": 32,
+          "literal/initial/shared": 0,
+          "literal/returned/components_size_1": 32,
+          "literal/returned/distinct": 416,
+          "literal/returned/memberships": 416,
+          "literal/returned/shared": 0,
+          "renamed/initial/components_size_4": 8,
+          "renamed/initial/distinct": 8,
+          "renamed/initial/memberships": 32,
+          "renamed/initial/shared": 8,
+          "renamed/returned/components_size_4": 8,
+          "renamed/returned/distinct": 104,
+          "renamed/returned/memberships": 416,
+          "renamed/returned/shared": 104,
+          "requests": 416,
+          "returned": 416,
+          "unordered/initial/components_size_4": 8,
+          "unordered/initial/distinct": 8,
+          "unordered/initial/memberships": 32,
+          "unordered/initial/shared": 8,
+          "unordered/returned/components_size_4": 8,
+          "unordered/returned/distinct": 104,
+          "unordered/returned/memberships": 416,
+          "unordered/returned/shared": 104
+        },
+        "same_color": {
+          "groups": 32,
+          "initial": 15360,
+          "invocations": 288768,
+          "literal/initial/components_size_1": 32,
+          "literal/initial/distinct": 15360,
+          "literal/initial/memberships": 15360,
+          "literal/initial/shared": 0,
+          "literal/returned/components_size_1": 32,
+          "literal/returned/distinct": 136192,
+          "literal/returned/memberships": 136192,
+          "literal/returned/shared": 0,
+          "renamed/initial/components_size_1": 16,
+          "renamed/initial/components_size_2": 8,
+          "renamed/initial/distinct": 11520,
+          "renamed/initial/memberships": 15360,
+          "renamed/initial/shared": 3840,
+          "renamed/returned/components_size_1": 16,
+          "renamed/returned/components_size_2": 8,
+          "renamed/returned/distinct": 102144,
+          "renamed/returned/memberships": 136192,
+          "renamed/returned/shared": 34048,
+          "requests": 152576,
+          "returned": 136192,
+          "unordered/initial/components_size_4": 8,
+          "unordered/initial/distinct": 1152,
+          "unordered/initial/memberships": 4608,
+          "unordered/initial/shared": 1152,
+          "unordered/returned/components_size_4": 8,
+          "unordered/returned/distinct": 9728,
+          "unordered/returned/memberships": 38912,
+          "unordered/returned/shared": 9728
+        },
+        "same_object": {
+          "groups": 32,
+          "initial": 15360,
+          "invocations": 288768,
+          "literal/initial/components_size_1": 32,
+          "literal/initial/distinct": 15360,
+          "literal/initial/memberships": 15360,
+          "literal/initial/shared": 0,
+          "literal/returned/components_size_1": 32,
+          "literal/returned/distinct": 136192,
+          "literal/returned/memberships": 136192,
+          "literal/returned/shared": 0,
+          "renamed/initial/components_size_1": 16,
+          "renamed/initial/components_size_2": 8,
+          "renamed/initial/distinct": 11520,
+          "renamed/initial/memberships": 15360,
+          "renamed/initial/shared": 3840,
+          "renamed/returned/components_size_1": 16,
+          "renamed/returned/components_size_2": 8,
+          "renamed/returned/distinct": 102144,
+          "renamed/returned/memberships": 136192,
+          "renamed/returned/shared": 34048,
+          "requests": 152576,
+          "returned": 136192,
+          "unordered/initial/components_size_4": 8,
+          "unordered/initial/distinct": 1152,
+          "unordered/initial/memberships": 4608,
+          "unordered/initial/shared": 1152,
+          "unordered/returned/components_size_4": 8,
+          "unordered/returned/distinct": 9728,
+          "unordered/returned/memberships": 38912,
+          "unordered/returned/shared": 9728
+        }
+      }
+    },
+    "versions": {
+      "absent": {
+        "hit": 393216,
+        "inside_color": 393216,
+        "inside_object": 393216,
+        "miss": 98304,
+        "outside_color": 393216,
+        "outside_object": 393216
+      },
+      "bare": {
+        "hit": 128,
+        "miss": 32,
+        "outside_color": 128,
+        "outside_object": 128
+      },
+      "same_color": {
+        "empty": 131072,
+        "excluded": 188416,
+        "hit": 270336,
+        "inside_color": 229376,
+        "inside_object": 458752,
+        "misleading": 131072,
+        "miss": 114688,
+        "outside_color": 458752,
+        "outside_object": 458752
+      },
+      "same_object": {
+        "empty": 131072,
+        "excluded": 188416,
+        "hit": 270336,
+        "inside_color": 458752,
+        "inside_object": 229376,
+        "misleading": 131072,
+        "miss": 114688,
+        "outside_color": 458752,
+        "outside_object": 458752
+      }
+    }
+  },
+  "sources": {
+    "docs/experiments/cognition-ms5e2-symbolic.md": "d01d420f8fed0ada2ab267f7c1a46e5506fa05d1e6d3daee9ef776b476a5edda",
+    "docs/experiments/cognition-ms5e2.md": "fd3c8d9d62af910b76d67cd5fc51e14a8f7e5a0549facb3a970b3661673b6cbd",
+    "docs/experiments/cognition-ms5ew.md": "228974544cb9cab006c659c6014d44575e749a1dedc31daf20bee72d09424cfd",
+    "docs/experiments/cognition-ms5ew0.md": "6a688b16b21866bee21e70b18b75461272481c25e9b4f584a2c9cc57206b4e7b",
+    "scripts/lookup_audit.py": "8d12d8f5c50dcfa179d19c9b05e7d1be731664d69fe6d0852f34222ee3376ff7",
+    "scripts/ms5_lookup_controls.py": "216a0fd3beb62a6a88768f65f5ed05ea953626ce6eca97f122aeb1f9e10ca82a",
+    "scripts/ms5_role_capacity.py": "ba401eca30555bf6d9bb4dde89602f80f019eeab9c0f1e50bebb026605a4a0d9",
+    "scripts/ms5d_data.py": "6f2ee5c37eac4b6d60f7e8755493bd47576fcf1fcdf605ab569aa1272ff0422b",
+    "scripts/ms5e0.py": "cc32c42209f536e60e4cb33a63acc8ea982e967028898520642be814fb1b3565",
+    "scripts/ms5e0b.py": "9996cdd84250a3d65a8f0128cf296ac791e5131e6ae04d10162a53c7c5c0e102",
+    "scripts/ms5e1_fixtures.py": "aedee4394ae9c760210688ce3e678486a65bb70aac46d7b0449ed23d1a903fb0",
+    "scripts/ms5e1_inventory.py": "d5ffc590df0058cfb1a1f8ef44cbbd07f403a0f59a7444d8386a46ba513c08c0",
+    "scripts/ms5e2_cases.py": "e803a4578d8b0af0e5cdaf2a1567a2136357fca47670c6d0ab3c42dec35f1d37",
+    "scripts/ms5e2_symbolic.py": "4d03494196bcf93074b00a3fe1dc9d171985d2006b9f1b8ce7e6ef720518b229",
+    "scripts/ms5ew_capacity.py": "8d07a59dd3c7dc248237f92c9481c31ccf36c92a4975b29a7c89783b00622e70",
+    "scripts/s18b_data.py": "0d87f31b1047e5a96f7424e019245f0beb995cb57966a3ae8354074e2dfc6020",
+    "scripts/s18b_noise.py": "8152c6d5570296eac211a7dd2428a4e9a51eda8267bc99a7c6b15a552a5ec6d3",
+    "scripts/s18b_schema.py": "1fc19410783692900d7f9e5b21e29ff346143e9af2c304fa2c7a3eff24c3aa27",
+    "src/trashpanda/cognition/interfaces.py": "bfdb9bea89a139412088eabc14dad2e8acba6eb427caeb7f6c9efb166193008d",
+    "src/trashpanda/cognition/lookup.py": "1d34806c4bd218ff3eec416bb48d3c0c35977ed078945819ac7dac78733f8211",
+    "tests/test_ms5ew_capacity.py": "addb5fad8e6ba7bdeee5c4665b7237fd9b9d514052b3d2af68ab71c4ffd9661d"
+  }
+}

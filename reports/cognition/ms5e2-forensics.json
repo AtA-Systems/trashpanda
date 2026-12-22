@@ -1,0 +1,4531 @@
+{
+  "errors": {
+    "797": {
+      "controls": {
+        "b_twin": 796,
+        "exact_prefix_same_length": [],
+        "exact_suffix_same_length": [],
+        "nearest": [
+          4,
+          773,
+          [
+            6,
+            17,
+            41,
+            63
+          ]
+        ],
+        "reverse_ok": true,
+        "reversed": 809,
+        "s_offsets": [
+          53
+        ],
+        "s_suffix": [
+          793
+        ],
+        "same_fifth_length": 4,
+        "twin_ok": true
+      },
+      "delta": [
+        [
+          5,
+          6,
+          "+",
+          "-"
+        ]
+      ],
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the garage",
+          "-",
+          ""
+        ]
+      ],
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "name": "same_color/1/1-010/B2"
+    },
+    "893": {
+      "controls": {
+        "b_twin": 892,
+        "exact_prefix_same_length": [],
+        "exact_suffix_same_length": [
+          845
+        ],
+        "nearest": [
+          3,
+          845,
+          [
+            10,
+            22,
+            34
+          ]
+        ],
+        "reverse_ok": true,
+        "reversed": 905,
+        "s_offsets": [
+          53,
+          53
+        ],
+        "s_suffix": [
+          841,
+          889
+        ],
+        "same_fifth_length": 9,
+        "twin_ok": true
+      },
+      "delta": [
+        [
+          5,
+          6,
+          "+",
+          "-"
+        ]
+      ],
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ]
+      ],
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "name": "same_color/1/3-010/B2"
+    },
+    "941": {
+      "controls": {
+        "b_twin": 940,
+        "exact_prefix_same_length": [],
+        "exact_suffix_same_length": [],
+        "nearest": [
+          4,
+          917,
+          [
+            6,
+            17,
+            41,
+            63
+          ]
+        ],
+        "reverse_ok": true,
+        "reversed": 953,
+        "s_offsets": [
+          53
+        ],
+        "s_suffix": [
+          937
+        ],
+        "same_fifth_length": 3,
+        "twin_ok": true
+      },
+      "delta": [
+        [
+          5,
+          6,
+          "+",
+          "-"
+        ]
+      ],
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "name": "same_color/1/3-110/B2"
+    },
+    "1156": {
+      "controls": {
+        "b_twin": 1157,
+        "exact_prefix_same_length": [],
+        "exact_suffix_same_length": [],
+        "nearest": [
+          8,
+          8284,
+          [
+            16,
+            17,
+            28,
+            29,
+            40,
+            41,
+            62,
+            63
+          ]
+        ],
+        "reverse_ok": true,
+        "reversed": 1168,
+        "s_offsets": [
+          53
+        ],
+        "s_suffix": [
+          1152
+        ],
+        "same_fifth_length": 3,
+        "twin_ok": true
+      },
+      "delta": [
+        [
+          5,
+          6,
+          "+",
+          "-"
+        ]
+      ],
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the attic",
+          "-",
+          ""
+        ]
+      ],
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "name": "same_object/2/1-000/B1"
+    },
+    "1204": {
+      "controls": {
+        "b_twin": 1205,
+        "exact_prefix_same_length": [],
+        "exact_suffix_same_length": [],
+        "nearest": [
+          8,
+          8332,
+          [
+            16,
+            17,
+            28,
+            29,
+            40,
+            41,
+            62,
+            63
+          ]
+        ],
+        "reverse_ok": true,
+        "reversed": 1216,
+        "s_offsets": [
+          53
+        ],
+        "s_suffix": [
+          1200
+        ],
+        "same_fifth_length": 1,
+        "twin_ok": true
+      },
+      "delta": [
+        [
+          5,
+          5,
+          "the attic",
+          "the basement"
+        ],
+        [
+          5,
+          6,
+          "+",
+          "-"
+        ]
+      ],
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "name": "same_object/2/1-100/B1"
+    },
+    "1228": {
+      "controls": {
+        "b_twin": 1229,
+        "exact_prefix_same_length": [],
+        "exact_suffix_same_length": [],
+        "nearest": [
+          6,
+          8500,
+          [
+            17,
+            28,
+            29,
+            41,
+            62,
+            63
+          ]
+        ],
+        "reverse_ok": true,
+        "reversed": 1240,
+        "s_offsets": [
+          53
+        ],
+        "s_suffix": [
+          1224
+        ],
+        "same_fifth_length": 5,
+        "twin_ok": true
+      },
+      "delta": [
+        [
+          5,
+          6,
+          "+",
+          "-"
+        ]
+      ],
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "name": "same_object/2/1-110/B1"
+    },
+    "7901": {
+      "controls": {
+        "b_twin": 7900,
+        "exact_prefix_same_length": [],
+        "exact_suffix_same_length": [
+          7997
+        ],
+        "nearest": [
+          3,
+          7997,
+          [
+            10,
+            22,
+            34
+          ]
+        ],
+        "reverse_ok": true,
+        "reversed": 7913,
+        "s_offsets": [
+          53,
+          53
+        ],
+        "s_suffix": [
+          7897,
+          7993
+        ],
+        "same_fifth_length": 18,
+        "twin_ok": true
+      },
+      "delta": [
+        [
+          5,
+          6,
+          "+",
+          "-"
+        ]
+      ],
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "name": "absent/13/1-010/B2"
+    }
+  },
+  "failures": {
+    "B": {
+      "adjacent": 7,
+      "all": 7,
+      "fifth": 7,
+      "fifth_adjacent": 7,
+      "fifth_adjacent_next_room_False": 3,
+      "fifth_adjacent_next_room_True": 4,
+      "fifth_adjacent_role_++": 3,
+      "fifth_adjacent_role_+-": 4,
+      "fifth_offset_52": 7,
+      "fifth_vector": 7,
+      "fifth_vector_52": 7,
+      "fifth_vector_52_four_length_71": 7,
+      "fifth_vector_52_mentions_4": 7,
+      "fifth_vector_52_role_++": 3,
+      "fifth_vector_52_role_+-": 4,
+      "positives_3": 7,
+      "sign_vector": 7
+    }
+  },
+  "four_mentions": {
+    "first_room": {
+      "the attic": {
+        "failed": 1,
+        "passed": 2
+      },
+      "the basement": {
+        "failed": 3,
+        "passed": 3
+      },
+      "the bedroom": {
+        "failed": 1,
+        "passed": 5
+      },
+      "the garage": {
+        "passed": 3
+      },
+      "the kitchen": {
+        "failed": 2,
+        "passed": 2
+      },
+      "the study": {
+        "passed": 2
+      }
+    },
+    "groups": {
+      "calculator purple|notebook gray|notebook purple": {
+        "failed": 3,
+        "passed": 1
+      },
+      "calculator yellow|notebook gray|notebook yellow": {
+        "failed": 3,
+        "passed": 5
+      },
+      "notebook gray|notebook purple|towel gray": {
+        "passed": 4
+      },
+      "notebook purple|notebook yellow|towel purple": {
+        "failed": 1,
+        "passed": 7
+      }
+    }
+  },
+  "panel": {
+    "A": {
+      "all": 1536,
+      "fifth": 144,
+      "fifth_offset_53": 16,
+      "fifth_offset_54": 46,
+      "fifth_offset_55": 32,
+      "fifth_offset_56": 50,
+      "positives_2": 1536
+    },
+    "B": {
+      "adjacent": 264,
+      "all": 1536,
+      "fifth": 192,
+      "fifth_adjacent": 72,
+      "fifth_adjacent_next_room_False": 48,
+      "fifth_adjacent_next_room_True": 24,
+      "fifth_adjacent_role_++": 48,
+      "fifth_adjacent_role_+-": 24,
+      "fifth_offset_52": 78,
+      "fifth_offset_53": 43,
+      "fifth_offset_54": 52,
+      "fifth_offset_55": 11,
+      "fifth_offset_56": 8,
+      "fifth_vector": 48,
+      "fifth_vector_52": 36,
+      "fifth_vector_52_four_length_71": 24,
+      "fifth_vector_52_mentions_2": 12,
+      "fifth_vector_52_mentions_4": 24,
+      "fifth_vector_52_role_++": 12,
+      "fifth_vector_52_role_+-": 24,
+      "positives_3": 1536,
+      "sign_vector": 144
+    },
+    "C": {
+      "all": 3072,
+      "fifth": 288,
+      "fifth_offset_53": 166,
+      "fifth_offset_54": 32,
+      "fifth_offset_55": 52,
+      "fifth_offset_56": 32,
+      "fifth_offset_57": 6,
+      "positives_2": 3072
+    },
+    "D": {
+      "all": 1536,
+      "fifth": 144,
+      "fifth_offset_53": 56,
+      "fifth_offset_54": 22,
+      "fifth_offset_55": 44,
+      "fifth_offset_56": 22,
+      "positives_2": 1536
+    },
+    "S": {
+      "adjacent": 264,
+      "all": 1536,
+      "fifth": 120,
+      "fifth_adjacent": 72,
+      "fifth_adjacent_next_room_False": 24,
+      "fifth_adjacent_next_room_True": 48,
+      "fifth_adjacent_role_+-": 72,
+      "fifth_offset_53": 44,
+      "fifth_offset_54": 38,
+      "fifth_offset_55": 16,
+      "fifth_offset_56": 22,
+      "positives_2": 1536
+    }
+  },
+  "pins": {
+    "ms5e1-history.json": "824fa9075eed5e6ed4b412d268ac1f459864115715526ec4e7e77331ed15fef8",
+    "ms5e1-traces.json.gz": "7f7274848c1faa4226ba2ec500602f8d18c14df518eab69caf556c7813fa561f",
+    "ms5e2-language.json": "de07d13ae19731ae8c1f15c7a31980bd65f592e3f37c1ea6d5da0232bd340f35",
+    "ms5e2-language.json.gz": "713976736c639739d0431448418592eadecf04f24539887dda5974126e9475a6"
+  },
+  "pocket": {
+    "773": {
+      "earlier_pattern": [
+        "the kitchen",
+        "the kitchen",
+        "the kitchen"
+      ],
+      "earlier_room": "the kitchen",
+      "facts": [
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the garage",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator yellow|notebook gray|notebook yellow",
+      "name": "same_color/1/1-000/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "797": {
+      "earlier_pattern": [
+        "the kitchen",
+        "the kitchen",
+        "the kitchen"
+      ],
+      "earlier_room": "the kitchen",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the garage",
+          "-",
+          ""
+        ]
+      ],
+      "failed": true,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator yellow|notebook gray|notebook yellow",
+      "name": "same_color/1/1-010/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "821": {
+      "earlier_pattern": [
+        "the garage",
+        "the garage",
+        "the garage"
+      ],
+      "earlier_room": "the garage",
+      "facts": [
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the garage",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the garage",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator yellow|notebook gray|notebook yellow",
+      "name": "same_color/1/1-100/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "845": {
+      "earlier_pattern": [
+        "the garage",
+        "the garage",
+        "the garage"
+      ],
+      "earlier_room": "the garage",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the garage",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the garage",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator yellow|notebook gray|notebook yellow",
+      "name": "same_color/1/1-110/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "869": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator yellow|notebook gray|notebook yellow",
+      "name": "same_color/1/3-000/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "893": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ]
+      ],
+      "failed": true,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator yellow|notebook gray|notebook yellow",
+      "name": "same_color/1/3-010/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "917": {
+      "earlier_pattern": [
+        "the kitchen",
+        "the kitchen",
+        "the kitchen"
+      ],
+      "earlier_room": "the kitchen",
+      "facts": [
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator yellow|notebook gray|notebook yellow",
+      "name": "same_color/1/3-100/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "941": {
+      "earlier_pattern": [
+        "the kitchen",
+        "the kitchen",
+        "the kitchen"
+      ],
+      "earlier_room": "the kitchen",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the kitchen",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the kitchen",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": true,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator yellow|notebook gray|notebook yellow",
+      "name": "same_color/1/3-110/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "1156": {
+      "earlier_pattern": [
+        "the attic",
+        "the attic",
+        "the basement"
+      ],
+      "earlier_room": "the attic",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the attic",
+          "-",
+          ""
+        ]
+      ],
+      "failed": true,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator purple|notebook gray|notebook purple",
+      "name": "same_object/2/1-000/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "1180": {
+      "earlier_pattern": [
+        "the attic",
+        "the attic",
+        "the basement"
+      ],
+      "earlier_room": "the attic",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator purple|notebook gray|notebook purple",
+      "name": "same_object/2/1-010/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "1204": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the attic"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": true,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator purple|notebook gray|notebook purple",
+      "name": "same_object/2/1-100/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "1228": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the attic"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "calculator",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": true,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "calculator purple|notebook gray|notebook purple",
+      "name": "same_object/2/1-110/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7493": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the basement"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          3,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook yellow|towel purple|towel yellow",
+      "name": "same_object/13/1-000/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7517": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the basement"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          3,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook yellow|towel purple|towel yellow",
+      "name": "same_object/13/1-010/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7541": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          3,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook yellow|towel purple|towel yellow",
+      "name": "same_object/13/1-100/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7565": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          3,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook yellow|towel purple|towel yellow",
+      "name": "same_object/13/1-110/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7589": {
+      "earlier_pattern": [
+        "the study",
+        "the study",
+        "the study"
+      ],
+      "earlier_room": "the study",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the study",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the study",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          3,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook yellow|towel purple|towel yellow",
+      "name": "same_object/13/3-000/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7613": {
+      "earlier_pattern": [
+        "the study",
+        "the study",
+        "the study"
+      ],
+      "earlier_room": "the study",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the study",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the study",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          3,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook yellow|towel purple|towel yellow",
+      "name": "same_object/13/3-010/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7637": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the study",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          3,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook yellow|towel purple|towel yellow",
+      "name": "same_object/13/3-100/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7661": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "yellow",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the study",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          3,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook yellow|towel purple|towel yellow",
+      "name": "same_object/13/3-110/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7877": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the basement"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|notebook yellow|towel purple",
+      "name": "absent/13/1-000/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7901": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the basement"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": true,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|notebook yellow|towel purple",
+      "name": "absent/13/1-010/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7925": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|notebook yellow|towel purple",
+      "name": "absent/13/1-100/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7949": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|notebook yellow|towel purple",
+      "name": "absent/13/1-110/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7973": {
+      "earlier_pattern": [
+        "the study",
+        "the study",
+        "the study"
+      ],
+      "earlier_room": "the study",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the study",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the study",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|notebook yellow|towel purple",
+      "name": "absent/13/3-000/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "7997": {
+      "earlier_pattern": [
+        "the study",
+        "the study",
+        "the study"
+      ],
+      "earlier_room": "the study",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the study",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the study",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|notebook yellow|towel purple",
+      "name": "absent/13/3-010/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8021": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the study",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|notebook yellow|towel purple",
+      "name": "absent/13/3-100/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8045": {
+      "earlier_pattern": [
+        "the bedroom",
+        "the bedroom",
+        "the bedroom"
+      ],
+      "earlier_room": "the bedroom",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the bedroom",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the bedroom",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "yellow",
+          "",
+          "the study",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the study",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "role": "+-",
+        "same_room_next": true,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|notebook yellow|towel purple",
+      "name": "absent/13/3-110/B2",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8284": {
+      "earlier_pattern": [
+        "the attic",
+        "the attic",
+        "the basement"
+      ],
+      "earlier_room": "the attic",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "black",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "black",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the attic",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          5
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|towel black|towel purple",
+      "name": "same_color/14/1-010/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8332": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the attic"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "black",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "black",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          5
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|towel black|towel purple",
+      "name": "same_color/14/1-110/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8380": {
+      "earlier_pattern": [
+        "the garage",
+        "the garage",
+        "the basement"
+      ],
+      "earlier_room": "the garage",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "black",
+          "",
+          "the garage",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "black",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the garage",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          5
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|towel black|towel purple",
+      "name": "same_color/14/3-010/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8428": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the garage"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "black",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the garage",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "black",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 2,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          5
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook purple|towel black|towel purple",
+      "name": "same_color/14/3-110/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8452": {
+      "earlier_pattern": [
+        "the attic",
+        "the attic",
+        "the basement"
+      ],
+      "earlier_room": "the attic",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "gray",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "gray",
+          "",
+          "the attic",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook gray|notebook purple|towel gray",
+      "name": "absent/14/1-000/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8500": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the attic"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "gray",
+          "",
+          "the attic",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the attic",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "gray",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook gray|notebook purple|towel gray",
+      "name": "absent/14/1-100/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8548": {
+      "earlier_pattern": [
+        "the garage",
+        "the garage",
+        "the basement"
+      ],
+      "earlier_room": "the garage",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the garage",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "gray",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "gray",
+          "",
+          "the garage",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook gray|notebook purple|towel gray",
+      "name": "absent/14/3-000/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    },
+    "8596": {
+      "earlier_pattern": [
+        "the basement",
+        "the basement",
+        "the garage"
+      ],
+      "earlier_room": "the basement",
+      "facts": [
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the basement",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the basement",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "gray",
+          "",
+          "the garage",
+          "-",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "purple",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "notebook",
+          "gray",
+          "",
+          "the garage",
+          "+",
+          ""
+        ],
+        [
+          "at",
+          "",
+          "towel",
+          "gray",
+          "",
+          "the basement",
+          "-",
+          ""
+        ]
+      ],
+      "failed": false,
+      "features": {
+        "adjacent": true,
+        "fifth_positive": true,
+        "fifth_positive_notebook": true,
+        "length": 71,
+        "mentions": 4,
+        "negative_next": true,
+        "noun": 52,
+        "positions": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "role": "++",
+        "same_room_next": false,
+        "signs": "+--++-",
+        "start": 47
+      },
+      "group": "notebook gray|notebook purple|towel gray",
+      "name": "absent/14/3-100/B1",
+      "training_by_sign": {
+        "+": 0,
+        "-": 0
+      }
+    }
+  },
+  "slots": {
+    "18001-en": {
+      "different_fields": {},
+      "seventh_predicate": {
+        "0": 9216
+      }
+    },
+    "18001-es": {
+      "different_fields": {},
+      "seventh_predicate": {
+        "0": 9216
+      }
+    },
+    "18002-en": {
+      "different_fields": {
+        "5/5": 1,
+        "5/6": 7
+      },
+      "seventh_predicate": {
+        "0": 9216
+      }
+    },
+    "18002-es": {
+      "different_fields": {},
+      "seventh_predicate": {
+        "0": 9216
+      }
+    },
+    "18003-en": {
+      "different_fields": {},
+      "seventh_predicate": {
+        "0": 9216
+      }
+    },
+    "18003-es": {
+      "different_fields": {},
+      "seventh_predicate": {
+        "0": 9216
+      }
+    }
+  },
+  "tokens": {
+    "negation": 332,
+    "notebook": 735,
+    "period": 262
+  },
+  "training": {
+    "by_layout": {
+      "B": {
+        "adjacent": 340,
+        "all": 5002,
+        "fifth": 112,
+        "fifth_adjacent": 13,
+        "fifth_adjacent_next_room_False": 9,
+        "fifth_adjacent_next_room_True": 4,
+        "fifth_adjacent_role_++": 9,
+        "fifth_adjacent_role_+-": 4,
+        "fifth_offset_52": 4,
+        "fifth_offset_53": 4,
+        "fifth_offset_54": 13,
+        "fifth_offset_55": 14,
+        "fifth_offset_56": 15,
+        "fifth_offset_57": 6,
+        "fifth_offset_58": 11,
+        "fifth_offset_59": 10,
+        "fifth_offset_60": 7,
+        "fifth_offset_61": 5,
+        "fifth_offset_62": 3,
+        "fifth_offset_63": 3,
+        "fifth_offset_64": 4,
+        "fifth_offset_65": 7,
+        "fifth_offset_66": 3,
+        "fifth_offset_67": 2,
+        "fifth_offset_73": 1,
+        "fifth_vector": 12,
+        "positives_3": 5002,
+        "sign_vector": 247
+      },
+      "S": {
+        "adjacent": 156,
+        "all": 4998,
+        "fifth": 72,
+        "fifth_adjacent": 4,
+        "fifth_adjacent_next_room_False": 2,
+        "fifth_adjacent_next_room_True": 2,
+        "fifth_adjacent_role_+-": 4,
+        "fifth_offset_53": 3,
+        "fifth_offset_54": 2,
+        "fifth_offset_55": 3,
+        "fifth_offset_56": 8,
+        "fifth_offset_57": 9,
+        "fifth_offset_58": 13,
+        "fifth_offset_59": 8,
+        "fifth_offset_60": 9,
+        "fifth_offset_61": 8,
+        "fifth_offset_62": 4,
+        "fifth_offset_63": 1,
+        "fifth_offset_64": 1,
+        "fifth_offset_65": 1,
+        "fifth_offset_66": 1,
+        "fifth_offset_68": 1,
+        "positives_2": 4998
+      }
+    },
+    "rows": 20000,
+    "slot_five": {
+      "at52_+": 4,
+      "at52_-": 7,
+      "at52_prefix_-": 1,
+      "predicted_vector": 335,
+      "prefix_+": 247,
+      "prefix_-": 583
+    }
+  }
+}

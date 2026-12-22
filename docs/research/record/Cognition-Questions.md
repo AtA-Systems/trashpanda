@@ -2,12 +2,19 @@
 
 [Historical context](../history.md) · [Current brief](../../start-here.md)
 
-## MS5 · Design questions
+## MS5 · Closed milestone, partially answered questions
 
 | ID | Question | Next decision |
 |---|---|---|
-| COG-RQ-019 | Can independently trained reading, reasoning, tool-use and conversation cores reuse one frozen set of bilingual language components? | [MS5 handoff](../ms5.md) · [Decision 040](COG-J-040.md). [Decision 041](COG-J-041.md): external knowledge through one known tool. [MS5A](COG-J-042.md) stopped the first comparison; [MS5B.1](COG-J-043.md) ruled out global sentence splitting for these parents. [MS5B.2](COG-J-044.md) improved extraction at 5k. [MS5B.2B](COG-J-046.md) qualified the longer-trained encoders. [MS5C.1](COG-J-048.md) missed direct-reversal requirements. [MS5C.2](COG-J-049.md) improved supplied-field performance with decay. [MS5C.3](COG-J-050.md) found a larger gain from explicit equality than from resampling. [MS5C.4](COG-J-052.md) qualified the reader. [MS5D](COG-J-053.md) passed the bounded two-operation swap. [MS5E.0b](COG-J-055.md) established a bounded language boundary for tool design, not learned calls. Tool use and conversation remain open. |
+| COG-RQ-019 | Can independently trained reading, reasoning, tool-use and conversation cores reuse one frozen set of bilingual language components? | [Decision 068](COG-J-068.md) closes MS5. [Reasoning](COG-J-053.md) qualified; [tool use](COG-J-064.md) passed a bounded handoff; [conversation](COG-J-067.md) stopped before fitting. |
 | COG-RQ-018 | How much linguistic experience does an independent reader need? | [18Z follow-up](COG-J-038.md) · [Deferred through MS4](COG-J-039.md). Reconsider [natural, synthetic and combined education](../language-acquisition.md) against concrete MS5 requirements. Separate word exposure from novel constructions. |
+
+## Current and planned milestones
+
+| ID | Question | Next decision |
+|---|---|---|
+| COG-RQ-025 | Can independently trained language components support grounded answers to natural questions about unfamiliar real prose? | [MS6](../milestones/ms06.md) · Separate language and evidence use from search. |
+| COG-RQ-026 | Can a small core retrieve Wikipedia evidence and answer with verifiable citations behind frozen language components? | [MS7](../milestones/ms07.md) · Compare retrieval with supplied passages. |
 
 ## Earlier reviews
 
@@ -38,7 +45,7 @@
 | ID | Question | Why wait? What would reopen it? |
 |---|---|---|
 | COG-RQ-020 | Can a frozen core follow tool descriptions across multiple familiar tools, then use unseen tool families without retraining? | After MS5, separate mastery of schema-guided calls from transfer to held-out APIs. Compare informative and scrambled descriptions with identical permissions and budgets. The [MS5 known-tool probe](../ms5.md#external-knowledge-through-one-known-tool) cannot establish either. Unlike COG-RQ-012 this asks about constructing calls, not predictive control. |
-| COG-RQ-024 | When do encoders invent extra records, and when does that change a decision to seek evidence? | [Paper candidate](../../../reports/cognition/ms5e0-review.md). Vary task-specific count exposure independently of language, length and polarity. Separate predicate activation, valid false facts, symbolic lookup errors and actual policy behavior. The [follow-up](../../../reports/cognition/ms5e0b.md) exposed English errors too. Replicate on new materials and starts before attributing a mechanism. |
+| COG-RQ-024 | When do encoders invent extra records, and when does that change a decision to seek evidence? | [Paper candidate](../../../reports/cognition/ms5e0-review.md). Vary task-specific count exposure independently of language, length and polarity. Separate predicate activation, valid false facts, symbolic lookup errors and actual policy behavior. The [follow-up](../../../reports/cognition/ms5e0b.md) exposed English errors too. Compare separately with [sign substitutions at constant record count](../../../reports/cognition/ms5e2-forensics.md); matched endings distinguish earlier context, not a common mechanism. The [controlled diagnostic](../../../reports/cognition/ms5e2-context.md) found position-sensitive sign, place and object errors. Track displaced facts as well as the moving target. Replicate on new materials and starts before attributing a mechanism. |
 | COG-RQ-023 | Does the comparison core compose relations beyond the practiced templates? | After [MS5D](COG-J-053.md), distinguish path composition from endpoint roles plus shared-neighbor checks using fresh groups, independently inverted hops, altered distractors and longer paths. Verify supplied fields separately from language transfer. Not an MS5 prerequisite. |
 | COG-RQ-022 | Can a frozen bilingual interface bind unfamiliar names to temporary identities, preserve distinct references and return the correct surface name without adding a learned concept per person? | After MS5, compare dynamic binding against the [fixed 34-identity interface](../../../reports/cognition/ms5c4-inventory.md). Hold out names and combinations; test renaming, collisions, repeated mentions, cross-language answers and restoration. Distinguish external alias substitution from learned binding. Not a prerequisite for MS5. |
 | COG-RQ-021 | Can a shared encoder preserve references across sentences while composing independently expressed facts? | Beyond the [MS5B.1 segmentation check](../../experiments/cognition-ms5b1.md), compare contextual and whole-passage encoding with matched boundary information, exposure and cost. Reopen for cross-sentence references or corrections, not as an MS5 architecture requirement. |

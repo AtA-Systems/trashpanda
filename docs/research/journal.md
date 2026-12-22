@@ -1,60 +1,72 @@
 # Research journal
 
-Newest decision first. Entries preserve what we knew at the time, including failed controls and superseded plans. [Questions](record/Cognition-Questions.md) · [Findings](findings.md) · [Experiments](experiments.md)
-
-- [Journal 056 · Separate runtime conformance from key novelty](record/COG-J-056.md)
-- [Journal 055 · Require evidence, not just a mentioned item](record/COG-J-055.md)
-- [Journal 054 · Separate an invented premise from a wrong answer](record/COG-J-054.md)
-- [Journal 053 · Accept the first reversible bilingual core swap](record/COG-J-053.md)
-- [Journal 052 · Accept the bilingual reading reference under Option A](record/COG-J-052.md)
-- [Journal 051 · Choose explicit equality for reader qualification](record/COG-J-051.md)
-- [Journal 050 · Compare reader changes before choosing a qualification candidate](record/COG-J-050.md)
-- [Journal 049 · Separate training duration from learning-rate schedule](record/COG-J-049.md)
-- [Journal 048 · Do not promote a reader that fails on supplied evidence](record/COG-J-048.md)
-- [Journal 047 · Keep the language components fixed for the reader proposal](record/COG-J-047.md)
-- [Journal 046 · Keep the selected language encoders and separate the reader failure](record/COG-J-046.md)
-- [Journal 045 · Check wording and premise retention separately](record/COG-J-045.md)
-- [Journal 044 · Keep the comparison gains, do not pick a winning start](record/COG-J-044.md)
-- [Journal 043 · Keep the comparison result, reject global sentence splitting](record/COG-J-043.md)
-- [Journal 042 · Do not train a new core behind a reader that loses the premises](record/COG-J-042.md)
-- [Journal 041 · Keep the core swap central and use one known tool for knowledge](record/COG-J-041.md)
-- [Journal 040 · Accept the bounded reader and ask what survives a core swap](record/COG-J-040.md)
-- [Journal 039 · Defer broad language acquisition, keep independent reading in scope](record/COG-J-039.md)
-- [Journal 038 · What language experience did the readers actually have?](record/COG-J-038.md)
-- [Journal 037 · Width helped at selection; the smaller reader led at equal work](record/COG-J-037.md)
-- [Journal 036 · Keep unfamiliar reading separate from familiar accuracy](record/COG-J-036.md)
-- [Journal 035 · Test passage extraction before changing the reasoning core](record/COG-J-035.md)
-- [Journal 034 · Separate spelling, reference resolution and evidence judgments](record/COG-J-034.md)
-- [Journal 033 · Keep the installed core when shrinking the bilingual system](record/COG-J-033.md)
-- [COG-J-032 · Successful swaps are not a manufacturing guarantee](record/COG-J-032.md)
-- [Journal 031 · Matched compute helped S; two Spanish encoder swaps failed](record/COG-J-031.md)
-- [Journal 030 · What five paired blocks can establish](record/COG-J-030.md)
-- [Journal 029 · Calibration separated the recipes, but two seeds changed the ordering](record/COG-J-029.md)
-- [Journal 028 · Reuse inference work, not validation answers](record/COG-J-028.md)
-- [Journal 027 · Batch size helps; validation still dominates](record/COG-J-027.md)
-- [Journal 026 · Budget for generated validation answers](record/COG-J-026.md)
-- [Journal 025 · Preserve lookup bases and report edit exposure](record/COG-J-025.md)
-- [Journal 024 · Lookup runs out of compatible edits](record/COG-J-024.md)
-- [Journal 023 · Give the monolith intermediate supervision too](record/COG-J-023.md)
-- [Journal 022 · Match what the models see and what the training costs](record/COG-J-022.md)
-- [Journal 021 · Demonstrate replacement in 14; study reliability in M3](record/COG-J-021.md)
-- [Journal 020 · Count what a replacement breaks](record/COG-J-020.md)
-- [Journal 019 · Independent integration survives a language switch, not a wording change](record/COG-J-019.md)
-- [Journal 018 · Separate interface integration from wording generalization](record/COG-J-018.md)
-- [Journal 017 · Can language interfaces preserve a frozen core’s capabilities?](record/COG-J-017.md)
-- [Journal 016 · A useful control without a convergence claim](record/COG-J-016.md)
-- [Journal 015 · More coordinates did not fix branching](record/COG-J-015.md)
-- [Journal 014 · What can a wider interface actually change?](record/COG-J-014.md)
-- [Journal 013 · Is the core too small?](record/COG-J-013.md)
-- [Journal 012 · Lookup is not traversal](record/COG-J-012.md)
-- [Journal 011 · The right destination for the wrong question](record/COG-J-011.md)
-- [010 — Diagnose the input representation before expanding the POC](record/COG-J-010.md)
-- [009 — How do we separate wording from reasoning depth?](record/COG-J-009.md)
-- [008 — Return to the integrated proof of concept](record/COG-J-008.md)
-- [007 — Can the core see a loop coming?](record/COG-J-007.md)
-- [006 — From following instructions to pursuing a goal](record/COG-J-006.md)
-- [005 — Where is the reasoning?](record/COG-J-005.md)
-- [004 — Same meanings, different dictionaries](record/COG-J-004.md)
-- [003 — What survives a component swap?](record/COG-J-003.md)
-- [002 — A working bilingual prototype, an ambiguous comparison](record/COG-J-002.md)
-- [001 — Can language change while reasoning stays put?](record/COG-J-001.md)
+| Entry | Topic |
+| --- | --- |
+| [COG-J-068](record/COG-J-068.md) | Close MS5 with bounded evidence for core interchange |
+| [COG-J-067](record/COG-J-067.md) | Stop the conversation study at the language boundary |
+| [COG-J-066](record/COG-J-066.md) | Bound MS5 conversation and separate real prose from live retrieval |
+| [COG-J-065](record/COG-J-065.md) | Start conversation with a clarification exchange |
+| [COG-J-064](record/COG-J-064.md) | Accept the bilingual handoff as a wiring check |
+| [COG-J-063](record/COG-J-063.md) | Accept bounded lookup confirmation, not bilingual interchange |
+| [COG-J-062](record/COG-J-062.md) | Retain all three anonymous lookup cores |
+| [COG-J-061](record/COG-J-061.md) | Twelve concurrent inference streams on one T4 |
+| [COG-J-060](record/COG-J-060.md) | Separate early rejection from two-turn cost |
+| [COG-J-059](record/COG-J-059.md) | When the assertion moves, check what replaces it |
+| [COG-J-058](record/COG-J-058.md) | Earlier context distinguishes otherwise identical endings |
+| [COG-J-057](record/COG-J-057.md) | A correct decision not to call can hide a lost contradiction |
+| [COG-J-056](record/COG-J-056.md) | Separate runtime conformance from key novelty |
+| [COG-J-055](record/COG-J-055.md) | Require evidence, not just a mentioned item |
+| [COG-J-054](record/COG-J-054.md) | Separate an invented premise from a wrong answer |
+| [COG-J-053](record/COG-J-053.md) | Accept the first reversible bilingual core swap |
+| [COG-J-052](record/COG-J-052.md) | Accept the bilingual reading reference under Option A |
+| [COG-J-051](record/COG-J-051.md) | Choose explicit equality for reader qualification |
+| [COG-J-050](record/COG-J-050.md) | Compare reader changes before choosing a qualification candidate |
+| [COG-J-049](record/COG-J-049.md) | Separate training duration from learning-rate schedule |
+| [COG-J-048](record/COG-J-048.md) | Do not promote a reader that fails on supplied evidence |
+| [COG-J-047](record/COG-J-047.md) | Keep the language components fixed for the reader proposal |
+| [COG-J-046](record/COG-J-046.md) | Keep the selected language encoders and separate the reader failure |
+| [COG-J-045](record/COG-J-045.md) | Check wording and premise retention separately |
+| [COG-J-044](record/COG-J-044.md) | Keep the comparison gains, do not pick a winning start |
+| [COG-J-043](record/COG-J-043.md) | Keep the comparison result, reject global sentence splitting |
+| [COG-J-042](record/COG-J-042.md) | Do not train a new core behind a reader that loses the premises |
+| [COG-J-041](record/COG-J-041.md) | Keep the core swap central and use one known tool for knowledge |
+| [COG-J-040](record/COG-J-040.md) | Accept the bounded reader and ask what survives a core swap |
+| [COG-J-039](record/COG-J-039.md) | Defer broad language acquisition, keep independent reading in scope |
+| [COG-J-038](record/COG-J-038.md) | What language experience did the readers actually have? |
+| [COG-J-037](record/COG-J-037.md) | Width helped at selection; the smaller reader led at equal work |
+| [COG-J-036](record/COG-J-036.md) | Keep unfamiliar reading separate from familiar accuracy |
+| [COG-J-035](record/COG-J-035.md) | Test passage extraction before changing the reasoning core |
+| [COG-J-034](record/COG-J-034.md) | Separate spelling, reference resolution and evidence judgments |
+| [COG-J-033](record/COG-J-033.md) | Keep the installed core when shrinking the bilingual system |
+| [COG-J-032](record/COG-J-032.md) | Successful swaps are not a manufacturing guarantee |
+| [COG-J-031](record/COG-J-031.md) | Matched compute helped S; two Spanish encoder swaps failed |
+| [COG-J-030](record/COG-J-030.md) | What five paired blocks can establish |
+| [COG-J-029](record/COG-J-029.md) | Calibration separated the recipes, but two seeds changed the ordering |
+| [COG-J-028](record/COG-J-028.md) | Reuse inference work, not validation answers |
+| [COG-J-027](record/COG-J-027.md) | Batch size helps; validation still dominates |
+| [COG-J-026](record/COG-J-026.md) | Budget for generated validation answers |
+| [COG-J-025](record/COG-J-025.md) | Preserve lookup bases and report edit exposure |
+| [COG-J-024](record/COG-J-024.md) | Lookup runs out of compatible edits |
+| [COG-J-023](record/COG-J-023.md) | Give the monolith intermediate supervision too |
+| [COG-J-022](record/COG-J-022.md) | Match what the models see and what the training costs |
+| [COG-J-021](record/COG-J-021.md) | Demonstrate replacement in 14; study reliability in M3 |
+| [COG-J-020](record/COG-J-020.md) | Count what a replacement breaks |
+| [COG-J-019](record/COG-J-019.md) | Independent integration survives a language switch, not a wording change |
+| [COG-J-018](record/COG-J-018.md) | Separate interface integration from wording generalization |
+| [COG-J-017](record/COG-J-017.md) | Can language interfaces preserve a frozen core’s capabilities? |
+| [COG-J-016](record/COG-J-016.md) | A useful control without a convergence claim |
+| [COG-J-015](record/COG-J-015.md) | More coordinates did not fix branching |
+| [COG-J-014](record/COG-J-014.md) | What can a wider interface actually change? |
+| [COG-J-013](record/COG-J-013.md) | Is the core too small? |
+| [COG-J-012](record/COG-J-012.md) | Lookup is not traversal |
+| [COG-J-011](record/COG-J-011.md) | The right destination for the wrong question |
+| [COG-J-010](record/COG-J-010.md) | Diagnose the input representation before expanding the POC |
+| [COG-J-009](record/COG-J-009.md) | How do we separate wording from reasoning depth? |
+| [COG-J-008](record/COG-J-008.md) | Return to the integrated proof of concept |
+| [COG-J-007](record/COG-J-007.md) | Can the core see a loop coming? |
+| [COG-J-006](record/COG-J-006.md) | From following instructions to pursuing a goal |
+| [COG-J-005](record/COG-J-005.md) | Where is the reasoning? |
+| [COG-J-004](record/COG-J-004.md) | Same meanings, different dictionaries |
+| [COG-J-003](record/COG-J-003.md) | What survives a component swap? |
+| [COG-J-002](record/COG-J-002.md) | A working bilingual prototype, an ambiguous comparison |
+| [COG-J-001](record/COG-J-001.md) | Can language change while reasoning stays put? |

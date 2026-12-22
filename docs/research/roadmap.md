@@ -1,28 +1,32 @@
 # Research roadmap
 
-**Question:** How little model can we run without giving up the capabilities a person actually uses? We test that through modular cognition. The stages below describe research questions, not a release schedule.
+Can a modular architecture preserve useful quality while lowering or controlling cost? The programme studies components that can be trained, swapped and run independently under bounded resources. English and Spanish are a controlled interface test for that architectural question, not the model objective.
 
-**Current stage · [MS5: interchangeable cores](ms5.md)** · 22 December 2026. The first design question is whether existing encoders and decoders can carry what a second core needs. A more general language encoder is a working hypothesis, not a decision to start pretraining.
+These are provisional experiment records; no reviewed or published findings are reported here.
 
-| Stage | What counts | Evidence boundary |
+**Current stage · [MS6 · real-world language acquisition](milestones/ms06.md)** · Design only, 22 December 2026. [Decision 068](record/COG-J-068.md) closes MS5 with bounded evidence for core interchange, not a four-core pass.
+
+## Milestones
+
+| Stage | Research question | Current boundary |
 | --- | --- | --- |
-| MS1 · Prototype | Make the pieces work together and compare with a causal LM. | [Demonstrated](record/COG-MS-001-Results.md); [comparison](record/COG-MS-001-Comparison.md) did not isolate a general advantage. |
-| MS2 · Bilingual integration | Fit English and Spanish interfaces to a shared core and demonstrate individual swaps. | [Demonstrated within scope](record/COG-MS-002-Results.md). Reliable first attempts remain open. |
-| MS3 · Independent scaling | Vary one component at a time, control for refit variation, then test the assembled system. | [Demonstrated in 16A–D](record/COG-J-033.md). Bridge met the composition rule without joint retraining, not an independent reliability test. |
-| MS4 · Bilingual reading | Assemble an interactive reader with separately trained components and switch answer language without rerunning the core. | [Accepted within a restricted domain](record/COG-MS-004-Results.md). This narrows the original goal. [Independent natural reading](record/COG-EXP-017E.md) remains unverified. |
-| MS5 · Core interchange | Retain reading and independently install reasoning, tool-use (one known tool for external knowledge) and conversation cores, one at a time, behind fixed English and Spanish language components. | **[Reversible reading and two-hop inference swap passed](record/COG-J-053.md)** on five comparison templates. Tool use and conversation remain open. |
+| [MS1 · Prototype](milestones/ms01.md) | Can independently trained modules compose through an interface, and how does that compare with a causal baseline? | Components exchanged on controlled tasks; no general quality or cost advantage was established. |
+| [MS2 · Shared-core integration](milestones/ms02.md) | Can independently trained English and Spanish interface components share one core and be swapped individually? | Familiar templates worked; changed wording and first-attempt reliability remain open. |
+| [MS3 · Independent scaling](milestones/ms03.md) | Can components be scaled and assembled without joint retraining? | Bridge assembled within its selected task scope; this is composition evidence, not a reliability guarantee. |
+| [MS4 · Bounded reading](milestones/ms04.md) | Can separately trained language components support a bounded reading interface and switch answer language? | A restricted synthetic reading reference passed; ordinary reading remains untested. |
+| [MS5 · Core interchange](milestones/ms05.md) | Can replacing the core change the operation behind fixed language components? | Closed. Reading/two-hop interchange qualified. The tool handoff passed on retired keys. Conversation stopped at the language interface. |
+| [MS6 · Real-world language acquisition](milestones/ms06.md) | Can independently trained language components carry unfamiliar questions, prose and answers? | Planned. Supply real passages and test evidence use and abstention without search. |
+| [MS7 · Wikipedia retrieval](milestones/ms07.md) | Can a small core find the evidence it needs through Wikipedia? | Planned. Reuse frozen MS6 partners for search, grounded answers and verifiable citations. |
 
 ## What comes next
 
-1. Preserve the [MS5D result](../../reports/cognition/ms5d.md) and locked components. Both comparison splits are spent.
-2. The [scripted lookup passed](record/COG-J-056.md). Resolve historical key reuse before designing tool training. Keep the failed singleton tests visible.
-3. Establish reuse for each additional core separately. Automatic routing and multiple cores working together are not MS5 requirements. See the [handoff](ms5.md#start-the-next-session-here) before designing a study.
+Start [MS6](milestones/ms06.md) by asking what the language interface must preserve in unfamiliar questions and real prose. [MS5’s conversation screen](record/COG-EXP-019F0.md) showed why the distinction matters: two requests needing different answers can become identical before a core sees them. Supply evidence first; [MS7](milestones/ms07.md) adds the problem of finding it.
 
-The [MS2 planning snapshot](record/Cognition-Roadmap.md) and [deferred questions](record/Cognition-Questions.md) record why earlier choices were made. For the original [MS3–MS5 design notes](../roadmap/modular-cognition.md) and [current findings](findings.md), distinguish proposals from results; see the [brief](../start-here.md) for the publication boundary.
+The [MS5 handoff](ms5.md#start-the-next-session-here) preserves the locked components, failed checks and spent panels. The transition does not authorize data acquisition, training, allocation or unsealing.
 
 ## The Closet Computer Test
 
-Imagine a developer asking questions in Portuguese, working in Rust and Python, with one desktop in the closet. Could it handle the work as well as a contemporary hosted frontier model? This is a proposed destination, **not** a benchmark result or a claim about the present prototype.
+Imagine a developer asking questions in Portuguese, working in Rust and Python, with one desktop in the closet. Could it handle the work as well as a contemporary hosted frontier model? This is a proposed future evaluation, **not** a benchmark result or a claim about the present prototype.
 
 Before testing, specify hardware, held-out repositories, task sampling, tool access, latency requirements, acceptable quality gap and uncertainty analysis. Include debugging, feature work and tests. Compare a dated frontier baseline and a smaller non-modular system under equivalent conditions. Count the whole local system, including retrieval and tools. No remote model calls for the desktop candidate.
 
