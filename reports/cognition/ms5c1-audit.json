@@ -1,0 +1,408 @@
+{
+  "distinct_query_pairs": 161,
+  "report": "0baaec07be59ab807104a566438b5e6747482d64ae92ab379279e2034fb67d32",
+  "starts": {
+    "18001": {
+      "code_disagreements": {
+        "en": 0,
+        "es": 0
+      },
+      "families": {
+        "conflict": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 19,
+            "total": 19
+          },
+          "unseen": {
+            "correct": 35,
+            "total": 45
+          }
+        },
+        "dimension": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 21,
+            "total": 21
+          },
+          "unseen": {
+            "correct": 35,
+            "total": 43
+          }
+        },
+        "direct": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 4,
+            "total": 4
+          },
+          "unseen": {
+            "correct": 53,
+            "total": 60
+          }
+        },
+        "edge": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 8,
+            "total": 13
+          },
+          "unseen": {
+            "correct": 29,
+            "total": 51
+          }
+        },
+        "independent": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 19,
+            "total": 19
+          },
+          "unseen": {
+            "correct": 41,
+            "total": 45
+          }
+        },
+        "mixed": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 26,
+            "total": 27
+          },
+          "unseen": {
+            "correct": 25,
+            "total": 37
+          }
+        },
+        "reconnect": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 12,
+            "total": 14
+          },
+          "unseen": {
+            "correct": 32,
+            "total": 50
+          }
+        },
+        "repeat": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 25,
+            "total": 25
+          },
+          "unseen": {
+            "correct": 28,
+            "total": 39
+          }
+        },
+        "scope": {
+          "partial": {
+            "correct": 25,
+            "total": 27
+          },
+          "seen": {
+            "correct": 7,
+            "total": 8
+          },
+          "unseen": {
+            "correct": 20,
+            "total": 29
+          }
+        }
+      }
+    },
+    "18002": {
+      "code_disagreements": {
+        "en": 0,
+        "es": 0
+      },
+      "families": {
+        "conflict": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 19,
+            "total": 19
+          },
+          "unseen": {
+            "correct": 38,
+            "total": 45
+          }
+        },
+        "dimension": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 21,
+            "total": 21
+          },
+          "unseen": {
+            "correct": 42,
+            "total": 43
+          }
+        },
+        "direct": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 4,
+            "total": 4
+          },
+          "unseen": {
+            "correct": 54,
+            "total": 60
+          }
+        },
+        "edge": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 13,
+            "total": 13
+          },
+          "unseen": {
+            "correct": 50,
+            "total": 51
+          }
+        },
+        "independent": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 19,
+            "total": 19
+          },
+          "unseen": {
+            "correct": 43,
+            "total": 45
+          }
+        },
+        "mixed": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 26,
+            "total": 27
+          },
+          "unseen": {
+            "correct": 35,
+            "total": 37
+          }
+        },
+        "reconnect": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 13,
+            "total": 14
+          },
+          "unseen": {
+            "correct": 48,
+            "total": 50
+          }
+        },
+        "repeat": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 25,
+            "total": 25
+          },
+          "unseen": {
+            "correct": 33,
+            "total": 39
+          }
+        },
+        "scope": {
+          "partial": {
+            "correct": 24,
+            "total": 27
+          },
+          "seen": {
+            "correct": 8,
+            "total": 8
+          },
+          "unseen": {
+            "correct": 25,
+            "total": 29
+          }
+        }
+      }
+    },
+    "18003": {
+      "code_disagreements": {
+        "en": 0,
+        "es": 0
+      },
+      "families": {
+        "conflict": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 17,
+            "total": 19
+          },
+          "unseen": {
+            "correct": 35,
+            "total": 45
+          }
+        },
+        "dimension": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 20,
+            "total": 21
+          },
+          "unseen": {
+            "correct": 32,
+            "total": 43
+          }
+        },
+        "direct": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 4,
+            "total": 4
+          },
+          "unseen": {
+            "correct": 45,
+            "total": 60
+          }
+        },
+        "edge": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 12,
+            "total": 13
+          },
+          "unseen": {
+            "correct": 33,
+            "total": 51
+          }
+        },
+        "independent": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 18,
+            "total": 19
+          },
+          "unseen": {
+            "correct": 36,
+            "total": 45
+          }
+        },
+        "mixed": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 22,
+            "total": 27
+          },
+          "unseen": {
+            "correct": 22,
+            "total": 37
+          }
+        },
+        "reconnect": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 10,
+            "total": 14
+          },
+          "unseen": {
+            "correct": 29,
+            "total": 50
+          }
+        },
+        "repeat": {
+          "partial": {
+            "correct": 0,
+            "total": 0
+          },
+          "seen": {
+            "correct": 24,
+            "total": 25
+          },
+          "unseen": {
+            "correct": 32,
+            "total": 39
+          }
+        },
+        "scope": {
+          "partial": {
+            "correct": 24,
+            "total": 27
+          },
+          "seen": {
+            "correct": 7,
+            "total": 8
+          },
+          "unseen": {
+            "correct": 19,
+            "total": 29
+          }
+        }
+      }
+    }
+  }
+}

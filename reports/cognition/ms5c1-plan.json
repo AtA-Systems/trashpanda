@@ -1,0 +1,120 @@
+{
+  "comparison": {
+    "kind": {
+      "chain": 5000,
+      "conflict": 10000,
+      "consistent": 5000,
+      "fork": 5000,
+      "independent": 5000,
+      "mixed": 5000,
+      "overlap": 10000,
+      "single": 5000
+    },
+    "length:conflicting information": {
+      "2": 3381,
+      "3": 3336,
+      "4": 3283
+    },
+    "length:name": {
+      "1": 5000,
+      "2": 4961,
+      "3": 7479,
+      "4": 7560
+    },
+    "length:not specified": {
+      "2": 5022,
+      "3": 5013,
+      "4": 4965
+    },
+    "predicate": {
+      "heavier": 35432,
+      "lighter": 35794,
+      "older": 35681,
+      "younger": 35537
+    },
+    "queried_pair_position:1": {
+      "1": 5000
+    },
+    "queried_pair_position:2": {
+      "1": 7068,
+      "2": 7137
+    },
+    "queried_pair_position:3": {
+      "1": 5424,
+      "2": 5622,
+      "3": 5688
+    },
+    "queried_pair_position:4": {
+      "1": 4146,
+      "2": 4114,
+      "3": 4062,
+      "4": 4239
+    },
+    "query": {
+      "heavier": 12500,
+      "lighter": 12500,
+      "older": 12500,
+      "younger": 12500
+    },
+    "winner": {
+      "first": 12500,
+      "second": 12500
+    }
+  },
+  "downstream": "d193f83a1da7c6783c4e8ea64260d7cdcd61d7e854d52c75e360cd1bc7db3e2c",
+  "downstream_groups": {
+    "confirmation": {
+      "direct": 64,
+      "edge": 64,
+      "independent": 64,
+      "mixed": 64,
+      "reconnect": 64
+    },
+    "validation": {
+      "direct": 64,
+      "edge": 64,
+      "independent": 64,
+      "mixed": 64,
+      "reconnect": 64
+    }
+  },
+  "excluded_groups": 3776,
+  "exclusions": "c9ac2ba8300d66bc26e43e29e22ee0353d21d909c5b444357a6a0ff4cd136697",
+  "familiar": {
+    "action": 10000,
+    "combined": 10000,
+    "context": 5000,
+    "note": 10000,
+    "polarity": 20000,
+    "roles": 10000,
+    "sense": 5000
+  },
+  "familiar_train_structure_overlap": [
+    {
+      "action": 63,
+      "combined": 30,
+      "day": 84,
+      "note": 110,
+      "polarity": 37,
+      "roles": 1,
+      "sense": 117
+    },
+    {
+      "action": 67,
+      "combined": 26,
+      "day": 70,
+      "note": 110,
+      "polarity": 42,
+      "roles": 9,
+      "sense": 114
+    }
+  ],
+  "practice_groups": 26686,
+  "practice_overlap": 0,
+  "practice_singles": 40,
+  "reader": [
+    "0b59eb1d07d0fd947a6f3aacdecc1b5ff7eb85031bd37fbce1dc7a8ce70184b3",
+    "1e3aa5c53dcb9c872d758bd4e2eb2d2ff193555f74f1a1aa8fdf6e4b1ebb650f"
+  ],
+  "stream": "3fa3b3847cfe6b5899a6116d92c73b483aebbd918560ceaa12c98f9c9e4fb4ae"
+}

@@ -1,0 +1,6209 @@
+{
+  "cells": {
+    "18001": {
+      "en": {
+        "all_other_saved_keys": {
+          "false_rooms": 0,
+          "rows": 480
+        },
+        "distinct_passages": 32,
+        "exact_facts": 32,
+        "examples": {},
+        "extras": {
+          "duplicate": 0,
+          "invented_valid": 0,
+          "malformed": 0
+        },
+        "gold_preserved": 32,
+        "invariant_fact_grids": 32,
+        "malformed_reasons": {
+          "missing": 0,
+          "wrong_type": 0
+        },
+        "original_irrelevant": {
+          "false_rooms": 0,
+          "rows": 64
+        },
+        "passages": [
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              0,
+              20,
+              73
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              1,
+              24,
+              44
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              2,
+              6,
+              79
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              3,
+              23,
+              76
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              4,
+              27,
+              47
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              5,
+              9,
+              82
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              7,
+              26,
+              30
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              8,
+              12,
+              85
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              10,
+              29,
+              33
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              11,
+              15,
+              88
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              13,
+              32,
+              36
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              14,
+              18,
+              91
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              16,
+              35,
+              39
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              17,
+              21,
+              94
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              19,
+              38,
+              42
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              22,
+              41,
+              45
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              25,
+              48,
+              68
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              28,
+              51,
+              71
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              31,
+              50,
+              54
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              34,
+              53,
+              57
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              37,
+              56,
+              60
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              40,
+              59,
+              63
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              43,
+              62,
+              66
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              46,
+              65,
+              69
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              49,
+              72,
+              92
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              52,
+              75,
+              95
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              55,
+              74,
+              78
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              58,
+              77,
+              81
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              61,
+              80,
+              84
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              64,
+              83,
+              87
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              67,
+              86,
+              90
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              70,
+              89,
+              93
+            ]
+          }
+        ],
+        "saved_query_matches": 96
+      },
+      "es": {
+        "all_other_saved_keys": {
+          "false_rooms": 16,
+          "rows": 480
+        },
+        "distinct_passages": 32,
+        "exact_facts": 0,
+        "examples": {
+          "duplicate": {
+            "fact": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "kind": "duplicate",
+            "slot": 1
+          },
+          "invented_valid": {
+            "fact": [
+              "at",
+              "",
+              "shirt",
+              "white",
+              "",
+              "the study",
+              "+",
+              ""
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "kind": "invented_valid",
+            "slot": 1
+          },
+          "malformed": {
+            "fact": [
+              "at",
+              "",
+              "key",
+              "the bedroom",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "kind": "malformed",
+            "reason": "wrong_type",
+            "slot": 1
+          }
+        },
+        "extras": {
+          "duplicate": 1,
+          "invented_valid": 27,
+          "malformed": 4
+        },
+        "gold_preserved": 32,
+        "invariant_fact_grids": 32,
+        "malformed_reasons": {
+          "missing": 0,
+          "wrong_type": 4
+        },
+        "original_irrelevant": {
+          "false_rooms": 2,
+          "rows": 64
+        },
+        "passages": [
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "shirt",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              0,
+              20,
+              73
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "shirt",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              1,
+              24,
+              44
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "towel",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              2,
+              6,
+              79
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "the bedroom",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "wrong_type",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              3,
+              23,
+              76
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "the bedroom",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "wrong_type",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              4,
+              27,
+              47
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              5,
+              9,
+              82
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the study"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              7,
+              26,
+              30
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "towel",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              8,
+              12,
+              85
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              10,
+              29,
+              33
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              11,
+              15,
+              88
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the study"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              13,
+              32,
+              36
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "shirt",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              14,
+              18,
+              91
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              16,
+              35,
+              39
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              17,
+              21,
+              94
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "shirt",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              19,
+              38,
+              42
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              22,
+              41,
+              45
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the study"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              25,
+              48,
+              68
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "the bedroom",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "wrong_type",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              28,
+              51,
+              71
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the study"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              31,
+              50,
+              54
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              34,
+              53,
+              57
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the study"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              37,
+              56,
+              60
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              40,
+              59,
+              63
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the study",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": 43,
+                "room": "the study"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              43,
+              62,
+              66
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": 46,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              46,
+              65,
+              69
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "shirt",
+                  "white",
+                  "",
+                  "the basement",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              49,
+              72,
+              92
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "shirt",
+                  "the bedroom",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "wrong_type",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              52,
+              75,
+              95
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "towel",
+                  "white",
+                  "",
+                  "the basement",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              55,
+              74,
+              78
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              58,
+              77,
+              81
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "towel",
+                  "white",
+                  "",
+                  "the basement",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              61,
+              80,
+              84
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              64,
+              83,
+              87
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "shirt",
+                  "white",
+                  "",
+                  "the basement",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              67,
+              86,
+              90
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "shirt",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              70,
+              89,
+              93
+            ]
+          }
+        ],
+        "saved_query_matches": 96
+      }
+    },
+    "18002": {
+      "en": {
+        "all_other_saved_keys": {
+          "false_rooms": 0,
+          "rows": 480
+        },
+        "distinct_passages": 32,
+        "exact_facts": 32,
+        "examples": {},
+        "extras": {
+          "duplicate": 0,
+          "invented_valid": 0,
+          "malformed": 0
+        },
+        "gold_preserved": 32,
+        "invariant_fact_grids": 32,
+        "malformed_reasons": {
+          "missing": 0,
+          "wrong_type": 0
+        },
+        "original_irrelevant": {
+          "false_rooms": 0,
+          "rows": 64
+        },
+        "passages": [
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              0,
+              20,
+              73
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              1,
+              24,
+              44
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              2,
+              6,
+              79
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              3,
+              23,
+              76
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              4,
+              27,
+              47
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              5,
+              9,
+              82
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              7,
+              26,
+              30
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              8,
+              12,
+              85
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              10,
+              29,
+              33
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              11,
+              15,
+              88
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              13,
+              32,
+              36
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              14,
+              18,
+              91
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              16,
+              35,
+              39
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              17,
+              21,
+              94
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              19,
+              38,
+              42
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              22,
+              41,
+              45
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              25,
+              48,
+              68
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              28,
+              51,
+              71
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              31,
+              50,
+              54
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              34,
+              53,
+              57
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              37,
+              56,
+              60
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              40,
+              59,
+              63
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              43,
+              62,
+              66
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              46,
+              65,
+              69
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              49,
+              72,
+              92
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              52,
+              75,
+              95
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              55,
+              74,
+              78
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              58,
+              77,
+              81
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              61,
+              80,
+              84
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              64,
+              83,
+              87
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              67,
+              86,
+              90
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              70,
+              89,
+              93
+            ]
+          }
+        ],
+        "saved_query_matches": 96
+      },
+      "es": {
+        "all_other_saved_keys": {
+          "false_rooms": 7,
+          "rows": 480
+        },
+        "distinct_passages": 32,
+        "exact_facts": 0,
+        "examples": {
+          "duplicate": {
+            "fact": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "kind": "duplicate",
+            "slot": 1
+          },
+          "invented_valid": {
+            "fact": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "kind": "invented_valid",
+            "slot": 1
+          },
+          "malformed": {
+            "fact": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "",
+              "+",
+              ""
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "kind": "malformed",
+            "reason": "missing",
+            "slot": 1
+          }
+        },
+        "extras": {
+          "duplicate": 9,
+          "invented_valid": 7,
+          "malformed": 16
+        },
+        "gold_preserved": 32,
+        "invariant_fact_grids": 32,
+        "malformed_reasons": {
+          "missing": 16,
+          "wrong_type": 0
+        },
+        "original_irrelevant": {
+          "false_rooms": 0,
+          "rows": 64
+        },
+        "passages": [
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "red",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "red"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              0,
+              20,
+              73
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "red",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              1,
+              24,
+              44
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "blue"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              2,
+              6,
+              79
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "red",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              3,
+              23,
+              76
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "red",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              4,
+              27,
+              47
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              5,
+              9,
+              82
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              7,
+              26,
+              30
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "green",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "green"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              8,
+              12,
+              85
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              10,
+              29,
+              33
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "green",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              11,
+              15,
+              88
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "green",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              13,
+              32,
+              36
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              14,
+              18,
+              91
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "green",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              16,
+              35,
+              39
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              17,
+              21,
+              94
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              19,
+              38,
+              42
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              22,
+              41,
+              45
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "red",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              25,
+              48,
+              68
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "red",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              28,
+              51,
+              71
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "blue",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              31,
+              50,
+              54
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "blue",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              34,
+              53,
+              57
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "green",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              37,
+              56,
+              60
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "green",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              40,
+              59,
+              63
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              43,
+              62,
+              66
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "white",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              46,
+              65,
+              69
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "red",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "red"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              49,
+              72,
+              92
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "red",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              52,
+              75,
+              95
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "blue"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              55,
+              74,
+              78
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              58,
+              77,
+              81
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "green",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              61,
+              80,
+              84
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "green",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              64,
+              83,
+              87
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              67,
+              86,
+              90
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "",
+                  "+",
+                  ""
+                ],
+                "kind": "malformed",
+                "reason": "missing",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              70,
+              89,
+              93
+            ]
+          }
+        ],
+        "saved_query_matches": 96
+      }
+    },
+    "18003": {
+      "en": {
+        "all_other_saved_keys": {
+          "false_rooms": 0,
+          "rows": 480
+        },
+        "distinct_passages": 32,
+        "exact_facts": 32,
+        "examples": {},
+        "extras": {
+          "duplicate": 0,
+          "invented_valid": 0,
+          "malformed": 0
+        },
+        "gold_preserved": 32,
+        "invariant_fact_grids": 32,
+        "malformed_reasons": {
+          "missing": 0,
+          "wrong_type": 0
+        },
+        "original_irrelevant": {
+          "false_rooms": 0,
+          "rows": 64
+        },
+        "passages": [
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              0,
+              20,
+              73
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              1,
+              24,
+              44
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              2,
+              6,
+              79
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              3,
+              23,
+              76
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              4,
+              27,
+              47
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              5,
+              9,
+              82
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              7,
+              26,
+              30
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              8,
+              12,
+              85
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              10,
+              29,
+              33
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              11,
+              15,
+              88
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              13,
+              32,
+              36
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              14,
+              18,
+              91
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              16,
+              35,
+              39
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              17,
+              21,
+              94
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              19,
+              38,
+              42
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              22,
+              41,
+              45
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              25,
+              48,
+              68
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              28,
+              51,
+              71
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              31,
+              50,
+              54
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              34,
+              53,
+              57
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              37,
+              56,
+              60
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              40,
+              59,
+              63
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              43,
+              62,
+              66
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              46,
+              65,
+              69
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              49,
+              72,
+              92
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              52,
+              75,
+              95
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              55,
+              74,
+              78
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              58,
+              77,
+              81
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              61,
+              80,
+              84
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              64,
+              83,
+              87
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              67,
+              86,
+              90
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              70,
+              89,
+              93
+            ]
+          }
+        ],
+        "saved_query_matches": 96
+      },
+      "es": {
+        "all_other_saved_keys": {
+          "false_rooms": 22,
+          "rows": 480
+        },
+        "distinct_passages": 32,
+        "exact_facts": 4,
+        "examples": {
+          "duplicate": {
+            "fact": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "kind": "duplicate",
+            "slot": 1
+          },
+          "invented_valid": {
+            "fact": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "kind": "invented_valid",
+            "slot": 1
+          }
+        },
+        "extras": {
+          "duplicate": 6,
+          "invented_valid": 22,
+          "malformed": 0
+        },
+        "gold_preserved": 32,
+        "invariant_fact_grids": 32,
+        "malformed_reasons": {
+          "missing": 0,
+          "wrong_type": 0
+        },
+        "original_irrelevant": {
+          "false_rooms": 6,
+          "rows": 64
+        },
+        "passages": [
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              0,
+              20,
+              73
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": 44,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              1,
+              24,
+              44
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "blue"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              2,
+              6,
+              79
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              3,
+              23,
+              76
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": 47,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              4,
+              27,
+              47
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "blue"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              5,
+              9,
+              82
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              7,
+              26,
+              30
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              8,
+              12,
+              85
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              10,
+              29,
+              33
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              11,
+              15,
+              88
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              13,
+              32,
+              36
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              14,
+              18,
+              91
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              16,
+              35,
+              39
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "box",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              17,
+              21,
+              94
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              19,
+              38,
+              42
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "key",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              22,
+              41,
+              45
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "backpack",
+                  "white"
+                ],
+                "original_row": 68,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              25,
+              48,
+              68
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              28,
+              51,
+              71
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "blue",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              31,
+              50,
+              54
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "blue"
+                ],
+                "original_row": 34,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              34,
+              53,
+              57
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "backpack",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              37,
+              56,
+              60
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              40,
+              59,
+              63
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "duplicate",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              43,
+              62,
+              66
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "backpack",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              46,
+              65,
+              69
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "backpack",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              49,
+              72,
+              92
+            ]
+          },
+          {
+            "exact_facts": true,
+            "extras": [],
+            "false_rooms": [],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "red",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              52,
+              75,
+              95
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "blue",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "backpack",
+                  "blue"
+                ],
+                "original_row": 55,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              55,
+              74,
+              78
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "blue",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "blue"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "blue",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              58,
+              77,
+              81
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "backpack",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              61,
+              80,
+              84
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "green",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              64,
+              83,
+              87
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "backpack",
+                  "white",
+                  "",
+                  "the kitchen",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "backpack",
+                  "white"
+                ],
+                "original_row": 67,
+                "room": "the kitchen"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the kitchen",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              67,
+              86,
+              90
+            ]
+          },
+          {
+            "exact_facts": false,
+            "extras": [
+              {
+                "fact": [
+                  "at",
+                  "",
+                  "key",
+                  "white",
+                  "",
+                  "the bedroom",
+                  "+",
+                  ""
+                ],
+                "kind": "invented_valid",
+                "slot": 1
+              }
+            ],
+            "false_rooms": [
+              {
+                "key": [
+                  "key",
+                  "white"
+                ],
+                "original_row": null,
+                "room": "the bedroom"
+              }
+            ],
+            "gold": [
+              "at",
+              "",
+              "ribbon",
+              "white",
+              "",
+              "the bedroom",
+              "+",
+              ""
+            ],
+            "gold_slot": 0,
+            "original_rows": [
+              70,
+              89,
+              93
+            ]
+          }
+        ],
+        "saved_query_matches": 96
+      }
+    }
+  },
+  "index_base": 0,
+  "shape": "single",
+  "source_sha256": "43363692883f9777542574bc756983747c3d6529c8dc7fe0e550e425be54c956"
+}

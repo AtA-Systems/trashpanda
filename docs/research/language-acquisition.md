@@ -12,6 +12,10 @@
 
 Acquiring a corpus introduces rights, contamination and training-budget questions. Building a simulated world introduces choices about what meanings exist. Expanding both while changing the interface would obscure what helped. The next core-interchange work may also reveal what a reusable representation must preserve. Keep these options open without turning any of them into a prerequisite for MS4. A failure on independent writing is useful evidence, not automatic authorization to launch a pretraining programme.
 
+## Future dataset sources
+
+- [CODATA Variable Index](https://ai.codata.org/variableindex) — candidate for future exploration only. Not downloaded or evaluated. Check provenance, licensing, versions and evaluation overlap before use.
+
 ## Three approaches to compare later
 
 | Education | What the learner receives before common interface alignment | What could go wrong |

@@ -2,6 +2,28 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-068](record/COG-J-068.md) | Close MS5 with bounded evidence for core interchange |
+| [COG-J-067](record/COG-J-067.md) | Stop the conversation study at the language boundary |
+| [COG-J-066](record/COG-J-066.md) | Bound MS5 conversation and separate real prose from live retrieval |
+| [COG-J-065](record/COG-J-065.md) | Start conversation with a clarification exchange |
+| [COG-J-064](record/COG-J-064.md) | Accept the bilingual handoff as a wiring check |
+| [COG-J-063](record/COG-J-063.md) | Accept bounded lookup confirmation, not bilingual interchange |
+| [COG-J-062](record/COG-J-062.md) | Retain all three anonymous lookup cores |
+| [COG-J-061](record/COG-J-061.md) | Twelve concurrent inference streams on one T4 |
+| [COG-J-060](record/COG-J-060.md) | Separate early rejection from two-turn cost |
+| [COG-J-059](record/COG-J-059.md) | When the assertion moves, check what replaces it |
+| [COG-J-058](record/COG-J-058.md) | Earlier context distinguishes otherwise identical endings |
+| [COG-J-057](record/COG-J-057.md) | A correct decision not to call can hide a lost contradiction |
+| [COG-J-056](record/COG-J-056.md) | Separate runtime conformance from key novelty |
+| [COG-J-055](record/COG-J-055.md) | Require evidence, not just a mentioned item |
+| [COG-J-054](record/COG-J-054.md) | Separate an invented premise from a wrong answer |
+| [COG-J-053](record/COG-J-053.md) | Accept the first reversible bilingual core swap |
+| [COG-J-052](record/COG-J-052.md) | Accept the bilingual reading reference under Option A |
+| [COG-J-051](record/COG-J-051.md) | Choose explicit equality for reader qualification |
+| [COG-J-050](record/COG-J-050.md) | Compare reader changes before choosing a qualification candidate |
+| [COG-J-049](record/COG-J-049.md) | Separate training duration from learning-rate schedule |
+| [COG-J-048](record/COG-J-048.md) | Do not promote a reader that fails on supplied evidence |
+| [COG-J-047](record/COG-J-047.md) | Keep the language components fixed for the reader proposal |
 | [COG-J-046](record/COG-J-046.md) | Keep the selected language encoders and separate the reader failure |
 | [COG-J-045](record/COG-J-045.md) | Check wording and premise retention separately |
 | [COG-J-044](record/COG-J-044.md) | Keep the comparison gains, do not pick a winning start |

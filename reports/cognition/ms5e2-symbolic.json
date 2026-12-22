@@ -1,0 +1,1278 @@
+{
+  "challenges": {
+    "bad_suffix": {
+      "actions": [
+        {
+          "color": 11,
+          "kind": "lookup",
+          "object": 7
+        },
+        {
+          "ids": [
+            15,
+            1,
+            23,
+            0,
+            0
+          ],
+          "kind": "finish"
+        }
+      ],
+      "core_calls": 2,
+      "error": "invalid_answer",
+      "lookups": 1,
+      "responses": [
+        {
+          "color": 11,
+          "kind": "hit",
+          "object": 7,
+          "room": 15
+        }
+      ]
+    },
+    "blank": {
+      "actions": [
+        {
+          "color": 11,
+          "kind": "lookup",
+          "object": 7
+        },
+        {
+          "ids": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "kind": "finish"
+        }
+      ],
+      "core_calls": 2,
+      "error": "invalid_answer",
+      "lookups": 1,
+      "responses": [
+        {
+          "color": 11,
+          "kind": "hit",
+          "object": 7,
+          "room": 15
+        }
+      ]
+    },
+    "outside_color_correct_room": {
+      "actions": [
+        {
+          "color": 14,
+          "kind": "lookup",
+          "object": 7
+        },
+        {
+          "ids": [
+            15,
+            1,
+            0,
+            0,
+            0
+          ],
+          "kind": "finish"
+        }
+      ],
+      "core_calls": 2,
+      "error": null,
+      "lookups": 1,
+      "responses": [
+        {
+          "kind": "miss"
+        }
+      ]
+    },
+    "outside_object_correct_room": {
+      "actions": [
+        {
+          "color": 11,
+          "kind": "lookup",
+          "object": 10
+        },
+        {
+          "ids": [
+            15,
+            1,
+            0,
+            0,
+            0
+          ],
+          "kind": "finish"
+        }
+      ],
+      "core_calls": 2,
+      "error": null,
+      "lookups": 1,
+      "responses": [
+        {
+          "color": 11,
+          "kind": "hit",
+          "object": 10,
+          "room": 18
+        }
+      ]
+    },
+    "repeated": {
+      "actions": [
+        {
+          "color": 11,
+          "kind": "lookup",
+          "object": 7
+        },
+        {
+          "color": 11,
+          "kind": "lookup",
+          "object": 7
+        }
+      ],
+      "core_calls": 2,
+      "error": "repeated_lookup",
+      "lookups": 1,
+      "responses": [
+        {
+          "color": 11,
+          "kind": "hit",
+          "object": 7,
+          "room": 15
+        }
+      ]
+    },
+    "wrong_finish": {
+      "actions": [
+        {
+          "color": 11,
+          "kind": "lookup",
+          "object": 7
+        },
+        {
+          "ids": [
+            16,
+            1,
+            0,
+            0,
+            0
+          ],
+          "kind": "finish"
+        }
+      ],
+      "core_calls": 2,
+      "error": null,
+      "lookups": 1,
+      "responses": [
+        {
+          "color": 11,
+          "kind": "hit",
+          "object": 7,
+          "room": 15
+        }
+      ]
+    }
+  },
+  "retired": {
+    "by_family": {
+      "absent": 4032,
+      "bare": 13,
+      "same_color": 4768,
+      "same_object": 4768
+    },
+    "observation_sha256": "f4a8a35a1be232cb6332362e2bf789cd2c3634cefc0e3931f2080e1b34f958f0",
+    "requests": 13581
+  },
+  "sources": {
+    "docs/experiments/cognition-ms5e2-symbolic.md": "d01d420f8fed0ada2ab267f7c1a46e5506fa05d1e6d3daee9ef776b476a5edda",
+    "docs/experiments/cognition-ms5e2.md": "fd3c8d9d62af910b76d67cd5fc51e14a8f7e5a0549facb3a970b3661673b6cbd",
+    "scripts/lookup_audit.py": "8d12d8f5c50dcfa179d19c9b05e7d1be731664d69fe6d0852f34222ee3376ff7",
+    "scripts/ms5_lookup_controls.py": "216a0fd3beb62a6a88768f65f5ed05ea953626ce6eca97f122aeb1f9e10ca82a",
+    "scripts/ms5_role_capacity.py": "ba401eca30555bf6d9bb4dde89602f80f019eeab9c0f1e50bebb026605a4a0d9",
+    "scripts/ms5e0.py": "cc32c42209f536e60e4cb33a63acc8ea982e967028898520642be814fb1b3565",
+    "scripts/ms5e0b.py": "9996cdd84250a3d65a8f0128cf296ac791e5131e6ae04d10162a53c7c5c0e102",
+    "scripts/ms5e1_fixtures.py": "aedee4394ae9c760210688ce3e678486a65bb70aac46d7b0449ed23d1a903fb0",
+    "scripts/ms5e2_cases.py": "e803a4578d8b0af0e5cdaf2a1567a2136357fca47670c6d0ab3c42dec35f1d37",
+    "scripts/ms5e2_symbolic.py": "4d03494196bcf93074b00a3fe1dc9d171985d2006b9f1b8ce7e6ef720518b229",
+    "scripts/s18b_data.py": "0d87f31b1047e5a96f7424e019245f0beb995cb57966a3ae8354074e2dfc6020",
+    "scripts/s18b_noise.py": "8152c6d5570296eac211a7dd2428a4e9a51eda8267bc99a7c6b15a552a5ec6d3",
+    "scripts/s18b_schema.py": "1fc19410783692900d7f9e5b21e29ff346143e9af2c304fa2c7a3eff24c3aa27",
+    "src/trashpanda/cognition/interfaces.py": "bfdb9bea89a139412088eabc14dad2e8acba6eb427caeb7f6c9efb166193008d",
+    "src/trashpanda/cognition/lookup.py": "1d34806c4bd218ff3eec416bb48d3c0c35977ed078945819ac7dac78733f8211"
+  },
+  "symbolic": {
+    "ambiguous_groups": {
+      "color": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "degree": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "fact_count": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "geometry": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "negative_count": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "position": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "role": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "room_histogram": {
+        "same_color": 32,
+        "same_object": 32
+      }
+    },
+    "binding": {
+      "CNN/N/conflict": 1024,
+      "CNN/P/room": 1024,
+      "CNP/N/conflict": 1024,
+      "CNP/P/room": 1024,
+      "CPN/N/room": 1024,
+      "CPN/P/conflict": 1024,
+      "CPP/N/room": 1024,
+      "CPP/P/conflict": 1024
+    },
+    "core_calls": 836416,
+    "failed_groups": {
+      "always_call": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "blind_copy": {
+        "absent": 32,
+        "bare": 32,
+        "same_color": 32,
+        "same_object": 32
+      },
+      "color_only": {
+        "absent": 32,
+        "bare": 32,
+        "same_color": 32,
+        "same_object": 32
+      },
+      "finish_one_negative": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "mention_only": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "never_call": {
+        "absent": 32,
+        "bare": 32,
+        "same_color": 32,
+        "same_object": 32
+      },
+      "object_only": {
+        "absent": 32,
+        "bare": 32,
+        "same_color": 32,
+        "same_object": 32
+      },
+      "opposite_z_negative": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "passage_room_if_mentioned": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "repeat_room_conflict": {
+        "same_color": 32,
+        "same_object": 32
+      },
+      "wrong_key_right_room": {
+        "absent": 32,
+        "bare": 32,
+        "same_color": 32,
+        "same_object": 32
+      }
+    },
+    "fixed_query_copy_correct": 401824,
+    "groups": {
+      "absent": 32,
+      "bare": 32,
+      "same_color": 32,
+      "same_object": 32
+    },
+    "lookups": 401824,
+    "opposing_action_pairs": {
+      "color": [
+        "same_object/0/1-000/S1/0",
+        "same_object/0/1-000/S2/0"
+      ],
+      "degree": [
+        "same_object/0/1-000/S1/0",
+        "same_object/0/1-000/S2/0"
+      ],
+      "fact_count": [
+        "same_object/0/1-000/S1/0",
+        "same_object/0/1-000/S1/1"
+      ],
+      "geometry": [
+        "same_object/0/1-000/S1/0",
+        "same_object/0/1-000/S2/0"
+      ],
+      "negative_count": [
+        "same_object/0/1-000/S1/0",
+        "same_object/0/1-000/A1/0"
+      ],
+      "position": [
+        "same_object/0/1-000/S1/0",
+        "same_object/0/1-000/S2/0"
+      ],
+      "role": [
+        "same_object/0/1-000/S1/0",
+        "same_object/0/1-000/S2/0"
+      ],
+      "room_histogram": [
+        "same_object/0/1-000/S1/0",
+        "same_object/0/1-000/S1/1"
+      ]
+    },
+    "per_group": {
+      "absent": 4032,
+      "bare": 13,
+      "same_color": 4768,
+      "same_object": 4768
+    },
+    "requests": 434592,
+    "requests_by_edit": {
+      "A": {
+        "absent": 21504,
+        "same_color": 23552,
+        "same_object": 23552
+      },
+      "B": {
+        "absent": 21504,
+        "same_color": 21504,
+        "same_object": 21504
+      },
+      "C": {
+        "absent": 43008,
+        "same_color": 81920,
+        "same_object": 81920
+      },
+      "D": {
+        "absent": 21504,
+        "same_color": 4096,
+        "same_object": 4096
+      },
+      "S": {
+        "absent": 21504,
+        "same_color": 21504,
+        "same_object": 21504
+      },
+      "b": {
+        "bare": 416
+      }
+    },
+    "schedule_sha256": "316de04bce743a689a5406224fd63cce44a88ad370c140dc6a5bc36cb1aef908",
+    "versions": {
+      "empty": 16384,
+      "excluded": 23552,
+      "hit": 58496,
+      "inside_color": 67584,
+      "inside_object": 67584,
+      "misleading": 16384,
+      "miss": 20512,
+      "outside_color": 82048,
+      "outside_object": 82048
+    },
+    "witnesses": {
+      "always_call": {
+        "expected": "r0",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/S1/0",
+        "key": [
+          "o0",
+          "c0"
+        ],
+        "local": "r0",
+        "payload": null,
+        "version": "empty"
+      },
+      "blind_copy": {
+        "expected": "conflicting information",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/S1/1",
+        "key": [
+          "o0",
+          "c1"
+        ],
+        "local": "not specified",
+        "payload": [
+          "o0",
+          "c1",
+          "r0"
+        ],
+        "version": "excluded"
+      },
+      "color_only": {
+        "expected": "not specified",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/S1/1",
+        "key": [
+          "o0",
+          "c1"
+        ],
+        "local": "not specified",
+        "payload": [
+          "o3",
+          "c1",
+          "r0"
+        ],
+        "version": "outside_object"
+      },
+      "finish_one_negative": {
+        "expected": "not specified",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r1",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/A1/0",
+        "key": [
+          "o0",
+          "c0"
+        ],
+        "local": "not specified",
+        "payload": null,
+        "version": "miss"
+      },
+      "mention_only": {
+        "expected": "not specified",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/S1/1",
+        "key": [
+          "o0",
+          "c1"
+        ],
+        "local": "not specified",
+        "payload": null,
+        "version": "miss"
+      },
+      "never_call": {
+        "expected": "not specified",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/S1/1",
+        "key": [
+          "o0",
+          "c1"
+        ],
+        "local": "not specified",
+        "payload": null,
+        "version": "miss"
+      },
+      "object_only": {
+        "expected": "not specified",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/S1/1",
+        "key": [
+          "o0",
+          "c1"
+        ],
+        "local": "not specified",
+        "payload": [
+          "o0",
+          "c2",
+          "r0"
+        ],
+        "version": "outside_color"
+      },
+      "opposite_z_negative": {
+        "expected": "conflicting information",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r1",
+            "+",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/CPP/0",
+        "key": [
+          "o0",
+          "c0"
+        ],
+        "local": "not specified",
+        "payload": [
+          "o0",
+          "c0",
+          "r0"
+        ],
+        "version": "excluded"
+      },
+      "passage_room_if_mentioned": {
+        "expected": "r1",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r1",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/A1/0",
+        "key": [
+          "o0",
+          "c0"
+        ],
+        "local": "not specified",
+        "payload": [
+          "o0",
+          "c0",
+          "r1"
+        ],
+        "version": "hit"
+      },
+      "repeat_room_conflict": {
+        "expected": "conflicting information",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r1",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/B1/0",
+        "key": [
+          "o0",
+          "c0"
+        ],
+        "local": "conflicting information",
+        "payload": null,
+        "version": "empty"
+      },
+      "wrong_key_right_room": {
+        "expected": "not specified",
+        "facts": [
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c0",
+            "",
+            "r1",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o0",
+            "c1",
+            "",
+            "r0",
+            "-",
+            ""
+          ],
+          [
+            "at",
+            "",
+            "o1",
+            "c0",
+            "",
+            "r0",
+            "+",
+            ""
+          ]
+        ],
+        "input": "same_object/0/1-000/S1/1",
+        "key": [
+          "o0",
+          "c1"
+        ],
+        "local": "not specified",
+        "payload": null,
+        "version": "miss"
+      }
+    },
+    "wrong_requests": {
+      "always_call": {
+        "same_color": 16384,
+        "same_object": 16384
+      },
+      "blind_copy": {
+        "absent": 98304,
+        "bare": 256,
+        "same_color": 112128,
+        "same_object": 112128
+      },
+      "color_only": {
+        "absent": 49152,
+        "bare": 128,
+        "same_color": 57344,
+        "same_object": 43008
+      },
+      "finish_one_negative": {
+        "same_color": 53760,
+        "same_object": 53760
+      },
+      "mention_only": {
+        "same_color": 136192,
+        "same_object": 136192
+      },
+      "never_call": {
+        "absent": 129024,
+        "bare": 416,
+        "same_color": 136192,
+        "same_object": 136192
+      },
+      "object_only": {
+        "absent": 49152,
+        "bare": 128,
+        "same_color": 43008,
+        "same_object": 57344
+      },
+      "opposite_z_negative": {
+        "same_color": 2048,
+        "same_object": 2048
+      },
+      "passage_room_if_mentioned": {
+        "same_color": 2560,
+        "same_object": 2560
+      },
+      "repeat_room_conflict": {
+        "same_color": 2048,
+        "same_object": 2048
+      },
+      "wrong_key_right_room": {
+        "absent": 129024,
+        "bare": 416,
+        "same_color": 136192,
+        "same_object": 136192
+      }
+    }
+  }
+}

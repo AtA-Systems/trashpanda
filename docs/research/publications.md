@@ -2,7 +2,11 @@
 
 ## Papers
 
-There is no manuscript or preprint yet. No reviewed or published finding is reported here. Cite a specific [experiment](experiments.md), its evidence revision and the relevant [journal decision](journal.md) when referring to a research record. Include the authors, record ID, version or date, exact study, and code or evidence used; undisclosed quantities remain unknown.
+There is no manuscript or preprint yet. Cite a specific [experiment](experiments.md), its evidence revision and the relevant [journal decision](journal.md) when referring to a research record. Include the authors, record ID, version or date, exact study, and code or evidence used; undisclosed quantities remain unknown.
+
+[When a second fact appears](../../reports/cognition/ms5e0-review.md) is a paper candidate about unsupported location facts and answer-only evaluation, not a result.
+
+[Potential papers from experimental results](findings.md#potential-papers) tracks questions to revisit, not manuscripts or peer-reviewed claims.
 
 ## Writing by Trevor Grant
 

@@ -1,0 +1,2387 @@
+{
+  "after_E0": {
+    "key_pairs": 5192,
+    "keys": 192,
+    "same_color": {
+      "directed": 4448,
+      "minimum": 21
+    },
+    "same_object": {
+      "directed": 1280,
+      "minimum": 3
+    }
+  },
+  "after_E0b": {
+    "key_pairs": 4760,
+    "keys": 176,
+    "same_color": {
+      "directed": 3696,
+      "minimum": 21
+    },
+    "same_object": {
+      "directed": 1104,
+      "minimum": 3
+    }
+  },
+  "all": {
+    "key_pairs": 5624,
+    "keys": 208,
+    "same_color": {
+      "directed": 5200,
+      "minimum": 25
+    },
+    "same_object": {
+      "directed": 1456,
+      "minimum": 7
+    }
+  },
+  "bank_groups": {
+    "1": 50,
+    "3": 50
+  },
+  "bank_pairs": 200,
+  "bound": {
+    "blocks": 8,
+    "full_objects": 18,
+    "keys_per_block": 16,
+    "min_cycle_pairs": 5,
+    "min_pairs": 24,
+    "requests_per_block": 4
+  },
+  "fresh_paired": {
+    "negative_first": 5909,
+    "positive_first": 5928,
+    "two_negative": 9520
+  },
+  "keys": {
+    "the black backpack": {
+      "prior_mentions": 11,
+      "prior_queries": 5,
+      "reserved": [],
+      "training_mentions": 181,
+      "training_queries": 95,
+      "unseen_pairs": 0
+    },
+    "the black bag": {
+      "prior_mentions": 12,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 188,
+      "training_queries": 92,
+      "unseen_pairs": 0
+    },
+    "the black ball": {
+      "prior_mentions": 21,
+      "prior_queries": 13,
+      "reserved": [
+        [
+          "the basement",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 176,
+      "training_queries": 90,
+      "unseen_pairs": 0
+    },
+    "the black bottle": {
+      "prior_mentions": 10,
+      "prior_queries": 3,
+      "reserved": [
+        [
+          "the basement",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 187,
+      "training_queries": 98,
+      "unseen_pairs": 0
+    },
+    "the black box": {
+      "prior_mentions": 12,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the dining room",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 185,
+      "training_queries": 78,
+      "unseen_pairs": 0
+    },
+    "the black camera": {
+      "prior_mentions": 18,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the garage",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 98,
+      "unseen_pairs": 0
+    },
+    "the black cap": {
+      "prior_mentions": 17,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the dining room",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 201,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the black card": {
+      "prior_mentions": 15,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the garage",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 191,
+      "training_queries": 95,
+      "unseen_pairs": 0
+    },
+    "the black cup": {
+      "prior_mentions": 12,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 194,
+      "training_queries": 104,
+      "unseen_pairs": 0
+    },
+    "the black doll": {
+      "prior_mentions": 19,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the basement",
+          "the study"
+        ]
+      ],
+      "training_mentions": 191,
+      "training_queries": 110,
+      "unseen_pairs": 0
+    },
+    "the black flashlight": {
+      "prior_mentions": 7,
+      "prior_queries": 2,
+      "reserved": [
+        [
+          "the basement",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 114,
+      "unseen_pairs": 0
+    },
+    "the black folder": {
+      "prior_mentions": 16,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the basement",
+          "the study"
+        ]
+      ],
+      "training_mentions": 186,
+      "training_queries": 87,
+      "unseen_pairs": 0
+    },
+    "the black key": {
+      "prior_mentions": 12,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the basement",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 197,
+      "training_queries": 105,
+      "unseen_pairs": 0
+    },
+    "the black magazine": {
+      "prior_mentions": 17,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the bedroom",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 204,
+      "training_queries": 94,
+      "unseen_pairs": 0
+    },
+    "the black pen": {
+      "prior_mentions": 17,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 191,
+      "training_queries": 98,
+      "unseen_pairs": 0
+    },
+    "the black pencil case": {
+      "prior_mentions": 5,
+      "prior_queries": 2,
+      "reserved": [
+        [
+          "the dining room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 191,
+      "training_queries": 82,
+      "unseen_pairs": 0
+    },
+    "the black ribbon": {
+      "prior_mentions": 12,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 171,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the black scarf": {
+      "prior_mentions": 11,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the bedroom",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 182,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the black shirt": {
+      "prior_mentions": 16,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the dining room",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 156,
+      "training_queries": 75,
+      "unseen_pairs": 0
+    },
+    "the black spoon": {
+      "prior_mentions": 11,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the garage",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 191,
+      "training_queries": 99,
+      "unseen_pairs": 0
+    },
+    "the black stapler": {
+      "prior_mentions": 10,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the attic",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 210,
+      "training_queries": 108,
+      "unseen_pairs": 0
+    },
+    "the black wallet": {
+      "prior_mentions": 11,
+      "prior_queries": 3,
+      "reserved": [],
+      "training_mentions": 197,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the blue bag": {
+      "prior_mentions": 10,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the garage",
+          "the study"
+        ]
+      ],
+      "training_mentions": 195,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the blue ball": {
+      "prior_mentions": 17,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the living room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 164,
+      "training_queries": 87,
+      "unseen_pairs": 0
+    },
+    "the blue blanket": {
+      "prior_mentions": 9,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the living room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 177,
+      "training_queries": 78,
+      "unseen_pairs": 0
+    },
+    "the blue bottle": {
+      "prior_mentions": 15,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 204,
+      "training_queries": 102,
+      "unseen_pairs": 0
+    },
+    "the blue calculator": {
+      "prior_mentions": 15,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the kitchen",
+          "the study"
+        ]
+      ],
+      "training_mentions": 186,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the blue camera": {
+      "prior_mentions": 13,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 196,
+      "training_queries": 99,
+      "unseen_pairs": 0
+    },
+    "the blue cap": {
+      "prior_mentions": 18,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the bedroom",
+          "the study"
+        ]
+      ],
+      "training_mentions": 183,
+      "training_queries": 94,
+      "unseen_pairs": 0
+    },
+    "the blue card": {
+      "prior_mentions": 18,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the study"
+        ]
+      ],
+      "training_mentions": 190,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the blue cup": {
+      "prior_mentions": 15,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the bedroom",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 177,
+      "training_queries": 87,
+      "unseen_pairs": 0
+    },
+    "the blue doll": {
+      "prior_mentions": 14,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 180,
+      "training_queries": 88,
+      "unseen_pairs": 0
+    },
+    "the blue flashlight": {
+      "prior_mentions": 16,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the living room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 173,
+      "training_queries": 83,
+      "unseen_pairs": 0
+    },
+    "the blue folder": {
+      "prior_mentions": 14,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the dining room",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 211,
+      "training_queries": 100,
+      "unseen_pairs": 0
+    },
+    "the blue magazine": {
+      "prior_mentions": 11,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the basement",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 183,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the blue notebook": {
+      "prior_mentions": 21,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 182,
+      "training_queries": 86,
+      "unseen_pairs": 0
+    },
+    "the blue pen": {
+      "prior_mentions": 11,
+      "prior_queries": 3,
+      "reserved": [],
+      "training_mentions": 201,
+      "training_queries": 100,
+      "unseen_pairs": 0
+    },
+    "the blue pencil case": {
+      "prior_mentions": 9,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the study"
+        ]
+      ],
+      "training_mentions": 204,
+      "training_queries": 108,
+      "unseen_pairs": 0
+    },
+    "the blue scarf": {
+      "prior_mentions": 12,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the garage",
+          "the study"
+        ]
+      ],
+      "training_mentions": 203,
+      "training_queries": 108,
+      "unseen_pairs": 0
+    },
+    "the blue shirt": {
+      "prior_mentions": 13,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the bedroom",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 172,
+      "training_queries": 72,
+      "unseen_pairs": 0
+    },
+    "the blue spoon": {
+      "prior_mentions": 17,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the living room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 109,
+      "unseen_pairs": 0
+    },
+    "the blue stapler": {
+      "prior_mentions": 7,
+      "prior_queries": 2,
+      "reserved": [
+        [
+          "the basement",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 198,
+      "training_queries": 106,
+      "unseen_pairs": 0
+    },
+    "the blue towel": {
+      "prior_mentions": 14,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 183,
+      "training_queries": 104,
+      "unseen_pairs": 0
+    },
+    "the blue wallet": {
+      "prior_mentions": 10,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the basement",
+          "the study"
+        ]
+      ],
+      "training_mentions": 194,
+      "training_queries": 99,
+      "unseen_pairs": 0
+    },
+    "the gray backpack": {
+      "prior_mentions": 10,
+      "prior_queries": 1,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 172,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the gray bag": {
+      "prior_mentions": 14,
+      "prior_queries": 3,
+      "reserved": [
+        [
+          "the dining room",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 207,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the gray ball": {
+      "prior_mentions": 21,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the dining room",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 189,
+      "training_queries": 104,
+      "unseen_pairs": 0
+    },
+    "the gray bottle": {
+      "prior_mentions": 14,
+      "prior_queries": 3,
+      "reserved": [
+        [
+          "the dining room",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 224,
+      "training_queries": 110,
+      "unseen_pairs": 0
+    },
+    "the gray box": {
+      "prior_mentions": 14,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the attic",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 180,
+      "training_queries": 79,
+      "unseen_pairs": 0
+    },
+    "the gray camera": {
+      "prior_mentions": 9,
+      "prior_queries": 2,
+      "reserved": [
+        [
+          "the basement",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 197,
+      "training_queries": 94,
+      "unseen_pairs": 0
+    },
+    "the gray cap": {
+      "prior_mentions": 14,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the basement",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 189,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the gray card": {
+      "prior_mentions": 9,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the attic",
+          "the bedroom"
+        ]
+      ],
+      "training_mentions": 203,
+      "training_queries": 102,
+      "unseen_pairs": 1
+    },
+    "the gray cup": {
+      "prior_mentions": 21,
+      "prior_queries": 14,
+      "reserved": [
+        [
+          "the attic",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 193,
+      "training_queries": 97,
+      "unseen_pairs": 0
+    },
+    "the gray doll": {
+      "prior_mentions": 12,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 196,
+      "training_queries": 105,
+      "unseen_pairs": 0
+    },
+    "the gray flashlight": {
+      "prior_mentions": 16,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 199,
+      "training_queries": 111,
+      "unseen_pairs": 0
+    },
+    "the gray folder": {
+      "prior_mentions": 10,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 207,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the gray key": {
+      "prior_mentions": 4,
+      "prior_queries": 2,
+      "reserved": [
+        [
+          "the attic",
+          "the study"
+        ]
+      ],
+      "training_mentions": 206,
+      "training_queries": 103,
+      "unseen_pairs": 0
+    },
+    "the gray magazine": {
+      "prior_mentions": 13,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the basement",
+          "the study"
+        ]
+      ],
+      "training_mentions": 199,
+      "training_queries": 102,
+      "unseen_pairs": 0
+    },
+    "the gray pen": {
+      "prior_mentions": 7,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the bedroom",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 204,
+      "training_queries": 95,
+      "unseen_pairs": 0
+    },
+    "the gray pencil case": {
+      "prior_mentions": 12,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 194,
+      "training_queries": 102,
+      "unseen_pairs": 0
+    },
+    "the gray ribbon": {
+      "prior_mentions": 15,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 182,
+      "training_queries": 88,
+      "unseen_pairs": 0
+    },
+    "the gray scarf": {
+      "prior_mentions": 11,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the basement",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 208,
+      "training_queries": 93,
+      "unseen_pairs": 0
+    },
+    "the gray shirt": {
+      "prior_mentions": 9,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the bedroom",
+          "the study"
+        ]
+      ],
+      "training_mentions": 194,
+      "training_queries": 94,
+      "unseen_pairs": 0
+    },
+    "the gray spoon": {
+      "prior_mentions": 14,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the kitchen",
+          "the study"
+        ]
+      ],
+      "training_mentions": 189,
+      "training_queries": 89,
+      "unseen_pairs": 0
+    },
+    "the gray stapler": {
+      "prior_mentions": 10,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the basement",
+          "the study"
+        ]
+      ],
+      "training_mentions": 203,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the gray wallet": {
+      "prior_mentions": 10,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the basement",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 201,
+      "training_queries": 97,
+      "unseen_pairs": 0
+    },
+    "the green bag": {
+      "prior_mentions": 10,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the attic",
+          "the bedroom"
+        ]
+      ],
+      "training_mentions": 163,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the green ball": {
+      "prior_mentions": 16,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the living room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 192,
+      "training_queries": 94,
+      "unseen_pairs": 0
+    },
+    "the green blanket": {
+      "prior_mentions": 12,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the garage",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 180,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the green bottle": {
+      "prior_mentions": 13,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the dining room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 193,
+      "training_queries": 107,
+      "unseen_pairs": 0
+    },
+    "the green calculator": {
+      "prior_mentions": 17,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the dining room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 186,
+      "training_queries": 90,
+      "unseen_pairs": 0
+    },
+    "the green camera": {
+      "prior_mentions": 16,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the basement",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 223,
+      "training_queries": 116,
+      "unseen_pairs": 0
+    },
+    "the green cap": {
+      "prior_mentions": 16,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the dining room",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 174,
+      "training_queries": 100,
+      "unseen_pairs": 0
+    },
+    "the green card": {
+      "prior_mentions": 15,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the basement",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 184,
+      "training_queries": 94,
+      "unseen_pairs": 0
+    },
+    "the green cup": {
+      "prior_mentions": 11,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 197,
+      "training_queries": 100,
+      "unseen_pairs": 0
+    },
+    "the green doll": {
+      "prior_mentions": 12,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the attic",
+          "the study"
+        ]
+      ],
+      "training_mentions": 179,
+      "training_queries": 92,
+      "unseen_pairs": 0
+    },
+    "the green flashlight": {
+      "prior_mentions": 20,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the bedroom",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 95,
+      "unseen_pairs": 0
+    },
+    "the green folder": {
+      "prior_mentions": 16,
+      "prior_queries": 14,
+      "reserved": [
+        [
+          "the bedroom",
+          "the study"
+        ]
+      ],
+      "training_mentions": 188,
+      "training_queries": 79,
+      "unseen_pairs": 0
+    },
+    "the green magazine": {
+      "prior_mentions": 19,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the bedroom",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 103,
+      "unseen_pairs": 0
+    },
+    "the green notebook": {
+      "prior_mentions": 8,
+      "prior_queries": 2,
+      "reserved": [
+        [
+          "the bedroom",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 207,
+      "training_queries": 90,
+      "unseen_pairs": 0
+    },
+    "the green pen": {
+      "prior_mentions": 10,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 185,
+      "training_queries": 84,
+      "unseen_pairs": 0
+    },
+    "the green pencil case": {
+      "prior_mentions": 12,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the bedroom",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 201,
+      "training_queries": 93,
+      "unseen_pairs": 0
+    },
+    "the green scarf": {
+      "prior_mentions": 15,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the attic",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 216,
+      "training_queries": 102,
+      "unseen_pairs": 0
+    },
+    "the green shirt": {
+      "prior_mentions": 12,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the garage",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 173,
+      "training_queries": 82,
+      "unseen_pairs": 0
+    },
+    "the green spoon": {
+      "prior_mentions": 17,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the garage",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 182,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the green stapler": {
+      "prior_mentions": 18,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the dining room",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 202,
+      "training_queries": 102,
+      "unseen_pairs": 0
+    },
+    "the green towel": {
+      "prior_mentions": 13,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the basement",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 206,
+      "training_queries": 99,
+      "unseen_pairs": 0
+    },
+    "the green wallet": {
+      "prior_mentions": 18,
+      "prior_queries": 13,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 179,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the purple backpack": {
+      "prior_mentions": 12,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the dining room",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 192,
+      "training_queries": 99,
+      "unseen_pairs": 0
+    },
+    "the purple bag": {
+      "prior_mentions": 16,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 186,
+      "training_queries": 105,
+      "unseen_pairs": 0
+    },
+    "the purple ball": {
+      "prior_mentions": 13,
+      "prior_queries": 3,
+      "reserved": [
+        [
+          "the garage",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 194,
+      "training_queries": 106,
+      "unseen_pairs": 0
+    },
+    "the purple bottle": {
+      "prior_mentions": 11,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the garage",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 194,
+      "training_queries": 89,
+      "unseen_pairs": 0
+    },
+    "the purple box": {
+      "prior_mentions": 9,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the dining room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 179,
+      "training_queries": 90,
+      "unseen_pairs": 0
+    },
+    "the purple camera": {
+      "prior_mentions": 15,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the living room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 187,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the purple cap": {
+      "prior_mentions": 9,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the bedroom",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 208,
+      "training_queries": 108,
+      "unseen_pairs": 0
+    },
+    "the purple card": {
+      "prior_mentions": 15,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the basement",
+          "the bedroom"
+        ]
+      ],
+      "training_mentions": 202,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the purple cup": {
+      "prior_mentions": 16,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the attic",
+          "the study"
+        ]
+      ],
+      "training_mentions": 169,
+      "training_queries": 83,
+      "unseen_pairs": 0
+    },
+    "the purple doll": {
+      "prior_mentions": 11,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the attic",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 103,
+      "unseen_pairs": 0
+    },
+    "the purple flashlight": {
+      "prior_mentions": 11,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 201,
+      "training_queries": 95,
+      "unseen_pairs": 0
+    },
+    "the purple folder": {
+      "prior_mentions": 16,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the dining room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 171,
+      "training_queries": 94,
+      "unseen_pairs": 1
+    },
+    "the purple key": {
+      "prior_mentions": 13,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the bedroom",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 207,
+      "training_queries": 102,
+      "unseen_pairs": 0
+    },
+    "the purple magazine": {
+      "prior_mentions": 14,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the study"
+        ]
+      ],
+      "training_mentions": 187,
+      "training_queries": 99,
+      "unseen_pairs": 0
+    },
+    "the purple pen": {
+      "prior_mentions": 18,
+      "prior_queries": 13,
+      "reserved": [
+        [
+          "the garage",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 102,
+      "unseen_pairs": 0
+    },
+    "the purple pencil case": {
+      "prior_mentions": 14,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the basement",
+          "the study"
+        ]
+      ],
+      "training_mentions": 210,
+      "training_queries": 104,
+      "unseen_pairs": 0
+    },
+    "the purple ribbon": {
+      "prior_mentions": 11,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the bedroom",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 182,
+      "training_queries": 90,
+      "unseen_pairs": 0
+    },
+    "the purple scarf": {
+      "prior_mentions": 14,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the study"
+        ]
+      ],
+      "training_mentions": 195,
+      "training_queries": 98,
+      "unseen_pairs": 0
+    },
+    "the purple shirt": {
+      "prior_mentions": 15,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the basement",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 189,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the purple spoon": {
+      "prior_mentions": 15,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the basement",
+          "the bedroom"
+        ]
+      ],
+      "training_mentions": 190,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the purple stapler": {
+      "prior_mentions": 11,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the dining room",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 194,
+      "training_queries": 97,
+      "unseen_pairs": 0
+    },
+    "the purple wallet": {
+      "prior_mentions": 12,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the dining room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 208,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the red bag": {
+      "prior_mentions": 15,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the bedroom",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 209,
+      "training_queries": 92,
+      "unseen_pairs": 0
+    },
+    "the red ball": {
+      "prior_mentions": 16,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the bedroom",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 92,
+      "unseen_pairs": 0
+    },
+    "the red blanket": {
+      "prior_mentions": 12,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the garage",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 177,
+      "training_queries": 83,
+      "unseen_pairs": 0
+    },
+    "the red bottle": {
+      "prior_mentions": 16,
+      "prior_queries": 14,
+      "reserved": [],
+      "training_mentions": 201,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the red calculator": {
+      "prior_mentions": 20,
+      "prior_queries": 12,
+      "reserved": [
+        [
+          "the basement",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 191,
+      "training_queries": 109,
+      "unseen_pairs": 0
+    },
+    "the red camera": {
+      "prior_mentions": 19,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 173,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the red cap": {
+      "prior_mentions": 16,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the attic",
+          "the bedroom"
+        ]
+      ],
+      "training_mentions": 203,
+      "training_queries": 102,
+      "unseen_pairs": 0
+    },
+    "the red card": {
+      "prior_mentions": 15,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the kitchen",
+          "the study"
+        ]
+      ],
+      "training_mentions": 191,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the red cup": {
+      "prior_mentions": 17,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the garage",
+          "the study"
+        ]
+      ],
+      "training_mentions": 166,
+      "training_queries": 97,
+      "unseen_pairs": 0
+    },
+    "the red doll": {
+      "prior_mentions": 10,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 175,
+      "training_queries": 85,
+      "unseen_pairs": 0
+    },
+    "the red flashlight": {
+      "prior_mentions": 14,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the dining room",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 210,
+      "training_queries": 98,
+      "unseen_pairs": 0
+    },
+    "the red folder": {
+      "prior_mentions": 16,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 190,
+      "training_queries": 106,
+      "unseen_pairs": 0
+    },
+    "the red magazine": {
+      "prior_mentions": 13,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the dining room",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 179,
+      "training_queries": 86,
+      "unseen_pairs": 0
+    },
+    "the red notebook": {
+      "prior_mentions": 18,
+      "prior_queries": 8,
+      "reserved": [],
+      "training_mentions": 209,
+      "training_queries": 103,
+      "unseen_pairs": 0
+    },
+    "the red pen": {
+      "prior_mentions": 9,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the dining room",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 187,
+      "training_queries": 86,
+      "unseen_pairs": 0
+    },
+    "the red pencil case": {
+      "prior_mentions": 13,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the red scarf": {
+      "prior_mentions": 25,
+      "prior_queries": 14,
+      "reserved": [
+        [
+          "the dining room",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 190,
+      "training_queries": 100,
+      "unseen_pairs": 0
+    },
+    "the red shirt": {
+      "prior_mentions": 12,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the dining room",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 196,
+      "training_queries": 87,
+      "unseen_pairs": 0
+    },
+    "the red spoon": {
+      "prior_mentions": 17,
+      "prior_queries": 12,
+      "reserved": [
+        [
+          "the kitchen",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 178,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the red stapler": {
+      "prior_mentions": 9,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 194,
+      "training_queries": 93,
+      "unseen_pairs": 0
+    },
+    "the red towel": {
+      "prior_mentions": 15,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the kitchen",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 174,
+      "training_queries": 86,
+      "unseen_pairs": 0
+    },
+    "the red wallet": {
+      "prior_mentions": 9,
+      "prior_queries": 3,
+      "reserved": [
+        [
+          "the attic",
+          "the study"
+        ]
+      ],
+      "training_mentions": 190,
+      "training_queries": 94,
+      "unseen_pairs": 0
+    },
+    "the white bag": {
+      "prior_mentions": 11,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the bedroom",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 101,
+      "unseen_pairs": 0
+    },
+    "the white ball": {
+      "prior_mentions": 11,
+      "prior_queries": 3,
+      "reserved": [
+        [
+          "the bedroom",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 172,
+      "training_queries": 83,
+      "unseen_pairs": 0
+    },
+    "the white blanket": {
+      "prior_mentions": 18,
+      "prior_queries": 9,
+      "reserved": [],
+      "training_mentions": 201,
+      "training_queries": 98,
+      "unseen_pairs": 0
+    },
+    "the white bottle": {
+      "prior_mentions": 15,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the kitchen",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 206,
+      "training_queries": 105,
+      "unseen_pairs": 0
+    },
+    "the white calculator": {
+      "prior_mentions": 15,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the basement",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 201,
+      "training_queries": 112,
+      "unseen_pairs": 0
+    },
+    "the white camera": {
+      "prior_mentions": 17,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 191,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the white cap": {
+      "prior_mentions": 7,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the basement",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 205,
+      "training_queries": 110,
+      "unseen_pairs": 0
+    },
+    "the white card": {
+      "prior_mentions": 11,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 197,
+      "training_queries": 108,
+      "unseen_pairs": 0
+    },
+    "the white cup": {
+      "prior_mentions": 11,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the basement",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 187,
+      "training_queries": 99,
+      "unseen_pairs": 0
+    },
+    "the white doll": {
+      "prior_mentions": 19,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the dining room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 195,
+      "training_queries": 88,
+      "unseen_pairs": 0
+    },
+    "the white flashlight": {
+      "prior_mentions": 12,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the basement",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 173,
+      "training_queries": 77,
+      "unseen_pairs": 0
+    },
+    "the white folder": {
+      "prior_mentions": 11,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the attic",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 198,
+      "training_queries": 83,
+      "unseen_pairs": 0
+    },
+    "the white magazine": {
+      "prior_mentions": 22,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the attic",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 196,
+      "training_queries": 98,
+      "unseen_pairs": 0
+    },
+    "the white notebook": {
+      "prior_mentions": 12,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the dining room",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 183,
+      "training_queries": 87,
+      "unseen_pairs": 0
+    },
+    "the white pen": {
+      "prior_mentions": 13,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the basement",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 208,
+      "training_queries": 107,
+      "unseen_pairs": 0
+    },
+    "the white pencil case": {
+      "prior_mentions": 16,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the attic",
+          "the basement"
+        ]
+      ],
+      "training_mentions": 187,
+      "training_queries": 90,
+      "unseen_pairs": 0
+    },
+    "the white scarf": {
+      "prior_mentions": 10,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the bedroom",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 218,
+      "training_queries": 105,
+      "unseen_pairs": 0
+    },
+    "the white shirt": {
+      "prior_mentions": 16,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the study"
+        ]
+      ],
+      "training_mentions": 182,
+      "training_queries": 86,
+      "unseen_pairs": 0
+    },
+    "the white spoon": {
+      "prior_mentions": 14,
+      "prior_queries": 2,
+      "reserved": [
+        [
+          "the dining room",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 225,
+      "training_queries": 118,
+      "unseen_pairs": 0
+    },
+    "the white stapler": {
+      "prior_mentions": 14,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the basement",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 200,
+      "training_queries": 100,
+      "unseen_pairs": 0
+    },
+    "the white towel": {
+      "prior_mentions": 14,
+      "prior_queries": 4,
+      "reserved": [],
+      "training_mentions": 202,
+      "training_queries": 94,
+      "unseen_pairs": 0
+    },
+    "the white wallet": {
+      "prior_mentions": 11,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the bedroom",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 166,
+      "training_queries": 86,
+      "unseen_pairs": 0
+    },
+    "the yellow backpack": {
+      "prior_mentions": 14,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the basement",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 171,
+      "training_queries": 100,
+      "unseen_pairs": 0
+    },
+    "the yellow bag": {
+      "prior_mentions": 14,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the garage",
+          "the study"
+        ]
+      ],
+      "training_mentions": 185,
+      "training_queries": 102,
+      "unseen_pairs": 0
+    },
+    "the yellow ball": {
+      "prior_mentions": 20,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 192,
+      "training_queries": 73,
+      "unseen_pairs": 0
+    },
+    "the yellow bottle": {
+      "prior_mentions": 18,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the dining room",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 192,
+      "training_queries": 92,
+      "unseen_pairs": 0
+    },
+    "the yellow box": {
+      "prior_mentions": 11,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the bedroom",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 204,
+      "training_queries": 100,
+      "unseen_pairs": 0
+    },
+    "the yellow camera": {
+      "prior_mentions": 7,
+      "prior_queries": 3,
+      "reserved": [
+        [
+          "the bedroom",
+          "the kitchen"
+        ]
+      ],
+      "training_mentions": 222,
+      "training_queries": 105,
+      "unseen_pairs": 0
+    },
+    "the yellow cap": {
+      "prior_mentions": 12,
+      "prior_queries": 3,
+      "reserved": [
+        [
+          "the basement",
+          "the bedroom"
+        ]
+      ],
+      "training_mentions": 204,
+      "training_queries": 87,
+      "unseen_pairs": 0
+    },
+    "the yellow card": {
+      "prior_mentions": 9,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the dining room",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 176,
+      "training_queries": 106,
+      "unseen_pairs": 0
+    },
+    "the yellow cup": {
+      "prior_mentions": 14,
+      "prior_queries": 10,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 205,
+      "training_queries": 107,
+      "unseen_pairs": 0
+    },
+    "the yellow doll": {
+      "prior_mentions": 17,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the bedroom",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 178,
+      "training_queries": 97,
+      "unseen_pairs": 0
+    },
+    "the yellow flashlight": {
+      "prior_mentions": 20,
+      "prior_queries": 8,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 183,
+      "training_queries": 95,
+      "unseen_pairs": 0
+    },
+    "the yellow folder": {
+      "prior_mentions": 10,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the attic",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 176,
+      "training_queries": 86,
+      "unseen_pairs": 0
+    },
+    "the yellow key": {
+      "prior_mentions": 12,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the dining room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 185,
+      "training_queries": 94,
+      "unseen_pairs": 0
+    },
+    "the yellow magazine": {
+      "prior_mentions": 13,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the living room",
+          "the study"
+        ]
+      ],
+      "training_mentions": 206,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the yellow pen": {
+      "prior_mentions": 18,
+      "prior_queries": 11,
+      "reserved": [
+        [
+          "the attic",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 179,
+      "training_queries": 85,
+      "unseen_pairs": 0
+    },
+    "the yellow pencil case": {
+      "prior_mentions": 15,
+      "prior_queries": 5,
+      "reserved": [
+        [
+          "the basement",
+          "the bedroom"
+        ]
+      ],
+      "training_mentions": 198,
+      "training_queries": 109,
+      "unseen_pairs": 0
+    },
+    "the yellow ribbon": {
+      "prior_mentions": 13,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the bedroom",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 193,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the yellow scarf": {
+      "prior_mentions": 7,
+      "prior_queries": 4,
+      "reserved": [
+        [
+          "the bedroom",
+          "the garage"
+        ]
+      ],
+      "training_mentions": 190,
+      "training_queries": 91,
+      "unseen_pairs": 0
+    },
+    "the yellow shirt": {
+      "prior_mentions": 12,
+      "prior_queries": 6,
+      "reserved": [
+        [
+          "the bedroom",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 207,
+      "training_queries": 110,
+      "unseen_pairs": 0
+    },
+    "the yellow spoon": {
+      "prior_mentions": 12,
+      "prior_queries": 7,
+      "reserved": [
+        [
+          "the bedroom",
+          "the living room"
+        ]
+      ],
+      "training_mentions": 177,
+      "training_queries": 96,
+      "unseen_pairs": 0
+    },
+    "the yellow stapler": {
+      "prior_mentions": 18,
+      "prior_queries": 9,
+      "reserved": [
+        [
+          "the bedroom",
+          "the dining room"
+        ]
+      ],
+      "training_mentions": 176,
+      "training_queries": 90,
+      "unseen_pairs": 0
+    },
+    "the yellow wallet": {
+      "prior_mentions": 12,
+      "prior_queries": 4,
+      "reserved": [],
+      "training_mentions": 183,
+      "training_queries": 87,
+      "unseen_pairs": 0
+    }
+  },
+  "never_mentioned": 0,
+  "never_queried": 0,
+  "remaining_groups": {
+    "18A": {
+      "1": 132,
+      "3": 893171
+    },
+    "initial": {
+      "1": 176,
+      "3": 893200
+    },
+    "retention": {
+      "1": 0,
+      "3": 886767
+    },
+    "training": {
+      "1": 0,
+      "3": 887193
+    }
+  },
+  "retention": {
+    "groups": {
+      "1": 205,
+      "3": 709
+    },
+    "key_pairs": 2235,
+    "mentioned_keys": 208,
+    "panel_hashes": {
+      "B.1": "2fd16983bc06efd879ee63ef36534cc16744f79d6713b552da813ace39e7271a",
+      "B.2": "11f617faf7531719265403406cbca6a4047a2243a15864c785b7e099d51a3f7c",
+      "B.2b": "227a54f086a7e1e16f7f45e834b6eb40936e9baf601818c15c8678c07e0677c4",
+      "C.1": "b520d477d56621aea20c749d5f7495e1d0e58c87b8b9503f85a494f12751f017",
+      "C.2": "586dc10e137f8dbc735aeb5dd2f11ac6c8bec7b9003d7705f8c385a575ba9c3e",
+      "C.3": "11ac43434c52854434188419517ef2a45ae69e9741dc3c3940d7ba709476435f",
+      "C.4": "9ef644e48cb1c2322b8182c868b5b92de887a168848895943bad57b3f5f06d15"
+    },
+    "passages": 2816,
+    "prompts": 2816,
+    "query_keys": 208,
+    "questions": 416,
+    "rows": 1408,
+    "training_groups": {
+      "1": 205,
+      "3": 5
+    },
+    "training_prompts": 476
+  },
+  "retired": {
+    "E0": {
+      "groups": {
+        "1": 16,
+        "3": 0
+      },
+      "prompts": 384,
+      "questions": 32
+    },
+    "E0b": {
+      "groups": {
+        "1": 16,
+        "3": 16
+      },
+      "offline_crossings": 102400,
+      "passages": 6400,
+      "questions": 32
+    }
+  },
+  "training": {
+    "groups": {
+      "1": 208,
+      "3": 9969
+    },
+    "key_pairs": 5619,
+    "mentioned_keys": 208,
+    "passages": 36094,
+    "prompts": 36094,
+    "query_keys": 208,
+    "questions": 416,
+    "rows": 20000
+  },
+  "unseen_after_retention": 2,
+  "unseen_after_training": 5
+}

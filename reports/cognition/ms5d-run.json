@@ -1,0 +1,73 @@
+{
+  "allocated_utc_epoch": 1797906661.4422076,
+  "allocation_seconds": 542.3903539180756,
+  "allocations": 1,
+  "archive_hashes": {
+    "part00.zip": "9d4dded01bd43f5de895f16aa06722dc32293e4fa2242da5aa0524d3b71906c6",
+    "part01.zip": "25b806c52c1fd7bed309b4592b1aa2416f9aa103a0dc6b818812404b2cdf9241",
+    "part02.zip": "5b1ba8347e850aa9201db773b7292c49e5be967df11b7a024c9fab1796bd1924",
+    "part03.zip": "8b0288402e8d4d6db30572965efb945b48042d5240d5a669823c282605c6c81d",
+    "part04.zip": "9cc99e8faeab3c0df792d9fcdf80c9ea16811dd7fd7bc1e805bb0e05c86a4602",
+    "part05.zip": "1d56d3a214cd84b513e6c073cac837d87ab86a7ee1f7924776c24f7dd47b3952",
+    "part06.zip": "93ae0073e8610615de84909ca870c3b8740976d8253c6e8c86e077dab78e8583",
+    "part07.zip": "b18f0f275e9e6a018ebab88bd389809fa511a779f07dd788ab03821a5e7ca9ab"
+  },
+  "assignments_per_start": 320,
+  "byte_identical_offline_replay": true,
+  "confirmation_calls": 1,
+  "confirmation_seconds": 27.60857262200443,
+  "cuda": "13.0",
+  "failures_zero_based": {
+    "18001": [
+      [
+        "reconnect",
+        2
+      ],
+      [
+        "reconnect",
+        59
+      ]
+    ],
+    "18002": [],
+    "18003": [
+      [
+        "reconnect",
+        19
+      ],
+      [
+        "reconnect",
+        52
+      ]
+    ]
+  },
+  "fit_seconds": 434.3518804790001,
+  "hardware": "Tesla T4",
+  "joint_successes_all_starts": 316,
+  "joint_successes_by_start": {
+    "18001": 318,
+    "18002": 320,
+    "18003": 318
+  },
+  "locked": {
+    "18001": 200000,
+    "18002": 170000,
+    "18003": 105000
+  },
+  "markdown": "98b746e2222c0d3c99d53009cfa02d0d50a9a2b7ab5077f92c52506da9887a4e",
+  "payload": "c2607f9eae397c0271c1c7f5a055e1ecf3b8fea317411caf85b68adac378399f",
+  "positive_chains_correct_by_start": 192,
+  "positive_chains_per_start": 192,
+  "preflight": "cff564ec09733cbff0be64b743724413adf26dad80b07b1fac1c11e96a731754",
+  "protocol": "docs/experiments/cognition-ms5d-run.md",
+  "published_seconds_since_start": 540.014128446579,
+  "qualified": true,
+  "reader_restored": true,
+  "recovery": "none",
+  "released": true,
+  "report": "7dd9b7eb63c7ebc2bb1ee52d33a42756e6b002c52dac9d1161ddae503c6898ea",
+  "retries": 0,
+  "snapshots_restored": 120,
+  "training_python": "3.13.18",
+  "training_torch": "2.14.1+cu130",
+  "updates_per_start": 200000
+}

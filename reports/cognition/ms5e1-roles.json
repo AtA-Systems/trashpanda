@@ -1,0 +1,14 @@
+{
+  "complete_objects": 18,
+  "disjoint_object_quartets": 4,
+  "keys_in_every_role": 128,
+  "keys_per_quartet": 32,
+  "min_cycle_pair_and_disjoint_changed_hit_pair_per_triple": 6,
+  "min_step3_pair_and_disjoint_changed_hit_pair_per_triple": 7,
+  "scope": "Familiar keys; fresh triple groups only. No split or reservation.",
+  "triples_per_quartet": {
+    "absent": 32,
+    "same_color_switch": 32,
+    "same_object_switch": 32
+  }
+}
