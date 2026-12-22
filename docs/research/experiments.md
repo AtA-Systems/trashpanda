@@ -76,3 +76,9 @@ Start with [the two roads](understand.md) or [check the results offline](reprodu
 | [COG-EXP-019B2](record/COG-EXP-019B2.md) | Does seeing directed chains during encoder training improve comparison extraction? | Reported |
 | [COG-EXP-019B2A](record/COG-EXP-019B2A.md) | Does equivalent comparison wording change the number of extracted records? | Reported |
 | [COG-EXP-019B2B](record/COG-EXP-019B2B.md) | Can more training on the same inputs resolve the comparison failures? | Reported |
+| [COG-EXP-019C0](record/COG-EXP-019C0.md) | Can the frozen language components preserve and express contradictory evidence? | Reported |
+| [COG-EXP-019C1](record/COG-EXP-019C1.md) | Can an independently trained direct reader qualify behind the frozen encoders? | Reported |
+| [COG-EXP-019C2](record/COG-EXP-019C2.md) | Does learning-rate decay help a longer-trained reader? | Reported |
+| [COG-EXP-019C3](record/COG-EXP-019C3.md) | Does rebalancing practice or exposing equality improve the reader? | Reported |
+| [COG-EXP-019C4](record/COG-EXP-019C4.md) | Can the locked equality readers qualify across all four bilingual routes? | Reported |
+| [COG-EXP-019D](record/COG-EXP-019D.md) | Can swapping only the core change a bilingual answer from direct reading to two-hop inference? | Reported |

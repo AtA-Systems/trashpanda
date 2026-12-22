@@ -2,7 +2,7 @@
 
 **Question:** How little model can we run without giving up the capabilities a person actually uses? We test that through modular cognition. The stages below describe research questions, not a release schedule.
 
-**Current stage · [MS5: interchangeable cores](ms5.md)** · 21 December 2026. The first design question is whether existing encoders and decoders can carry what a second core needs. A more general language encoder is a working hypothesis, not a decision to start pretraining.
+**Current stage · [MS5: interchangeable cores](ms5.md)** · 22 December 2026. The first design question is whether existing encoders and decoders can carry what a second core needs. A more general language encoder is a working hypothesis, not a decision to start pretraining.
 
 | Stage | What counts | Evidence boundary |
 | --- | --- | --- |
@@ -10,12 +10,12 @@
 | MS2 · Bilingual integration | Fit English and Spanish interfaces to a shared core and demonstrate individual swaps. | [Demonstrated within scope](record/COG-MS-002-Results.md). Reliable first attempts remain open. |
 | MS3 · Independent scaling | Vary one component at a time, control for refit variation, then test the assembled system. | [Demonstrated in 16A–D](record/COG-J-033.md). Bridge met the composition rule without joint retraining, not an independent reliability test. |
 | MS4 · Bilingual reading | Assemble an interactive reader with separately trained components and switch answer language without rerunning the core. | [Accepted within a restricted domain](record/COG-MS-004-Results.md). This narrows the original goal. [Independent natural reading](record/COG-EXP-017E.md) remains unverified. |
-| MS5 · Core interchange | Retain reading and independently install reasoning, tool-use (one known tool for external knowledge) and conversation cores, one at a time, behind fixed English and Spanish language components. | **[Selected encoders qualified](ms5.md)**. Test literal reuse separately from reuse after a shared interface redesign. No new core has qualified. |
+| MS5 · Core interchange | Retain reading and independently install reasoning, tool-use (one known tool for external knowledge) and conversation cores, one at a time, behind fixed English and Spanish language components. | **[Reversible reading and two-hop inference swap passed](record/COG-J-053.md)** on five comparison templates. Tool use and conversation remain open. |
 
 ## What comes next
 
-1. Review the [convergence study](../../reports/cognition/ms5b2b.md) and [frozen language choice](record/COG-J-046.md). The installed reader still fails to abstain on indirect evidence despite correct premises.
-2. Propose an independent direct-evidence reader and qualify the complete reading reference before training reasoning. Preserve the existing task checks.
+1. Preserve the [MS5D result](../../reports/cognition/ms5d.md) and locked components. Both comparison splits are spent.
+2. Audit the interface for one known read-only tool. Specify a call, a result and a final answer, and identify any required runtime changes before fitting.
 3. Establish reuse for each additional core separately. Automatic routing and multiple cores working together are not MS5 requirements. See the [handoff](ms5.md#start-the-next-session-here) before designing a study.
 
 The [MS2 planning snapshot](record/Cognition-Roadmap.md) and [deferred questions](record/Cognition-Questions.md) record why earlier choices were made. For the original [MS3–MS5 design notes](../roadmap/modular-cognition.md) and [current findings](findings.md), distinguish proposals from results; see the [brief](../start-here.md) for the publication boundary.

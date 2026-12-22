@@ -1,6 +1,6 @@
 # MS5 · Can different cores use the same language components?
 
-**Selected encoders qualified · 21 December 2026 · COG-RQ-019.** [Progression](record/COG-J-040.md) · [Scope decision](record/COG-J-041.md) · [MS4 result](record/COG-MS-004-Results.md) · [Research roadmap](roadmap.md). [MS5A](../../reports/cognition/ms5a.md) failed on multiple comparisons. [MS5B.1](../../reports/cognition/ms5b1.md) recovered their premises by splitting sentences but lost other reading capabilities. [MS5B.2](../../reports/cognition/ms5b2.md) improved whole-passage comparison extraction with and without directed chains in education. Neither arm passed every gate at 5k. [MS5B.2B](../../reports/cognition/ms5b2b.md) qualified the longer-trained C encoders across all starts. No new core was trained. [Decision 046](record/COG-J-046.md).
+**First reversible bilingual core swap passed · 22 December 2026 · COG-RQ-019.** [Progression](record/COG-J-040.md) · [Scope decision](record/COG-J-041.md) · [MS4 result](record/COG-MS-004-Results.md) · [Research roadmap](roadmap.md). [MS5A](../../reports/cognition/ms5a.md) failed on multiple comparisons. [MS5B.1](../../reports/cognition/ms5b1.md) recovered their premises by splitting sentences but lost other reading capabilities. [MS5B.2](../../reports/cognition/ms5b2.md) improved whole-passage comparison extraction with and without directed chains in education. Neither arm passed every gate at 5k. [MS5B.2B](../../reports/cognition/ms5b2b.md) qualified the longer-trained C encoders across all starts. [MS5C.1](../../reports/cognition/ms5c1.md) trained new direct readers, but none qualified on supplied evidence. [Decision 048](record/COG-J-048.md).
 
 MS2 asked whether English and Spanish could share one core. MS5 reverses the experiment: **can we change what the system does by replacing only the core?** Keep the reading core as the reference. Train reasoning, tool-use (for external knowledge) and conversation cores independently. Install one at a time. Routing, concurrent cores and persistent memory are separate questions.
 
@@ -63,6 +63,6 @@ Start with **reading versus one reasoning operation**, not four new training pro
 
 ## Start the next session here
 
-Review the [convergence result](../../reports/cognition/ms5b2b.md) and [selected encoder pins](record/COG-J-046.md). Propose a direct-evidence reader behind the frozen language components. Check missing and conflicting evidence on supplied structure before composing the system. Keep familiar-task retention and all four bilingual routes. Do not train a reasoning core before the reading reference qualifies.
+Review [MS5D](../../reports/cognition/ms5d.md) and [decision 053](record/COG-J-053.md). The 22 standalone groups and both 320-group swap splits are spent. Preserve the qualified readers, selected reasoning cores and frozen partners. Next, propose a feasibility audit for one known read-only tool. Distinguish a new shared runtime from the original one-pass interface. No further training is authorized.
 
 Follow the [contribution process](contribute.md) before execution. Do not reopen spent panels, unseal confirmation data or resume completed allocations.

@@ -2,6 +2,13 @@
 
 Newest decision first. Entries preserve what we knew at the time, including failed controls and superseded plans. [Questions](record/Cognition-Questions.md) · [Findings](findings.md) · [Experiments](experiments.md)
 
+- [Journal 053 · Accept the first reversible bilingual core swap](record/COG-J-053.md)
+- [Journal 052 · Accept the bilingual reading reference under Option A](record/COG-J-052.md)
+- [Journal 051 · Choose explicit equality for reader qualification](record/COG-J-051.md)
+- [Journal 050 · Compare reader changes before choosing a qualification candidate](record/COG-J-050.md)
+- [Journal 049 · Separate training duration from learning-rate schedule](record/COG-J-049.md)
+- [Journal 048 · Do not promote a reader that fails on supplied evidence](record/COG-J-048.md)
+- [Journal 047 · Keep the language components fixed for the reader proposal](record/COG-J-047.md)
 - [Journal 046 · Keep the selected language encoders and separate the reader failure](record/COG-J-046.md)
 - [Journal 045 · Check wording and premise retention separately](record/COG-J-045.md)
 - [Journal 044 · Keep the comparison gains, do not pick a winning start](record/COG-J-044.md)

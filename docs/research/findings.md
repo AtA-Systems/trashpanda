@@ -34,6 +34,22 @@ We [accepted the bounded reader for progression](record/COG-MS-004-Results.md) t
 
 [MS5B.2B](../../reports/cognition/ms5b2b.md) reproduced all six 5k C fits exactly. Repeating the same inputs to 50k raised macro joint extraction from 94.84% to 99.58%; validation selection reached 99.96%. Both policies passed across starts and languages, but only two fits were stable over the last ten checks. The selected encoders preserved every confirmation comparison pair; the frozen reader still failed indirect abstention. [Decision 046](record/COG-J-046.md).
 
+[MS5C.1](../../reports/cognition/ms5c1.md) trained direct-evidence readers without changing the language components. The selected cores retained familiar skills, but all three missed the direct-reversal floor on supplied fields. The strongest start still missed five required pairs. [Decision 048](record/COG-J-048.md).
+
+[MS5C.2](../../reports/cognition/ms5c2.md) extended training to 200k. On supplied fields, learning-rate decay beat fixed rate by 88 comparison pairs across three starts. No fit met the stability criterion. [Decision 049](record/COG-J-049.md).
+
+[MS5C.4](../../reports/cognition/ms5c4.md) qualified the equality reader on all three starts behind frozen bilingual partners under amended standalone and distractor gates. All four routes succeeded together on 1,789/1,794 comparison pairs across starts. [Decision 052](record/COG-J-052.md).
+
+[MS5D](../../reports/cognition/ms5d.md) passed the reversible reading versus two-hop inference swap on 318/320, 320/320 and 318/320 paired assignments. The same 316 passed for all three starts. All four failures were unsupported assertions on disconnected edits. These results do not distinguish general composition from template-specific strategies. [Decision 053](record/COG-J-053.md).
+
+## Potential papers
+
+### Can explicit equality make a small reader more reliable on unfamiliar name pairs?
+
+**Revisit for mechanism controls · 22 December 2026.** In [MS5C.3](../../reports/cognition/ms5c3.md), adding explicit field-to-query matches improved all three starts. At 200k updates the reader solved 1,726/1,728 comparison pairs, versus 1,539 for the original and 1,544 for rebalanced practice. Only the equality readers met the late stability rule (3/3). The three starts shared 576 assignments. [Decision 051](record/COG-J-051.md) chose C for qualification, not deployment.
+
+**Before attributing the gain to equality:** compare against a parameter-matched control without explicit matches, vary comparison exposure independently of familiar-task name co-occurrence, and replicate on fresh assignments and seeds. C.3 used supplied fields. [C.4](../../reports/cognition/ms5c4.md) separately qualified the selected reader on bilingual inputs. [MS5D](../../reports/cognition/ms5d.md) demonstrated a bounded swap, not the mechanism behind the equality gain. [Evidence and code](evidence/ms5.md) · [Earlier schedule comparison](../../reports/cognition/ms5c2.md).
+
 ## What hasn't been measured
 
 There is no validated desktop-versus-frontier result here. A fair [Closet Computer Test](roadmap.md#the-closet-computer-test) needs a present-day baseline, whole-system resource accounting and comparable tasks. Parameter count alone cannot answer it.
