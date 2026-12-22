@@ -7,7 +7,7 @@ transfers at retrieval boundaries. CUDA runs require an available GPU and
 `CUBLAS_WORKSPACE_CONFIG=:4096:8`; deterministic-kernel failures are fatal.
 See the [Colab execution amendment](../../historical/docs/experiments/latent-core-colab.md).
 `trashpanda.cognition.config.v1` and `trashpanda.cognition.interface.v1` reject
-unknown versions/keys. See `examples/latent-core-tiny.json` for resolved defaults.
+unknown versions/keys. See `tests/fixtures/latent-core-tiny.json` for resolved defaults.
 
 Text is tokenized only inside an encoder or decoder. Between components the
 wire carries finite floating `[batch, slots, width]` tensors and boolean

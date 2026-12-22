@@ -95,8 +95,8 @@ matches the checkpoint, and generate:
 python scripts/run_export.py runs/22m-export --check runs/22m/checkpoint-00001000.pt
 ```
 
-To run all of this in a container, or publish the export to Hugging Face, see
-[Containers](containers.md).
+For the historical container workflow and Hugging Face publishing instructions,
+see the [container archive](containers.md).
 
 ### Tuning
 

@@ -26,10 +26,12 @@ preparation, token accounting, both model lifecycles, exact CPU split-run
 recovery, canonical provenance records, tamper detection, policy comparison,
 portable native exports, federation aggregation and invalid contributions,
 coordinator crash recovery, multi-process participant recovery, held-out
-metrics, baselines and public export evidence. The complete commands and CI
-boundaries are documented in [Testing and CI](../testing.md). These tests are
-not evidence of legal compliance, independent factual assurance, federated
-privacy, or public registry publication.
+metrics, baselines and public export evidence. These are local checks; the only
+GitHub Actions workflow checks publication data and builds the website, with
+publishing gated separately. The complete local commands are documented in
+[Testing and the Website workflow](../testing.md). These tests are not evidence
+of legal compliance, independent factual assurance, federated privacy, or public
+registry publication.
 
 Documentation of these gaps is not a fix for them. The historical [first-model
 completion plan](../roadmap/first-model.md) records proposed validation and

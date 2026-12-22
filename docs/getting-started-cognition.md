@@ -74,7 +74,7 @@ Inspect resolved stages/budgets with `show-config`; both recipe names are
 `latent-core-tiny` and `latent-core-research`. For example:
 
 ```sh
-uv run trashpanda cognition show-config --recipe latent-core-tiny --config examples/latent-core-tiny.json
+uv run trashpanda cognition show-config --recipe latent-core-tiny --config tests/fixtures/latent-core-tiny.json
 uv run trashpanda cognition train --resume runs/train/boundary-01-00000 --stage core --max-updates 2 --output runs/core-continuation
 uv run trashpanda cognition evaluate --checkpoint runs/train/boundary-11-00000 --data runs/data --output runs/validation --split validation --protocol smoke
 uv run trashpanda cognition run --bundle runs/relocated --input runs/episodes.jsonl --output runs/swapped.jsonl --swap core --depth 2

@@ -7,10 +7,10 @@ The checks below validate stored artifacts and repository wiring. They read the 
 From the repository root, with Python 3.11 or newer and no network:
 
 ```sh
-python3 ci/check_publication.py
+python3 scripts/check_publication.py
 ```
 
-The checker verifies the archived 12B bundle digests, structured scores and paired counts, the archived 18Z count table, generated experiment/journal indexes, the migrated page map and local Markdown links. Expected values include **96.88% convergent**, **46.53% fork**, **20/576 both correct**, and 18Z paired-passage counts **621/1920**, **725/1920**, **731/1920**. If you use uv, `uv run --no-project python ci/check_publication.py` is equivalent.
+The checker verifies the archived 12B bundle digests, structured scores and paired counts, the archived 18Z count table, generated experiment/journal indexes, the migrated page map and local Markdown links. Expected values include **96.88% convergent**, **46.53% fork**, **20/576 both correct**, and 18Z paired-passage counts **621/1920**, **725/1920**, **731/1920**. If you use uv, `uv run --no-project python scripts/check_publication.py` is equivalent.
 
 It checks stored measurements only. It cannot show that the model learned the intended rule or that a replacement is reliable on new tasks. A mismatch means inspect the checkout and evidence revision; do not regenerate frozen evidence.
 
@@ -23,7 +23,7 @@ The historical replay requires a full Git clone, Linux, a disposable Python 3.11
 ```sh
 envdir=$(mktemp -d)
 uv venv --python 3.11 "$envdir/venv"
-uv pip install --python "$envdir/venv/bin/python" --torch-backend cpu -r ci/constraints-py311.txt
+uv pip install --python "$envdir/venv/bin/python" --torch-backend cpu -r scripts/requirements-replay-py311.txt
 PATH="$envdir/venv/bin:$PATH" bash historical/verify.sh --roads
 ```
 
