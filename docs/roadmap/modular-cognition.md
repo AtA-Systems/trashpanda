@@ -1,10 +1,17 @@
 # Modular cognition: five research milestones
 
-[Current research roadmap](../research/roadmap.md) · [Historical experiment sequence](../research/record/Cognition-Roadmap.md)
+> **Archived.** For current work, see the [research roadmap](../research/roadmap.md).
+
+[Historical experiment sequence](../research/record/Cognition-Roadmap.md)
 
 These design notes preserve the proposed sequence. See the [study catalogue](../research/experiments.md) for execution status and [findings](../research/findings.md) for outcomes.
 
-MS1–MS3 are complete within their tested scope. [MS4 was accepted within a narrower scope](../research/record/COG-MS-004-Results.md). [MS5 is in design](../research/ms5.md). See the [current roadmap](../research/roadmap.md). This roadmap does not change earlier results, freeze an experiment protocol or authorize a run.
+The historical notes label MS1–MS3 complete within their tested scope, describe
+[MS4 as accepted within a narrower scope](../research/record/COG-MS-004-Results.md),
+and point to [MS5 as in design](../research/ms5.md). These labels are not
+reviewed or published findings. See the [current roadmap](../research/roadmap.md).
+This roadmap does not change earlier results, freeze an experiment protocol or
+authorize a run.
 
 ## MS1 and MS2: working prototype and bilingual integration
 
@@ -27,7 +34,9 @@ Measure task quality, compatibility, training work and data, inference latency, 
 
 Introduce natural language progressively, but keep the examples and frozen partners identical across sizes within each comparison. Report natural-language results separately from the controlled baseline.
 
-**MS3 complete.** The [16D composition study](../experiments/cognition-16d.md) established a baseline for MS4 without joint retraining. Compatibility on bounded synthetic tasks does not establish general reading comprehension.
+**Historical MS3 note.** The [16D composition study](../experiments/cognition-16d.md)
+recorded a baseline for MS4 without joint retraining. Compatibility on bounded
+synthetic tasks does not establish general reading comprehension.
 
 ### Open research question: linguistic diversity
 

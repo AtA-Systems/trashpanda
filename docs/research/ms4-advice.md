@@ -4,6 +4,8 @@
 
 **Reading notes.** The library example illustrates a stated reason; it does not specify unrestricted explanatory QA. 17D has a restricted vocabulary and format, not a demonstrated detector for all negation. 18Z was not tested on independent notices. The first response's interpretation of [18E](../experiments/cognition-18.md) is advisory; its smaller panel and uncertainty rules are changes, not equivalent evidence. Both-decoder correctness is a paired measure by input language, distinct from the four individual route scores. Joint training was rejected. A lookup tie would limit the claim of added reasoning value, not invalidate modular composition. Missing passage evidence is not the same as inability to process an input.
 
+**Editorial note (not part of the preserved advisory).** In [18Z](../../reports/cognition/18z.md), **37.76%** is the W reader's selected-checkpoint score for exact passage facts on both members of each unfamiliar-wording/held-relationship pair. **58.75%** is the separate selected-checkpoint rate where both answer languages were correct on both members of those pairs. Neither is a human-prose score or a new gate.
+
 ## Initial qualification proposal
 
 ```text

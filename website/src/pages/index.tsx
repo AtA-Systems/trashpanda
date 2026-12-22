@@ -1,159 +1,157 @@
-import React, {useState} from 'react';
+import React from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import s from './index.module.css';
 
-function Soup() {
-  return (
-    <a className={s.soup} href="https://www.mommybear.rocks/" aria-label="soup (visit Mommy Bear)">
-      <span>soup</span>.
-      <svg aria-hidden="true" viewBox="0 0 64 56" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round">
-        <path className={s.steam} d="M15 22c6-6-6-8 0-15m11 14c6-6-6-8 0-17m11 18c6-6-6-8 0-15" />
-        <path d="M39 29 58 5M46 29 62 12" />
-        <path fill="#e9a938" d="M4 28h52Q52 50 30 50T4 28Z" />
-        <path d="M20 53h20M8 36h44" />
-      </svg>
-    </a>
-  );
-}
+const researchPaths = [
+  {
+    number: '01',
+    label: 'Progression',
+    title: 'Roadmap',
+    text: 'Trace the milestones from interface composition to core interchange.',
+    to: '/docs/research/roadmap',
+  },
+  {
+    number: '02',
+    label: 'Record',
+    title: 'Experiments',
+    text: 'Browse experiment records, measurements, and the questions they test.',
+    to: '/docs/research/experiments',
+  },
+  {
+    number: '03',
+    label: 'Boundaries',
+    title: 'Limits & failures',
+    text: 'Read the constraints, negative results, and alternatives that keep each claim in scope.',
+    to: '/docs/research/findings',
+  },
+  {
+    number: '04',
+    label: 'Independent check',
+    title: 'Verify',
+    text: 'Reproduce stored checks and inspect what a fresh run can—and cannot—show.',
+    to: '/docs/research/reproduce',
+  },
+  {
+    number: '05',
+    label: 'Open work',
+    title: 'Contribute',
+    text: 'Suggest a counterexample, design question, or careful review.',
+    to: '/docs/research/contribute',
+  },
+];
 
-function Choice({label, options, value, change}: {
-  label: string;
-  options: string[];
-  value: string;
-  change: (option: string) => void;
-}) {
+function ArchitectureDiagram() {
   return (
-    <fieldset className={s.choice}>
-      <legend>{label}</legend>
-      {options.map(option => (
-        <label key={option}>
-          <input type="radio" name={label} checked={value === option} onChange={() => change(option)} />
-          {option}
-        </label>
-      ))}
-    </fieldset>
-  );
-}
-
-function ModelBench() {
-  const [language, setLanguage] = useState('Portuguese');
-  const [task, setTask] = useState('Rust');
-  return (
-    <section className={s.station} aria-labelledby="model-title">
-      <div>
-        <p className={s.label}>01 / Thought experiment</p>
-        <h2 id="model-title">What goes into your model?</h2>
-        <p>Pick a language and a coding task. In this proposed design, you can swap either part without replacing the reasoning core.</p>
-        <Choice label="I speak" options={['Portuguese', 'English']} value={language} change={setLanguage} />
-        <Choice label="I work in" options={['Rust', 'Python']} value={task} change={setTask} />
+    <div className={s.diagram} aria-hidden="true">
+      <div className={`${s.module} ${s.interfaceModule}`}>
+        <span className={s.moduleIndex}>A</span>
+        <strong>Reader</strong>
+        <small>encode input</small>
       </div>
-      <div className={s.bench}>
-        <div className={s.parts} aria-hidden="true">
-          <div key={language}>
-            <svg viewBox="0 0 64 64"><path d="M7 12h50v33H33L19 56V45H7Z"/><path d="M18 24h28M18 33h16"/></svg>
-            {language}<small>Interface</small>
-          </div>
-          <div>
-            <svg viewBox="0 0 64 64"><path d="M14 14h36v36H14ZM24 24h16v16H24Z"/>{[21,32,43].map(n => <path key={n} d={`M${n} 6v8m0 36v8M6 ${n}h8m36 0h8`}/>)}</svg>
-            Reasoning<small>Fixed core</small>
-          </div>
-          <div key={task}>
-            <svg viewBox="0 0 64 64"><path d="M19 20 6 32l13 12m26-24 13 12-13 12M38 11 26 53"/></svg>
-            {task}<small>Specialist</small>
-          </div>
-        </div>
-        <p role="status">{language === 'Portuguese' ? '“Por que este teste falha?' : '“Why does this test fail?'}” <span aria-hidden="true">→</span> Same reasoning core, {task} specialist.</p>
-        <p>Unlike ingredients in a soup, these parts have to communicate. Can the core keep the meaning when the language changes?</p>
+      <span className={s.connector} />
+      <div className={`${s.module} ${s.coreModule}`}>
+        <span className={s.moduleIndex}>B</span>
+        <strong>Core</strong>
+        <small>swap operation</small>
       </div>
-    </section>
-  );
-}
-
-function RoadMap({shared}: {shared: boolean}) {
-  const end = shared ? 78 : 180;
-  return (
-    <svg className={s.map} aria-hidden="true" viewBox="0 0 480 240" fill="none" strokeLinecap="round" strokeLinejoin="round">
-      <rect width="480" height="240" fill="#f7edce" />
-      <path fill="#dde2ad" d="M0 40Q90 110 160 40T350 20L480 0H0ZM0 190Q130 130 230 205T480 165V240H0Z" />
-      <path stroke="#99ced4" strokeWidth="26" d="M315 -20Q250 50 302 130T266 260" />
-      {[[72,52],[99,33],[134,190],[240,121],[340,62],[366,48],[347,206],[46,201]].map(([x,y]) => (
-        <g key={x} transform={`translate(${x} ${y})`} stroke="#315547" strokeWidth="3">
-          <path d="M0 0v9"/><path fill="#75a583" d="M0-25-11 1H11Z"/>
-        </g>
-      ))}
-      {['M60 122C140 122 130 23 225 51S300 78 412 78', `M60 122C125 122 170 220 260 178S348 ${end} 412 ${end}`].map((d,i) => (
-        <g key={d}>
-          <path d={d} stroke="#fff9e7" strokeWidth="22" />
-          <path d={d} stroke={i ? '#345c79' : '#b73d29'} strokeWidth="14" />
-          {i === 1 && <path d={d} stroke="white" strokeWidth="2.5" strokeDasharray="7 9" />}
-        </g>
-      ))}
-      <circle cx="60" cy="122" r="10" fill="white" stroke="#293630" strokeWidth="5" />
-      <text x="60" y="154" textAnchor="middle" fill="#293630" fontWeight="bold">Start</text>
-      {[78, ...(!shared ? [180] : [])].map((y,i) => (
-        <g key={y} transform={`translate(412 ${y})`} stroke="#293630" strokeWidth="3">
-          <path fill="#fff9e7" d="M-18 7v-26L0-35l18 16V7Z" />
-          <path fill={i ? '#6995aa' : '#e99f38'} d="M-25-16 0-39l25 23h-8L0-29-17-16Z" />
-          <path fill="#925134" d="M-5 7V-7H5V7Z" />
-          <text y="30" stroke="none" fill="#293630" textAnchor="middle" fontWeight="bold">{i ? 'Mill' : 'Workshop'}</text>
-        </g>
-      ))}
-    </svg>
-  );
-}
-
-function RedRoad() {
-  const [destinations, setDestinations] = useState('Same');
-  const shared = destinations === 'Same';
-  return (
-    <section className={s.station} aria-labelledby="road-title">
-      <div>
-        <p className={s.label}>02 / The red-road experiment</p>
-        <h2 id="road-title">“Take the red road.”</h2>
-        <p>Rocky arrives at the workshop. Did he follow the instruction? Imagine you can see where he ended up, but not how he got there.</p>
-        <Choice label="Road destinations" options={['Same', 'Different']} value={destinations} change={setDestinations} />
-        <Link className={s.link} to="/docs/research/record/COG-EXP-012B">Read the 12B results <span aria-hidden="true">→</span></Link>
+      <span className={s.connector} />
+      <div className={`${s.module} ${s.writerModule}`}>
+        <span className={s.moduleIndex}>C</span>
+        <strong>Writer</strong>
+        <small>decode output</small>
       </div>
-      <div className={s.postcard}>
-        <RoadMap shared={shared} />
-        <p role="status">{shared ? <><strong>We can’t tell.</strong> Both the solid red road and the dashed blue road lead to the workshop. A correct answer can hide a wrong turn.</> : <><strong>Now we can tell.</strong> Only the solid red road leads to the workshop. The dashed blue road ends at the mill.</>}</p>
-      </div>
-    </section>
+    </div>
   );
 }
 
 export default function Home() {
-  const workshop = useBaseUrl('/img/trashpanda/workshop.webp');
+  const hero = useBaseUrl('/img/trashpanda/workshop.webp');
+
   return (
-    <Layout title="Rocky’s Workshop" description="Explore Trashpanda’s research into modular language models for developers, from bilingual reading experiments to the Closet Computer Test.">
+    <Layout
+      title="Research into performant modular architecture"
+      description="Trashpanda studies whether parts of a model can be swapped without retraining the rest."
+    >
       <main className={s.page}>
-        <header className={s.hero}>
-          <div>
-            <p className={s.label}>Rocky’s workshop</p>
-            <h1>Your model doesn’t need to know how to make <Soup /></h1>
-            <p className={s.aside}>Unless you’re building a cooking assistant.</p>
-            <p>Imagine asking for help in Portuguese while you write Rust and Python. Could a modular model on a desktop in your closet help as well as a frontier model? That’s the question behind Trashpanda.</p>
+        <section className={s.hero} aria-labelledby="hero-title">
+          <div className={s.heroCopy}>
+            <p className={s.eyebrow}><span aria-hidden="true" />Trashpanda / research notebook</p>
+            <h1 id="hero-title">Can we swap parts of a model without retraining the rest?</h1>
+            <p className={s.lede}>
+              We test whether independently trained components can work together as well as a single model, and what that costs in time, memory and compute.
+            </p>
+            <p className={s.scopeNote}>
+              Preliminary records only; no reviewed or published findings yet.
+            </p>
             <div className={s.actions}>
-              <Link className={s.primary} to="/docs/research/understand">Explore the science <span aria-hidden="true">→</span></Link>
-              <Link className={s.link} to="/docs/start-here">Start contributing <span aria-hidden="true">→</span></Link>
+              <Link className={s.primary} to="/docs/research/roadmap">Follow the roadmap <span aria-hidden="true">→</span></Link>
+              <Link className={s.secondary} to="/docs/start-here">Start here <span aria-hidden="true">→</span></Link>
             </div>
           </div>
-          <div className={s.photo}>
-            <img src={workshop} alt="Rocky, a raccoon researcher in round spectacles, at his workshop desk." />
+          <figure className={s.heroArt}>
+            <img src={hero} alt="Rocky, a raccoon researcher, working at a computer in a workshop." />
+          </figure>
+        </section>
+
+        <section className={s.question} aria-labelledby="question-title">
+          <div className={s.sectionIntro}>
+            <p className={s.eyebrow}><span aria-hidden="true" />01 / The question</p>
+            <h2 id="question-title">What can change while the task still works?</h2>
+            <p>
+              A reader / encoder turns input into a shared representation, an interchangeable core operates on it, and a writer / decoder turns the result into output. For a simple swap, replace the reader, keep the core and writer fixed, and test whether answers hold up at lower cost. <Link to="/docs/research/architecture">Read the architecture contract.</Link>
+            </p>
           </div>
-        </header>
-        <ModelBench />
-        <RedRoad />
-        <section className={s.notes} aria-labelledby="notes-title">
-          <p className={s.label}>From the notebook</p>
-          <h2 id="notes-title">First, can it read in two languages?</h2>
-          <p>Before we try the Closet Computer Test, we’re asking whether one core can answer from a passage in either language and spot when the answer is missing. Even a perfect score wouldn’t tell us whether it can debug your code.</p>
-          <div className={s.actions}>
-            <Link className={s.link} to="/docs/research/findings">What worked and what failed <span aria-hidden="true">→</span></Link>
-            <Link className={s.link} to="/docs/research/journal">Read the research journal <span aria-hidden="true">→</span></Link>
-            <a className={s.link} href="https://aboriginal-armadillo.com/field-notes/building-a-modular-model-in-the-open">Field notes on the red road <span aria-hidden="true">↗</span></a>
+          <ArchitectureDiagram />
+          <div className={s.principles}>
+            <div>
+              <span className={s.principleNumber}>01</span>
+              <h3>Swap one part</h3>
+              <p>Freeze the other modules and change one boundary at a time.</p>
+            </div>
+            <div>
+              <span className={s.principleNumber}>02</span>
+              <h3>Define performance</h3>
+              <p>Measure task quality, latency, throughput, memory, training work, and total compute.</p>
+            </div>
+            <div>
+              <span className={s.principleNumber}>03</span>
+              <h3>Test the failures</h3>
+              <p>Change facts and wording; count retained, broken, and repaired answers.</p>
+            </div>
+          </div>
+        </section>
+
+        <section className={s.paths} aria-labelledby="paths-title">
+          <div className={s.sectionHeading}>
+            <div>
+              <p className={s.eyebrow}><span aria-hidden="true" />02 / Read the record</p>
+              <h2 id="paths-title">Choose a research path.</h2>
+            </div>
+            <p>Start with the progression, inspect the record, then choose what to challenge or verify.</p>
+          </div>
+          <nav className={s.pathGrid} aria-label="Research paths">
+            {researchPaths.map(path => (
+              <Link className={s.pathCard} key={path.number} to={path.to}>
+                <span className={s.pathMeta}><span>{path.number}</span>{path.label}</span>
+                <h3>{path.title}<span aria-hidden="true">↗</span></h3>
+                <p>{path.text}</p>
+              </Link>
+            ))}
+          </nav>
+        </section>
+
+        <section className={s.recordNote} aria-labelledby="record-title">
+          <div>
+            <p className={s.eyebrow}><span aria-hidden="true" />03 / Open questions</p>
+            <h2 id="record-title">A good swap leaves a clear question behind.</h2>
+          </div>
+          <div className={s.recordCopy}>
+            <p>
+              Read the experiment records and journal for protocols, limits, and unresolved alternatives. Then use the open questions and <Link to="/docs/literature">related literature</Link> to test the next design choice.
+            </p>
+            <Link className={s.secondary} to="/docs/research/record/Cognition-Questions">Open questions <span aria-hidden="true">→</span></Link>
           </div>
         </section>
       </main>

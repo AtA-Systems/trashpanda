@@ -1,22 +1,32 @@
 # Trashpanda research website
 
-Docusaurus renders [the research record](../docs/) directly. Edit Markdown there,
-not a website copy. Keep relative `.md` links and GitHub-compatible Mermaid
-fences. For links outside `docs/`, `repoLinks.ts` checks the local target and
-links to the corresponding GitHub file or directory on `main`. Check that the
-published revision will contain those targets before release.
+Docusaurus renders the research record from [`../docs/`](../docs/). Edit the
+research pages there rather than creating website copies. This directory owns
+the site shell: homepage, navigation, sidebar, footer, local search and
+documentation styling.
 
-## Navigation and design
+## Information architecture
 
-- `docusaurus.config.ts` defines the site identity, navbar and footer. Research
-  opens `docs/README.md`; the other navbar links lead to individual guides.
-- List research pages explicitly by document ID in `sidebars.ts`. Only the
-  implementation and technical roadmap directories generate sidebar entries.
-  Keep existing technical URLs usable when changing navigation.
-- `src/pages/` contains the illustrated homepage. `src/css/custom.css` sets
-  typography and theme colors. Keep measurements and technical pages readable
-  in both themes. The navbar and favicon use `static/img/trashpanda/logo.svg`.
-  Record artwork provenance, permissions and required credits before release.
+- [`docusaurus.config.ts`](docusaurus.config.ts) defines the research-first site
+  identity, primary navigation and local-search treatment.
+- [`sidebars.ts`](sidebars.ts) lists Start here,
+  architecture,
+  [`research/roadmap.md`](../docs/research/roadmap.md), the
+  milestones, limits and failures, experiment and journal indexes, open
+  questions, related literature, independent verification, contribution help
+  and publishing conventions.
+- [`src/pages/index.tsx`](src/pages/index.tsx) is the research homepage. It
+  leads with the performant modular-architecture question and treats
+  bilingual reading as one test case.
+- [`src/css/custom.css`](src/css/custom.css) styles the docs, search, sidebar,
+  navbar and footer. [`src/pages/index.module.css`](src/pages/index.module.css)
+  contains the homepage layout. Both themes, keyboard focus, reduced motion and
+  narrow screens are supported.
+
+Rocky’s visual assets live in
+[`static/img/trashpanda/`](static/img/trashpanda/). Read its [`ART.md`](static/img/trashpanda/ART.md)
+before changing or publishing artwork; provenance and pending release decisions are
+recorded there.
 
 ## Local preview
 

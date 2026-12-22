@@ -1,20 +1,24 @@
-# Reproduce a result without training
+# Check a result without training
+
+The checks below validate stored artifacts and repository wiring. They read the evidence that is already here; they do not rerun training or inference. No paid compute is needed.
 
 ## Check the two roads in under a minute
 
-From the repository root, with Python 3.11 or newer (standard library only):
+From the repository root, with Python 3.11 or newer and no network:
 
 ```sh
 python3 ci/check_publication.py
 ```
 
-This works offline. It checks the published 12B plan, summary and seed file hashes, reads the structured scores and paired counts, and checks the research indexes. Expect **96.88% convergent, 46.53% fork, 20/576 both correct**. A mismatch is a reason to inspect the checkout and revision, not to regenerate the evidence.
+The checker verifies the archived 12B bundle digests, structured scores and paired counts, the archived 18Z count table, generated experiment/journal indexes, the migrated page map and local Markdown links. Expected values include **96.88% convergent**, **46.53% fork**, **20/576 both correct**, and 18Z paired-passage counts **621/1920**, **725/1920**, **731/1920**. If you use uv, `uv run --no-project python ci/check_publication.py` is equivalent.
 
-Follow the trail: [story](understand.md) → [report](record/COG-EXP-012B.md) → [protocol](../../historical/docs/experiments/cognition-slot-fidelity.md) → [plan](../../historical/reports/cognition/slot-fidelity/plan.json) → [summary](../../historical/reports/cognition/slot-fidelity/summary.json) → [decision](record/COG-J-011.md).
+It checks stored measurements only. It cannot show that the model learned the intended rule or that a replacement is reliable on new tasks. A mismatch means inspect the checkout and evidence revision; do not regenerate frozen evidence.
+
+Follow the trail: [story](understand.md) → [record](record/COG-EXP-012B.md) → [protocol](../../historical/docs/experiments/cognition-slot-fidelity.md) → [plan](../../historical/reports/cognition/slot-fidelity/plan.json) → [summary](../../historical/reports/cognition/slot-fidelity/summary.json) → [journal](record/COG-J-011.md).
 
 ## Replay from saved predictions
 
-With a full Git clone on Linux, use a disposable Python 3.11 environment. Installing dependencies may use the network. The checker itself runs offline, extracts the bundle into a temporary directory and reconstructs the exact source revision. From the Trashpanda root:
+The historical replay requires a full Git clone, Linux, a disposable Python 3.11 environment and dependency installation; installation may use the network and is outside the offline check above:
 
 ```sh
 envdir=$(mktemp -d)
@@ -23,16 +27,16 @@ uv pip install --python "$envdir/venv/bin/python" --torch-backend cpu -r ci/cons
 PATH="$envdir/venv/bin:$PATH" bash historical/verify.sh --roads
 ```
 
-Expect 22 passing tests, including a recomputation of 90 cells from saved predictions. For a smaller pytest-only check of the other 21 tests, see the [historical setup](../../historical/README.md).
-
-The [replay notes](../../historical/reports/cognition/slot-fidelity/README.md) explain row order and repeated worlds. This checks saved outputs. Repeating inference would need private checkpoint archives. Training another model is a different experiment.
+This checks saved outputs, including a recomputation of 90 cells. It does not repeat inference from private checkpoints or train another model; that would be a new experiment. The [replay notes](../../historical/reports/cognition/slot-fidelity/README.md) explain row order and repeated worlds.
 
 ## Check recent studies
 
-The same publication check reads the [18Z counts](../../reports/cognition/18z-counts.csv). Expect Small, Wide and Deep to recover all facts on **621, 725 and 731** of 1,920 paired observations respectively, versus **986, 1,128 and 1,151** with correct answers in both languages. [Recompute the intervals](evidence/18z.md) without any weights.
+For the encoder studies, see the [MS5 evidence index](evidence/ms5.md) for protocols, measurements and replay requirements.
 
-For other results follow the evidence indexes: [15, retrospective only](evidence/15.md) · [16, component scaling](evidence/16.md) · [17, controlled readers](evidence/17.md) · [18A/B, diagnostics](evidence/18ab.md) · [18X/Y, synthetic transfer](evidence/18xy.md). Each distinguishes stored evidence, CPU fixtures and limits on replay. The experiment workers are not standalone deployment tools. Exact training and inference can require unpublished parent weights, prepared inputs and an external checkpoint supervisor. None is required to check the published counts. Do not substitute new examples for a spent evaluation panel.
+The offline checker reads the stored [18Z counts](../../reports/cognition/18z-counts.csv). [Evidence notes](evidence/18z.md) recompute intervals without weights and state the boundary between count checks and model evaluation. Other evidence indexes cover [16](evidence/16.md), [17](evidence/17.md), [18A/B](evidence/18ab.md) and [18X/Y](evidence/18xy.md); each distinguishes stored evidence, CPU fixtures and limits on replay.
 
-## Run current code instead
+For new work, first read [limits and negative results](findings.md), then follow [contribute](contribute.md) and the binding [publishing conventions](publishing.md). Do not substitute new examples for a spent evaluation panel.
 
-The [tiny offline example](../getting-started-cognition.md) exercises the interfaces on CPU. Use a clean directory and fresh output paths. Passing the [current feature tests](../testing.md) checks mechanics, not the performance of a published model.
+## Check software behavior
+
+If a protocol asks for a software check, use the repository’s [tests](../testing.md). Passing mechanics tests does not establish modular performance or reproduce a model result.

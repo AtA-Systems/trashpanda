@@ -1,5 +1,7 @@
 # Proposal: provenance that travels with the model
 
+> **Archived.** For current work, see the [research roadmap](../research/roadmap.md).
+
 **Status: implemented in the local core; optional governance and registry
 integration remain adopter-controlled and explicitly invoked.**
 

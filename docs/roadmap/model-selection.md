@@ -1,5 +1,7 @@
 # Roadmap: select supported models through the CLI
 
+> **Archived.** For current work, see the [research roadmap](../research/roadmap.md).
+
 **Status: partially implemented.** The CLI supports three explicit scratch
 architectures: `--model llama`, `--model gpt2`, and `--model qwen3`. Llama and
 Qwen3 support `tiny`, `cognitive-core`, and the GPU recipes; GPT-2 currently
