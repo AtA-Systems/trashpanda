@@ -1,6 +1,8 @@
-# Current implementation
+# Software implementation archive
 
-[Executive summary](../../README.md) · [Proposed capabilities](../roadmap/README.md)
+> **Archived.** For current work, see the [research roadmap](../research/roadmap.md).
+
+[Executive summary](../../README.md) · [Historical engineering map](../roadmap/README.md)
 
 This describes the checked-in code, not every acceptance criterion in the First
 Model issues. Implementation exists; completing the production run and providing
@@ -29,8 +31,9 @@ boundaries are documented in [Testing and CI](../testing.md). These tests are
 not evidence of legal compliance, independent factual assurance, federated
 privacy, or public registry publication.
 
-Documentation of these gaps is not a fix for them. The [first-model completion
-plan](../roadmap/first-model.md) identifies the next validation and recovery work.
+Documentation of these gaps is not a fix for them. The historical [first-model
+completion plan](../roadmap/first-model.md) records proposed validation and
+recovery work; it is not a current commitment.
 
 - [Latent cognition v1](cognition.md): experimental tensor wire, local memory,
   freeze plans and composite formats, separate from the causal-LM contracts.

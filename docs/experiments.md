@@ -1,6 +1,8 @@
 # Experiments, compute examples, and artifact availability
 
-[Executive summary](../README.md) · [First-model completion plan](roadmap/first-model.md)
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
+[Executive summary](../README.md) · [Historical first-model plan](roadmap/first-model.md)
 
 Colab and FineWeb-Edu are examples used while developing the first milestone.
 They are not Trashpanda's product definition or required providers.

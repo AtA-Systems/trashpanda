@@ -7,8 +7,8 @@ const {url, baseUrl, repository} = deployment;
 const logo = 'img/trashpanda/logo.svg';
 
 export default {
-  title: 'Trashpanda',
-  tagline: 'Research into modular cognition on desktop computers',
+  title: 'Trashpanda research',
+  tagline: 'Testing performant modular architecture',
   favicon: logo,
   url, baseUrl,
   onBrokenLinks: 'throw',
@@ -26,51 +26,64 @@ export default {
   } satisfies Options]],
   themes: [
     '@docusaurus/theme-mermaid',
-    ['@easyops-cn/docusaurus-search-local', {hashed: true, docsDir: '../docs', indexBlog: false}],
+    ['@easyops-cn/docusaurus-search-local', {
+      hashed: true,
+      docsDir: '../docs',
+      indexBlog: false,
+      highlightSearchTermsOnTargetPage: true,
+      explicitSearchResultPath: true,
+      searchResultLimits: 8,
+      searchResultContextMaxLength: 80,
+      searchBarShortcutKeymap: 'mod+k',
+      // Keep old implementation and setup guides out of local search.
+      ignoreFiles: [
+        /^docs$/,
+        /^docs\/(?:bench|cognitive-core|comparisons|containers|experiments|getting-started(?:-cognition|-federation)?|implementation|models|small-gpu|testing|vision|workstation)(?:\/.*)?$/,
+        /^docs\/roadmap(?:\/.*)?$/,
+        /^docs\/research\/publications$/,
+      ],
+    }],
   ],
   themeConfig: {
     colorMode: {respectPrefersColorScheme: true},
     navbar: {
       title: 'Trashpanda',
-      logo: {alt: '', src: logo},
+      logo: {alt: 'Trashpanda', src: logo},
       items: [
-        {to: '/docs/research/understand', label: 'Understand', position: 'left'},
-        {to: '/docs/', activeBaseRegex: '/docs/?$', label: 'Research', position: 'left'},
+        {to: '/docs/start-here', label: 'Start here', position: 'left'},
+        {to: '/docs/research/architecture', label: 'Architecture', position: 'left'},
+        {to: '/docs/research/roadmap', label: 'Roadmap', position: 'left'},
         {to: '/docs/research/experiments', label: 'Experiments', position: 'left'},
-        {to: '/docs/research/publications', label: 'Publications', position: 'left'},
-        {to: '/docs/research/journal', label: 'Journal', position: 'left'},
+        {to: '/docs/research/reproduce', label: 'Verify', position: 'left'},
         {to: '/docs/research/contribute', label: 'Contribute', position: 'left'},
-        {href: repository, label: 'GitHub', position: 'right'},
+        {type: 'search', position: 'right'},
+        {href: repository, label: 'Source', position: 'right'},
       ],
     },
     footer: {
       style: 'dark',
       links: [
-        {title: 'Trashpanda', items: [
+        {title: 'Research', items: [
           {label: 'Start here', to: '/docs/start-here'},
-          {label: 'Research brief', to: '/docs/'},
-          {label: 'Research roadmap', to: '/docs/research/roadmap'},
-          {label: 'Project history', to: '/docs/research/history'},
-        ]},
-        {title: 'Check the evidence', items: [
-          {label: 'Findings', to: '/docs/research/findings'},
-          {label: 'Experiments', to: '/docs/research/experiments'},
-          {label: 'Reproduction guide', to: '/docs/research/reproduce'},
-          {label: 'Publications', to: '/docs/research/publications'},
-        ]},
-        {title: 'Technical reference', items: [
           {label: 'Architecture', to: '/docs/research/architecture'},
-          {label: 'Getting started', to: '/docs/getting-started'},
-          {label: 'Implementation roadmap', to: '/docs/roadmap/'},
-          {label: 'Wiki', href: `${repository}/wiki`},
+          {label: 'Roadmap', to: '/docs/research/roadmap'},
+          {label: 'Related literature', to: '/docs/literature'},
+          {label: 'Open questions', to: '/docs/research/record/Cognition-Questions'},
+        ]},
+        {title: 'Read the record', items: [
+          {label: 'Limits & failures', to: '/docs/research/findings'},
+          {label: 'Experiments', to: '/docs/research/experiments'},
+          {label: 'Research journal', to: '/docs/research/journal'},
+          {label: 'Verify independently', to: '/docs/research/reproduce'},
         ]},
         {title: 'Participate', items: [
           {label: 'Contribute', to: '/docs/research/contribute'},
           {label: 'Discussions', href: `${repository}/discussions`},
-          {label: 'Contributor guide', href: `${repository}/blob/main/CONTRIBUTING.md`},
-          {label: 'Code license', href: `${repository}/blob/main/LICENSE`},
+          {label: 'Publishing conventions', to: '/docs/research/publishing'},
+          {label: 'Source repository', href: repository},
         ]},
       ],
+      copyright: 'Trashpanda research',
     },
   } satisfies ThemeConfig,
 } satisfies Config;

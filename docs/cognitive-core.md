@@ -1,5 +1,7 @@
 # Cognitive core (`--model qwen3 --recipe cognitive-core`)
 
+> **Archived.** For current work, see the [research roadmap](research/roadmap.md).
+
 Trashpanda includes an explicit **`qwen3`** architecture adapter (`Qwen3ForCausalLM`) and a deep-and-thin **`cognitive-core`** recipe designed for experimenting with compact, reasoning-focused language models trained on organization-approved data.
 
 ## What is a cognitive core?

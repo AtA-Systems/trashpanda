@@ -1,8 +1,10 @@
 # Initial milestone: finish and validate First Model
 
+> **Archived.** For current work, see the [research roadmap](../research/roadmap.md).
+
 **Status: partially implemented; production delivery incomplete.**
 
-[Roadmap](README.md) · [Issue #1](https://github.com/rawkintrevo/trashpanda/issues/1)
+[Roadmap](README.md) · [Issue #1](https://github.com/AtA-Systems/trashpanda/issues/1)
 
 The initial milestone is a local JSONL → scratch-trained ~300M base model → native
 Hugging Face export workflow, using one A100 80 GB. It is a foundation for the
@@ -45,11 +47,11 @@ and sampler progress, reproducible evaluation settings, final file hashes, nativ
 HF reload, and an independently exercised recovery path. The current test suite
 and historical reports do not establish all of these.
 
-Related issues: [training #5](https://github.com/rawkintrevo/trashpanda/issues/5),
-[recovery #6](https://github.com/rawkintrevo/trashpanda/issues/6),
-[checks #7](https://github.com/rawkintrevo/trashpanda/issues/7),
-[export #8](https://github.com/rawkintrevo/trashpanda/issues/8),
-[tests #9](https://github.com/rawkintrevo/trashpanda/issues/9),
-[benchmark #10](https://github.com/rawkintrevo/trashpanda/issues/10),
-[quickstart #11](https://github.com/rawkintrevo/trashpanda/issues/11),
-[delivery #12](https://github.com/rawkintrevo/trashpanda/issues/12).
+Related issues: [training #5](https://github.com/AtA-Systems/trashpanda/issues/5),
+[recovery #6](https://github.com/AtA-Systems/trashpanda/issues/6),
+[checks #7](https://github.com/AtA-Systems/trashpanda/issues/7),
+[export #8](https://github.com/AtA-Systems/trashpanda/issues/8),
+[tests #9](https://github.com/AtA-Systems/trashpanda/issues/9),
+[benchmark #10](https://github.com/AtA-Systems/trashpanda/issues/10),
+[quickstart #11](https://github.com/AtA-Systems/trashpanda/issues/11),
+[delivery #12](https://github.com/AtA-Systems/trashpanda/issues/12).

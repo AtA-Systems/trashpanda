@@ -1,8 +1,13 @@
 # Engineering roadmap archive
 
-The proposals below predate the transition to [Apache FrontRange](https://github.com/apache/frontrange/). They explain historical work, not current commitments. See the [modular cognition roadmap](../research/roadmap.md) and [publication plan](research-publication-plan.md).
+> **Archived.** For current work, see the [research roadmap](../research/roadmap.md).
 
-| Workstream | Starting point | Proposed next step |
+The proposals below explain historical software work, not current commitments.
+See the [current publishing conventions](../research/publishing.md); the
+[former publication plan](research-publication-plan.md) is retained below for
+history.
+
+| Historical workstream | Starting point | Historical proposed next step |
 | --- | --- | --- |
 | [Complete First Model](first-model.md) | Local Llama pipeline and bounded experiment records | Harden recovery/validation and deliver the actual full-budget run with independent durable artifacts |
 | [Model-bound provenance](provenance.md) | Versioned records, portable bundles, offline verify, adopter policy/signing, Sourcelume exchange | Extend optional adapters and retain explicit evidence/governance boundaries |
