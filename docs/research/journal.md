@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-074](record/COG-J-074.md) | Keep S2 dataset variants separate |
 | [COG-J-073](record/COG-J-073.md) | Save training data separately from qualification |
 | [COG-J-072](record/COG-J-072.md) | Keep the second S2 panel out of training |
 | [COG-J-071](record/COG-J-071.md) | Curate whole documents before retesting coverage |
