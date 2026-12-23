@@ -2,6 +2,25 @@
 
 Owner: [COG-EXP-020S2](../../docs/research/record/COG-EXP-020S2.md)
 
+## Constructed reader diagnostic
+
+**23 December 2026.** No consistent gain over initialization. The mean fraction of families with all three decisions correct fell from **29.0% to 7.4% in English** and **19.1% to 2.8% in Spanish**. Strong initial performance on one repeated negation pattern drives most of the difference. This does not show that learning to predict bytes impaired general comprehension.
+
+Each cell below is a percentage across three starts. Item accuracy scores individual binary decisions (balanced; guessing baseline 50%). Family accuracy requires the original, reversal and rewording all correct. The shuffled column fits the trained features to permuted training labels and scores against intact assessment labels.
+
+| Language | Task | Items initial → 10M | Families initial → 10M | Shuffled families 10M |
+| --- | --- | ---: | ---: | ---: |
+| English | Agent | 50.3 → 49.7 | 0.0 → 0.9 | 0.9 |
+| English | Negation | 92.6 → 61.7 | 82.4 → 21.3 | 8.3 |
+| English | Reference | 53.7 → 49.7 | 4.6 → 0.0 | 5.6 |
+| Spanish | Agent | 47.5 → 50.6 | 0.0 → 1.9 | 0.9 |
+| Spanish | Negation | 80.9 → 51.9 | 57.4 → 0.0 | 0.9 |
+| Spanish | Reference | 48.8 → 50.3 | 0.0 → 6.5 | 12.0 |
+
+The agent and reference decisions stayed near 50% at 10M. The small Spanish agent advantage amounts to two complete families across three starts versus one with shuffled labels. The shuffled probe exceeded the trained reference score in both languages. Position-only and span-spelling controls scored zero complete families throughout. These controls cannot exclude every shortcut: negation repeatedly contrasts “now” with “not” and “ya” with “no”. Even random initial features can make these tokens distinguishable to a fitted classifier.
+
+This tests linear readout of annotated spans, not autonomous question answering. The fit uses 64 constructed families per task and language, with 36 different assessment families. The same few templates recur, and reference assumes specific gender associations for names. Results do not extend to writers, natural text, bilingual interchange or human-validated meaning. [Locked design](../../docs/research/record/COG-J-077.md) · [Verification](../../docs/research/evidence/COG-EXP-020S2-evidence-amendment-06.md) · [Decision](../../docs/research/record/COG-J-078.md)
+
 ## Exploratory acquisition
 
 **23 December 2026.** All four groups improved on fixed validation at 610 updates. Each cell is a mean across seeds 11, 23 and 47. Readers predict 78,848 masked bytes; writers predict all 524,288 bytes. Compare losses within a row, not across tasks.

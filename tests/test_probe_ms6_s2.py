@@ -1,3 +1,6 @@
+import json
+from pathlib import Path
+
 import pytest
 
 pytest.importorskip("sklearn")
@@ -38,6 +41,39 @@ def test_locked_and_balanced():
                 assert (spelling[::3] == spelling[1::3]).all()
                 # He/She and Él/Ella shift the predicate; retain this as a control.
                 assert (position[::3] == position[1::3]).all() == (task != "reference")
+
+
+def test_scored_panel_and_controls():
+    receipt = (
+        Path(__file__).resolve().parents[1]
+        / "reports/cognition/COG-EXP-020S2-probe.json"
+    )
+    data = json.loads(receipt.read_text())
+    assert data["panel_sha256"] == probe.panel_hash()
+    for lang in ("en", "es"):
+        for task in probe.TASKS:
+            cell = data["scores"][lang][task]
+            fit = probe.panel(lang, task, False)
+            test = probe.panel(lang, task, True)
+            rows = fit + test
+            y = probe.np.array([r[2] for r in rows])
+            assert len(fit) == 3 * cell["fit_families"]
+            assert len(test) == 3 * cell["test_families"]
+            for name, x in zip(
+                ("position", "spelling"), probe.controls(rows), strict=True
+            ):
+                assert cell[name] == probe.score(x, y, len(fit))
+            assert [(r["seed"], r["step"]) for r in cell["starts"]] == [
+                (seed, step) for seed in (11, 23, 47) for step in (0, 610)
+            ]
+            for row in cell["starts"]:
+                for name in ("context", "shuffled"):
+                    m = row[name]
+                    first, flip, stable = m["per_variant"]
+                    assert m["items"] == first + flip + stable
+                    assert 0 <= m["families"] <= min(m["pairs"], stable)
+                    assert m["pairs"] <= min(first, flip)
+                    assert max(first, flip, stable) <= cell["test_families"]
 
 
 def test_complete_family_metric():

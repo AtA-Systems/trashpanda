@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-078](record/COG-J-078.md) | Separate byte learning from semantic evidence |
 | [COG-J-077](record/COG-J-077.md) | Lock a constructed reader diagnostic |
 | [COG-J-076](record/COG-J-076.md) | Retain the 10M starts for matched extensions |
 | [COG-J-075](record/COG-J-075.md) | Authorize exploratory 10M acquisition |

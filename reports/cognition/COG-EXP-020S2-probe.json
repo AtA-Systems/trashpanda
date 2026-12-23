@@ -1,0 +1,1035 @@
+{
+  "panel_sha256": "283b84651d354dfd8fb88a4d921aeaf0ef8afe8cef00cda3266e9ffc55b838fe",
+  "cpu": "x86_64",
+  "python": "3.12.3",
+  "torch": "2.15.0+cpu",
+  "sklearn": "1.7.2",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "scores": {
+    "en": {
+      "agent": {
+        "fit_families": 64,
+        "test_families": 36,
+        "position": {
+          "items": 54,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            18,
+            18,
+            18
+          ]
+        },
+        "spelling": {
+          "items": 56,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            20,
+            16,
+            20
+          ]
+        },
+        "starts": [
+          {
+            "seed": 11,
+            "step": 0,
+            "context": {
+              "items": 56,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                20,
+                16,
+                20
+              ]
+            },
+            "shuffled": {
+              "items": 53,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                17,
+                19,
+                17
+              ]
+            }
+          },
+          {
+            "seed": 11,
+            "step": 610,
+            "context": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 50,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                17,
+                19,
+                14
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 0,
+            "context": {
+              "items": 53,
+              "pairs": 1,
+              "families": 0,
+              "per_variant": [
+                18,
+                19,
+                16
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 610,
+            "context": {
+              "items": 52,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                16,
+                19,
+                17
+              ]
+            },
+            "shuffled": {
+              "items": 52,
+              "pairs": 2,
+              "families": 1,
+              "per_variant": [
+                20,
+                14,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 0,
+            "context": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 50,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                15,
+                21,
+                14
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 610,
+            "context": {
+              "items": 55,
+              "pairs": 2,
+              "families": 1,
+              "per_variant": [
+                19,
+                19,
+                17
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                19,
+                17,
+                18
+              ]
+            }
+          }
+        ]
+      },
+      "negation": {
+        "fit_families": 64,
+        "test_families": 36,
+        "position": {
+          "items": 54,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            18,
+            18,
+            18
+          ]
+        },
+        "spelling": {
+          "items": 54,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            18,
+            18,
+            18
+          ]
+        },
+        "starts": [
+          {
+            "seed": 11,
+            "step": 0,
+            "context": {
+              "items": 99,
+              "pairs": 30,
+              "families": 30,
+              "per_variant": [
+                33,
+                33,
+                33
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 11,
+            "step": 610,
+            "context": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 62,
+              "pairs": 8,
+              "families": 4,
+              "per_variant": [
+                23,
+                21,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 0,
+            "context": {
+              "items": 103,
+              "pairs": 33,
+              "families": 32,
+              "per_variant": [
+                35,
+                34,
+                34
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 610,
+            "context": {
+              "items": 85,
+              "pairs": 23,
+              "families": 19,
+              "per_variant": [
+                29,
+                30,
+                26
+              ]
+            },
+            "shuffled": {
+              "items": 60,
+              "pairs": 1,
+              "families": 1,
+              "per_variant": [
+                18,
+                19,
+                23
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 0,
+            "context": {
+              "items": 98,
+              "pairs": 27,
+              "families": 27,
+              "per_variant": [
+                32,
+                31,
+                35
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 610,
+            "context": {
+              "items": 61,
+              "pairs": 4,
+              "families": 4,
+              "per_variant": [
+                20,
+                20,
+                21
+              ]
+            },
+            "shuffled": {
+              "items": 64,
+              "pairs": 8,
+              "families": 4,
+              "per_variant": [
+                24,
+                20,
+                20
+              ]
+            }
+          }
+        ]
+      },
+      "reference": {
+        "fit_families": 64,
+        "test_families": 36,
+        "position": {
+          "items": 54,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            18,
+            18,
+            18
+          ]
+        },
+        "spelling": {
+          "items": 56,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            20,
+            16,
+            20
+          ]
+        },
+        "starts": [
+          {
+            "seed": 11,
+            "step": 0,
+            "context": {
+              "items": 61,
+              "pairs": 5,
+              "families": 2,
+              "per_variant": [
+                23,
+                18,
+                20
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 11,
+            "step": 610,
+            "context": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 55,
+              "pairs": 4,
+              "families": 4,
+              "per_variant": [
+                14,
+                23,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 0,
+            "context": {
+              "items": 55,
+              "pairs": 1,
+              "families": 1,
+              "per_variant": [
+                19,
+                18,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 53,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                17,
+                19,
+                17
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 610,
+            "context": {
+              "items": 52,
+              "pairs": 2,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                16
+              ]
+            },
+            "shuffled": {
+              "items": 56,
+              "pairs": 4,
+              "families": 1,
+              "per_variant": [
+                19,
+                20,
+                17
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 0,
+            "context": {
+              "items": 58,
+              "pairs": 2,
+              "families": 2,
+              "per_variant": [
+                17,
+                21,
+                20
+              ]
+            },
+            "shuffled": {
+              "items": 53,
+              "pairs": 1,
+              "families": 1,
+              "per_variant": [
+                17,
+                19,
+                17
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 610,
+            "context": {
+              "items": 55,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                19,
+                16,
+                20
+              ]
+            },
+            "shuffled": {
+              "items": 48,
+              "pairs": 1,
+              "families": 1,
+              "per_variant": [
+                16,
+                16,
+                16
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "es": {
+      "agent": {
+        "fit_families": 64,
+        "test_families": 36,
+        "position": {
+          "items": 54,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            18,
+            18,
+            18
+          ]
+        },
+        "spelling": {
+          "items": 54,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            18,
+            18,
+            18
+          ]
+        },
+        "starts": [
+          {
+            "seed": 11,
+            "step": 0,
+            "context": {
+              "items": 50,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                16,
+                20,
+                14
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 11,
+            "step": 610,
+            "context": {
+              "items": 56,
+              "pairs": 3,
+              "families": 1,
+              "per_variant": [
+                18,
+                20,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 49,
+              "pairs": 1,
+              "families": 0,
+              "per_variant": [
+                16,
+                17,
+                16
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 0,
+            "context": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                17,
+                19,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 47,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                9,
+                27,
+                11
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 610,
+            "context": {
+              "items": 58,
+              "pairs": 4,
+              "families": 1,
+              "per_variant": [
+                21,
+                19,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 1,
+              "families": 1,
+              "per_variant": [
+                14,
+                21,
+                19
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 0,
+            "context": {
+              "items": 50,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                15,
+                20,
+                15
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                19,
+                16,
+                19
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 610,
+            "context": {
+              "items": 50,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                14
+              ]
+            },
+            "shuffled": {
+              "items": 53,
+              "pairs": 1,
+              "families": 0,
+              "per_variant": [
+                14,
+                22,
+                17
+              ]
+            }
+          }
+        ]
+      },
+      "negation": {
+        "fit_families": 64,
+        "test_families": 36,
+        "position": {
+          "items": 54,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            18,
+            18,
+            18
+          ]
+        },
+        "spelling": {
+          "items": 54,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            18,
+            18,
+            18
+          ]
+        },
+        "starts": [
+          {
+            "seed": 11,
+            "step": 0,
+            "context": {
+              "items": 99,
+              "pairs": 30,
+              "families": 29,
+              "per_variant": [
+                34,
+                32,
+                33
+              ]
+            },
+            "shuffled": {
+              "items": 59,
+              "pairs": 4,
+              "families": 3,
+              "per_variant": [
+                17,
+                19,
+                23
+              ]
+            }
+          },
+          {
+            "seed": 11,
+            "step": 610,
+            "context": {
+              "items": 58,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                22
+              ]
+            },
+            "shuffled": {
+              "items": 56,
+              "pairs": 2,
+              "families": 1,
+              "per_variant": [
+                10,
+                28,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 0,
+            "context": {
+              "items": 63,
+              "pairs": 4,
+              "families": 4,
+              "per_variant": [
+                22,
+                18,
+                23
+              ]
+            },
+            "shuffled": {
+              "items": 52,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                16
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 610,
+            "context": {
+              "items": 56,
+              "pairs": 2,
+              "families": 0,
+              "per_variant": [
+                20,
+                18,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 48,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                13,
+                17,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 0,
+            "context": {
+              "items": 100,
+              "pairs": 29,
+              "families": 29,
+              "per_variant": [
+                33,
+                32,
+                35
+              ]
+            },
+            "shuffled": {
+              "items": 55,
+              "pairs": 3,
+              "families": 2,
+              "per_variant": [
+                17,
+                21,
+                17
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 610,
+            "context": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            }
+          }
+        ]
+      },
+      "reference": {
+        "fit_families": 64,
+        "test_families": 36,
+        "position": {
+          "items": 54,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            18,
+            18,
+            18
+          ]
+        },
+        "spelling": {
+          "items": 56,
+          "pairs": 0,
+          "families": 0,
+          "per_variant": [
+            20,
+            16,
+            20
+          ]
+        },
+        "starts": [
+          {
+            "seed": 11,
+            "step": 0,
+            "context": {
+              "items": 51,
+              "pairs": 1,
+              "families": 0,
+              "per_variant": [
+                18,
+                19,
+                14
+              ]
+            },
+            "shuffled": {
+              "items": 52,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                16
+              ]
+            }
+          },
+          {
+            "seed": 11,
+            "step": 610,
+            "context": {
+              "items": 54,
+              "pairs": 3,
+              "families": 3,
+              "per_variant": [
+                19,
+                17,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 51,
+              "pairs": 5,
+              "families": 3,
+              "per_variant": [
+                11,
+                23,
+                17
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 0,
+            "context": {
+              "items": 53,
+              "pairs": 1,
+              "families": 0,
+              "per_variant": [
+                18,
+                19,
+                16
+              ]
+            },
+            "shuffled": {
+              "items": 53,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                16,
+                19,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 23,
+            "step": 610,
+            "context": {
+              "items": 52,
+              "pairs": 4,
+              "families": 3,
+              "per_variant": [
+                20,
+                14,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 60,
+              "pairs": 6,
+              "families": 6,
+              "per_variant": [
+                25,
+                16,
+                19
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 0,
+            "context": {
+              "items": 54,
+              "pairs": 0,
+              "families": 0,
+              "per_variant": [
+                18,
+                18,
+                18
+              ]
+            },
+            "shuffled": {
+              "items": 56,
+              "pairs": 3,
+              "families": 3,
+              "per_variant": [
+                17,
+                21,
+                18
+              ]
+            }
+          },
+          {
+            "seed": 47,
+            "step": 610,
+            "context": {
+              "items": 57,
+              "pairs": 7,
+              "families": 1,
+              "per_variant": [
+                23,
+                15,
+                19
+              ]
+            },
+            "shuffled": {
+              "items": 55,
+              "pairs": 7,
+              "families": 4,
+              "per_variant": [
+                17,
+                22,
+                16
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

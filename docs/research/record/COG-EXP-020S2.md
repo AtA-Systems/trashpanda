@@ -14,6 +14,8 @@ Data preparation: [Automatic 10M](../evidence/COG-EXP-020S2-evidence-amendment-0
 
 [10M acquisition](../../../reports/cognition/COG-EXP-020S2-report.md#exploratory-acquisition) · [Verification](../evidence/COG-EXP-020S2-evidence-amendment-05.md) · [Decision](COG-J-076.md). The matched 100M comparison remains open.
 
+[Constructed reader diagnostic](../../../reports/cognition/COG-EXP-020S2-report.md#constructed-reader-diagnostic) · [Verification](../evidence/COG-EXP-020S2-evidence-amendment-06.md) · [Decision](COG-J-078.md). No consistent gain over initialization on these templates.
+
 ## Experiment sequence
 
 | Order | Study | Decision |
