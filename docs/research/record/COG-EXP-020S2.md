@@ -1,0 +1,25 @@
+# How does independent language acquisition scale with natural text?
+
+**COG-EXP-020S2 · MS6 · Proposed**
+
+[COG-RQ-025](Cognition-Questions.md) · [Real-world language acquisition](../milestones/ms06.md)
+
+Start here. Train on broad monolingual text, not the evaluation questions. Compare what readers retain across increasing data budgets before committing to an interface. Lower language-model loss alone does not qualify a partner.
+
+Protocol: [Design and stopping rules](../../experiments/COG-EXP-020S2-protocol.md)
+
+Evidence: none. [Scope decision](COG-J-066.md) does not authorize execution.
+
+## Experiment sequence
+
+| Order | Study | Decision |
+| --- | --- | --- |
+| 1 | S2 · Corpus learning | Which exposure checkpoints justify alignment? |
+| 2 | [S2A · Message formats](COG-EXP-020S2A.md) | Which representations preserve meaning under compression? |
+| 3 | [S2B · Mechanisms](COG-EXP-020S2B.md) | Do shared anchors, adaptive length or copying explain the result? |
+| 4 | [S3 · Writers](COG-EXP-020S3.md) | Which output partners can express meaning independently? |
+| 5 | [S4 · Frozen core](COG-EXP-020S4.md) | Does bilingual grounding work? Does English-only training transfer? |
+| 6 | [S4A · Replacement](COG-EXP-020S4A.md) | Can a fresh partner be installed without refitting? |
+| 7 | [S5 · Confirmation](COG-EXP-020S5.md) | Which claims survive unseen sources at what cost? |
+
+[S1 · Award records](COG-EXP-020S1.md) is a deferred diagnostic outside this sequence. The hybrid is a candidate, not a prerequisite. S4A is required for a replacement claim, not for the base milestone.

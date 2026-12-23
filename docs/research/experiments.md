@@ -98,6 +98,14 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 
 | Study | Question | Status | Evidence |
 | --- | --- | --- | --- |
+| [COG-EXP-020S1](record/COG-EXP-020S1.md) | Can the restricted award interface preserve the required distinctions? | Deferred | — |
+| [COG-EXP-020S2](record/COG-EXP-020S2.md) | How does independent language acquisition scale with natural text? | Proposed | — |
+| [COG-EXP-020S2A](record/COG-EXP-020S2A.md) | Which message format preserves meaning at a fixed byte budget? | Proposed | — |
+| [COG-EXP-020S2B](record/COG-EXP-020S2B.md) | Do anchors, variable length and pointers each earn their cost? | Proposed | — |
+| [COG-EXP-020S3](record/COG-EXP-020S3.md) | Can independent writers copy unseen names and reformulate answers? | Proposed | — |
+| [COG-EXP-020S4](record/COG-EXP-020S4.md) | Can a small core use frozen readers and writers across languages? | Proposed | — |
+| [COG-EXP-020S4A](record/COG-EXP-020S4A.md) | Can a newly trained language partner replace the original without adaptation? | Proposed | — |
+| [COG-EXP-020S5](record/COG-EXP-020S5.md) | Does grounded bilingual answering replicate on fresh prose, and what does reuse cost? | Proposed | — |
 
 ## [MS7](milestones/ms07.md)
 
