@@ -1,6 +1,21 @@
-# MS6 S2 · Preparation screen and T4 calibration
+# MS6 S2 · Independent language acquisition
 
 Owner: [COG-EXP-020S2](../../docs/research/record/COG-EXP-020S2.md)
+
+## Exploratory acquisition
+
+**23 December 2026.** All four groups improved on fixed validation at 610 updates. Each cell is a mean across seeds 11, 23 and 47. Readers predict 78,848 masked bytes; writers predict all 524,288 bytes. Compare losses within a row, not across tasks.
+
+| Language | Component | Initial bits/byte | 10M bits/byte |
+| --- | --- | ---: | ---: |
+| English | Reader | 8.2183 | 4.5695 |
+| English | Writer | 8.1816 | 2.4195 |
+| Spanish | Reader | 8.1484 | 4.3404 |
+| Spanish | Writer | 8.1077 | 2.1329 |
+
+One Tesla T4, PyTorch 2.14.1+cu130, CUDA 13.0. Twelve serial trajectories took 3,258.41 seconds from request through release (5,400 allowed), including 2,221.82 seconds training and 732.74 seconds in checkpoint transfers. The remaining time includes setup, validation, serialization, recovery and teardown. Live step-250 recovery passed before the first reader continued. Estimated dense work including validation was 9.91 × 10¹⁵ FLOPs. [Receipt and replay](../../docs/research/evidence/COG-EXP-020S2-evidence-amendment-05.md) · [Decision](../../docs/research/record/COG-J-076.md).
+
+Each language had 9,994,240 distinct training stream bytes, shared across six models (119,930,880 bytes processed overall). English: 9,921,080 characters and 1,666,344 word runs. Spanish: 9,781,292 and 1,595,818. Equal byte budgets do not imply equal linguistic exposure. Both earlier quality failures remain. This result establishes neither semantic transfer nor any benefit from fresh versus repeated text.
 
 ## Full-document curation screen
 

@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-076](record/COG-J-076.md) | Retain the 10M starts for matched extensions |
 | [COG-J-075](record/COG-J-075.md) | Authorize exploratory 10M acquisition |
 | [COG-J-074](record/COG-J-074.md) | Keep S2 dataset variants separate |
 | [COG-J-073](record/COG-J-073.md) | Save training data separately from qualification |

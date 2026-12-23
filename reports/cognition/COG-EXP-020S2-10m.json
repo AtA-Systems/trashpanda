@@ -1,0 +1,808 @@
+{
+  "commit": "a469a425d04b785211df287eea81cb9b4790db13",
+  "start_unix": 1798061393.8297694,
+  "release_unix": 1798064652.2382858,
+  "limit_seconds": 5400,
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "recovery": {
+    "key": "reader-en-11-fresh",
+    "step": 250,
+    "bytes": 128707979,
+    "sha256": "a66a05a8c59f748dac6571e50e315c43b49c9089e1ba7b586f5642a4fc5a6806",
+    "before": "28d4fe2a7f2a47b418e48881e53b6e037924d1fb44754ffb9b165cefed3b060e",
+    "after": "28d4fe2a7f2a47b418e48881e53b6e037924d1fb44754ffb9b165cefed3b060e"
+  },
+  "trajectories": [
+    {
+      "key": "reader-en-11-fresh",
+      "seconds": 298.50718235969543,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 250,
+          "mean_train_nats": 3.3521912298202516,
+          "bytes_per_second": 57385.61819986988,
+          "peak_reserved": 1168113664,
+          "peak_allocated": 1093451776,
+          "first100_bytes_per_second": 57841.02853458584
+        },
+        {
+          "from_step": 250,
+          "to_step": 610,
+          "mean_train_nats": 3.1827394359641605,
+          "bytes_per_second": 54297.58683683424,
+          "peak_reserved": 1193279488,
+          "peak_allocated": 1096794112,
+          "first100_bytes_per_second": 54674.571793412215
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "20e08caa2e399fb294fcfe86781c7601e60ebda49b0f13f668149dc1170a1473",
+          "bytes": 42909995,
+          "transfer_seconds": 9.547147845999916
+        },
+        {
+          "step": 250,
+          "sha256": "a66a05a8c59f748dac6571e50e315c43b49c9089e1ba7b586f5642a4fc5a6806",
+          "bytes": 128707979,
+          "transfer_seconds": 16.945239302000118
+        },
+        {
+          "step": 500,
+          "sha256": "2d0b228acaa92d9038de8f82cfc41a607650e8b6264b7040f24a8d568a50a0df",
+          "bytes": 128707979,
+          "transfer_seconds": 18.30528786800005
+        },
+        {
+          "step": 610,
+          "sha256": "d212bf6ab6ae59ecd3db65e13b540910eb432b2e7b788eefcf6d6990dc7dd154",
+          "bytes": 128707979,
+          "transfer_seconds": 17.55525476699995
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 8.257719426786101
+        },
+        "complete_word": {
+          "bytes": 37516,
+          "bits_per_byte": 8.162441218275804
+        },
+        "partial_word": {
+          "bytes": 25588,
+          "bits_per_byte": 8.191400415228811
+        },
+        "whole_word_mask": {
+          "bytes": 78803,
+          "bits_per_byte": 8.161985017638418
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 4.583010916994517
+        },
+        "complete_word": {
+          "bytes": 37516,
+          "bits_per_byte": 4.865155814349515
+        },
+        "partial_word": {
+          "bytes": 25588,
+          "bits_per_byte": 4.724565154044269
+        },
+        "whole_word_mask": {
+          "bytes": 78803,
+          "bits_per_byte": 4.83607819174761
+        }
+      }
+    },
+    {
+      "key": "writer-en-11-fresh",
+      "seconds": 263.8539762496948,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 2.1286718286451745,
+          "bytes_per_second": 53825.84775074961,
+          "peak_reserved": 1163919360,
+          "peak_allocated": 1094696960,
+          "first100_bytes_per_second": 52925.346450592355
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "83be60c0c23693a123028ee214d462b208277684592cda8e86ffc6a7ab826e0c",
+          "bytes": 42909995,
+          "transfer_seconds": 8.08836198799986
+        },
+        {
+          "step": 250,
+          "sha256": "89e786d5eb2a8ce16df7915c80b6509e99518fa846cb3118b8e8db66ecd0726a",
+          "bytes": 128707915,
+          "transfer_seconds": 16.12542375099997
+        },
+        {
+          "step": 500,
+          "sha256": "49293ab12784a01f821754d856a0ca7b9affde950593dee0c6101d02caab983e",
+          "bytes": 128707915,
+          "transfer_seconds": 18.51774146999992
+        },
+        {
+          "step": 610,
+          "sha256": "965471ff728f17afa628f5ad8e66d91f61f85c22429f9453bd7e63f429643e6b",
+          "bytes": 128707915,
+          "transfer_seconds": 17.95699132499999
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 8.09144588620923
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 2.429554681424137
+        }
+      }
+    },
+    {
+      "key": "reader-es-11-fresh",
+      "seconds": 274.2518570423126,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 3.1734351982835864,
+          "bytes_per_second": 53644.18089581121,
+          "peak_reserved": 1168113664,
+          "peak_allocated": 1093451776,
+          "first100_bytes_per_second": 52391.6625262826
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "266ced2aeec9b47fcfd3dff677fb6893aa6953684d96498117bc210af00141ce",
+          "bytes": 42910059,
+          "transfer_seconds": 7.064128006999908
+        },
+        {
+          "step": 250,
+          "sha256": "02a0e5798363c8428966f2db704338ff827290397d9160d98f64530cf41c82dc",
+          "bytes": 128707979,
+          "transfer_seconds": 16.368505643999924
+        },
+        {
+          "step": 500,
+          "sha256": "b524803ed0aacdebacb2f2f608affa14d10cbd17752c079755708732cc8a9e16",
+          "bytes": 128707979,
+          "transfer_seconds": 18.809091659999922
+        },
+        {
+          "step": 610,
+          "sha256": "9a8bced6d884aca588f1227fe7574c76fafd1028cab1a5854fd55c9865da5b1a",
+          "bytes": 128707979,
+          "transfer_seconds": 18.464511206999987
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 8.207391039082161
+        },
+        "complete_word": {
+          "bytes": 33747,
+          "bits_per_byte": 8.27808813700237
+        },
+        "partial_word": {
+          "bytes": 30581,
+          "bits_per_byte": 8.278122904574339
+        },
+        "whole_word_mask": {
+          "bytes": 78838,
+          "bits_per_byte": 8.284866644907758
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 4.352556607550162
+        },
+        "complete_word": {
+          "bytes": 33747,
+          "bits_per_byte": 4.68327653488032
+        },
+        "partial_word": {
+          "bytes": 30581,
+          "bits_per_byte": 4.4844007179357215
+        },
+        "whole_word_mask": {
+          "bytes": 78838,
+          "bits_per_byte": 4.338705495757802
+        }
+      }
+    },
+    {
+      "key": "writer-es-11-fresh",
+      "seconds": 264.03969144821167,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 1.9568080794615823,
+          "bytes_per_second": 53890.71077823307,
+          "peak_reserved": 1163919360,
+          "peak_allocated": 1094696960,
+          "first100_bytes_per_second": 53208.26628671709
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "456a44d0edb3e1ec15020d5eb78ac768780e29a7edef3f5a4ae1b8d6e8772816",
+          "bytes": 42910059,
+          "transfer_seconds": 7.580550824000056
+        },
+        {
+          "step": 250,
+          "sha256": "994618314d152928a3826bb403982a79dd25e01b02ef57e3d9f69b1d6c15e3bf",
+          "bytes": 128707979,
+          "transfer_seconds": 16.69352129699996
+        },
+        {
+          "step": 500,
+          "sha256": "6a899c7f2d2dddfd8d21bec15a6b282fba23f3427cc984c1f481d03f59edbdae",
+          "bytes": 128707979,
+          "transfer_seconds": 18.99025933999974
+        },
+        {
+          "step": 610,
+          "sha256": "02a6db652ff66a3b5c02e68424926d09115dc00187b3944571f19a4a304846eb",
+          "bytes": 128707979,
+          "transfer_seconds": 17.811983062999843
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 8.122927004719644
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 2.137654709368378
+        }
+      }
+    },
+    {
+      "key": "reader-en-23-fresh",
+      "seconds": 272.6353831291199,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 3.242427454229261,
+          "bytes_per_second": 53921.41973017145,
+          "peak_reserved": 1168113664,
+          "peak_allocated": 1093451776,
+          "first100_bytes_per_second": 52321.34857899657
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "9c47410dfc8e680a06f6765f93963df77649c7b3139b134f259a0e9135589533",
+          "bytes": 42909995,
+          "transfer_seconds": 7.429475066000123
+        },
+        {
+          "step": 250,
+          "sha256": "2e61e56f70b9761a7301c4b42bd5116d0f96e1625ce00dd7fb852d9836e81ee1",
+          "bytes": 128707915,
+          "transfer_seconds": 17.072235673999785
+        },
+        {
+          "step": 500,
+          "sha256": "5c720b7f11c37ca883684d392d0b56354a9ffe1a96d284d5a77cdb01b601ad07",
+          "bytes": 128707915,
+          "transfer_seconds": 17.89362922800001
+        },
+        {
+          "step": 610,
+          "sha256": "cac41e90550f21bed1c4e51eacf676d59061f25dbf2411243ad90a248e248c71",
+          "bytes": 128707915,
+          "transfer_seconds": 18.06350491100011
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 8.187565917373131
+        },
+        "complete_word": {
+          "bytes": 37516,
+          "bits_per_byte": 8.064042965574767
+        },
+        "partial_word": {
+          "bytes": 25588,
+          "bits_per_byte": 8.121200338899943
+        },
+        "whole_word_mask": {
+          "bytes": 78803,
+          "bits_per_byte": 8.069556240342207
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 4.547502828297917
+        },
+        "complete_word": {
+          "bytes": 37516,
+          "bits_per_byte": 4.839579952057898
+        },
+        "partial_word": {
+          "bytes": 25588,
+          "bits_per_byte": 4.701501807174397
+        },
+        "whole_word_mask": {
+          "bytes": 78803,
+          "bits_per_byte": 4.722893424833594
+        }
+      }
+    },
+    {
+      "key": "writer-en-23-fresh",
+      "seconds": 263.33391189575195,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 2.1189896509295605,
+          "bytes_per_second": 53943.55634151036,
+          "peak_reserved": 1163919360,
+          "peak_allocated": 1094696960,
+          "first100_bytes_per_second": 53295.24411755029
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "684430c4a7b0c0522fec1dd39fce5c5f0d71113e7c427ec76aa79edaa2a3fd34",
+          "bytes": 42909995,
+          "transfer_seconds": 8.447387641000205
+        },
+        {
+          "step": 250,
+          "sha256": "dc913e388d56b76e7e288c2c095a4f012fd47b40929f29c7893d70696ad414c3",
+          "bytes": 128707915,
+          "transfer_seconds": 15.871541113000148
+        },
+        {
+          "step": 500,
+          "sha256": "3e34566105793f599c3764b4ec95ccd2fe003295a15ee2096965f5152c967996",
+          "bytes": 128707915,
+          "transfer_seconds": 18.404550656000083
+        },
+        {
+          "step": 610,
+          "sha256": "8d6f9bc819a3411134e9487cfad6df946a4b7615b8abc4d4563388956f526758",
+          "bytes": 128707915,
+          "transfer_seconds": 18.542773399999987
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 8.10353807568271
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 2.4168304944219194
+        }
+      }
+    },
+    {
+      "key": "reader-es-23-fresh",
+      "seconds": 273.0834610462189,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 3.1621100034870087,
+          "bytes_per_second": 53634.11135821696,
+          "peak_reserved": 1168113664,
+          "peak_allocated": 1093451776,
+          "first100_bytes_per_second": 52590.701590608565
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "b8efe5f07b831cac37db820c373871addd9677b2215aa0c58f8a53eb7e8f0326",
+          "bytes": 42910059,
+          "transfer_seconds": 7.366260436000175
+        },
+        {
+          "step": 250,
+          "sha256": "56d29bbe7b157641fa2ce8128af58ab54548a26ccaf729dfec18645bf0fa1794",
+          "bytes": 128707979,
+          "transfer_seconds": 16.42697351600009
+        },
+        {
+          "step": 500,
+          "sha256": "b27312e5f1602a1ae2ce89b8a11f63e8f327d767d7b52583fa20c7f2b410b0a9",
+          "bytes": 128707979,
+          "transfer_seconds": 18.65623251900024
+        },
+        {
+          "step": 610,
+          "sha256": "24aa77b7851fa89a09e91444ee94356a3d2fccb0ba7035d777307f05807c3095",
+          "bytes": 128707979,
+          "transfer_seconds": 17.960966259000088
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 8.138017748691533
+        },
+        "complete_word": {
+          "bytes": 33747,
+          "bits_per_byte": 8.166638860554173
+        },
+        "partial_word": {
+          "bytes": 30581,
+          "bits_per_byte": 8.179918112568256
+        },
+        "whole_word_mask": {
+          "bytes": 78838,
+          "bits_per_byte": 8.158748105216244
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 4.325127331685013
+        },
+        "complete_word": {
+          "bytes": 33747,
+          "bits_per_byte": 4.629185090004262
+        },
+        "partial_word": {
+          "bytes": 30581,
+          "bits_per_byte": 4.498451417078113
+        },
+        "whole_word_mask": {
+          "bytes": 78838,
+          "bits_per_byte": 4.222352282881234
+        }
+      }
+    },
+    {
+      "key": "writer-es-23-fresh",
+      "seconds": 262.9243423938751,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 1.957207431558703,
+          "bytes_per_second": 53981.497661931244,
+          "peak_reserved": 1163919360,
+          "peak_allocated": 1094696960,
+          "first100_bytes_per_second": 53399.42300405853
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "b44a3451e0f6082695ea2a65a11aa1a797a4d406abcd9165e18e34a1b36dffd8",
+          "bytes": 42909995,
+          "transfer_seconds": 7.5908241400002225
+        },
+        {
+          "step": 250,
+          "sha256": "8fb407973e6d2901a736fbc417c16f61247b3a4771fb4307198395402faaeab7",
+          "bytes": 128707915,
+          "transfer_seconds": 16.14912202100004
+        },
+        {
+          "step": 500,
+          "sha256": "0716d362f3b77e0b2ac00736d43acfa27a38067f923951e12edab71d242f74ac",
+          "bytes": 128707979,
+          "transfer_seconds": 17.98528040200017
+        },
+        {
+          "step": 610,
+          "sha256": "602a09e3b1932a6a90cf8432f23f7e904bad42b93484c1b6271abc78eb31c4e8",
+          "bytes": 128707979,
+          "transfer_seconds": 19.317827287
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 7.986096451658597
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 2.134535309249693
+        }
+      }
+    },
+    {
+      "key": "reader-en-47-fresh",
+      "seconds": 272.9027442932129,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 3.2507360149602422,
+          "bytes_per_second": 54037.68223949755,
+          "peak_reserved": 1168113664,
+          "peak_allocated": 1093451776,
+          "first100_bytes_per_second": 52510.028499062624
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "03e1dca7c429dd6d7fd2396d500d5e6b31649965419d54409f08026c8cc41cdd",
+          "bytes": 42910059,
+          "transfer_seconds": 7.317652358000032
+        },
+        {
+          "step": 250,
+          "sha256": "b1e719ccb732c334162b3191c2eafc64e3f280723f37d66d9d0fe0bf55560a2a",
+          "bytes": 128707979,
+          "transfer_seconds": 16.780226801000026
+        },
+        {
+          "step": 500,
+          "sha256": "38996ef0799f14576a5ffa002d282f51f0a467faa406c10cd9536710f6c228f7",
+          "bytes": 128708043,
+          "transfer_seconds": 18.209746753999752
+        },
+        {
+          "step": 610,
+          "sha256": "8772447bbd73762de637d1677d747b4433370df58243c996db45fc2eb10becc4",
+          "bytes": 128708043,
+          "transfer_seconds": 18.009161670999674
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 8.20966921673319
+        },
+        "complete_word": {
+          "bytes": 37516,
+          "bits_per_byte": 8.19428786125389
+        },
+        "partial_word": {
+          "bytes": 25588,
+          "bits_per_byte": 8.20435415795528
+        },
+        "whole_word_mask": {
+          "bytes": 78803,
+          "bits_per_byte": 8.19658934262597
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 4.5778489677285785
+        },
+        "complete_word": {
+          "bytes": 37516,
+          "bits_per_byte": 4.87836528699707
+        },
+        "partial_word": {
+          "bytes": 25588,
+          "bits_per_byte": 4.731086106856889
+        },
+        "whole_word_mask": {
+          "bytes": 78803,
+          "bits_per_byte": 4.856498074644869
+        }
+      }
+    },
+    {
+      "key": "writer-en-47-fresh",
+      "seconds": 265.2794380187988,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 2.1299536597533306,
+          "bytes_per_second": 53894.07326813335,
+          "peak_reserved": 1163919360,
+          "peak_allocated": 1094696960,
+          "first100_bytes_per_second": 53071.742161659124
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "36fbac5ec29198bed595963be4091af2445410ce39ea07e12006bc7afa3a270a",
+          "bytes": 42909995,
+          "transfer_seconds": 7.92215687099997
+        },
+        {
+          "step": 250,
+          "sha256": "22b1522a01f1728f4e341f8d26a4bd4f9345ab6baeecadd3411f3e032666eb84",
+          "bytes": 128707915,
+          "transfer_seconds": 16.392481252999914
+        },
+        {
+          "step": 500,
+          "sha256": "b5f0922783b509535789a4b4298dae8a55a3651d225966ea7fbd1d63962cc7b0",
+          "bytes": 128707915,
+          "transfer_seconds": 18.818511407999722
+        },
+        {
+          "step": 610,
+          "sha256": "88d3e14c09df6a836ddbf3a435a3f9b732952dc58035eb4883ac0c8f965964eb",
+          "bytes": 128707915,
+          "transfer_seconds": 19.029535469000166
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 8.349785448854108
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 2.412173858306434
+        }
+      }
+    },
+    {
+      "key": "reader-es-47-fresh",
+      "seconds": 275.2550802230835,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 3.160276344955945,
+          "bytes_per_second": 53574.70799253933,
+          "peak_reserved": 1168113664,
+          "peak_allocated": 1093451776,
+          "first100_bytes_per_second": 52447.272850896974
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "089ca0b4914147015b31b324a202218eaec80e8712784fed1c59b0aa3ec31c0b",
+          "bytes": 42910059,
+          "transfer_seconds": 8.159403755999847
+        },
+        {
+          "step": 250,
+          "sha256": "3653589b97325436861a34747a9902dbff667b18d05f8a13943cdd1c8435225f",
+          "bytes": 128707979,
+          "transfer_seconds": 16.688000359000398
+        },
+        {
+          "step": 500,
+          "sha256": "04a3a83f10f01ce05b351bdf2f6dbbcca185e4b7d9efed914aeec2381220fc13",
+          "bytes": 128707979,
+          "transfer_seconds": 19.30622037100011
+        },
+        {
+          "step": 610,
+          "sha256": "f8eee0bf74698c2846c149c770faaff7757d45f6bdd12c0fd49777f5c7e2151c",
+          "bytes": 128707979,
+          "transfer_seconds": 17.688233252999908
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 8.099805704171226
+        },
+        "complete_word": {
+          "bytes": 33747,
+          "bits_per_byte": 7.9910618818370045
+        },
+        "partial_word": {
+          "bytes": 30581,
+          "bits_per_byte": 8.035217395940753
+        },
+        "whole_word_mask": {
+          "bytes": 78838,
+          "bits_per_byte": 8.004900781722935
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 78848,
+          "bits_per_byte": 4.343541608911056
+        },
+        "complete_word": {
+          "bytes": 33747,
+          "bits_per_byte": 4.6425837029962285
+        },
+        "partial_word": {
+          "bytes": 30581,
+          "bits_per_byte": 4.4959359379147825
+        },
+        "whole_word_mask": {
+          "bytes": 78838,
+          "bits_per_byte": 4.278134803836159
+        }
+      }
+    },
+    {
+      "key": "writer-es-47-fresh",
+      "seconds": 262.4094171524048,
+      "segments": [
+        {
+          "from_step": 0,
+          "to_step": 610,
+          "mean_train_nats": 1.9545278607821854,
+          "bytes_per_second": 53926.26076534316,
+          "peak_reserved": 1163919360,
+          "peak_allocated": 1094696960,
+          "first100_bytes_per_second": 53302.41454769857
+        }
+      ],
+      "checkpoints": [
+        {
+          "step": 0,
+          "sha256": "8c95a2bf73382079c8f20ad771699f0ffc6d867bc3e4a62cda86a0accb2f930b",
+          "bytes": 42909995,
+          "transfer_seconds": 7.775973503999467
+        },
+        {
+          "step": 250,
+          "sha256": "1b66e71cc9e88ecd042a6794ef0b97f015cda84b6b7937d0ed5c97e62d4eb6f0",
+          "bytes": 128707915,
+          "transfer_seconds": 17.03982184399956
+        },
+        {
+          "step": 500,
+          "sha256": "9bb003472ecdc06f119e39ef59a61345101e4d8c0148b597a96aadc8561d0163",
+          "bytes": 128707915,
+          "transfer_seconds": 17.63965758300037
+        },
+        {
+          "step": 610,
+          "sha256": "bd3a77ebc787ec49f0878f268b728f30533d0c0bde69f6f95cce40e41f044303",
+          "bytes": 128707915,
+          "transfer_seconds": 17.959484859999975
+        }
+      ],
+      "zero": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 8.214218398615861
+        }
+      },
+      "final": {
+        "primary": {
+          "bytes": 524288,
+          "bits_per_byte": 2.126434806087826
+        }
+      }
+    }
+  ]
+}
