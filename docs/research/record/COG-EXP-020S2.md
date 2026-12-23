@@ -4,9 +4,9 @@
 
 [COG-RQ-025](Cognition-Questions.md) · [Real-world language acquisition](../milestones/ms06.md)
 
-Start here. Train on broad monolingual text, not the evaluation questions. Compare what readers retain across increasing data budgets before committing to an interface. Lower language-model loss alone does not qualify a partner.
+Start here. Does a reader trained on fresh prose preserve more meaning than one that sees the same short corpus repeatedly for the same number of updates? Compare English and Spanish separately before choosing an interface. Lower language-model loss alone does not qualify a partner.
 
-Protocol: [Design and stopping rules](../../experiments/COG-EXP-020S2-protocol.md)
+Protocol: [HPLT sampling and independent models](../../experiments/COG-EXP-020S2-protocol.md) · [Compute limits](../../experiments/COG-EXP-020S2-protocol.md#acquisition-curve-and-compute-ceiling) · [Publication requirements](../../experiments/COG-EXP-020S2-protocol.md#hugging-face-publication-contract)
 
 Evidence: none. [Scope decision](COG-J-066.md) does not authorize execution.
 
