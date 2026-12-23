@@ -2,6 +2,23 @@
 
 Owner: [COG-EXP-020S2](../../docs/research/record/COG-EXP-020S2.md)
 
+## Full-document curation screen
+
+**23 December 2026 · Second preparation stop.** A separate model judged 166 of 200 English and 176 of 200 Spanish articles usable. Neither reached 190. All genre minima were met. No training stream was packed, no GPU was allocated and neither acquisition tier ran. The private audit articles are held out, not a training set.
+
+| Language | Screened by Luna | Selected by band | Usable by band | Usable overall | News | Explanation | Public information |
+| --- | ---: | --- | --- | ---: | ---: | ---: | ---: |
+| English | 803 | 40 / 100 / 60 | 31 / 84 / 51 | 166 (83%) | 113 | 108 | 104 |
+| Spanish | 801 | 40 / 100 / 60 | 39 / 89 / 48 | 176 (88%) | 154 | 98 | 134 |
+
+Bands are WDS 5–6, 7–8 and 9–10. Genre labels overlap and count only usable articles. The Spanish audit found textual context for Latin America in 111 cases, Spain in 78 and neither confidently in 11 (96, 75 and 5 among usable articles). These are context judgments, not verified origin.
+
+**Selection.** Under the [prospective amendment](../../docs/research/evidence/COG-EXP-020S2-evidence-amendment-01.md), exclude prior panel sources, filter whole texts and present complete candidates without provenance to GPT-5.6 Luna. Of 211 English and 213 Spanish keep decisions, take only the first 40/100/60 per language in band order; extra decisions in closing batches do not replace audit failures. The resulting 400 domains were distinct. GPT-6.3 Astra independently reviewed each full text without access to Luna's labels or the thresholds. These are different automated reviewers, not independent human judgments. No random draw or training seed was involved.
+
+**Disagreements.** The English audit rejected 11 cluttered pages, 7 fragments, 6 suspected translations, 4 poor-quality texts, 2 spam, 1 personal-data concern and 3 other cases. Spanish rejected 6 for clutter, 5 for suspected translation, 5 for personal-data concerns, 4 fragments, 2 poor-quality texts, 1 spam and 1 other case. A flag is not confirmation. Even accepting all clutter and translation flags would leave both languages below 190. The higher acceptance rates than the [first screen](#preparation-screen) do not isolate a curation effect: the samples, filters and review methods changed.
+
+**Resources.** The controller used two logical CPUs on an Intel Core i9-10900KF host; no local accelerator. Cached compressed prefixes totaled 2,440 MiB; 1,870,004,224 compressed bytes were needed for replay. The first through last review calls spanned about 41 minutes including input processing and pauses. Codex CLI 0.177.4 reported 3,267,561 input tokens (925,696 cached) and 82,369 output tokens for 128 review calls, including three malformed-response retries and excluding two synthetic availability checks. Hosted hardware, billing and model sampling seeds were not observed. One intake restart reused recorded decisions. A speculative range fetch timed out; only complete ranges were appended, and normal consumption used verified prefixes. [Offline replay](../../docs/research/evidence/COG-EXP-020S2-evidence-amendment-02.md) reproduced both selections and the gate. [Stop decision](../../docs/research/record/COG-J-072.md).
+
 ## Preparation screen
 
 **23 December 2026 · Stopped before training.** Neither language reached the required 190 usable documents out of 200. The genre minima were met but cannot compensate for that failure. No GPU allocation, model update, real checkpoint transfer or artifact publication occurred in this preparation run. There is no 10M or 100M acquisition result.

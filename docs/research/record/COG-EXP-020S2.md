@@ -1,6 +1,6 @@
 # How does independent language acquisition scale with natural text?
 
-**COG-EXP-020S2 · MS6 · Running**
+**COG-EXP-020S2 · MS6 · Deferred**
 
 [COG-RQ-025](Cognition-Questions.md) · [Real-world language acquisition](../milestones/ms06.md)
 
@@ -8,7 +8,7 @@ Start here. Does a reader trained on fresh prose preserve more meaning than one 
 
 Protocol: [HPLT sampling and independent models](../../experiments/COG-EXP-020S2-protocol.md) · [Compute limits](../../experiments/COG-EXP-020S2-protocol.md#acquisition-curve-and-compute-ceiling) · [Publication requirements](../../experiments/COG-EXP-020S2-protocol.md#hugging-face-publication-contract)
 
-Evidence: [Verification](../evidence/COG-EXP-020S2-evidence.md) · [Coverage stop](../../../reports/cognition/COG-EXP-020S2-report.md#preparation-screen) · [Decision](COG-J-070.md) · [Calibration reuse](COG-J-069.md). Both languages missed the usable-prose threshold before training. Neither 10M nor 100M ran. [Whole-document curation](../evidence/COG-EXP-020S2-evidence-amendment-01.md) is a separate preparation attempt under [COG-J-071](COG-J-071.md). The protocol records scope at design time.
+Evidence: [Verification](../evidence/COG-EXP-020S2-evidence.md) · [Coverage stop](../../../reports/cognition/COG-EXP-020S2-report.md#preparation-screen) · [Decision](COG-J-070.md) · [Calibration reuse](COG-J-069.md). Both languages missed the usable-prose threshold before training. Neither 10M nor 100M ran. The [second screen](../../../reports/cognition/COG-EXP-020S2-report.md#full-document-curation-screen) also stopped before training. [Replay](../evidence/COG-EXP-020S2-evidence-amendment-02.md) · [Decision](COG-J-072.md). The protocol records scope at design time.
 
 ## Experiment sequence
 
