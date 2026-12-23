@@ -1,0 +1,9 @@
+# Do the 10M readers and writers reach stable validation plateaus with adaptive rates?
+
+**COG-EXP-020S2C · MS6 · Running**
+
+[COG-RQ-025](Cognition-Questions.md) · [MS6](../milestones/ms06.md) · [Parent acquisition study](COG-EXP-020S2.md)
+
+Continue the twelve original 10M states on their own data. Separate fixed exposure, best checkpoint selection and terminal stability. Later overfitting or renewed improvement can invalidate a first plateau. This is not the 100M comparison.
+
+Protocol: [Adaptive continuation](../../experiments/COG-EXP-020S2C-protocol.md) · [Decision](COG-J-079.md)

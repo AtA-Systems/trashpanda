@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-079](record/COG-J-079.md) | Continue 10M beyond first plateaus |
 | [COG-J-078](record/COG-J-078.md) | Separate byte learning from semantic evidence |
 | [COG-J-077](record/COG-J-077.md) | Lock a constructed reader diagnostic |
 | [COG-J-076](record/COG-J-076.md) | Retain the 10M starts for matched extensions |

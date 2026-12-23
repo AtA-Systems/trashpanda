@@ -12,7 +12,7 @@ Evidence: [Verification](../evidence/COG-EXP-020S2-evidence.md) · [Coverage sto
 
 Data preparation: [Automatic 10M](../evidence/COG-EXP-020S2-evidence-amendment-03.md) · [Luna 10M and automatic 100M](../evidence/COG-EXP-020S2-evidence-amendment-04.md) · [Which files go together](COG-J-074.md). [Exploratory 10M decision and recovery rules](COG-J-075.md).
 
-[10M acquisition](../../../reports/cognition/COG-EXP-020S2-report.md#exploratory-acquisition) · [Verification](../evidence/COG-EXP-020S2-evidence-amendment-05.md) · [Decision](COG-J-076.md). The matched 100M comparison remains open.
+[10M acquisition](../../../reports/cognition/COG-EXP-020S2-report.md#exploratory-acquisition) · [Verification](../evidence/COG-EXP-020S2-evidence-amendment-05.md) · [Decision](COG-J-076.md). The matched 100M comparison is on hold. [S2C](COG-EXP-020S2C.md) continues only the original 10M data with adaptive rates.
 
 [Constructed reader diagnostic](../../../reports/cognition/COG-EXP-020S2-report.md#constructed-reader-diagnostic) · [Verification](../evidence/COG-EXP-020S2-evidence-amendment-06.md) · [Decision](COG-J-078.md). No consistent gain over initialization on these templates.
 
