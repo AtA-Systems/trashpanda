@@ -2,6 +2,17 @@
 
 The checks below validate stored artifacts and repository wiring. They read the evidence that is already here; they do not rerun training or inference. No paid compute is needed.
 
+## Before requesting another GPU benchmark
+
+Reuse a recorded calibration when the device, software, precision, architecture, attention and packing, batch shape and optimizer match. Check the measured unit: source bytes, examples and optimizer updates are not interchangeable.
+
+| Workload | Prior measurement | Boundary |
+| --- | --- | --- |
+| S2 byte readers and writers | [T4 calibration and planning rates](../../reports/cognition/COG-EXP-020S2-report.md) · [Offline check](evidence/COG-EXP-020S2-evidence.md) | Synthetic FP16, one 10.72M-parameter model at a time. Use the [S2 reuse rule](record/COG-J-069.md). |
+| 18Z bounded models | [T4 throughput comparison](../../reports/cognition/18z-t4-benchmark.md) | FP32, smaller networks and multiple CUDA graph streams. Not a rate for S2. |
+
+For a new seed, dataset or longer run, first use the matching receipt and measure drift during already approved work. If something material changed, document what cannot be estimated and seek approval for only that missing measurement. A reference rate never authorizes an allocation.
+
 ## Check the two roads in under a minute
 
 From the repository root, with Python 3.11 or newer and no network:

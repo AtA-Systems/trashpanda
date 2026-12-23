@@ -1,0 +1,67 @@
+{
+  "script_sha256": "4655247195744c011f0cdf996a24711d44ae391d760f35ff2a02407afc426231",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "device_bytes": 15637086208,
+  "python": "3.13.18",
+  "parameters": 10720896,
+  "config": [
+    32,
+    512,
+    8,
+    5,
+    125,
+    25
+  ],
+  "results": [
+    {
+      "role": "reader",
+      "fp32_loss": 5.61175537109375,
+      "fp16_loss": 5.611758708953857,
+      "last_loss": 5.5530686378479,
+      "window_seconds": [
+        6.806435507000003,
+        6.85288302699999,
+        6.878335761999978,
+        6.9014212879999945,
+        6.929607763000007
+      ],
+      "peak_allocated": 1089650688,
+      "peak_reserved": 1161822208,
+      "state_bytes": 128702987,
+      "serialize_s": 0.1598495529999866,
+      "child_s": 7.977050645999981,
+      "reference": "62e9a967a8ecef8dabcd3903e7f7475c266434ed8ae54a3bc767abb0b17efcd2",
+      "replayed": "62e9a967a8ecef8dabcd3903e7f7475c266434ed8ae54a3bc767abb0b17efcd2",
+      "next_loss": 5.551964282989502,
+      "skips": 0,
+      "bytes_per_s": 59589.13174888235
+    },
+    {
+      "role": "writer",
+      "fp32_loss": 5.621817588806152,
+      "fp16_loss": 5.621811389923096,
+      "last_loss": 5.5484843254089355,
+      "window_seconds": [
+        7.00843746000001,
+        7.024256785999995,
+        7.062103873000012,
+        7.073285962999989,
+        7.109745772999986
+      ],
+      "peak_allocated": 1089650688,
+      "peak_reserved": 1161822208,
+      "state_bytes": 128702987,
+      "serialize_s": 0.16092566599996871,
+      "child_s": 5.8778189810000185,
+      "reference": "7a9e305843ec0916a501827cde579efe3c817223ecc2b1e798ad1e838e7aa77a",
+      "replayed": "7a9e305843ec0916a501827cde579efe3c817223ecc2b1e798ad1e838e7aa77a",
+      "next_loss": 5.548676490783691,
+      "skips": 0,
+      "bytes_per_s": 58053.45760829824
+    }
+  ],
+  "setup_seconds": 3.9777629375457764,
+  "exec_seconds": 104.5750801563263
+}

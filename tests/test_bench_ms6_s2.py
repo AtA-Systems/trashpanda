@@ -1,6 +1,8 @@
 """Offline S2 calibration checks. No accelerator allocation or training."""
 
 import hashlib
+import json
+import math
 from pathlib import Path
 
 import pytest
@@ -9,6 +11,23 @@ import torch
 from scripts import bench_ms6_s2 as bench
 
 pytestmark = pytest.mark.unit
+
+
+def test_reuse_recorded_rates_without_gpu():
+    receipt = (
+        Path(__file__).resolve().parents[1] / "reports/cognition/COG-EXP-020S2-t4.json"
+    )
+    raw = receipt.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == (
+        "d44cc8480a267e9051aba619cb057dc4f7377400e90238635c5b596559760b9c"
+    )
+    data = json.loads(raw)
+    bench.verify(data)
+    hours_per_step = (
+        6 * 16384 * sum(1 / r["bytes_per_s"] for r in data["results"]) / 3600
+    )
+    steps = (610, 6100 + 5490, 61000 + 5490)
+    assert [math.ceil(4 * hours_per_step * s) / 2 for s in steps] == [1.5, 22, 123.5]
 
 
 def test_synthetic_pair():

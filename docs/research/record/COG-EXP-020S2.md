@@ -8,7 +8,7 @@ Start here. Does a reader trained on fresh prose preserve more meaning than one 
 
 Protocol: [HPLT sampling and independent models](../../experiments/COG-EXP-020S2-protocol.md) · [Compute limits](../../experiments/COG-EXP-020S2-protocol.md#acquisition-curve-and-compute-ceiling) · [Publication requirements](../../experiments/COG-EXP-020S2-protocol.md#hugging-face-publication-contract)
 
-Evidence: none. [Scope decision](COG-J-066.md) does not authorize execution.
+Evidence: [T4 calibration only](../evidence/COG-EXP-020S2-evidence.md) · [Planning rates and limits](../../../reports/cognition/COG-EXP-020S2-report.md) · [Reuse decision](COG-J-069.md). The acquisition study remains proposed. No corpus training or release is authorized.
 
 ## Experiment sequence
 
