@@ -74,19 +74,22 @@ def _check_windows(ends):
         raise ValueError("incomplete window")
 
 
-def _build(lang, split, by_band, replay=None):
+def _build(lang, split, by_band, replay=None, *, updates=None):
     """Replay the same selection and offsets from recorded lengths when verifying."""
     if set(by_band) != {5, 7, 9}:
         raise ValueError("expected bands 5, 7, 9")
     streams = {b: iter(rows) for b, rows in by_band.items()}
     cursors = {str(b): {"inspected": 0, "partial": None} for b in streams}
-    total = UPDATES[split] * UPDATE
+    updates = UPDATES[split] if updates is None else updates
+    if updates != UPDATES[split] and not (split == "train" and updates == 6100):
+        raise ValueError("unsupported tier")
+    total = updates * UPDATE
     cap = total // 100 if split == "train" else None
     reserved, emitted = Counter(), Counter()
     seen, active = set(), {}
     documents, fragments, ends = [], [], []
     data = bytearray()
-    schedule = islice(cycle(ORDER), UPDATES[split])
+    schedule = islice(cycle(ORDER), updates)
     for band, run in groupby(schedule):
         remaining = len(list(run)) * UPDATE
         cursor = cursors[str(band)]
@@ -108,7 +111,13 @@ def _build(lang, split, by_band, replay=None):
                 index = len(documents)
                 documents.append(meta)
                 # Charge even the unseen suffix before another band can claim it.
-                if cap is not None and reserved[domain] + size > cap:
+                effective_cap = cap
+                if split == "train" and len(data) < UPDATE * UPDATES["train"]:
+                    effective_cap = UPDATE * UPDATES["train"] // 100
+                if (
+                    effective_cap is not None
+                    and reserved[domain] + size > effective_cap
+                ):
                     meta["rejected"] = "domain_cap"
                     continue
                 reserved[domain] += size
@@ -141,11 +150,11 @@ def _build(lang, split, by_band, replay=None):
     _check_windows(ends)
     boundaries = struct.pack(f"<{len(ends)}q", *ends)
     manifest = {
-        "version": "S2-10M-v1",
+        "version": "S2-100M-v1" if updates == 6100 else "S2-10M-v1",
         "lang": lang,
         "split": split,
         "map_sha256": MAP[lang],
-        "updates": UPDATES[split],
+        "updates": updates,
         "bytes": total,
         "domain_cap": cap,
         "domains": {d: {"bytes": n, "share": n / total} for d, n in emitted.items()},
@@ -173,13 +182,20 @@ def _private_open(path, flags):
     return os.open(path, flags, 0o600)
 
 
-def pack(folder: Path, lang: str, split: str, by_band: dict[int, Iterable[dict]]):
+def pack(
+    folder: Path,
+    lang: str,
+    split: str,
+    by_band: dict[int, Iterable[dict]],
+    *,
+    updates=None,
+):
     """Write a new private bundle, checksum last. Return its manifest."""
     paths = _paths(folder, lang, split)
     for path in paths:
         if path.exists() or path.is_symlink():
             raise FileExistsError(path)
-    data, ends, manifest = _build(lang, split, by_band)
+    data, ends, manifest = _build(lang, split, by_band, updates=updates)
     blob = _encode(manifest)
     folder.mkdir(mode=0o700, parents=True, exist_ok=True)
     created = []
@@ -207,7 +223,9 @@ def verify(folder: Path, lang: str, split: str):
     bands = {5: [], 7: [], 9: []}
     for doc in manifest["documents"]:
         bands[doc["band"]].append(doc)
-    data, boundaries, expected = _build(lang, split, bands, binary.read_bytes())
+    data, boundaries, expected = _build(
+        lang, split, bands, binary.read_bytes(), updates=manifest["updates"]
+    )
     if boundaries != ends.read_bytes() or _encode(expected) != blob:
         raise ValueError("stream or layout mismatch")
     pieces = defaultdict(bytearray)

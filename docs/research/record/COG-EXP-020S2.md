@@ -10,6 +10,8 @@ Protocol: [HPLT sampling and independent models](../../experiments/COG-EXP-020S2
 
 Evidence: [Verification](../evidence/COG-EXP-020S2-evidence.md) · [Coverage stop](../../../reports/cognition/COG-EXP-020S2-report.md#preparation-screen) · [Decision](COG-J-070.md) · [Calibration reuse](COG-J-069.md). Both languages missed the usable-prose threshold before training. Neither 10M nor 100M ran. The [second screen](../../../reports/cognition/COG-EXP-020S2-report.md#full-document-curation-screen) also stopped before training. [Replay](../evidence/COG-EXP-020S2-evidence-amendment-02.md) · [Decision](COG-J-072.md). The protocol records scope at design time.
 
+Data preparation: [Private training and validation streams](../evidence/COG-EXP-020S2-evidence-amendment-03.md) · [Scope](COG-J-073.md). These files do not change the deferred training status.
+
 ## Experiment sequence
 
 | Order | Study | Decision |
