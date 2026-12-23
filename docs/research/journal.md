@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-071](record/COG-J-071.md) | Curate whole documents before retesting coverage |
 | [COG-J-070](record/COG-J-070.md) | Bound the first two S2 acquisition tiers |
 | [COG-J-069](record/COG-J-069.md) | Reuse the S2 T4 calibration |
 | [COG-J-068](record/COG-J-068.md) | Close MS5 with bounded evidence for core interchange |
