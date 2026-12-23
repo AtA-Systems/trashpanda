@@ -1,6 +1,25 @@
-# MS6 S2 · Reusable T4 calibration
+# MS6 S2 · Preparation screen and T4 calibration
 
 Owner: [COG-EXP-020S2](../../docs/research/record/COG-EXP-020S2.md)
+
+## Preparation screen
+
+**23 December 2026 · Stopped before training.** Neither language reached the required 190 usable documents out of 200. The genre minima were met but cannot compensate for that failure. No GPU allocation, model update, real checkpoint transfer or artifact publication occurred in this preparation run. There is no 10M or 100M acquisition result.
+
+| Language | Usable | News | Explanation | Public information | Usable by WDS band (5–6 / 7–8 / 9–10) |
+| --- | ---: | ---: | ---: | ---: | --- |
+| English | 106 (53%) | 33 | 60 | 39 | 12/40 · 64/100 · 30/60 |
+| Spanish | 99 (49.5%) | 76 | 23 | 53 | 21/40 · 59/100 · 19/60 |
+
+Genre counts overlap, count only usable documents and use the full 200 as denominator, with 20 required per genre. Spanish contextual evidence suggested Latin America in 74, Spain in 42 and neither confidently in 84 (among usable: 59, 29 and 11 respectively). This is not verified authorship or origin.
+
+**Method.** [Publisher reservations and scope](../../docs/research/record/COG-J-070.md) preceded reading HPLT rows. On CPU the selector processed 36,902 rows from 12 shard prefixes (150 MiB cached, 91,095,040 compressed bytes read in 64 KiB blocks). No random draw or training seed. Require the top language at ≥0.90, keep flag, no flagged personal data, provenance, 1,200–24,000 normalized UTF-8 bytes, prose-like register and structural checks. Within each band take the first eligible coverage rows in alternating 1,024-row score chunks, excluding already seen registrable domains and identical content across the sample. All 400 domains were distinct. This was a preparation panel only: no training manifest, story/alias clearance, near-duplicate certification or sealed evaluation set was built.
+
+One automated reviewer per language inspected beginning, middle and end excerpts and revisited selected questionable cases. Reviewers screened for coherent native-looking prose, translation signals, mixed language, clutter, corruption and spam. They did not establish native authorship or provide independent human labels. Frequent English flags were awkward or inconsistent prose (28), spam or formulaic filler (17) and lists (11). Spanish flags included possible translations or calques (33), joined snippets or listings (25) and formulaic or spam-like copy (23). These are judgments on a filtered sample, not prevalence estimates for HPLT. Even reversing all English awkward-prose flags or all Spanish possible-translation flags would leave each language below threshold.
+
+**Verification.** A second selection from the cached prefixes reproduced both panels and the source receipt byte-for-byte. Counts were cross-checked against the private decisions. [Replay and limits](../../docs/research/evidence/COG-EXP-020S2-evidence.md#preparation-screen). No replacement draw or training escalation.
+
+## T4 calibration
 
 **23 December 2026 · Synthetic diagnostic only.** Use these planning rates for matching workloads rather than booking another benchmark. No HPLT text, language experiment, evaluation labels or publishable weights were involved. [Protocol](../../docs/experiments/COG-EXP-020S2-protocol.md) · [Offline verification](../../docs/research/evidence/COG-EXP-020S2-evidence.md) · [Raw receipt](COG-EXP-020S2-t4.json)
 

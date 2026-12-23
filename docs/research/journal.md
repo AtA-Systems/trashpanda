@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-070](record/COG-J-070.md) | Bound the first two S2 acquisition tiers |
 | [COG-J-069](record/COG-J-069.md) | Reuse the S2 T4 calibration |
 | [COG-J-068](record/COG-J-068.md) | Close MS5 with bounded evidence for core interchange |
 | [COG-J-067](record/COG-J-067.md) | Stop the conversation study at the language boundary |

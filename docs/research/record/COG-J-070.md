@@ -1,0 +1,13 @@
+# Journal 070 · Bound the first two S2 acquisition tiers
+
+[COG-J-070 · Journal](../journal.md) · 2026-12-23 · COG-RQ-025
+
+**Decision:** After [calibration](COG-J-069.md), authorize private HPLT 3.0 preparation for [S2](COG-EXP-020S2.md), then 10M and, only after its gate passes and is recorded, 100M fresh and repeat. This updates the authorization boundary recorded at protocol design, not the measured workload or historical evidence. Reuse the measured rates. Cap one T4 at a time at 1.5 GPU-hours through 10M and 22 cumulative through 100M, subject to the [protocol's other limits](../../experiments/COG-EXP-020S2-protocol.md). No 1B extension, redistribution, Hub upload, or change to the held-out targets.
+
+There is no existing labeled inventory. Reserve publisher groups before reading documents. Use the pinned offline public-suffix snapshot including private registries, lower-case ASCII domains and the full SHA-256 digest of `S2-v1|reserve|domain` interpreted big-endian modulo 1,000, identical across languages. Assign consecutive half-open buckets by start: training 0, validation 600, coverage 650, probe fit 710, probe assessment 740, alignment 770, core training 800, S2A 830, S2B 850, S3 870, S4 890, S4A 910, S5 930. Quarantine conflicting cross-publisher groups. Future assessments must screen stories, translations, aliases and near matches against all prior use; bucket assignment alone is not evidence of absence of leakage.
+
+Keep HPLT rows, row metadata, and nonpublic model artifacts private. HPLT's CC0 notice covers packaging, not ownership of the underlying pages. Use the approved private research scope only. Check 40, 100 and 60 eligible documents per language from the three quality bands, respectively. Review coherent target-language prose, translation and quality flags, news, explanations and public information (civic institutions, public services, safety or public guidance). Count uncertain provenance separately and do not substitute additional rows to improve coverage. Stop on a missed gate.
+
+Human semantic scoring is deferred until the required independent labels and adjudication exist. Acquisition loss cannot establish a semantic benefit or qualify an interface. Preserve all controls for later evaluation. Verify the full-sized off-instance recovery path before training; the synthetic calibration did not test it.
+
+**Outcome:** [The fixed coverage screen](../../../reports/cognition/COG-EXP-020S2-report.md#preparation-screen) missed the usable-prose threshold for both languages. Stop before allocating a GPU. Do not draw replacements, weaken the threshold or infer a language result. Decide separately whether to adjudicate this sample or preregister a revised filter and a new independent preparation panel.
