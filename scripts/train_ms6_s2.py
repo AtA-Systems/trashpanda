@@ -105,7 +105,9 @@ class Stream:
 
 
 def layout(pos, causal):
-    docs = (pos == 0).cumsum(-1)
+    # Within a window, absolute index minus relative position is the
+    # document start. No prefix scan or device-to-host transfer required.
+    docs = torch.arange(pos.size(-1), device=pos.device) - pos
     mask = docs.unsqueeze(-1) == docs.unsqueeze(-2)
     return (mask.tril() if causal else mask).unsqueeze(1)
 
@@ -338,6 +340,20 @@ def execute(args):
     )
     transport = cp.stream_publisher(sys.stdout.buffer, sys.stdin.buffer)
 
+    def fingerprint():
+        from scripts.bench_ms6_s2 import digest
+        from trashpanda.checkpoint import capture_rng_state
+
+        return digest(
+            (
+                model.state_dict(),
+                opt.state_dict(),
+                scheduler.state_dict(),
+                scaler.state_dict(),
+                capture_rng_state(),
+            )
+        )
+
     def publish(key, step, path, digest):
         check()
         if step in (0, cp.FORK, cp.END):
@@ -356,6 +372,13 @@ def execute(args):
         # The controller has verified durable storage. Bound VM scratch usage.
         if ack == digest:
             path.unlink()
+        if args.restart_at_250 and step == 250:
+            check()
+            # Exit entirely before a controller restores the file to a new process.
+            state = fingerprint()
+            event("restart_requested", step=step, state=state, sha256=digest)
+            print("RESTORE " + state, flush=True)
+            raise SystemExit(75)
         check()
         return ack
 
@@ -366,6 +389,11 @@ def execute(args):
     def update(step, offset):
         nonlocal elapsed, updates, loss_sum
         check()
+        if updates == 0 and args.expected_state:
+            actual = fingerprint()
+            if actual != args.expected_state:
+                raise ValueError("live restart state mismatch")
+            event("restart_verified", step=step, state=actual)
         t = time.monotonic()
         mask_seed = (
             seed("train", run.language, run.role, run.seed, step) if reader else None
@@ -435,7 +463,20 @@ def main():
         parser.add_argument("--" + name, type=Path, required=name != "large")
     parser.add_argument("--seconds", type=int, required=True)
     parser.add_argument("--resume", nargs=3, metavar=("FILE", "STEP", "SHA256"))
+    parser.add_argument(
+        "--restart-at-250",
+        action="store_true",
+        help="exit 75 after dropping the first acknowledged full state, emitting RESTORE and the state digest on the checkpoint channel",
+    )
+    parser.add_argument(
+        "--expected-state",
+        help="require the restored training state to match before taking another update",
+    )
     args = parser.parse_args()
+    if args.restart_at_250 and (args.resume or args.target != 610):
+        parser.error("restart check requires a new 10M trajectory")
+    if args.expected_state and not args.resume:
+        parser.error("expected state requires resume")
     os.umask(0o077)
     os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
     execute(args)

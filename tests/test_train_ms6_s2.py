@@ -44,6 +44,14 @@ def test_writer_resets(tmp_path):
         data.batch(1)
 
 
+def test_layout_uses_position_resets_not_position_equality():
+    pos = torch.tensor([[0, 0, 1, 2, 0, 1], [0, 1, 2, 0, 1, 2]])
+    docs = (pos == 0).cumsum(-1)
+    expected = docs[:, :, None] == docs[:, None, :]
+    assert torch.equal(s.layout(pos, False)[:, 0], expected)
+    assert torch.equal(s.layout(pos, True)[:, 0], expected.tril())
+
+
 def test_reader_masks(tmp_path):
     data = stream(tmp_path)
     x, y, pos = data.batch(0, 88)
