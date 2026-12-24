@@ -110,6 +110,7 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-020S2H](record/COG-EXP-020S2H.md) | Do independently encoded retrieval messages preserve who did what? | Complete | [COG-EXP-020S2H-evidence](evidence/COG-EXP-020S2H-evidence.md) |
 | [COG-EXP-020S2I](record/COG-EXP-020S2I.md) | Can separately encoded phrases recover exact values and their evidence? | Complete | [COG-EXP-020S2I-evidence](evidence/COG-EXP-020S2I-evidence.md) |
 | [COG-EXP-020S2J](record/COG-EXP-020S2J.md) | Can a separate verifier reject a value assigned to the wrong person? | Complete | [COG-EXP-020S2J-evidence](evidence/COG-EXP-020S2J-evidence.md) |
+| [COG-EXP-020S2K](record/COG-EXP-020S2K.md) | Can one Trashpanda citation application use two independently pretrained readers? | Proposed | — |
 | [COG-EXP-020S3](record/COG-EXP-020S3.md) | Can independent writers copy unseen names and reformulate answers? | Proposed | — |
 | [COG-EXP-020S4](record/COG-EXP-020S4.md) | Can a small core use frozen readers and writers across languages? | Proposed | — |
 | [COG-EXP-020S4A](record/COG-EXP-020S4A.md) | Can a newly trained language partner replace the original without adaptation? | Proposed | — |
