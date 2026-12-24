@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-095](record/COG-J-095.md) | Keep evidence ranking separate from answer extraction |
 | [COG-J-094](record/COG-J-094.md) | Match the pretrained objective to independent encoding |
 | [COG-J-093](record/COG-J-093.md) | Do not equate low single-question accuracy with missing identity |
 | [COG-J-092](record/COG-J-092.md) | Separate name recognition from retrieving a value |
