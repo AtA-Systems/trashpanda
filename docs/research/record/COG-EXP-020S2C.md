@@ -7,3 +7,5 @@
 Continue the twelve original 10M states on their own data. Separate fixed exposure, best checkpoint selection and terminal stability. Later overfitting or renewed improvement can invalidate a first plateau. This is not the 100M comparison.
 
 Protocol: [Adaptive continuation](../../experiments/COG-EXP-020S2C-protocol.md) · [Decision](COG-J-079.md)
+
+[Attempt report](../../../reports/cognition/COG-EXP-020S2C-report.md) · [Recovery evidence](../evidence/COG-EXP-020S2C-evidence.md) · [Restart decision](COG-J-080.md)
