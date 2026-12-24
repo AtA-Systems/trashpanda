@@ -1,11 +1,11 @@
 # Build a Wikipedia assistant on a CPU
 
-Two notebooks run locally or in Google Colab. Neither needs a GPU, Drive mount, login, API key or private weights.
+Two notebooks run locally or in Google Colab. Neither needs a GPU, Drive mount, login or API key. [MS7 models](https://huggingface.co/trashpanda-ata/ms7-wiki-core) · [MS7 dataset](https://huggingface.co/datasets/trashpanda-ata/ms7-wiki-data).
 
 1. [Train a decision core](01_train_wiki_core.ipynb). Construct four kinds of supervision for a fictional courier service, train a 4.99M-parameter WikiCore, compare before/after behavior and verify SDK checkpoint restoration. This tiny example is not Wikipedia training.
-2. [Build the assistant](02_wiki_assistant.ipynb). Build a seven-article SQLite index from pinned Wikipedia revisions, run MiniLM, inspect search calls and quote offsets, remove evidence and compare BM25 with the public TinyBERT policy and optionally the checkpoint from step 1. It uses a **local snapshot**, not the live API.
+2. [Build the assistant](02_wiki_assistant.ipynb). Build a seven-article SQLite index from pinned Wikipedia revisions, run MiniLM, inspect search calls and quote offsets, remove evidence and compare BM25 with the public TinyBERT policy, a released MS7 specialist and optionally the checkpoint from step 1. It uses a **local snapshot**, not the live API.
 
-For Colab, open each notebook via **File → Upload notebook** and select CPU. Upload a trusted `trashpanda.zip` from the same revision via **Files** before running the first cell. You can make it with `git archive --format=zip -o trashpanda.zip HEAD` in the repository. Download `wiki-demo.pt` after notebook 1; upload it and the source zip in notebook 2 if the runtime changes. The second notebook also works independently. Run all cells in order. The main public downloads are about 215 MB. Hash failures stop setup rather than using changed weights or source text. See [source credits](wiki-demo-sources.json) and the in-notebook attribution links.
+For Colab, open each notebook via **File → Upload notebook** and select CPU. Upload a trusted `trashpanda.zip` from the same revision via **Files** before running the first cell. You can make it with `git archive --format=zip -o trashpanda.zip HEAD` in the repository. Download `wiki-demo.pt` after notebook 1; upload it and the source zip in notebook 2 if the runtime changes. The second notebook also works independently. It loads the pinned SafeTensors release, defaulting to `pre11`; set `arm` to `scratch11` or `scratch23` for the other starts. Run all cells in order. The main public downloads are about 235 MB. Hash failures stop setup rather than using changed weights or source text. See [source credits](wiki-demo-sources.json) and the in-notebook attribution links.
 
 ## Swap a reader without changing the citation application
 

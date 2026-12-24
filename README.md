@@ -6,6 +6,12 @@ Trashpanda studies modular model architectures. We want to know when independent
 
 [Visit the research site](https://ata-systems.github.io/trashpanda/) · [Start here](docs/start-here.md) · [How the architecture works](docs/research/architecture.md)
 
+## Try the Wikipedia assistant
+
+[MS7 models](https://huggingface.co/trashpanda-ata/ms7-wiki-core) · [MS7 dataset](https://huggingface.co/datasets/trashpanda-ata/ms7-wiki-data) · [CPU notebooks](examples/README.md) · [Results and limits](reports/cognition/COG-EXP-021-report.md)
+
+Run the released evidence selector with a frozen reader, or start with the simpler BM25 baseline. Always searching with MiniLM worked best across the four offline conditions. The model and data downloads are public and [pinned for reproduction](docs/research/reproduce.md#ms7-public-artifacts).
+
 ## Explore the research
 
 These are preliminary experiment records. We have no reviewed or published findings yet.

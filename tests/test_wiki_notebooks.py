@@ -33,6 +33,24 @@ def test_demo_does_not_reuse_assessment_articles():
     assert demo["sha256"] == panel["sha256"]
 
 
+def test_hub_release_matches_training_inputs():
+    reports = ROOT / "reports/cognition"
+    pins = json.loads((reports / "COG-EXP-021-hub.json").read_bytes())
+    prepared = json.loads((reports / "COG-EXP-021-prepare.json").read_bytes())
+    for part in ("train", "dev"):
+        assert (
+            pins["views"][part + ".npz"]["sha256"]
+            == prepared[part + "-stats"]["sha256"]
+        )
+    assert set(pins["weights"]) == {
+        f"weights/{arm}.safetensors" for arm in ("pre11", "scratch11", "scratch23")
+    }
+    for kind in ("model", "dataset"):
+        revision = pins[kind]["revision"]
+        assert len(revision) == 40 and int(revision, 16)
+        assert revision in (ROOT / "docs/research/reproduce.md").read_text()
+
+
 def test_replay_public_assessment(monkeypatch):
     monkeypatch.setattr("sys.argv", ["verify_ms7_eval"])
     verify_ms7_eval.main()

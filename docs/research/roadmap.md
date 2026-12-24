@@ -4,7 +4,7 @@ Can a modular architecture preserve useful quality while lowering or controlling
 
 These are provisional experiment records; no reviewed or published findings are reported here.
 
-**[MS6 closed](record/COG-J-102.md) · 24 December 2026.** Two independently pretrained English readers worked in one citation application. [MS7 · Wikipedia retrieval](milestones/ms07.md) has an offline comparison and two tutorials.
+**[MS7 closed](record/COG-J-112.md) · 24 December 2026.** The English Wikipedia application demonstrated evidence retrieval on a fixed snapshot. [Public models and data](reproduce.md#ms7-public-artifacts) and [two tutorials](../../examples/README.md) are available. No next milestone is scheduled.
 
 ## Milestones
 
@@ -16,11 +16,11 @@ These are provisional experiment records; no reviewed or published findings are 
 | [MS4 · Bounded reading](milestones/ms04.md) | Can separately trained language components support a bounded reading interface and switch answer language? | A restricted synthetic reading reference passed; ordinary reading remains untested. |
 | [MS5 · Core interchange](milestones/ms05.md) | Can replacing the core change the operation behind fixed language components? | Closed. Reading/two-hop interchange qualified. The tool handoff passed on retired keys. Conversation stopped at the language interface. |
 | [MS6 · Real-world language acquisition](milestones/ms06.md) | Can independently trained language components carry unfamiliar questions, prose and answers? | Closed for English whole-reader interchange on supplied prose. [S2K](record/COG-EXP-020S2K.md) documents differing capabilities and costs. |
-| [MS7 · Wikipedia retrieval](milestones/ms07.md) | Can a small core find the evidence it needs through Wikipedia? | [Offline comparison complete](record/COG-J-111.md). Live retrieval remains untested. |
+| [MS7 · Wikipedia retrieval](milestones/ms07.md) | Can a small core find the evidence it needs through Wikipedia? | [Closed on the offline demonstration](record/COG-J-112.md). Live retrieval remains untested. |
 
 ## What comes next
 
-[MS6](milestones/ms06.md) supplied a passage. [MS7](milestones/ms07.md) asks how to find it. The English reader swap does not establish bilingual routes, a separate core or selection among competing sources.
+[MS6](milestones/ms06.md) supplied a passage. [MS7](milestones/ms07.md) added retrieval and passage selection. Its routing failures are open research questions, not a commitment to another milestone.
 
 The [MS5 handoff](ms5.md#start-the-next-session-here) preserves the locked components, failed checks and spent panels. The transition does not authorize data acquisition, training, allocation or unsealing.
 

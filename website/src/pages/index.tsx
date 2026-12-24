@@ -129,7 +129,12 @@ export default function Home() {
               <p className={s.eyebrow}><span aria-hidden="true" />02 / Read the record</p>
               <h2 id="paths-title">Choose a research path.</h2>
             </div>
-            <p>Start with the progression, inspect the record, then choose what to challenge or verify.</p>
+            <p>
+              Try the <Link to="/docs/research/milestones/ms07">MS7 Wikipedia assistant</Link> with
+              public <a href="https://huggingface.co/trashpanda-ata/ms7-wiki-core">models</a> and
+              {' '}<a href="https://huggingface.co/datasets/trashpanda-ata/ms7-wiki-data">data</a> on Hugging Face.
+              {' '}<Link to="/docs/research/reproduce#ms7-public-artifacts">Verify the downloads</Link>.
+            </p>
           </div>
           <nav className={s.pathGrid} aria-label="Research paths">
             {researchPaths.map(path => (
