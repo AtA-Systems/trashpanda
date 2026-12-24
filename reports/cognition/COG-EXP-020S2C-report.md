@@ -2,6 +2,27 @@
 
 Owner: [COG-EXP-020S2C](../../docs/research/record/COG-EXP-020S2C.md)
 
+## Early stop
+
+**Stopped 24 December 2026, 11:07 UTC. None of the twelve retained trajectories met the original convergence rule.** The [decision](../../docs/research/record/COG-J-085.md) followed the two exploratory diagnostics below. Lower byte losses did not demonstrate the desired semantic behavior. Five readers still had their best loss at the last saved check; all writers were above their best at the minimum rate. Neither a data ceiling nor an architectural limitation is established.
+
+Last retained and best validation bits/byte by seed; checkpoints differ in exposure. Across both windows 99,250 updates beyond the original starts were retained. [Timing, storage and verification](../../docs/research/evidence/COG-EXP-020S2C-evidence-amendment-04.md).
+
+| Component | Seed | Best step | Best | Last saved step | Last saved |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| EN reader | 11 | 8985 | 3.8385 | 8985 | 3.8385 |
+| EN reader | 23 | 8860 | 3.8336 | 8860 | 3.8336 |
+| EN reader | 47 | 8735 | 3.8665 | 8735 | 3.8665 |
+| ES reader | 11 | 8735 | 3.4551 | 8860 | 3.4558 |
+| ES reader | 23 | 8735 | 3.4489 | 8735 | 3.4489 |
+| ES reader | 47 | 8860 | 3.4758 | 8860 | 3.4758 |
+| EN writer | 11 | 7735 | 1.8963 | 8860 | 1.9327 |
+| EN writer | 23 | 7860 | 1.8939 | 8985 | 1.9051 |
+| EN writer | 47 | 7985 | 1.8939 | 8860 | 1.9151 |
+| ES writer | 11 | 7735 | 1.5872 | 8985 | 1.6291 |
+| ES writer | 23 | 7735 | 1.5865 | 8860 | 1.6066 |
+| ES writer | 47 | 7735 | 1.5843 | 8985 | 1.6236 |
+
 ## Intermediate writers
 
 Both writers produced recognizable words and short phrases but lost the topic. After Maya put an apple in the refrigerator, the English writer continued “out of the” with “first person and lunch”; the Spanish writer continued “de la” with “feria”. Neither recovered the stated location.
