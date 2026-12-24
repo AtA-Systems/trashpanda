@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-081](record/COG-J-081.md) | Allow additional time only for unfinished 10M models |
 | [COG-J-080](record/COG-J-080.md) | Recover S2C after a checkpoint replication failure |
 | [COG-J-079](record/COG-J-079.md) | Continue 10M beyond first plateaus |
 | [COG-J-078](record/COG-J-078.md) | Separate byte learning from semantic evidence |
