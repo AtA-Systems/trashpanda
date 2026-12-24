@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-087](record/COG-J-087.md) | Separate frozen features from native answer extraction |
 | [COG-J-086](record/COG-J-086.md) | Compare existing extractive readers |
 | [COG-J-085](record/COG-J-085.md) | Stop repeated 10M acquisition |
 | [COG-J-084](record/COG-J-084.md) | Inspect the best available writers |

@@ -103,7 +103,7 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-020S2A](record/COG-EXP-020S2A.md) | Which message format preserves meaning at a fixed byte budget? | Proposed | — |
 | [COG-EXP-020S2B](record/COG-EXP-020S2B.md) | Do anchors, variable length and pointers each earn their cost? | Proposed | — |
 | [COG-EXP-020S2C](record/COG-EXP-020S2C.md) | Do the 10M readers and writers reach stable validation plateaus with adaptive rates? | Inconclusive convergence | [COG-EXP-020S2C-evidence-amendment-04](evidence/COG-EXP-020S2C-evidence-amendment-04.md)<br>[COG-EXP-020S2C-evidence](evidence/COG-EXP-020S2C-evidence.md)<br>[COG-EXP-020S2C-evidence-amendment-01](evidence/COG-EXP-020S2C-evidence-amendment-01.md)<br>[COG-EXP-020S2C-evidence-amendment-02](evidence/COG-EXP-020S2C-evidence-amendment-02.md)<br>[COG-EXP-020S2C-evidence-amendment-03](evidence/COG-EXP-020S2C-evidence-amendment-03.md) |
-| [COG-EXP-020S2D](record/COG-EXP-020S2D.md) | Can existing extractive readers answer counterfactual questions and expose roles without a question? | Planned | — |
+| [COG-EXP-020S2D](record/COG-EXP-020S2D.md) | Can existing extractive readers answer counterfactual questions and expose roles without a question? | Complete | [COG-EXP-020S2D-evidence](evidence/COG-EXP-020S2D-evidence.md) |
 | [COG-EXP-020S3](record/COG-EXP-020S3.md) | Can independent writers copy unseen names and reformulate answers? | Proposed | — |
 | [COG-EXP-020S4](record/COG-EXP-020S4.md) | Can a small core use frozen readers and writers across languages? | Proposed | — |
 | [COG-EXP-020S4A](record/COG-EXP-020S4A.md) | Can a newly trained language partner replace the original without adaptation? | Proposed | — |
