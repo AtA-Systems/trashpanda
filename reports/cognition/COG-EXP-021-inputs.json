@@ -1,0 +1,52 @@
+{
+  "repo": "lighteval/natural_questions_clean",
+  "revision": "a72f7fafcbbb7ad6eafe38e6b88b28ef30839ea2",
+  "license": "Natural Questions: CC BY-SA 3.0; derived by Thomas Wolf / lighteval, private training use, no text redistributed.",
+  "shards": [
+    {
+      "file": "data/train-00000-of-00009-1d732b076b403684.parquet",
+      "bytes": 260587604,
+      "sha256": "b260dde3d7020a0d9a0cac5b124896db892184a7d9bfc4800f3bc4c1fe28e643"
+    },
+    {
+      "file": "data/train-00001-of-00009-04e024ad75b84491.parquet",
+      "bytes": 259645257,
+      "sha256": "80ad54d5fd000f9c3d23ec08bf7b6e07619f4d8faf27b9a018907a19003c2461"
+    },
+    {
+      "file": "data/train-00002-of-00009-4c7a9de49d543ea0.parquet",
+      "bytes": 265320699,
+      "sha256": "00d710626c28b3e5594ea73cc9d7ed33bc6af52855cd656329fe549174920dcd"
+    },
+    {
+      "file": "data/train-00003-of-00009-ae6900c76ca6af96.parquet",
+      "bytes": 262228013,
+      "sha256": "5cedd579204a4aad2db352cae840c1fe09fb40aa682885a3b95fd1692701fb6a"
+    },
+    {
+      "file": "data/train-00004-of-00009-934d3a886871fe57.parquet",
+      "bytes": 263009365,
+      "sha256": "3fb53dee5067da3ca157a0405dee7ec09ee1e577a001ff71a5daa142d582bad0"
+    },
+    {
+      "file": "data/train-00005-of-00009-225a1eae3a5aecef.parquet",
+      "bytes": 265215680,
+      "sha256": "6dd044af7e5809aee76d67aee44a3d933bd937c5943352e753d940f189b1cae2"
+    },
+    {
+      "file": "data/train-00006-of-00009-2791067bd3ed9da2.parquet",
+      "bytes": 259589461,
+      "sha256": "3f31420fc8f79c8b96b9660907c8640a4860731ccdebb0843022d0fcf1428c58"
+    },
+    {
+      "file": "data/train-00007-of-00009-5908e15d74d01a7d.parquet",
+      "bytes": 259892534,
+      "sha256": "276f60c2fa006fc40ae54f421b83f10acf64e623ffd52e682daa5a3c404e9711"
+    },
+    {
+      "file": "data/train-00008-of-00009-a37db32d25a440df.parquet",
+      "bytes": 263189058,
+      "sha256": "3a22e8c13c0f75f3d2f622e65fb701eea5a1d72ee5c7e33c255ae382a44d2c17"
+    }
+  ]
+}
