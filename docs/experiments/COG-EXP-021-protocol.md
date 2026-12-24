@@ -106,6 +106,10 @@ One non-resetting 7,200-second window including provisioning, transfers and rele
 
 Reproduce the worker with `PYTHONPATH=.:src python -m scripts.train_ms7 INPUTS OUTPUT --seconds N` on one T4. Stage `train.npz`, `dev.npz`, `model.safetensors`, and the two published preparation and ranker JSONs renamed `prepare.json` and `ranker.json`. Use durable output storage and enforce an independent outer deadline and shutdown. Do not publish the private checkpoints or input arrays.
 
+## Startup recovery authorization · 24 December 2026
+
+After the [first startup failure](../research/record/COG-J-108.md), the owner authorized another T4 and bounded retries for transient failures. Count the original failure toward the limit: at most three more attempts before seeking approval. Prefer reconnecting to the same assignment before sending data. Keep one non-resetting 7,200-second deadline from the new request through release across recovery attempts. No automatic consent, replay of completed work or changes to the frozen training comparison at `63eeb56`. Preserve the previous attempt separately. Integrity, numerical, rights and budget stops still apply.
+
 ## Delivery and stop decisions
 
 1. **Feasibility first.** With approval, reserve a disposable pilot of up to 100 training-source questions and 2,000 passages. Retire its subject clusters from all later splits. The pilot alone has a 30-minute, 1 GiB transfer and 2 GiB scratch ceiling. Inspect shard sizes and rights first. This pilot estimates yield and cost; it cannot guarantee enough distinct questions or represent large-index retrieval. If no usable bounded source exists, stop and propose a smaller source. Exercise fixture tools, empty/error replies, bad references, source swaps and replay. No training, reader evaluation or live search. Deliver a table of full-query vs deletion-teacher recall, changed ranks, 50 audited weak negatives, label coverage, cost and extrapolated resource needs. The teacher uses gold: its gain is an opportunity estimate, not deployable performance. Default to scorer only unless meaningful recoveries justify the extra training and the owner approves a query-policy test.
