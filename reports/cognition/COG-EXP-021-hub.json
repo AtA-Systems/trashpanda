@@ -1,0 +1,42 @@
+{
+  "model": {
+    "repo": "trashpanda-ata/ms7-wiki-core",
+    "revision": "dbb09c5ef97f1adc5bac7b244e2cacbc6a6bff5f",
+    "manifest_sha256": "c734a3e3bc8131a5a982a8cc105556359a98893eb1f8e46259d43b256fd3980a",
+    "files": 38,
+    "bytes": 1620270656,
+    "anonymous_sample": "weights/pre11.safetensors"
+  },
+  "dataset": {
+    "repo": "trashpanda-ata/ms7-wiki-data",
+    "revision": "0493195d4f74d8f8967015eacf5ecdb1e53fc5b8",
+    "manifest_sha256": "ad26d2cea6931675626002f5c8a8790406f30e6b0aaa064d6822ce2ca84e4dae",
+    "files": 11,
+    "bytes": 46250174,
+    "anonymous_sample": "dev.npz"
+  },
+  "weights": {
+    "weights/pre11.safetensors": {
+      "sha256": "8999fa3ea6245de5b8b6b9baffd811b81bb9b551f71c2f4495bc80fd0782078f",
+      "bytes": 19973100
+    },
+    "weights/scratch11.safetensors": {
+      "sha256": "8dabd7a254d297306a68626e7620350b7f35cd074fc245c6ff291f8826b90f3e",
+      "bytes": 19973108
+    },
+    "weights/scratch23.safetensors": {
+      "sha256": "a075868934bca3c45251a5e282d93097340e10a527381ffc6f8fd83b2462a424",
+      "bytes": 19973108
+    }
+  },
+  "views": {
+    "dev.npz": {
+      "sha256": "f4c1ff475e96d546b0e2be79e1071817c071c0bfa584d3602e1bf2eaa04fcb24",
+      "bytes": 2057674
+    },
+    "train.npz": {
+      "sha256": "9f09492f64e38209914059b9a6d99d9bd135135efb9f8b1628dde081f0a33d58",
+      "bytes": 40878982
+    }
+  }
+}

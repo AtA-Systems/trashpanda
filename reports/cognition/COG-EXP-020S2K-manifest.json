@@ -1,0 +1,334 @@
+{
+  "review": "Before inference a separate Codex reviewer verified all 24 unique ranges, both wordings, competing values and 12 absent facts. Adopted both recommended wording changes: material rather than multiple records (date1), explicit employer reference (quantity2). No answer changes. Excerpts use single whitespace between text blocks. Retrieved 2026-12-24.",
+  "common": {
+    "format": "s2k-v1",
+    "requests": "9d7dd0037f1c4a2810d8d94754507d5ad5c1a2149e4813250ea641b0403e73ec",
+    "runner": "a6878d846b8227b2b1c6d2162a289ea9fea13487aaf06abde56a040d50fc1492",
+    "consumer": "ae229b4468823c5243b293b8f4c81debde096569271b27d13c732849f47dc6ef",
+    "adapters": "3996768df3915c06da522399855c3d9ecb998eafec9de6bb6f38f3ba3b4f99f9",
+    "threads": 2,
+    "batch": 1,
+    "seed": 11,
+    "device": "cpu"
+  },
+  "key": "06d57f87a43cd97f6bc73d7e51f31b947559a4a7ec43067a4b416bb10dc7f065",
+  "pins": {
+    "minilm": {
+      "config.json": "688d980e03e028843d378fb3bf9919dc4b677b24e2a6ef37c97815d5c056151b",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "model.safetensors": "240478c7251d5e55be35feb47177054b960259b9328af662ea3cee87ce9755a6"
+    },
+    "densephrases": {
+      "config.json": "84b0a46434ca29bd723477195d2b1f854b0e49361ce4247f7218096f5f41cf89",
+      "vocab.txt": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02",
+      "pytorch_model.bin": "804aaf10502183c1544372b4695c0a06498e23aba775e46f93e68e4e51373fe4"
+    }
+  },
+  "limits": {
+    "minilm": 30,
+    "densephrases": 10
+  },
+  "token_counts": "MiniLM: four joint inputs. DensePhrases: passage then four questions. Includes special tokens.",
+  "sources": {
+    "name1a": {
+      "url": "https://www.nasa.gov/news-release/nasa-shares-its-spacex-crew-10-assignments-for-space-station-mission/",
+      "title": "NASA Shares its SpaceX Crew-10 Assignments for Space Station Mission",
+      "publisher": "NASA",
+      "date": "2024-08-01",
+      "basis": "NASA-authored U.S. federal government prose, public domain in the United States under 17 USC § 105; no images, captions or third-party quotations.",
+      "boundary": "NASA release 24-099; first three body paragraphs after the photo caption, whitespace collapsed to single spaces.",
+      "sha256": "ba16f5622837afef2ae2a92f0e1dbf34e665c5e4159c6e199086eab268cf7c59",
+      "words": 104,
+      "input_tokens": {
+        "minilm": [
+          153,
+          152,
+          155,
+          153
+        ],
+        "densephrases": [
+          151,
+          12,
+          9,
+          12,
+          10
+        ]
+      }
+    },
+    "name1b": {
+      "url": "https://www.nasa.gov/news-release/nasa-spacex-invite-media-to-watch-crew-11-launch-to-space-station/",
+      "title": "NASA, SpaceX Invite Media to Watch Crew-11 Launch to Space Station",
+      "publisher": "NASA",
+      "date": "2025-07-01",
+      "basis": "NASA-authored U.S. federal government prose, public domain in the United States under 17 USC § 105; no images, captions or third-party quotations.",
+      "boundary": "NASA media advisory M25-060; first two body paragraphs after the photo caption, whitespace collapsed to single spaces.",
+      "sha256": "05e8d92784167459b6b8bb51c1bf2d414ca2d8bb720c7e961b2a4e7d12133c5d",
+      "words": 111,
+      "input_tokens": {
+        "minilm": [
+          170,
+          169,
+          172,
+          174
+        ],
+        "densephrases": [
+          169,
+          12,
+          9,
+          12,
+          14
+        ]
+      }
+    },
+    "name2a": {
+      "url": "https://www.nasa.gov/news-release/nasa-shares-spacex-crew-12-assignments-for-space-station-mission/",
+      "title": "NASA Shares SpaceX Crew-12 Assignments for Space Station Mission",
+      "publisher": "NASA",
+      "date": "2025-12-19",
+      "basis": "NASA-authored U.S. federal government prose, public domain in the United States under 17 USC § 105; no images, captions or third-party quotations.",
+      "boundary": "NASA release 25-074; first two body paragraphs after the photo caption, whitespace collapsed to single spaces.",
+      "sha256": "1494ac8e791efbca5dd27268bef443d72a63991a106272fa9f1556d420dc2e63",
+      "words": 84,
+      "input_tokens": {
+        "minilm": [
+          129,
+          136,
+          131,
+          130
+        ],
+        "densephrases": [
+          124,
+          9,
+          17,
+          11,
+          10
+        ]
+      }
+    },
+    "name2b": {
+      "url": "https://www.nasa.gov/news-release/nasa-to-welcome-fourth-private-astronaut-mission-to-space-station/",
+      "title": "NASA to Welcome Fourth Private Astronaut Mission to Space Station",
+      "publisher": "NASA",
+      "date": "2025-06-25",
+      "basis": "NASA-authored U.S. federal government prose, public domain in the United States under 17 USC § 105; no images, captions or third-party quotations.",
+      "boundary": "NASA release 25-040, updated June 26, 2025; first two body paragraphs after the photo caption and editor’s note, whitespace collapsed to single spaces.",
+      "sha256": "1531ea4a03f5ef73288e153e86548067b2fe0dbeaecd1aaacdd55bb6bdf043b4",
+      "words": 108,
+      "input_tokens": {
+        "minilm": [
+          168,
+          166,
+          170,
+          172
+        ],
+        "densephrases": [
+          169,
+          9,
+          7,
+          11,
+          13
+        ]
+      }
+    },
+    "date1a": {
+      "url": "https://www.archives.gov/press/press-releases/nr26-5",
+      "title": "National Archives Museum to display George Washington’s Secret, Annotated Copy of a Draft of the U.S. Constitution",
+      "publisher": "National Archives and Records Administration",
+      "date": "2026-09-09",
+      "basis": "Public domain under 17 U.S.C. § 105: official U.S. federal agency release prose, excluding images and third-party material.",
+      "boundary": "First three body paragraphs after the subheading, from “The National Archives Museum will debut” through “President of the United States.” Whitespace collapsed to single spaces.",
+      "sha256": "50dcc73b2188149827a0a261abf2f0703041c0363e34a4b6aec64b2f362a44c3",
+      "words": 110,
+      "input_tokens": {
+        "minilm": [
+          161,
+          157,
+          162,
+          159
+        ],
+        "densephrases": [
+          150,
+          13,
+          9,
+          14,
+          12
+        ]
+      }
+    },
+    "date1b": {
+      "url": "https://www.archives.gov/press/press-releases/2024/nr24-35",
+      "title": "The National Archives Opens New Exhibit of American Revolution Records",
+      "publisher": "National Archives and Records Administration",
+      "date": "2024-07-08",
+      "basis": "Public domain under 17 U.S.C. § 105: official U.S. federal agency release prose, excluding images and third-party material.",
+      "boundary": "Body paragraphs 4–6, from “The exhibit’s first selection” through “Admission is free.” Whitespace collapsed to single spaces.",
+      "sha256": "e02a554a494eae9ffae630dce4a24edc87a7575a9b8a37d2a016d0521f6b9011",
+      "words": 134,
+      "input_tokens": {
+        "minilm": [
+          174,
+          172,
+          175,
+          171
+        ],
+        "densephrases": [
+          163,
+          13,
+          11,
+          14,
+          10
+        ]
+      }
+    },
+    "date2a": {
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "publisher": "NASA",
+      "date": "2026-12-09",
+      "basis": "Public domain under 17 U.S.C. § 105: official U.S. federal agency release prose, excluding images and third-party material.",
+      "boundary": "Contract release C26-018, first two body paragraphs after the image credit. Whitespace collapsed to single spaces.",
+      "sha256": "90f490ba855b3b3df007aefb97e49da49876efd222fe532bc9f5e59e09b17cdb",
+      "words": 122,
+      "input_tokens": {
+        "minilm": [
+          180,
+          181,
+          183,
+          180
+        ],
+        "densephrases": [
+          172,
+          13,
+          14,
+          16,
+          13
+        ]
+      }
+    },
+    "date2b": {
+      "url": "https://www.nasa.gov/news-release/nasa-awards-logistics-metrology-support-services-contract/",
+      "title": "NASA Awards Logistics, Metrology Support Services Contract",
+      "publisher": "NASA",
+      "date": "2025-01-22",
+      "basis": "Public domain under 17 U.S.C. § 105: official U.S. federal agency release prose, excluding images and third-party material.",
+      "boundary": "Contract release C25-002, first three body paragraphs after the image credit. Whitespace collapsed to single spaces.",
+      "sha256": "16ef8ebf19a3426001ddb605107b9660a11716989fb14e9228515fbfe9594011",
+      "words": 133,
+      "input_tokens": {
+        "minilm": [
+          203,
+          202,
+          206,
+          202
+        ],
+        "densephrases": [
+          196,
+          13,
+          12,
+          16,
+          12
+        ]
+      }
+    },
+    "quantity1a": {
+      "url": "https://www.nass.usda.gov/newsroom/2026/03-31-2026",
+      "title": "US farmers expect to plant less corn and more soybean acres",
+      "publisher": "U.S. Department of Agriculture, National Agricultural Statistics Service",
+      "date": "2026-03-31",
+      "basis": "Public domain in the United States under 17 U.S.C. § 105: federal agency-authored news release prose.",
+      "boundary": "Opening three text blocks from the Washington dateline through the soybean paragraph ending “expected in Wisconsin.”",
+      "sha256": "6dcf0a82ad2854f093d9cb6ddbc42384ec8663522eda323a8a3db5071b98c362",
+      "words": 149,
+      "input_tokens": {
+        "minilm": [
+          228,
+          223,
+          228,
+          230
+        ],
+        "densephrases": [
+          215,
+          19,
+          13,
+          19,
+          21
+        ]
+      }
+    },
+    "quantity1b": {
+      "url": "https://www.nass.usda.gov/newsroom/2026/06-30-2026",
+      "title": "Corn planted acreage down 3% from 2025, soybean acreage up 5% from last year",
+      "publisher": "U.S. Department of Agriculture, National Agricultural Statistics Service",
+      "date": "2026-06-30",
+      "basis": "Public domain in the United States under 17 U.S.C. § 105: federal agency-authored news release prose.",
+      "boundary": "Opening text from the Washington dateline through the survey sentence ending “actually planted.”, before the key findings list introduction.",
+      "sha256": "d869b898ded19482b07d5c3e29187c6106ce5b2cbb72ed8c4d27e5d83a3d5931",
+      "words": 82,
+      "input_tokens": {
+        "minilm": [
+          139,
+          134,
+          139,
+          132
+        ],
+        "densephrases": [
+          124,
+          19,
+          13,
+          19,
+          11
+        ]
+      }
+    },
+    "quantity2a": {
+      "url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+      "title": "Activities of U.S. Multinational Enterprises, 2024",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "date": "2026-11-20",
+      "basis": "Public domain in the United States under 17 U.S.C. § 105: federal agency-authored news release prose.",
+      "boundary": "Release body paragraphs 1–3, from “Worldwide employment” through “the United Kingdom.”",
+      "sha256": "c7ff2b776bb1e5e38a2e540400964dc2cd92e2fe9ac3948cccc3b239fb28aa7d",
+      "words": 169,
+      "input_tokens": {
+        "minilm": [
+          283,
+          282,
+          289,
+          275
+        ],
+        "densephrases": [
+          265,
+          22,
+          21,
+          28,
+          14
+        ]
+      }
+    },
+    "quantity2b": {
+      "url": "https://www.bea.gov/news/2026/activities-us-affiliates-foreign-multinational-enterprises-2024",
+      "title": "Activities of U.S. Affiliates of Foreign Multinational Enterprises, 2024",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "date": "2026-07-10",
+      "basis": "Public domain in the United States under 17 U.S.C. § 105: federal agency-authored news release prose.",
+      "boundary": "Release body paragraphs 1–3, from “Majority-owned U.S. affiliates” through “6.8 percent in 2023.”",
+      "sha256": "708f78fb3bad3d5bf3c71e2a1fb729182ac8b884a6891e9295f1375928a9fae8",
+      "words": 141,
+      "input_tokens": {
+        "minilm": [
+          240,
+          238,
+          246,
+          236
+        ],
+        "densephrases": [
+          219,
+          22,
+          20,
+          28,
+          18
+        ]
+      }
+    }
+  }
+}

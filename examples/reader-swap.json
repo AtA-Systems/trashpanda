@@ -1,0 +1,20 @@
+[
+  {
+    "source_id": "demo-a",
+    "url": "https://example.org/notices/a",
+    "passage": "Café Aurora — a local museum — opened in 1980. The museum in Paris closed in 2007. The new gallery in Rome opened in 2007.",
+    "questions": ["When did the new gallery in Rome open?", "When did Café Aurora open?"]
+  },
+  {
+    "source_id": "demo-b",
+    "url": "https://example.org/notices/b",
+    "passage": "The new gallery in Rome opened in 2019. Its first exhibition included 42 paintings.",
+    "questions": ["When did the new gallery in Rome open?", "How many paintings were in its first exhibition?"]
+  },
+  {
+    "source_id": "demo-a-copy",
+    "url": "https://example.org/notices/a-copy",
+    "passage": "Café Aurora — a local museum — opened in 1980. The museum in Paris closed in 2007. The new gallery in Rome opened in 2007.",
+    "questions": ["When did the new gallery in Rome open?", "How much did admission cost?"]
+  }
+]

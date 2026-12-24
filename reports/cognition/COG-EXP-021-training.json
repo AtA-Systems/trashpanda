@@ -1,0 +1,25 @@
+{
+  "status": "stopped_before_transfer",
+  "requested": "one T4",
+  "commit": "63eeb56017f5e6a49bb288c9d267579e6e28ccc6",
+  "start_utc": "2026-12-24T16:28:57.676Z",
+  "release_utc": "2026-12-24T16:29:04.606Z",
+  "limit_seconds": 7200,
+  "seconds": 6.930160760879517,
+  "controller": "google-colab-cli 0.8.1",
+  "drive_probe": true,
+  "stage": "SSH readiness marker not received as expected",
+  "cause": null,
+  "assignments_after": 0,
+  "displayed_balance_before": 774.6,
+  "displayed_balance_after": 774.6,
+  "transferred_input_bytes": 0,
+  "updates": {
+    "pre11": 0,
+    "scratch11": 0,
+    "scratch23": 0
+  },
+  "checkpoints": 0,
+  "validation_checks": 0,
+  "replacements": 0
+}

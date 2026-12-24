@@ -1,0 +1,91 @@
+{
+  "credit": "English Wikipedia contributors via Wikimedia Structured Wikipedia, CC BY-SA 4.0. Excerpts selected without rewriting.",
+  "revision": "693ec78d0facb1bda16ed3356728f184cf2c4c83",
+  "sha256": "e3e80668bc6f7ad8e513e3a68e9e3c67d1ee35fa2c1ba8cfe8f17ef269a43b61",
+  "sources": {
+    "3087300:1353820455:0": {
+      "title": "Newark station (Delaware)",
+      "page": 3087300,
+      "entity": "Q7016738",
+      "rev": 1353820455,
+      "date": "2026-05-12 15:30:36",
+      "url": "https://en.wikipedia.org/wiki/Newark_station_(Delaware)",
+      "section": "Abstract",
+      "ordinal": 0,
+      "length": 247,
+      "sha256": "9d4b1aeaf647c816f270ca88646b506d46d6770ab3f5bddb6ca7769e27cd84aa"
+    },
+    "250476:1353834904:0": {
+      "title": "Long Beach Airport",
+      "page": 250476,
+      "entity": "Q1431943",
+      "rev": 1353834904,
+      "date": "2026-05-12 17:24:47",
+      "url": "https://en.wikipedia.org/wiki/Long_Beach_Airport",
+      "section": "Abstract",
+      "ordinal": 0,
+      "length": 531,
+      "sha256": "3dab7aae0c81d37a1bc191852db663905972c091d9f90c7c4e6431d9d2ba10f7"
+    },
+    "264272:1353835021:0": {
+      "title": "Seattle–Tacoma International Airport",
+      "page": 264272,
+      "entity": "Q14295",
+      "rev": 1353835021,
+      "date": "2026-05-12 17:25:34",
+      "url": "https://en.wikipedia.org/wiki/Seattle%E2%80%93Tacoma_International_Airport",
+      "section": "Abstract",
+      "ordinal": 0,
+      "length": 508,
+      "sha256": "d98d55b7534891086c810e3cf95971acd079f91e59d3c769428a755cda29435e"
+    },
+    "30542920:1353837994:0": {
+      "title": "Oakland Public Library (Oakland, Maine)",
+      "page": 30542920,
+      "entity": "Q7074044",
+      "rev": 1353837994,
+      "date": "2026-05-12 17:49:01",
+      "url": "https://en.wikipedia.org/wiki/Oakland_Public_Library_(Oakland,_Maine)",
+      "section": "Abstract",
+      "ordinal": 0,
+      "length": 345,
+      "sha256": "4878efba01335371ed1d49edfc81e28872bdfb06bdf63a03a831f70d42fad7be"
+    },
+    "291384:1353851354:0": {
+      "title": "Birmingham Airport",
+      "page": 291384,
+      "entity": "Q8719",
+      "rev": 1353851354,
+      "date": "2026-05-12 19:35:21",
+      "url": "https://en.wikipedia.org/wiki/Birmingham_Airport",
+      "section": "Abstract",
+      "ordinal": 0,
+      "length": 371,
+      "sha256": "c86d458065b99685a31cfb2b94bb5d14a5d8f0bccd0ca613375424473f5cde77"
+    },
+    "97218:1353860099:0": {
+      "title": "John F. Kennedy International Airport",
+      "page": 97218,
+      "entity": "Q8685",
+      "rev": 1353860099,
+      "date": "2026-05-12 20:41:15",
+      "url": "https://en.wikipedia.org/wiki/John_F._Kennedy_International_Airport",
+      "section": "Abstract",
+      "ordinal": 0,
+      "length": 678,
+      "sha256": "9ae197fa4963b4715f67948832104b3e559e0776534281f84db94b3d753717b0"
+    },
+    "1520575:1353866975:0": {
+      "title": "Reading railway station",
+      "page": 1520575,
+      "entity": "Q801355",
+      "rev": 1353866975,
+      "date": "2026-05-12 21:29:38",
+      "url": "https://en.wikipedia.org/wiki/Reading_railway_station",
+      "section": "Abstract",
+      "ordinal": 0,
+      "length": 349,
+      "sha256": "8d029a1e0f27e9a29483b4d29a718ada60766d13ceaf3572c581fa9b1c7def01"
+    }
+  }
+}

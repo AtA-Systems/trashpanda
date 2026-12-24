@@ -104,6 +104,13 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-020S2B](record/COG-EXP-020S2B.md) | Do anchors, variable length and pointers each earn their cost? | Proposed | — |
 | [COG-EXP-020S2C](record/COG-EXP-020S2C.md) | Do the 10M readers and writers reach stable validation plateaus with adaptive rates? | Inconclusive convergence | [COG-EXP-020S2C-evidence-amendment-04](evidence/COG-EXP-020S2C-evidence-amendment-04.md)<br>[COG-EXP-020S2C-evidence](evidence/COG-EXP-020S2C-evidence.md)<br>[COG-EXP-020S2C-evidence-amendment-01](evidence/COG-EXP-020S2C-evidence-amendment-01.md)<br>[COG-EXP-020S2C-evidence-amendment-02](evidence/COG-EXP-020S2C-evidence-amendment-02.md)<br>[COG-EXP-020S2C-evidence-amendment-03](evidence/COG-EXP-020S2C-evidence-amendment-03.md) |
 | [COG-EXP-020S2D](record/COG-EXP-020S2D.md) | Can existing extractive readers answer counterfactual questions and expose roles without a question? | Complete | [COG-EXP-020S2D-evidence](evidence/COG-EXP-020S2D-evidence.md) |
+| [COG-EXP-020S2E](record/COG-EXP-020S2E.md) | Can a separate evaluator use a frozen passage without marked spans? | Complete | [COG-EXP-020S2E-evidence](evidence/COG-EXP-020S2E-evidence.md) |
+| [COG-EXP-020S2F](record/COG-EXP-020S2F.md) | Does the receiver use question identity on seen and unseen examples? | Complete | [COG-EXP-020S2F-evidence](evidence/COG-EXP-020S2F-evidence.md) |
+| [COG-EXP-020S2G](record/COG-EXP-020S2G.md) | Can a receiver identify the requested name from a frozen question? | Complete | [COG-EXP-020S2G-evidence](evidence/COG-EXP-020S2G-evidence.md) |
+| [COG-EXP-020S2H](record/COG-EXP-020S2H.md) | Do independently encoded retrieval messages preserve who did what? | Complete | [COG-EXP-020S2H-evidence](evidence/COG-EXP-020S2H-evidence.md) |
+| [COG-EXP-020S2I](record/COG-EXP-020S2I.md) | Can separately encoded phrases recover exact values and their evidence? | Complete | [COG-EXP-020S2I-evidence](evidence/COG-EXP-020S2I-evidence.md) |
+| [COG-EXP-020S2J](record/COG-EXP-020S2J.md) | Can a separate verifier reject a value assigned to the wrong person? | Complete | [COG-EXP-020S2J-evidence](evidence/COG-EXP-020S2J-evidence.md) |
+| [COG-EXP-020S2K](record/COG-EXP-020S2K.md) | Can one Trashpanda citation application use two independently pretrained readers? | Complete | [COG-EXP-020S2K-evidence](evidence/COG-EXP-020S2K-evidence.md) |
 | [COG-EXP-020S3](record/COG-EXP-020S3.md) | Can independent writers copy unseen names and reformulate answers? | Proposed | — |
 | [COG-EXP-020S4](record/COG-EXP-020S4.md) | Can a small core use frozen readers and writers across languages? | Proposed | — |
 | [COG-EXP-020S4A](record/COG-EXP-020S4A.md) | Can a newly trained language partner replace the original without adaptation? | Proposed | — |
@@ -113,3 +120,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 
 | Study | Question | Status | Evidence |
 | --- | --- | --- | --- |
+| [COG-EXP-021](record/COG-EXP-021.md) | Can a small Wikipedia specialist find useful evidence for a frozen reader? | Complete | [COG-EXP-021-evidence](evidence/COG-EXP-021-evidence.md) |

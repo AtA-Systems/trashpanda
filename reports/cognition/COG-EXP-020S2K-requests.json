@@ -1,0 +1,134 @@
+[
+  {
+    "source_id": "name1a",
+    "url": "https://www.nasa.gov/news-release/nasa-shares-its-spacex-crew-10-assignments-for-space-station-mission/",
+    "passage": "As part of NASA’s SpaceX Crew-10 mission, four crew members are preparing to launch for a long-duration stay aboard the International Space Station. NASA astronauts Commander Anne McClain and Pilot Nichole Ayers, JAXA (Japan Aerospace Exploration Agency) astronaut Mission Specialist Takuya Onishi, and Roscosmos cosmonaut Mission Specialist Kirill Peskov will join astronauts at the orbiting laboratory no earlier than February 2025. The flight is the 10th crew rotation with SpaceX to the station as part of NASA’s Commercial Crew Program. While aboard, the international crew will conduct scientific investigations and technology demonstrations to help prepare humans for future missions and benefit people on Earth.",
+    "questions": [
+      "Which JAXA astronaut is on the crew?",
+      "Who is the Crew-10 commander?",
+      "Who represents the Japan Aerospace Exploration Agency on this mission?",
+      "Where did the crew train for the mission?"
+    ]
+  },
+  {
+    "source_id": "name1b",
+    "url": "https://www.nasa.gov/news-release/nasa-spacex-invite-media-to-watch-crew-11-launch-to-space-station/",
+    "passage": "Media accreditation is open for the launch of NASA’s 11th rotational mission of a SpaceX Falcon 9 rocket and Dragon spacecraft carrying astronauts to the International Space Station for a science expedition. NASA’s SpaceX Crew-11 mission is targeted to launch in the late July/early August timeframe from Launch Complex 39A at the agency’s Kennedy Space Center in Florida. The mission includes NASA astronauts Zena Cardman, serving as commander; Mike Fincke, pilot; JAXA (Japan Aerospace Exploration Agency) astronaut Kimiya Yui, mission specialist; and Roscosmos cosmonaut Oleg Platonov, mission specialist. This is the first spaceflight for Cardman and Platonov, the fourth trip for Fincke, and the second for Yui, to the orbiting laboratory.",
+    "questions": [
+      "Which JAXA astronaut is on the crew?",
+      "Who is the Crew-11 commander?",
+      "Who represents the Japan Aerospace Exploration Agency on this mission?",
+      "How many days is the crew scheduled to spend aboard the station?"
+    ]
+  },
+  {
+    "source_id": "name2a",
+    "url": "https://www.nasa.gov/news-release/nasa-shares-spacex-crew-12-assignments-for-space-station-mission/",
+    "passage": "As part of NASA’s SpaceX Crew-12 mission, four crew members from three space agencies will launch no earlier than Sunday, Feb. 15, 2026, to the International Space Station for a long-duration science expedition. NASA astronauts Jessica Meir and Jack Hathaway will serve as spacecraft commander and pilot, respectively, and will be accompanied by ESA (European Space Agency) astronaut Sophie Adenot and Roscosmos cosmonaut Andrey Fedyaev, who will both serve as mission specialists. Crew-12 will join Expedition 74 crew members currently aboard the space station.",
+    "questions": [
+      "Who is the pilot for this mission?",
+      "Which Roscosmos cosmonaut will fly on Crew-12?",
+      "Which crew member is assigned to pilot the spacecraft?",
+      "Which launch pad will the crew depart from?"
+    ]
+  },
+  {
+    "source_id": "name2b",
+    "url": "https://www.nasa.gov/news-release/nasa-to-welcome-fourth-private-astronaut-mission-to-space-station/",
+    "passage": "As part of NASA’s efforts to expand access to space, four private astronauts are in orbit following the successful launch of the fourth all private astronaut mission to the International Space Station. A SpaceX Dragon spacecraft lifted off at 2:31 a.m. EDT Wednesday from Launch Complex 39A at NASA’s Kennedy Space Center in Florida, carrying Axiom Mission 4 crew members Peggy Whitson, former NASA astronaut and director of human spaceflight at Axiom Space as commander, ISRO (Indian Space Research Organisation) astronaut and pilot Shubhanshu Shukla, and mission specialists ESA (European Space Agency) project astronaut Sławosz Uznański-Wiśniewski of Poland and HUNOR (Hungarian to Orbit) astronaut Tibor Kapu of Hungary.",
+    "questions": [
+      "Who is the pilot for this mission?",
+      "Which astronaut is from Hungary?",
+      "Which crew member is assigned to pilot the spacecraft?",
+      "Who will greet the crew when they arrive at the station?"
+    ]
+  },
+  {
+    "source_id": "date1a",
+    "url": "https://www.archives.gov/press/press-releases/nr26-5",
+    "passage": "The National Archives Museum will debut a once-in-a-lifetime temporary exhibit–continuing the celebration of 250 years of America’s independence and the foundations of our nation. For the first time ever, the historic Rotunda at the National Archives Museum in Washington, DC, will display all seven pages of George Washington’s Annotated Copy of a Draft of the U.S. Constitution. Beginning September 14 through September 27, 2026 in celebration of Constitution Day, visitors will see firsthand a secret printing of a draft of the U.S. Constitution, revised in Washington’s original handwriting as he presided over the Constitutional Convention in 1787–two years before being unanimously elected as the first President of the United States.",
+    "questions": [
+      "Through what date will the material described first be on display?",
+      "Which holiday does the temporary display celebrate?",
+      "What is the final day visitors can see the material mentioned first?",
+      "Who curated the display of the handwritten revisions?"
+    ]
+  },
+  {
+    "source_id": "date1b",
+    "url": "https://www.archives.gov/press/press-releases/2024/nr24-35",
+    "passage": "The exhibit’s first selection of records, Roots of Rebellion, focuses on the Seven Years’ War, a conflict that connects to the American Revolution. The display features historical records such as a 1765 map of the British colonies, a 1774 political cartoon by Paul Revere, and more. This first series of records is on display through August 28, 2024. The National Archives will be sharing related documents from our holdings on our blogs and social media channels, like this new blog post about the Lee Resolution and its relationship to the documents on display in this exhibit. Road to Revolution is on display through August 6, 2026, in the West Rotunda Gallery at the National Archives Building in Washington, DC. The visitor entrance is located at Constitution Avenue at 9th Street, NW. Admission is free.",
+    "questions": [
+      "Through what date will the material described first be on display?",
+      "Who created the political cartoon in the first selection?",
+      "What is the final day visitors can see the material mentioned first?",
+      "Who drew the map of the British colonies?"
+    ]
+  },
+  {
+    "source_id": "date2a",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+    "passage": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award is a fixed-price, level-of-effort task order under the company’s existing One Acquisition Solution for Integrated Services Plus contract with the U.S. General Services Administration. The task order has a total potential value of approximately $45.8 million. The base period runs from Monday, Jan. 4, through Sept. 30, 2027. If NASA exercises all four one-year options and the final two-month option, work will continue through Nov. 29, 2031.",
+    "questions": [
+      "What is the latest possible end date for the work described?",
+      "In which state is the space center that houses the transportation office?",
+      "Through what date could the work continue if extended to the full extent described?",
+      "How many engineers will the contractor assign to the transportation office?"
+    ]
+  },
+  {
+    "source_id": "date2b",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-logistics-metrology-support-services-contract/",
+    "passage": "NASA has awarded a small business set-aside contract to Apache Innovations JV of Albuquerque, New Mexico, to provide logistics, and related support services to NASA’s Glenn Research Center in Cleveland. The Glenn Logistics and Metrology (GLAM) contract is a cost-plus-fixed-fee contract with a maximum potential value of approximately $72.3 million. The contract phase-in begins Monday, Feb. 17 and is followed by a two-year base period beginning April 1, a two-year option, a one-year option, and a potential extension of performance through Sept. 30, 2030. Under this contract, the company will provide NASA Glenn with logistics management, disposal operations, equipment management, lifecycle logistics and supply chain management, mail management, supply and materials management operations, transportation management, and other logistical services. Apache also will perform calibration services, measuring and test equipment procurement, and supply purchases.",
+    "questions": [
+      "What is the latest possible end date for the work described?",
+      "In which city is the research center receiving logistics support?",
+      "Through what date could the work continue if extended to the full extent described?",
+      "How many employees will the contractor provide for mail management?"
+    ]
+  },
+  {
+    "source_id": "quantity1a",
+    "url": "https://www.nass.usda.gov/newsroom/2026/03-31-2026",
+    "passage": "(Washington D.C.) – Producers surveyed across the United States intend to plant 95.3 million acres of corn in 2026, down 3% from last year, according to the Prospective Plantings report released today by USDA’s National Agricultural Statistics Service (NASS). Planted acreage intentions for corn are down in 37 of the 48 estimating states. Acreage decreases of 300,000 acres or more from last year are expected in Illinois, Iowa, Minnesota, Nebraska, North Dakota, South Dakota, and Wisconsin. If realized, the area of corn planted in Nevada and Washington will be the largest on record, while Connecticut, Massachusetts, Pennsylvania, and Rhode Island will be the smallest on record. Soybean growers intend to plant 84.7 million acres in 2026, up 4% from last year. Acreage increases from last year of 300,000 or more are expected in Arkansas, Iowa, Kansas, Mississippi, Nebraska, South Dakota, and Wisconsin. Record high acreage is expected in Wisconsin.",
+    "questions": [
+      "How many million acres does the report indicate for soybean planting in 2026?",
+      "In how many estimating states are corn planting intentions down?",
+      "What is the reported 2026 soybean acreage, in millions of acres?",
+      "How many acres of soybeans do growers in Iowa intend to plant in 2026?"
+    ]
+  },
+  {
+    "source_id": "quantity1b",
+    "url": "https://www.nass.usda.gov/newsroom/2026/06-30-2026",
+    "passage": "(Washington D.C.) – The U.S. Department of Agriculture's National Agricultural Statistics Service (NASS) estimated 95.3 million acres of corn planted in the U.S. for 2026, down 3% from last year, according to the Acreage report released today. Soybean area planted is estimated at 85.4 million acres, up 5% from last year. Following up on the Prospective Plantings report released in March, NASS surveyed approximately 90,300 farm operators during the first two weeks of June to gather information on what farmers actually planted.",
+    "questions": [
+      "How many million acres does the report indicate for soybean planting in 2026?",
+      "Approximately how many farm operators did NASS survey in June?",
+      "What is the reported 2026 soybean acreage, in millions of acres?",
+      "How many farm operators responded to the survey online?"
+    ]
+  },
+  {
+    "source_id": "quantity2a",
+    "url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+    "passage": "Worldwide employment by U.S. multinational enterprises increased 0.9 percent to 44.2 million workers in 2024 (preliminary) from 43.8 million workers in 2023 (revised), according to statistics released today by the U.S. Bureau of Economic Analysis on the operations and finances of U.S. parent companies and their majority-owned foreign affiliates. Employment in the United States by U.S. parents increased 0.1 percent to 29.9 million workers in 2024. U.S. parents accounted for 67.6 percent of worldwide employment by U.S. multinational enterprises (MNEs), down from 68.1 percent in 2023. Employment abroad by foreign affiliates of U.S. MNEs increased 2.7 percent to 14.3 million workers and accounted for 32.4 percent of employment by U.S. MNEs worldwide. U.S. parents accounted for 21.7 percent of total private industry employment in the United States in 2024, down from 21.9 percent in 2023. Employment by U.S. parents was largest in manufacturing, in “other industries,” led by transportation and warehousing, and in retail trade. Employment abroad by foreign affiliates was largest in India, Mexico, and the United Kingdom.",
+    "questions": [
+      "What share of total U.S. private industry employment did the businesses studied account for in 2024?",
+      "How many million workers did foreign affiliates of U.S. multinationals employ abroad in 2024?",
+      "What proportion of private-sector employment in the United States was attributable to the businesses covered by this report in 2024?",
+      "How many workers did foreign affiliates employ in India in 2024?"
+    ]
+  },
+  {
+    "source_id": "quantity2b",
+    "url": "https://www.bea.gov/news/2026/activities-us-affiliates-foreign-multinational-enterprises-2024",
+    "passage": "Majority-owned U.S. affiliates of foreign multinational enterprises employed 8.57 million workers in the United States in 2024, a 0.2 percent increase from 8.56 million workers in 2023, according to statistics on U.S. affiliate operations and finances released today by the U.S. Bureau of Economic Analysis. U.S. affiliates accounted for 6.1 percent of total private-industry employment in the United States in 2024, down from 6.2 percent in 2023. By sector, employment was largest in manufacturing and in retail trade. U.S. affiliates with ultimate beneficial owners (UBOs) in the United Kingdom, Japan, and Germany were the largest contributors to employment. Current-dollar value added of U.S. affiliates, a measure of their direct contribution to U.S. gross domestic product, increased 4.3 percent to $1.52 trillion in 2024. These affiliates accounted for 6.7 percent of total U.S. business-sector value added, down from 6.8 percent in 2023.",
+    "questions": [
+      "What share of total U.S. private industry employment did the businesses studied account for in 2024?",
+      "What was the total current-dollar value added by U.S. affiliates in 2024?",
+      "What proportion of private-sector employment in the United States was attributable to the businesses covered by this report in 2024?",
+      "How many workers did U.S. affiliates employ in retail trade in 2024?"
+    ]
+  }
+]

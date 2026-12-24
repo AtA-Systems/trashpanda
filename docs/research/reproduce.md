@@ -2,6 +2,32 @@
 
 The checks below validate stored artifacts and repository wiring. They read the evidence that is already here; they do not rerun training or inference. No paid compute is needed.
 
+## MS7 public artifacts
+
+- [Model release at dbb09c5](https://huggingface.co/trashpanda-ata/ms7-wiki-core/tree/dbb09c5ef97f1adc5bac7b244e2cacbc6a6bff5f) — three selected SafeTensors exports, all 26 SDK validation states, scalar best/latest, calibrated thresholds and the tokenizer.
+- [Dataset release at 0493195](https://huggingface.co/datasets/trashpanda-ata/ms7-wiki-data/tree/0493195d4f74d8f8967015eacf5ecdb1e53fc5b8) — exact training and development arrays, article attribution tables, 96 questions and 398 paragraphs. Six earlier versions are replacements, not extra hits in the main index.
+
+No account or paid runtime is needed. Start with the [CPU notebooks](../../examples/README.md) or use the [release pins](../../reports/cognition/COG-EXP-021-hub.json) from the repository root. This example uses Python 3.11+ with `huggingface_hub` installed. It downloads the selected pretrained arm and the smaller development split, not the whole archive.
+
+```python
+from pathlib import Path
+import hashlib, json
+from huggingface_hub import hf_hub_download
+
+pins = json.loads(Path("reports/cognition/COG-EXP-021-hub.json").read_text())
+for kind, group, name in (("model", "weights", "weights/pre11.safetensors"),
+                          ("dataset", "views", "dev.npz")):
+    release = pins[kind]
+    path = Path(hf_hub_download(release["repo"], name, repo_type=kind,
+                                revision=release["revision"], token=False))
+    with path.open("rb") as stream:
+        if hashlib.file_digest(stream, "sha256").hexdigest() != pins[group][name]["sha256"]:
+            raise ValueError(name)
+    print(path)
+```
+
+To check the results without downloading weights, run `PYTHONPATH=.:src python -m scripts.verify_ms7_eval` with NumPy installed. See the [study report](../../reports/cognition/COG-EXP-021-report.md) for replay requirements. The original Natural Questions views and Wikipedia assessment have different attribution and share-alike terms; see the [dataset card](https://huggingface.co/datasets/trashpanda-ata/ms7-wiki-data). For earlier work, the [checkpoint archive](https://huggingface.co/trashpanda-ata/experiment-checkpoints) and [dataset archive](https://huggingface.co/datasets/trashpanda-ata/experiment-datasets) are public too.
+
 ## Before requesting another GPU benchmark
 
 Reuse a recorded calibration when the device, software, precision, architecture, attention and packing, batch shape and optimizer match. Check the measured unit: source bytes, examples and optimizer updates are not interchangeable.

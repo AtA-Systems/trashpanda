@@ -2,6 +2,31 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-112](record/COG-J-112.md) | Close MS7 and release the Wikipedia cores and data |
+| [COG-J-111](record/COG-J-111.md) | Prefer lexical search for this offline assistant |
+| [COG-J-110](record/COG-J-110.md) | Freeze the offline Wikipedia comparison |
+| [COG-J-109](record/COG-J-109.md) | Retain all three Wikipedia cores for comparison |
+| [COG-J-108](record/COG-J-108.md) | Stop before transfer after failed worker handshake |
+| [COG-J-107](record/COG-J-107.md) | Separate trusted development examples from weak training labels |
+| [COG-J-106](record/COG-J-106.md) | Proceed to offline Wikipedia data preparation |
+| [COG-J-105](record/COG-J-105.md) | Size concurrency by completed updates, not GPU activity |
+| [COG-J-104](record/COG-J-104.md) | Give the Wikipedia core enough text and examples to learn from |
+| [COG-J-103](record/COG-J-103.md) | Specialize the core, not the tool interface |
+| [COG-J-102](record/COG-J-102.md) | Close MS6 on interchangeable English readers |
+| [COG-J-101](record/COG-J-101.md) | Choose the reader for the application |
+| [COG-J-100](record/COG-J-100.md) | Test whole-reader composition separately from accuracy |
+| [COG-J-099](record/COG-J-099.md) | Reject the verifier, not the possibility of role information |
+| [COG-J-098](record/COG-J-098.md) | Test support before ranking or scaling |
+| [COG-J-097](record/COG-J-097.md) | Retain an English phrase extraction reference, not a verifier |
+| [COG-J-096](record/COG-J-096.md) | Test span retrieval separately from sentence ranking |
+| [COG-J-095](record/COG-J-095.md) | Keep evidence ranking separate from answer extraction |
+| [COG-J-094](record/COG-J-094.md) | Match the pretrained objective to independent encoding |
+| [COG-J-093](record/COG-J-093.md) | Do not equate low single-question accuracy with missing identity |
+| [COG-J-092](record/COG-J-092.md) | Separate name recognition from retrieving a value |
+| [COG-J-091](record/COG-J-091.md) | Separate wording sensitivity from value binding |
+| [COG-J-090](record/COG-J-090.md) | Diagnose question sensitivity before changing capacity |
+| [COG-J-089](record/COG-J-089.md) | Do not advance to learned compression |
+| [COG-J-088](record/COG-J-088.md) | Test unmarked states before compression |
 | [COG-J-087](record/COG-J-087.md) | Separate frozen features from native answer extraction |
 | [COG-J-086](record/COG-J-086.md) | Compare existing extractive readers |
 | [COG-J-085](record/COG-J-085.md) | Stop repeated 10M acquisition |

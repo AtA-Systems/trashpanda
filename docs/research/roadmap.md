@@ -4,7 +4,7 @@ Can a modular architecture preserve useful quality while lowering or controlling
 
 These are provisional experiment records; no reviewed or published findings are reported here.
 
-**Current stage · [MS6 · real-world language acquisition](milestones/ms06.md)** · 24 December 2026. The [10M continuation stopped early](record/COG-J-085.md). The [pretrained reader screen](record/COG-EXP-020S2D.md) identified candidates for English and Spanish; grounded qualification is still pending. [Decision 068](record/COG-J-068.md) closes MS5 with bounded evidence for core interchange, not a four-core pass.
+**[MS7 closed](record/COG-J-112.md) · 24 December 2026.** The English Wikipedia application demonstrated evidence retrieval on a fixed snapshot. [Public models and data](reproduce.md#ms7-public-artifacts) and [two tutorials](../../examples/README.md) are available. No next milestone is scheduled.
 
 ## Milestones
 
@@ -15,12 +15,12 @@ These are provisional experiment records; no reviewed or published findings are 
 | [MS3 · Independent scaling](milestones/ms03.md) | Can components be scaled and assembled without joint retraining? | Bridge assembled within its selected task scope; this is composition evidence, not a reliability guarantee. |
 | [MS4 · Bounded reading](milestones/ms04.md) | Can separately trained language components support a bounded reading interface and switch answer language? | A restricted synthetic reading reference passed; ordinary reading remains untested. |
 | [MS5 · Core interchange](milestones/ms05.md) | Can replacing the core change the operation behind fixed language components? | Closed. Reading/two-hop interchange qualified. The tool handoff passed on retired keys. Conversation stopped at the language interface. |
-| [MS6 · Real-world language acquisition](milestones/ms06.md) | Can independently trained language components carry unfamiliar questions, prose and answers? | Acquisition and reader screening tested. Next question: can a frozen interface preserve evidence and support abstention on real passages without search? |
-| [MS7 · Wikipedia retrieval](milestones/ms07.md) | Can a small core find the evidence it needs through Wikipedia? | Planned. Reuse frozen MS6 partners for search, grounded answers and verifiable citations. |
+| [MS6 · Real-world language acquisition](milestones/ms06.md) | Can independently trained language components carry unfamiliar questions, prose and answers? | Closed for English whole-reader interchange on supplied prose. [S2K](record/COG-EXP-020S2K.md) documents differing capabilities and costs. |
+| [MS7 · Wikipedia retrieval](milestones/ms07.md) | Can a small core find the evidence it needs through Wikipedia? | [Closed on the offline demonstration](record/COG-J-112.md). Live retrieval remains untested. |
 
 ## What comes next
 
-The open [MS6](milestones/ms06.md) question is whether a reader can preserve the relevant distinctions without being told in advance which spans matter. [MS5’s conversation screen](record/COG-EXP-019F0.md) showed why the distinction matters: two requests needing different answers can become identical before a core sees them. Supply evidence first; [MS7](milestones/ms07.md) adds the problem of finding it.
+[MS6](milestones/ms06.md) supplied a passage. [MS7](milestones/ms07.md) added retrieval and passage selection. Its routing failures are open research questions, not a commitment to another milestone.
 
 The [MS5 handoff](ms5.md#start-the-next-session-here) preserves the locked components, failed checks and spent panels. The transition does not authorize data acquisition, training, allocation or unsealing.
 
