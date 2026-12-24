@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-108](record/COG-J-108.md) | Stop before transfer after failed worker handshake |
 | [COG-J-107](record/COG-J-107.md) | Separate trusted development examples from weak training labels |
 | [COG-J-106](record/COG-J-106.md) | Proceed to offline Wikipedia data preparation |
 | [COG-J-105](record/COG-J-105.md) | Size concurrency by completed updates, not GPU activity |

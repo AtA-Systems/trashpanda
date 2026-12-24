@@ -1,4 +1,8 @@
-# MS7 · How many scratch cores can share one T4?
+# MS7 · Wikipedia core preparation and training attempt
+
+**Data ready; training deferred.** The single T4 session ended before transfer. [See the attempt record](#training-stopped-before-input-transfer).
+
+## How many scratch cores can share one T4?
 
 Owner: [COG-EXP-021](../../docs/research/record/COG-EXP-021.md)
 
@@ -82,6 +86,12 @@ Median aggregate rate in optimizer updates/s across three windows of at least fi
 100 distinct questions and titles from 172 source rows (36 non-paragraph, 14 multiple, 13 alignment/length, 9 other prose/length exclusions). 2,000 passages. Full question retrieved the annotated paragraph first on 72 questions and within five on 87. The training-only oracle improved 17 ranks (85 first, 91 within five). Rank 21 denotes outside the first 20. These are paragraph ranks, not answer scores. Independent text audit of 50 proposed negatives found 49 unsupported, one ambiguous (#16, a different installment) and no clear positives. Retire the entire pilot. The small index likely understates hard-negative noise. At this initial yield roughly 62k of 107k rows could qualify before split and duplicate losses; actual feasibility must be measured. All nine train shards total 2,358,677,671 bytes.
 
 Fixture tests cover local, empty, transport failure, invalid reference, decline, changed source and restoration. For reproduction place pinned shard zero at `0.parquet` in a fresh directory and run `python scripts/ms7_data.py DIRECTORY` with PyArrow 26.0.1 and SQLite 3.45.1. Audit judgements are separate from the rank computation. Retain attribution and CC BY-SA 3.0 terms for Natural Questions and Wikipedia contributors; raw text and audit files remain private.
+
+## Training stopped before input transfer
+
+[Attempt record](COG-EXP-021-training.json) · 24 December 2026 · freeze `63eeb56`. The Drive probe passed. The controller requested one T4, then rejected the first SSH read because it did not match the worker readiness marker. The first read was not preserved and stderr was empty. EOF and unexpected output cannot be distinguished. The same bootstrap emitted the expected marker locally; this does not establish remote readiness. No input payload was sent.
+
+Release took place 6.93 seconds after the allocation clock started. Colab reported zero assignments and 774.60 compute units before and after at displayed precision. No retry. Pretrained 11, scratch 11 and scratch 23 each ran **zero updates**. No validation, model comparison, checkpoint, real-data throughput measurement or reader assessment exists. The synthetic calibration above is not evidence of fitting performance.
 
 ## Offline preparation
 

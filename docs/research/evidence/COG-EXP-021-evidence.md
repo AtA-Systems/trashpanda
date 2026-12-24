@@ -7,3 +7,5 @@ Owner: [COG-EXP-021](../record/COG-EXP-021.md)
 [Data pilot](../../../reports/cognition/COG-EXP-021-pilot.json) · [Source pins](../../../reports/cognition/COG-EXP-021-inputs.json) · [Decision](../record/COG-J-106.md). Neither calibration nor pilot measures the final assistant.
 
 [Data preparation and review](../../../reports/cognition/COG-EXP-021-prepare.json) · [Ranker pins](../../../reports/cognition/COG-EXP-021-ranker.json) · [Split decision](../record/COG-J-107.md).
+
+[Stopped training attempt](../../../reports/cognition/COG-EXP-021-training.json) · [Decision 108](../record/COG-J-108.md). No worker receipt, training data transfer or fitted checkpoint. Release and zero active assignments confirmed.
