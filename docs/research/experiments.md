@@ -107,6 +107,7 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-020S2E](record/COG-EXP-020S2E.md) | Can a separate evaluator use a frozen passage without marked spans? | Complete | [COG-EXP-020S2E-evidence](evidence/COG-EXP-020S2E-evidence.md) |
 | [COG-EXP-020S2F](record/COG-EXP-020S2F.md) | Does the receiver use question identity on seen and unseen examples? | Complete | [COG-EXP-020S2F-evidence](evidence/COG-EXP-020S2F-evidence.md) |
 | [COG-EXP-020S2G](record/COG-EXP-020S2G.md) | Can a receiver identify the requested name from a frozen question? | Complete | [COG-EXP-020S2G-evidence](evidence/COG-EXP-020S2G-evidence.md) |
+| [COG-EXP-020S2H](record/COG-EXP-020S2H.md) | Do independently encoded retrieval messages preserve who did what? | Planned | — |
 | [COG-EXP-020S3](record/COG-EXP-020S3.md) | Can independent writers copy unseen names and reformulate answers? | Proposed | — |
 | [COG-EXP-020S4](record/COG-EXP-020S4.md) | Can a small core use frozen readers and writers across languages? | Proposed | — |
 | [COG-EXP-020S4A](record/COG-EXP-020S4A.md) | Can a newly trained language partner replace the original without adaptation? | Proposed | — |

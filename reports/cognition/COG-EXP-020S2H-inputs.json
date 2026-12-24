@@ -1,0 +1,40 @@
+{
+  "e5": {
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "files": {
+      "config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+      "model.safetensors": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+      "special_tokens_map.json": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+      "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "tokenizer_config.json": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+    }
+  },
+  "col": {
+    "model": "VAGOsolutions/SauerkrautLM-Multi-ColBERT-33m",
+    "revision": "013759e3bc6ec5688b58f84e98a59e5a2cde4171",
+    "files": {
+      "1_Dense/config.json": "b2055deca50dc993a1696c6de61b50d4f5ca142f19f11512c300babc1f6408d7",
+      "1_Dense/model.safetensors": "2f7099bc3cd07dea9d8ddc87820d38cc70aee52f2b76185ac8fd64d5d22c7167",
+      "added_tokens.json": "2fa99e2bcccc475aed42909dabf235cba75a33db28177d418e82dd3a91791e16",
+      "config.json": "d3753f09526cd30d6738f98d165e4d9a3b1061f276f7319eaef4052f854e6ead",
+      "config_sentence_transformers.json": "2bafc3357338a230f6d513fdc2b04fd2c2e32dc4fd2a092c0077334d775cd43f",
+      "model.safetensors": "13b4a955fce6dc3285322e5c89cfbdd32e17f0b92b910b4715091513b07fb501",
+      "special_tokens_map.json": "24a5836fac8529f31633296829bc20655b0ce5fa11cf1c95c16772a75284a673",
+      "tokenizer.json": "e938539daef3378bda520d7323b6cc802ec9f6d55527cfcc2db0c0fa80e0b1e2",
+      "tokenizer_config.json": "3ad152ca8895ba65c4372c18468b1b1da0b06ad38c867bfb2ed988fa3dbd319e"
+    }
+  },
+  "mde": {
+    "repo": "timpal0l/mdeberta-v3-base-squad2",
+    "rev": "08d6e89c7a6557f967db2e1021f7f640483400ed",
+    "files": {
+      "added_tokens.json": "fb697283833d25e2c711f1bc37730ecd8b20f4bd5f015db1d84aefe0adc9155a",
+      "special_tokens_map.json": "311de3f4eed9d76a43bf0d71f10e62e086ca65ccce9f15d5da0d2098bf519ecc",
+      "tokenizer_config.json": "2bd085c40afa18e83c287df793b3a294ab3e6d5b27521aaed86b86658989aa5c",
+      "config.json": "37a58cdb26f26ee9ec2ecd037159669c0aec28a015395c91f99736d5498174ee",
+      "tokenizer.json": "c6b52ff7043b8e7c0712d94ffa3c8a9c9522538157a11f5b59dd9051105497b7",
+      "model.safetensors": "16675f4d0b1dcaa8ae44b9d8cd395c7c539de1d5ae06a7242389b195502ef3c2"
+    }
+  }
+}

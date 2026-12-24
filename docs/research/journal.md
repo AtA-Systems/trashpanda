@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-094](record/COG-J-094.md) | Match the pretrained objective to independent encoding |
 | [COG-J-093](record/COG-J-093.md) | Do not equate low single-question accuracy with missing identity |
 | [COG-J-092](record/COG-J-092.md) | Separate name recognition from retrieving a value |
 | [COG-J-091](record/COG-J-091.md) | Separate wording sensitivity from value binding |
