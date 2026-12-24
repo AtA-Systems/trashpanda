@@ -1,0 +1,15 @@
+{
+  "SpanBERT/spanbert-base-cased": {
+    "rev": "b436fe68816aa04256692ce7e27711bf6be15513",
+    "files": {
+      "vocab.txt": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02"
+    }
+  },
+  "princeton-nlp/densephrases-multi": {
+    "rev": "e842d544599752023df27be816b5f4e6e8d1263e",
+    "files": {
+      "config.json": "84b0a46434ca29bd723477195d2b1f854b0e49361ce4247f7218096f5f41cf89",
+      "pytorch_model.bin": "804aaf10502183c1544372b4695c0a06498e23aba775e46f93e68e4e51373fe4"
+    }
+  }
+}

@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-096](record/COG-J-096.md) | Test span retrieval separately from sentence ranking |
 | [COG-J-095](record/COG-J-095.md) | Keep evidence ranking separate from answer extraction |
 | [COG-J-094](record/COG-J-094.md) | Match the pretrained objective to independent encoding |
 | [COG-J-093](record/COG-J-093.md) | Do not equate low single-question accuracy with missing identity |
