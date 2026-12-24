@@ -2,6 +2,20 @@
 
 Owner: [COG-EXP-020S2C](../../docs/research/record/COG-EXP-020S2C.md)
 
+## Intermediate English reader
+
+**No clear semantic gain over initialization on the constructed diagnostic.** At step 8485 the selected English reader (seed 23) got 32 of 108 families entirely correct, versus 19 at step 610 and 33 before training. Negation accounts for 30 of the 32. The untrained reader already performed well on negation, so the rebound need not reflect learned meaning.
+
+Each cell gives correct items out of 108, original-plus-reversal pairs out of 36, and complete families including the rewording out of 36. Each checkpoint used a separately fitted linear readout on frozen features.
+
+| Task | Untrained | Step 610 | Step 8485 |
+| --- | --- | --- | --- |
+| Who acted | 53 / 1 / 0 | 52 / 0 / 0 | 51 / 2 / 1 |
+| Negation | 103 / 33 / 32 | 85 / 23 / 19 | 102 / 34 / 30 |
+| Pronoun reference | 55 / 1 / 1 | 52 / 2 / 0 | 51 / 1 / 1 |
+
+Agent and reference item scores did not beat spelling or position controls. The result concerns what this readout recovered from one intermediate checkpoint, not whether all semantic information is absent. [Selection, controls and replay](../../docs/research/evidence/COG-EXP-020S2C-evidence-amendment-02.md)
+
 ## First window
 
 **24 December 2026. All 12 trajectories unfinished.** The original clock included downtime. Two T4 assignments consumed 1,184.99 and 18,223.30 seconds including release. The second used the same Tesla T4 hardware class, PyTorch 2.14.1+cu130 and CUDA 13.0. Release occurred after 21,132.17 elapsed seconds, within the 21,600-second allowance. The controller retained 46,875 updates beyond the twelve starts. The final drain discarded 480 additional updates across the twelve incomplete check intervals. No model triggered a rate reduction; all remained at 0.0003.

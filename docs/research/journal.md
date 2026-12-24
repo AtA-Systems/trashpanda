@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-083](record/COG-J-083.md) | Check one intermediate English reader |
 | [COG-J-082](record/COG-J-082.md) | Continue the twelve unfinished trajectories |
 | [COG-J-081](record/COG-J-081.md) | Allow additional time only for unfinished 10M models |
 | [COG-J-080](record/COG-J-080.md) | Recover S2C after a checkpoint replication failure |
