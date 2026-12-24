@@ -6,7 +6,7 @@ collection, not a systematic review or a claim of novelty. Import
 [bibliography.bib](bibliography.bib) for full titles, authors and source URLs.
 Preprint years refer to first posting. Cite software separately from a paper.
 
-[What might Trashpanda contribute?](positioning.md) · [Short MS6 brief](positioning.md#ms6-priorities)
+[What might Trashpanda contribute?](positioning.md) · [Short MS6 brief](positioning.md#ms6-priorities) · [How small can a language component be?](ms6-language-components.md)
 
 ## Index
 
@@ -35,6 +35,24 @@ Preprint years refer to first posting. Cite software separately from a paper.
 | `dong2019nlm` | [Neural Logic Machines](modular-reasoning.md#neural-logic-machines) | Review list | Full text |
 | `andreas2015nmn` | [Neural Module Networks](modular-reasoning.md#neural-module-networks) | Review list | Full text |
 | `tao2026latentcommbench` | [LatentCommBench](latent-communication.md#latentcommbench) | Review list | Full text |
+| `conneau2019xlmr` | [XLM-R](ms6-language-components.md#the-hypothesis-and-the-evidence) | 2026-12-24 MS6 review | Full text (selected sections) |
+| `xue2021byt5` | [ByT5 and mT5](ms6-language-components.md#the-hypothesis-and-the-evidence) | 2026-12-24 MS6 review | Full text (selected sections) |
+| `smollm2card` | [SmolLM2 model card](ms6-language-components.md#the-hypothesis-and-the-evidence) | 2026-12-24 MS6 review | Full text (selected sections) |
+| `yang2025qwen3` | [Qwen3](ms6-language-components.md#the-hypothesis-and-the-evidence) | 2026-12-24 MS6 review | Full text (selected sections) |
+| `gemma3card` | [Gemma 3 model card](ms6-language-components.md#the-hypothesis-and-the-evidence) | 2026-12-24 MS6 review | Full text (selected sections) |
+| `llama32card` | [Llama 3.2 model card](ms6-language-components.md#the-hypothesis-and-the-evidence) | 2026-12-24 MS6 review | Full text (selected sections) |
+| `zhang2020billions` | [MiniBERTa learning curves](ms6-language-components.md#bytes-are-not-words-or-parameters) | 2026-12-24 MS6 review | Full text (selected sections) |
+| `warstadt2023babylm` | [BabyLM budgets](ms6-language-components.md#bytes-are-not-words-or-parameters) | 2026-12-24 MS6 review | Full text (selected sections) |
+| `muennighoff2023constrained` | [Repeated exposure](ms6-language-components.md#bytes-are-not-words-or-parameters) | 2026-12-24 MS6 review | Full text (selected sections) |
+| `hoffmann2022compute` | [Compute-optimal scaling](ms6-language-components.md#bytes-are-not-words-or-parameters) | 2026-12-24 MS6 review | Abstract |
+| `eldan2023tinystories` | [TinyStories](ms6-language-components.md#bytes-are-not-words-or-parameters) | 2026-12-24 MS6 review | Abstract |
+| `byt5smallconfig` | [ByT5-small configuration](ms6-language-components.md#what-to-reuse-and-what-to-train) | 2026-12-24 MS6 review | Code review (config) |
+| `qwen25smallconfig` | [Qwen2.5-0.5B-Instruct configuration](ms6-language-components.md#what-to-reuse-and-what-to-train) | 2026-12-24 MS6 review | Code review (config) |
+| `li2023blip2` | [BLIP-2](ms6-language-components.md#what-to-reuse-and-what-to-train) | 2026-12-24 MS6 review | Abstract |
+| `hu2021lora` | [LoRA](ms6-language-components.md#what-to-reuse-and-what-to-train) | 2026-12-24 MS6 review | Abstract |
+| `bertbasecard` | [English BERT base](ms6-language-components.md#what-to-reuse-and-what-to-train) | 2026-12-24 MS6 review | Full text (model card sections) |
+| `betocard` | [Spanish BETO](ms6-language-components.md#what-to-reuse-and-what-to-train) | 2026-12-24 MS6 review | Full text (model card sections) |
+| `xlmrbaseconfig` | [XLM-R Base configuration](ms6-language-components.md#what-to-reuse-and-what-to-train) | 2026-12-24 MS6 review | Code review (config) |
 
 **Review list, 2026-12-22.** Retrospective comparisons, not evidence of earlier
 influence. The ten papers previously marked abstract were revisited in full
