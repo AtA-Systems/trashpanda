@@ -120,3 +120,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 
 | Study | Question | Status | Evidence |
 | --- | --- | --- | --- |
+| [COG-EXP-021](record/COG-EXP-021.md) | Can a small Wikipedia specialist find useful evidence for a frozen reader? | Proposed | — |

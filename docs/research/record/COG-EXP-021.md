@@ -1,0 +1,11 @@
+# Can a small Wikipedia specialist find useful evidence for a frozen reader?
+
+**COG-EXP-021 · MS7 · Proposed**
+
+[COG-RQ-026](Cognition-Questions.md) · [MS7](../milestones/ms07.md) · [Design decision](COG-J-103.md)
+
+Protocol: [A small core for Wikipedia questions](../../experiments/COG-EXP-021-protocol.md)
+
+Train only the decisions needed for one English tool. Compare with searching the whole question and reading the first result: the index and frozen reader may already do most of the work. Separate controlled snapshot retrieval from live service behavior.
+
+Evidence: none yet. No acquisition, implementation, training, evaluation or live search authorized by this proposal.
