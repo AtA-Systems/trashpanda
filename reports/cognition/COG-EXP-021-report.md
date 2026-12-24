@@ -1,6 +1,30 @@
-# MS7 · Wikipedia core preparation and training attempt
+# MS7 · Training a Wikipedia evidence selector
 
-**Data ready; training deferred.** The single T4 session ended before transfer. [See the attempt record](#training-stopped-before-input-transfer).
+**The pretrained core made 424 of 512 development decisions correctly.** The two random starts made 397 and 388. Both random starts called search more often when needed, but also called it more often when the local paragraph already sufficed. These are development decisions on constructed inputs, not answers to fresh questions.
+
+[Run receipt and all validation checks](COG-EXP-021-retry.json) · [Protocol](../../docs/experiments/COG-EXP-021-protocol.md#offline-fit-lock--24-december-2026) · [Decision](../../docs/research/record/COG-J-109.md)
+
+## Selected checkpoints
+
+Each of the same 128 reviewed questions supplied four views. Read means accepting useful local evidence, search means rejecting a misleading local paragraph, select means choosing the correct paragraph from five, and decline means refusing all five. Each action column is out of 128. All four is a descriptive count of questions with no errors across views, not a sequential tool run.
+
+| Start | Best / last step | Read | Search | Select | Decline | All four | Best accuracy | Last accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pretrained 11 | 6,250 / 11,250 | 125 | 88 | 113 | 98 | 72 | 82.8% | 80.5% |
+| Random 11 | 6,250 / 11,250 | 111 | 94 | 104 | 88 | 67 | 77.5% | 73.4% |
+| Random 23 | 5,000 / 10,000 | 105 | 95 | 90 | 98 | 51 | 75.8% | 75.6% |
+
+On the 1,800 other, unreviewed development questions, agreement with weak labels at the selected checkpoints was 79.2%, 71.9% and 74.3% respectively (7,200 decisions per arm). The two scratch runs changed order. Those labels can miss alternate answers; do not combine them with the reviewed set. Selection itself favors high development scores. The pretrained backbone used a different learning rate, and only one pretrained run was tested. This comparison cannot isolate the effect of pretraining or establish general superiority.
+
+The pretrained model missed 40 needed searches and declined incorrectly or picked an unsupported passage on some lists. Its 113/128 selection count assumes a supporting passage is present. Natural lexical search found the annotated support in the first five on just 1,520/2,000 development questions before construction. No end-to-end accuracy follows from multiplying these numbers. Neither a frozen reader, a live request nor the independent assessment was run.
+
+## Costs and verification
+
+After the [first startup failure](#training-stopped-before-input-transfer), the separately authorized replacement connected on its first try after a 12-second startup delay. The cause of the initial failure remains unknown. Code and model unchanged from `63eeb56`, recovery authorization `047f899`. On 24 December 2026 one Tesla T4 ran all three 4,991,873-parameter arms concurrently, 32,500 optimizer updates total (2,080,000 view presentations, including masked losses). Each stopped after four checks without improvement. The two seed-11 arms processed 199,140,714 non-padding pair tokens each, seed 23 processed 176,980,564. The selected checkpoints are not the final weights.
+
+The replacement used 1,378.29 seconds through release out of 7,200 allowed. Colab displayed 774.60 → 774.18 compute units; the difference is not an invoice. Zero active assignments confirmed. Python 3.13.18, PyTorch 2.14.1+cu130, CUDA 13.0. Peak PyTorch allocated/reserved memory was 1.05/3.32 GB across the arms, not whole-device usage. The 48-step timed window after restore took 5.47 seconds for three arms. Validation plus save and restore at step 16 took 3.54 seconds.
+
+The controller saved 1,619,516,681 bytes of SDK checkpoints off the VM (one probe plus 26 validation states). File header to durable acknowledgement totaled 62.30 seconds. The worker reloaded the probe and the controller checked its optimizer state independently. All 26 validation checkpoints passed digest, state and parameter checks. Predictions were recounted and targets checked against the prepared arrays, without rerunning inference. Run `PYTHONPATH=.:src python -m scripts.verify_ms7 OUTPUT` on private receipts to replay selection and check best/latest states. The public receipt omits individual predictions and weights. No guarantee of bitwise CUDA replay.
 
 ## How many scratch cores can share one T4?
 
@@ -91,7 +115,7 @@ Fixture tests cover local, empty, transport failure, invalid reference, decline,
 
 [Attempt record](COG-EXP-021-training.json) · 24 December 2026 · freeze `63eeb56`. The Drive probe passed. The controller requested one T4, then rejected the first SSH read because it did not match the worker readiness marker. The first read was not preserved and stderr was empty. EOF and unexpected output cannot be distinguished. The same bootstrap emitted the expected marker locally; this does not establish remote readiness. No input payload was sent.
 
-Release took place 6.93 seconds after the allocation clock started. Colab reported zero assignments and 774.60 compute units before and after at displayed precision. No retry. Pretrained 11, scratch 11 and scratch 23 each ran **zero updates**. No validation, model comparison, checkpoint, real-data throughput measurement or reader assessment exists. The synthetic calibration above is not evidence of fitting performance.
+Release took place 6.93 seconds after the allocation clock started. Colab reported zero assignments and 774.60 compute units before and after at displayed precision. No retry in that window. Pretrained 11, scratch 11 and scratch 23 each ran **zero updates** in the first attempt. The synthetic calibration above is not evidence of fitting performance.
 
 ## Offline preparation
 
