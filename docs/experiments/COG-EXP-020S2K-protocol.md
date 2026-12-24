@@ -2,7 +2,9 @@
 
 Owner: [COG-EXP-020S2K](../research/record/COG-EXP-020S2K.md)
 
-**Proposed · 24 December 2026.** [Scope and rationale](../research/record/COG-J-100.md). The application is implemented. Its development fixtures are not study inputs or results. The held-out panel, freeze and scored execution remain separate.
+**Frozen · 24 December 2026.** [Scope and rationale](../research/record/COG-J-100.md). The application’s development fixtures are not study inputs or results.
+
+[Ordered requests](../../reports/cognition/COG-EXP-020S2K-requests.json) · [Separate key](../../reports/cognition/COG-EXP-020S2K-key.json) · [Source provenance, tokenizer lengths and pins](../../reports/cognition/COG-EXP-020S2K-manifest.json). Use the [shared runner](../../scripts/ms6_s2k.py), seed 11, CPU, `HF_HUB_OFFLINE=1`, MiniLM followed by DensePhrases in separate processes. Record revision, Hub offline flag and RSS units. Warn at configuration time when the reader cannot decline. For each pair record both shared answers, and for each document both direct answers. Report errors by the kind of the shared target; second questions may ask for a different kind.
 
 ## Question and use case
 
@@ -51,6 +53,6 @@ Store zero-based, end-exclusive code-point ranges in the unmodified excerpt. Exc
 
 ## Cost, stop and scope
 
-Proposed run: local CPU only, two Torch threads, offline pinned weights, one model resident at a time, batch one, deterministic evaluation, no sampling. Use the same request order grouped by document and the same hardware. Run each reader once, record cold load, first and subsequent question times, peak process memory, weight bytes and cache bytes, including any DensePhrases passage reuse. Any caching is private to the adapter. Retain at most one passage keyed by exact text and replace it on a text change. Test an A → B → A sequence on fixtures for stale citations; the consumer has no cache lifecycle responsibilities. These are descriptive costs, not a speed benchmark. Allow 30 minutes total wall time from first load through release, including interruptions. Stop on safety, digest, budget or resource failure. Preserve completed rows and the reason for any stop. Never silently retry, retune or replace a reader after seeing the answers.
+Authorized run: local CPU only, two Torch threads, offline pinned weights, one model resident at a time, batch one, deterministic evaluation, no sampling. Use the same request order grouped by document and the same hardware. Run each reader once, record cold load, first and subsequent question times, peak process memory, weight bytes and cache bytes, including any DensePhrases passage reuse. Any caching is private to the adapter. Retain at most one passage keyed by exact text and replace it on a text change. Test an A → B → A sequence on fixtures for stale citations; the consumer has no cache lifecycle responsibilities. These are descriptive costs, not a speed benchmark. Allow 30 minutes total wall time from first load through release, including interruptions. Stop on safety, digest, budget or resource failure. Preserve completed rows and the reason for any stop. Never silently retry, retune or replace a reader after seeing the answers.
 
 Retain a reproducible request manifest, answer key, per-request responses, component and consumer identities, replay checks and two use-case summaries. Publish only material permitted for redistribution. Record hardware, versions, elapsed time, exclusions and deviations. This experiment addresses whole-reader composition in English. It neither revises [MS6](../research/milestones/ms06.md) nor claims its bilingual routes, independent latent encoders, trained core, general reasoning or separate answer generation have been demonstrated.

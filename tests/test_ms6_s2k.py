@@ -47,9 +47,13 @@ def factory(tmp_path, monkeypatch):
 
 
 def test_run_and_replay(factory, monkeypatch):
+    monkeypatch.setenv("HF_HUB_OFFLINE", "1")
+    monkeypatch.setattr(app, "revision", lambda: "fixture")
     path = app.run(EXAMPLE, factory, "minilm", factory)
     monkeypatch.setattr(app.reader_models, "load_reader", None)
     header, items, footer = app.replay(EXAMPLE, path)
+    assert header["git_commit"] == "fixture"
+    assert header["hf_hub_offline"] == "1" and header["rss_unit"]
     assert header["common"]["runner"] and header["common"]["consumer"]
     assert items[-1]["display"]["citation"]["source_id"] == "demo-a-copy"
     assert footer["count"] == 6

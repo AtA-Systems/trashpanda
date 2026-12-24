@@ -3,9 +3,11 @@
 import argparse
 import hashlib
 import json
+import os
 import platform
 import resource
 import statistics
+import subprocess
 import time
 from dataclasses import asdict
 from pathlib import Path
@@ -59,6 +61,18 @@ def emit(stream, row):
     print(json.dumps(row, ensure_ascii=False, allow_nan=False), file=stream, flush=True)
 
 
+def revision():
+    try:
+        return subprocess.check_output(
+            ["git", "rev-parse", "HEAD"],
+            cwd=Path(__file__).resolve().parent,
+            text=True,
+            stderr=subprocess.DEVNULL,
+        ).strip()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
 def run(path, models, reader_id, output):
     import torch
     import transformers
@@ -95,6 +109,11 @@ def run(path, models, reader_id, output):
         header = {
             "common": common,
             "reader": reader.reader_id,
+            "git_commit": revision(),
+            "hf_hub_offline": os.getenv("HF_HUB_OFFLINE"),
+            "rss_unit": {"Linux": "KiB", "Darwin": "bytes"}.get(
+                platform.system(), "native"
+            ),
             "supports_no_answer": reader.supports_no_answer,
             "pins": pins,
             "weight_bytes": sum(
@@ -110,6 +129,8 @@ def run(path, models, reader_id, output):
         }
         emit(stream, header)
         print(f"{reader_id}: supports_no_answer={reader.supports_no_answer}")
+        if not header["supports_no_answer"]:
+            print("This reader always proposes a quote, even when the fact is absent.")
         for source, index, q in rows:
             item = {"source_id": source.source_id, "index": index}
             try:
@@ -228,8 +249,24 @@ def compare(path, output, key_path):
     key = json.loads(key_path.read_bytes())
     validate_key(path, key)
     report = {"key": sha(key_path), "requests": sha(path), "readers": {}}
+    environment = None
     for reader_id in reader_models.PINS:
         header, items, footer = replay(path, output / f"{reader_id}.jsonl")
+        settings = tuple(
+            header[k]
+            for k in (
+                "git_commit",
+                "hf_hub_offline",
+                "rss_unit",
+                "machine",
+                "python",
+                "torch",
+                "transformers",
+            )
+        )
+        if environment is not None and settings != environment:
+            raise ValueError("Different execution environments")
+        environment = settings
         if header["reader"] != reader_id:
             raise ValueError("Reader identity mismatch")
         traces = {}
