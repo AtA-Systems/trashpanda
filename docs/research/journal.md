@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-104](record/COG-J-104.md) | Give the Wikipedia core enough text and examples to learn from |
 | [COG-J-103](record/COG-J-103.md) | Specialize the core, not the tool interface |
 | [COG-J-102](record/COG-J-102.md) | Close MS6 on interchangeable English readers |
 | [COG-J-101](record/COG-J-101.md) | Choose the reader for the application |

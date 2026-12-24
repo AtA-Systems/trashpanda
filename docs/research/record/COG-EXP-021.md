@@ -2,7 +2,7 @@
 
 **COG-EXP-021 · MS7 · Proposed**
 
-[COG-RQ-026](Cognition-Questions.md) · [MS7](../milestones/ms07.md) · [Design decision](COG-J-103.md)
+[COG-RQ-026](Cognition-Questions.md) · [MS7](../milestones/ms07.md) · [Design decision](COG-J-103.md) · [Revised core and training scale](COG-J-104.md)
 
 Protocol: [A small core for Wikipedia questions](../../experiments/COG-EXP-021-protocol.md)
 
