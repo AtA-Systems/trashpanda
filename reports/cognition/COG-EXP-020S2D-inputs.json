@@ -1,0 +1,38 @@
+{
+  "mini": {
+    "repo": "deepset/minilm-uncased-squad2",
+    "rev": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+    "files": {
+      "tokenizer_config.json": "c95bd2738add69376f7b8dea64d917128f949f174daa48910c5d8bf87bad36e2",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "config.json": "688d980e03e028843d378fb3bf9919dc4b677b24e2a6ef37c97815d5c056151b",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "model.safetensors": "240478c7251d5e55be35feb47177054b960259b9328af662ea3cee87ce9755a6"
+    }
+  },
+  "mde": {
+    "repo": "timpal0l/mdeberta-v3-base-squad2",
+    "rev": "08d6e89c7a6557f967db2e1021f7f640483400ed",
+    "files": {
+      "added_tokens.json": "fb697283833d25e2c711f1bc37730ecd8b20f4bd5f015db1d84aefe0adc9155a",
+      "special_tokens_map.json": "311de3f4eed9d76a43bf0d71f10e62e086ca65ccce9f15d5da0d2098bf519ecc",
+      "tokenizer_config.json": "2bd085c40afa18e83c287df793b3a294ab3e6d5b27521aaed86b86658989aa5c",
+      "config.json": "37a58cdb26f26ee9ec2ecd037159669c0aec28a015395c91f99736d5498174ee",
+      "tokenizer.json": "c6b52ff7043b8e7c0712d94ffa3c8a9c9522538157a11f5b59dd9051105497b7",
+      "model.safetensors": "16675f4d0b1dcaa8ae44b9d8cd395c7c539de1d5ae06a7242389b195502ef3c2"
+    }
+  },
+  "bne": {
+    "repo": "somosnlp-hackathon-2022/roberta-base-bne-squad2-es",
+    "rev": "ed2c06efb04a2e12314b747bee7feb906c8203e2",
+    "files": {
+      "config.json": "2f67d59f86967e6e097a1dba7b8ebc4582c511d4fd7ad9b2bad18deb68c48274",
+      "special_tokens_map.json": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00",
+      "tokenizer_config.json": "47ba9e76e57adebe14864c4f46d116cb6ebbcf5255496bc4921c202e00cc5079",
+      "merges.txt": "eecea8e6f4d4c37e328e0bbc01c63cef209d000756e890f1fd87af212efba485",
+      "vocab.json": "804c69c40e3060f52d9a4b27dde2569a183f252eb60072e5d6e0c6c126b2de3e",
+      "tokenizer.json": "4185a5f6fcf74a8983969920bf408681ec816c93f7b86dfb629a2c96aedc5f30",
+      "model.safetensors": "eaf6479b494444e1924e26c10235c0507f6e1a47a87afaa2f451381b13d4e2ff"
+    }
+  }
+}

@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-086](record/COG-J-086.md) | Compare existing extractive readers |
 | [COG-J-085](record/COG-J-085.md) | Stop repeated 10M acquisition |
 | [COG-J-084](record/COG-J-084.md) | Inspect the best available writers |
 | [COG-J-083](record/COG-J-083.md) | Check one intermediate English reader |
