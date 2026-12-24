@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-102](record/COG-J-102.md) | Close MS6 on interchangeable English readers |
 | [COG-J-101](record/COG-J-101.md) | Choose the reader for the application |
 | [COG-J-100](record/COG-J-100.md) | Test whole-reader composition separately from accuracy |
 | [COG-J-099](record/COG-J-099.md) | Reject the verifier, not the possibility of role information |
