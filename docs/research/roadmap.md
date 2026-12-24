@@ -4,7 +4,7 @@ Can a modular architecture preserve useful quality while lowering or controlling
 
 These are provisional experiment records; no reviewed or published findings are reported here.
 
-**[MS6 closed](record/COG-J-102.md) · 24 December 2026.** Two independently pretrained English readers worked in one citation application. [MS7 · Wikipedia retrieval](milestones/ms07.md) is planned.
+**[MS6 closed](record/COG-J-102.md) · 24 December 2026.** Two independently pretrained English readers worked in one citation application. [MS7 · Wikipedia retrieval](milestones/ms07.md) has an offline comparison and two tutorials.
 
 ## Milestones
 
@@ -16,7 +16,7 @@ These are provisional experiment records; no reviewed or published findings are 
 | [MS4 · Bounded reading](milestones/ms04.md) | Can separately trained language components support a bounded reading interface and switch answer language? | A restricted synthetic reading reference passed; ordinary reading remains untested. |
 | [MS5 · Core interchange](milestones/ms05.md) | Can replacing the core change the operation behind fixed language components? | Closed. Reading/two-hop interchange qualified. The tool handoff passed on retired keys. Conversation stopped at the language interface. |
 | [MS6 · Real-world language acquisition](milestones/ms06.md) | Can independently trained language components carry unfamiliar questions, prose and answers? | Closed for English whole-reader interchange on supplied prose. [S2K](record/COG-EXP-020S2K.md) documents differing capabilities and costs. |
-| [MS7 · Wikipedia retrieval](milestones/ms07.md) | Can a small core find the evidence it needs through Wikipedia? | Planned. Reuse frozen MS6 partners for search, grounded answers and verifiable citations. |
+| [MS7 · Wikipedia retrieval](milestones/ms07.md) | Can a small core find the evidence it needs through Wikipedia? | [Offline comparison complete](record/COG-J-111.md). Live retrieval remains untested. |
 
 ## What comes next
 

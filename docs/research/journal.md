@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-111](record/COG-J-111.md) | Prefer lexical search for this offline assistant |
 | [COG-J-110](record/COG-J-110.md) | Freeze the offline Wikipedia comparison |
 | [COG-J-109](record/COG-J-109.md) | Retain all three Wikipedia cores for comparison |
 | [COG-J-108](record/COG-J-108.md) | Stop before transfer after failed worker handshake |

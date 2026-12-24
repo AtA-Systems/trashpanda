@@ -1,4 +1,64 @@
-# MS7 · Training a Wikipedia evidence selector
+# MS7 · When should the Wikipedia assistant search?
+
+[Study](../../docs/research/record/COG-EXP-021.md) · [Protocol](../../docs/experiments/COG-EXP-021-protocol.md) · [Counts and costs](COG-EXP-021-assessment.json) · [Recountable traces](COG-EXP-021-traces.jsonl) · [Colab examples](../../examples/README.md)
+
+**Use full-question BM25 and MiniLM for this offline workload.** The simplest search policy solved 313/384 cases. The pretrained specialist solved 249, saving 183 searches but missing 89 of 96 necessary searches when the supplied passage was about the right subject but did not answer the question. If a trusted source has already identified the right passage, direct MiniLM extraction was best on that condition (87/96), without any search.
+
+## Four views of each question
+
+Each cell is out of 96. The first three columns require the correct source and an exact answer range. Absent requires no quote after removing the only labelled support; errors do not count. All four counts questions solved in every condition. The balanced total is a comparison for this mixture, not a forecast of user traffic. A question with no context always triggers search. Always-search ignores local prose, so its first three columns repeat the same behavior, not independent replications.
+
+| Reader and policy | Helpful local | No local | Misleading local | Absent | Total /384 | All four | Both revisions /6 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| MiniLM · BM25 | 80 | 80 | 80 | 73 | 313 | 62 | 5 |
+| MiniLM · scalar | 84 | 28 | 0 | 84 | 196 | 0 | 0 |
+| MiniLM · native ranker | 85 | 80 | 25 | 84 | 274 | 25 | 3 |
+| MiniLM · pretrained 11 | 86 | 83 | 5 | 75 | 249 | 5 | 5 |
+| MiniLM · random 11 | 82 | 74 | 16 | 74 | 246 | 11 | 4 |
+| MiniLM · random 23 | 85 | 77 | 16 | 74 | 252 | 12 | 4 |
+| DensePhrases · BM25 | 78 | 78 | 78 | 0 | 234 | 0 | 5 |
+| DensePhrases · scalar | 83 | 28 | 0 | 10 | 121 | 0 | 0 |
+| DensePhrases · native ranker | 84 | 78 | 23 | 61 | 246 | 23 | 3 |
+| DensePhrases · pretrained 11 | 85 | 81 | 5 | 4 | 175 | 2 | 5 |
+| DensePhrases · random 11 | 81 | 73 | 17 | 8 | 179 | 6 | 4 |
+| DensePhrases · random 23 | 84 | 76 | 17 | 3 | 180 | 1 | 4 |
+
+**Routing versus reading.** On no-local questions, FTS5 found support first on 88/96 and in the first five on 96/96. Pretrained 11 selected the right source 91 times, producing 83 exact MiniLM quotes. The three-answer gain over BM25 is descriptive. Its larger loss occurred before selection: all seven searches it made from misleading local passages selected support, but it accepted the other 89 passages. MiniLM gave 21 unsupported quotes and 68 refusals on that condition. The 88/128 search count on reviewed development distractors did not transfer to the new same-article paragraphs. This is consistent with mistaking topic relevance for sufficiency; the panel does not identify the cause. Antigravity independently reviewed the aggregate counts and agreed with the limited routing interpretation.
+
+**Abstention and swaps.** Direct reads of helpful/misleading passages yielded 87 exact / 22 unsupported MiniLM quotes versus 86 / 96 for DensePhrases. With support removed, pretrained 11 itself declined only four times. MiniLM supplied 71 further refusals and 21 unsupported quotes; DensePhrases supplied no refusals and 92 unsupported quotes. The native ranker was more conservative, declining 61 times without support. DensePhrases always proposes a span if called. Neither valid offsets nor the absence of a quote verifies a fact.
+
+**Paired outcomes.** Compared by number of views solved per question, pretrained 11 + MiniLM beat BM25 + MiniLM on 8 questions, lost on 74 and tied on 14. Mean difference −0.67 views per question (95% paired bootstrap −0.81 to −0.50). With DensePhrases, native versus BM25 won/lost/tied 39/31/26 (+0.125, interval −0.073 to +0.333). These descriptive intervals resample the 96 subjects 10,000 times, seed 11; they are not population guarantees or adjusted for multiple comparisons. The receipt includes all pairings and swaps.
+
+## Resources and trade-offs
+
+One Linux CPU thread per sequential process, Python 3.12, no GPU or network for scoring. Columns below cover the main 384 cases per reader; calls are logical, not billed web requests. Timings are median / empirical 95th percentile milliseconds on paths without a reader cache hit (including routes ending without a read). They add measured routing and fresh reader times, not wall-clock measurements of a combined service. Shuffled reuse leaves different path mixtures; frequent declines can lower medians. Compare costs by stage rather than ranking these as equivalent workloads.
+
+| Policy | Searches helpful / misleading | Search / read calls | Selected support after mandatory search /96 | MiniLM ms | DensePhrases ms | Uncached n |
+|---|---:|---:|---:|---:|---:|---:|
+| BM25 | 96 / 96 | 384 / 384 | 88 | 54 / 97 | 311 / 443 | 34 |
+| Scalar | 3 / 2 | 197 / 371 | 28 | 66 / 94 | 334 / 444 | 97 |
+| Native | 2 / 31 | 225 / 315 | 88 | 21 / 89 | 21 / 398 | 97 |
+| Pretrained 11 | 2 / 7 | 201 / 380 | 91 | 65 / 113 | 316 / 466 | 40 |
+| Random 11 | 11 / 21 | 224 / 374 | 83 | 68 / 109 | 295 / 485 | 47 |
+| Random 23 | 17 / 20 | 229 / 381 | 86 | 72 / 116 | 336 / 453 | 42 |
+
+The 356,352-byte index took about 5–6 ms to build after extraction. Removing or changing a passage required rebuilding the store outside request timing. Routing process peak RSS was 305,300 KiB for BM25 (shared Python/Torch harness), 305,400 scalar, 438,396 native and 355,316–355,944 for the specialist runs. Policy loads were under 1 ms for BM25, 55 ms scalar, 2.03 s native, 0.21–0.27 s specialist. Their selected artifacts were respectively 0 bytes, 34,596 bytes, 17.55 MB and 59.98 MB; SDK files include optimizer state, unlike the native weights. The shared tokenizer is additional. [Fitting cost](#training-a-wikipedia-evidence-selector) is separate; [scalar fitting and native calibration](COG-EXP-021-controls.json) together with preparation took 23.4 seconds locally.
+
+MiniLM / DensePhrases files totaled 133.70 / 1,300.21 MB, loads took 2.15 / 6.35 s, and whole reader process peak RSS was 662,896 / 1,869,768 KiB. These are separate processes, not simultaneous resident memory. Each processed 2,532 logical outcomes with 278 distinct fresh extractions. Memoization used only reader identity, exact text and question; source metadata was rebound each time. 4,002 logical quotes matched their source hashes and offsets. Eighty additional non-labelled question/passage pairs selected across policies were blindly reviewed; none supplied an alternative answer. No integration errors, live requests or test-time training.
+
+## What was measured
+
+[Panel](COG-EXP-021-panel.json) frozen at `c890cb6`, assessment runner and controls `f7cc9e8`. Pinned [Wikimedia Structured Wikipedia](https://huggingface.co/datasets/wikimedia/structured-wikipedia/tree/693ec78d0facb1bda16ed3356728f184cf2c4c83) shard 85, 60,449,470 bytes. English Wikipedia contributors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Selected verbatim section paragraphs; the manifest links articles, revision IDs, timestamps and history attribution. Store contents are 96 pairs of paragraphs plus 200 background articles. The answer key is not passed to policies or readers. Article title is available to routing, not prepended for the reader. Each question was written after viewing the source. This small, deliberately answerable collection favors lexical matching. Its results are not Wikipedia-wide recall.
+
+The question mix is 32 names, 32 dates and 32 quantities, with 45 reviewer-identified same-type distractors. Independent model reviewers checked roles and exact spans, agreeing on 12/12 shared initial pass decisions. We replaced potential subject overlaps and ambiguous distractors before scoring. Normalized subjects and text anchors were screened against preparation splits. Related mentions, alias matches outside these checks and pretraining exposure cannot be excluded. No human adjudication. Six additional earlier-revision searches tested literal version following. One old text gives an impossible 140% area; it is evidence of source error, not a valid geographic claim. The opening-name spelling probe accepts only the opening span. No fabricated Wikipedia edits. Version sensitivity is not truth checking.
+
+## Recount or reproduce
+
+From the repository root, run `PYTHONPATH=.:src python -m scripts.verify_ms7_eval` with NumPy to recount the [public traces](COG-EXP-021-traces.jsonl) and check their hashes against the [receipt](COG-EXP-021-assessment.json). This does not require private model files. Each trace indexes the frozen question and source order, preserving calls, returned references, selected reference, outcomes and offsets without republishing the paragraphs. An absent-case nonquote and a wrong quote are scored differently. The public recount validates ranges against recorded lengths, not the content of a remote page.
+
+To reproduce inference separately, obtain the pinned Parquet file, prepared ranker directory, [reader directories](../../examples/README.md) and matching private SDK files. The study used `python -m scripts.ms7_controls DATA CONTROLS` before assessment. With `PYTHONPATH=.:src`, `HF_HUB_OFFLINE=1`, CPU only, one thread, use `python -m scripts.ms7_eval STAGE SNAPSHOT RANKER CONTROLS STATES MODELS OUT` for `bm25`, `scalar`, `native`, `pre11`, `scratch11`, `scratch23`, then `minilm`, `densephrases` in a fresh output directory. Finally run `python -m scripts.ms7_score reports/cognition/COG-EXP-021-panel.json OUT`. Exact replay requires matching checkpoint digests; new fits are not byte-equivalent by assumption. No assessment subjects should be reused to choose a new policy.
+
+## Training a Wikipedia evidence selector
 
 **The pretrained core made 424 of 512 development decisions correctly.** The two random starts made 397 and 388. Both random starts called search more often when needed, but also called it more often when the local paragraph already sufficed. These are development decisions on constructed inputs, not answers to fresh questions.
 
