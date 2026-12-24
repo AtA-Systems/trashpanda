@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-091](record/COG-J-091.md) | Separate wording sensitivity from value binding |
 | [COG-J-090](record/COG-J-090.md) | Diagnose question sensitivity before changing capacity |
 | [COG-J-089](record/COG-J-089.md) | Do not advance to learned compression |
 | [COG-J-088](record/COG-J-088.md) | Test unmarked states before compression |
