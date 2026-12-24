@@ -1,0 +1,128 @@
+{
+  "writers": {
+    "en": {
+      "step": 7985,
+      "sha256": "13290af3c2d5376f3e646cdd87e81f1fc6db8faf4888c2684b3f8dcfa2e62f8e",
+      "validation": 1.8938564588425777,
+      "samples": [
+        " the north stage that will continue to ask for the importance of dealing with minimal influence.\nThe Wells of the University Foundations Committee The National ",
+        " that they could actually file the care development from all of the CRNs lawmakers.\nTailors provide more seriously and the surface devices need to be produced a",
+        " first person and lunch of the Temple Play Pass or employment in a way of singing on the air to get the factor of too, are sometimes the right-wing area for nex"
+      ],
+      "margins": [
+        [
+          -0.9796956557838712,
+          0.5899267261265777,
+          1.069513069523964,
+          -0.8016507363063283
+        ],
+        [
+          -1.0675816535949707,
+          0.721135139465332,
+          1.5216877460479736,
+          -0.8051997423171997
+        ],
+        [
+          0.633304625749588,
+          -0.10796529054641724,
+          -0.4007258713245392,
+          -0.034542351961135864
+        ],
+        [
+          -3.442195775685832,
+          3.8181989662116393,
+          2.8049317696131766,
+          -3.423107180511579
+        ],
+        [
+          -2.2340656993328594,
+          1.6382905329810455,
+          2.201416315161623,
+          -1.434104135609232
+        ],
+        [
+          2.5020117759195273,
+          -2.0216158717848884,
+          -1.9510314042927348,
+          1.6174024345891667
+        ],
+        [
+          0.9859147071838379,
+          -0.909144401550293,
+          -0.9479235410690308,
+          0.9452159404754639
+        ],
+        [
+          -0.08770832419395447,
+          -0.3804589509963989,
+          0.35428673028945923,
+          -0.08189588785171509
+        ]
+      ]
+    },
+    "es": {
+      "step": 7735,
+      "sha256": "00f8ebc908c3f9f316e9aa353633c74ef9c4f813acc8ad93a72830a6c26c98b8",
+      "validation": 1.584335059501444,
+      "samples": [
+        " la puerta de aluminio tradicional especializado en marcha de la demanda de la piel. Si bien el uso de las piernas, las aguas pueden ser un futuro con mal o má",
+        " el comportamiento que se presente con el Instituto de Industria, la de la Venta y el Consejo Presidente de la República de los Premios Especiales. La construc",
+        " feria para desactivarla en la parte superior de la mano del canal del reinicio solo deberá ser cantidad como para aplicarlo. Todo esto se debe a la espera de "
+      ],
+      "margins": [
+        [
+          3.2260962519212626,
+          -1.6154102062573656,
+          -3.626323243632214,
+          1.652923856920097
+        ],
+        [
+          -0.26435727276839316,
+          1.2947045019827783,
+          1.0961456029908732,
+          -1.6029628100804985
+        ],
+        [
+          0.15428143739700317,
+          0.3533584922552109,
+          -0.2620541453361511,
+          -0.20739302039146423
+        ],
+        [
+          -3.0931783348787576,
+          3.379162950674072,
+          3.4378900445299223,
+          -3.9464777098037302
+        ],
+        [
+          0.7189560515544144,
+          -0.2758174326518201,
+          -0.726770498775295,
+          -0.06532611076545436
+        ],
+        [
+          6.130238374462351,
+          -5.974516062648036,
+          -6.482728673494421,
+          5.639440074097365
+        ],
+        [
+          -1.0867116451263428,
+          1.7564911544322968,
+          1.0308281034231186,
+          -1.3318351656198502
+        ],
+        [
+          0.3551140140698408,
+          -0.020274053531466052,
+          -0.7390444544216734,
+          0.7496182191171101
+        ]
+      ]
+    }
+  },
+  "python": "3.12.3",
+  "torch": "2.15.0+cpu",
+  "cpu": "x86_64",
+  "seconds": 777.2370669069933
+}

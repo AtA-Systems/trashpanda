@@ -10,4 +10,4 @@ Protocol: [Adaptive continuation](../../experiments/COG-EXP-020S2C-protocol.md) 
 
 [Attempt report](../../../reports/cognition/COG-EXP-020S2C-report.md) · [Recovery evidence](../evidence/COG-EXP-020S2C-evidence.md) · [Restart decision](COG-J-080.md) · [Conditional additional time](COG-J-081.md) · [First-window verification](../evidence/COG-EXP-020S2C-evidence-amendment-01.md) · [Continuation](COG-J-082.md)
 
-[Intermediate English probe](../evidence/COG-EXP-020S2C-evidence-amendment-02.md) · [Interpretation](COG-J-083.md)
+[Intermediate English probe](../evidence/COG-EXP-020S2C-evidence-amendment-02.md) · [Interpretation](COG-J-083.md) · [Writer samples and contrasts](../evidence/COG-EXP-020S2C-evidence-amendment-03.md) · [Writer interpretation](COG-J-084.md)

@@ -2,6 +2,19 @@
 
 Owner: [COG-EXP-020S2C](../../docs/research/record/COG-EXP-020S2C.md)
 
+## Intermediate writers
+
+Both writers produced recognizable words and short phrases but lost the topic. After Maya put an apple in the refrigerator, the English writer continued “out of the” with “first person and lunch”; the Spanish writer continued “de la” with “feria”. Neither recovered the stated location.
+
+| Seed 47 | Selected step | Validation bits/byte | Correct endings | All four swaps correct |
+| --- | ---: | ---: | ---: | ---: |
+| English | 7985 | 1.89386 | 14/32 | 0/8 |
+| Spanish | 7735 | 1.58434 | 15/32 | 0/8 |
+
+For example, the English model preferred London over Paris for both people in both assignments. The Spanish model preferred París throughout. A fixed preference scores 16/32. The small constructed panel gives no evidence of reliable fact tracking. It does not establish a performance ceiling. At 11:03 UTC all six writers were above their best validation loss, between 750 and 1250 validated updates past their best. Training continued unchanged.
+
+[Method and recovery](../../docs/research/evidence/COG-EXP-020S2C-evidence-amendment-03.md). All first draws and margins are in `reports/cognition/COG-EXP-020S2C-writers.json`.
+
 ## Intermediate English reader
 
 **No clear semantic gain over initialization on the constructed diagnostic.** At step 8485 the selected English reader (seed 23) got 32 of 108 families entirely correct, versus 19 at step 610 and 33 before training. Negation accounts for 30 of the 32. The untrained reader already performed well on negation, so the rebound need not reflect learned meaning.
