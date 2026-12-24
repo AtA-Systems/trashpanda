@@ -289,14 +289,45 @@ class Fit:
         path.unlink()
 
 
+WINDOW = Path("reports/cognition/COG-EXP-020S2C-window1.json")
+
+
+def handoff(starts, receipt=WINDOW):
+    """Fail closed on a missing resume file; never substitute a step-610 start."""
+    if (
+        cp.sha(receipt)
+        != "a9ae3f07a13a6ec835f7b5d4c40656dfa2a017d45cbc04937a89497fab163fbd"
+    ):
+        raise ValueError("wrong window receipt")
+    for row in json.loads(receipt.read_bytes())["trajectories"]:
+        key = row["key"]
+        policy = decision(row["losses"])
+        path = starts / (key + ".resume.pt")
+        if (
+            policy != row["policy"]
+            or policy["converged"]
+            or row["step"] != BASE + EVERY * (len(row["losses"]) - 1)
+            or not path.is_file()
+            or path.with_suffix(".sha256").read_text().strip() != row["latest_sha256"]
+        ):
+            raise ValueError("invalid extension state: " + key)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("small", "starts", "out"):
         parser.add_argument(name, type=Path)
     parser.add_argument("--seconds", required=True, type=int)
+    parser.add_argument(
+        "--extension",
+        action="store_true",
+        help="COG-J-081 only: require the verified window-one handoff",
+    )
     args = parser.parse_args()
-    if not 0 < args.seconds <= 21600:
+    if not 0 < args.seconds <= (43200 if args.extension else 21600):
         parser.error("invalid remaining time")
+    if args.extension:
+        handoff(args.starts)
     os.umask(0o077)
     os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
     begun = time.monotonic()

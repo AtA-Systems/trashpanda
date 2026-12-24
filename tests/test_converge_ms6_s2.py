@@ -1,5 +1,7 @@
+import json
 import threading
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 import pytest
 
@@ -7,6 +9,23 @@ torch = pytest.importorskip("torch")
 from scripts import converge_ms6_s2 as c
 
 pytestmark = pytest.mark.unit
+
+
+def test_handoff_requires_every_verified_pin(tmp_path):
+    receipt = Path(__file__).resolve().parents[1] / c.WINDOW
+    rows = json.loads(receipt.read_bytes())["trajectories"]
+    assert len(rows) == 12
+    for row in rows:
+        p = tmp_path / (row["key"] + ".resume.pt")
+        p.touch()
+        p.with_suffix(".sha256").write_text(row["latest_sha256"])
+    c.handoff(tmp_path, receipt)
+    p.with_suffix(".sha256").write_text("0" * 64)
+    with pytest.raises(ValueError):
+        c.handoff(tmp_path, receipt)
+    p.unlink()
+    with pytest.raises(ValueError):
+        c.handoff(tmp_path, receipt)
 
 
 def test_first_plateau_and_late_breakout():
