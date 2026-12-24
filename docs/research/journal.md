@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-098](record/COG-J-098.md) | Test support before ranking or scaling |
 | [COG-J-097](record/COG-J-097.md) | Retain an English phrase extraction reference, not a verifier |
 | [COG-J-096](record/COG-J-096.md) | Test span retrieval separately from sentence ranking |
 | [COG-J-095](record/COG-J-095.md) | Keep evidence ranking separate from answer extraction |
