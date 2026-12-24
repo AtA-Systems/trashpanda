@@ -1,0 +1,352 @@
+{
+  "key": "06d57f87a43cd97f6bc73d7e51f31b947559a4a7ec43067a4b416bb10dc7f065",
+  "requests": "9d7dd0037f1c4a2810d8d94754507d5ad5c1a2149e4813250ea641b0403e73ec",
+  "readers": {
+    "minilm": {
+      "header": {
+        "common": {
+          "format": "s2k-v1",
+          "requests": "9d7dd0037f1c4a2810d8d94754507d5ad5c1a2149e4813250ea641b0403e73ec",
+          "runner": "a6878d846b8227b2b1c6d2162a289ea9fea13487aaf06abde56a040d50fc1492",
+          "consumer": "ae229b4468823c5243b293b8f4c81debde096569271b27d13c732849f47dc6ef",
+          "adapters": "3996768df3915c06da522399855c3d9ecb998eafec9de6bb6f38f3ba3b4f99f9",
+          "threads": 2,
+          "batch": 1,
+          "seed": 11,
+          "device": "cpu"
+        },
+        "reader": "minilm",
+        "git_commit": "dab9e3d2df9f020b84499e40a09189efff58f3b8",
+        "hf_hub_offline": "1",
+        "rss_unit": "KiB",
+        "supports_no_answer": true,
+        "pins": {
+          "config.json": "688d980e03e028843d378fb3bf9919dc4b677b24e2a6ef37c97815d5c056151b",
+          "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+          "model.safetensors": "240478c7251d5e55be35feb47177054b960259b9328af662ea3cee87ce9755a6"
+        },
+        "weight_bytes": 133466376,
+        "load_seconds": 1.2699340500403196,
+        "torch": "2.15.0+cpu",
+        "transformers": "5.27.0",
+        "python": "3.12.3",
+        "machine": "x86_64"
+      },
+      "cost": {
+        "count": 48,
+        "seconds": 22.934921671054326,
+        "peak_rss_native": 614444,
+        "os": "Linux",
+        "median_first_seconds": 0.44742807402508333,
+        "median_followup_seconds": 0.45312908850610256,
+        "peak_cache_bytes": 0
+      },
+      "direct": 21,
+      "paraphrase": 9,
+      "both_wordings": 7,
+      "unsupported_declines": 11,
+      "unsupported_quotes": 1,
+      "supported_declines": 1,
+      "shared_by_kind": {
+        "name": 4,
+        "date": 2,
+        "quantity": 4
+      },
+      "traces": {
+        "name1a": {
+          "pair": "name1",
+          "kind": "name",
+          "correct": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "name1b": {
+          "pair": "name1",
+          "kind": "name",
+          "correct": [
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "name2a": {
+          "pair": "name2",
+          "kind": "name",
+          "correct": [
+            true,
+            true,
+            false,
+            true
+          ]
+        },
+        "name2b": {
+          "pair": "name2",
+          "kind": "name",
+          "correct": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "date1a": {
+          "pair": "date1",
+          "kind": "date",
+          "correct": [
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        "date1b": {
+          "pair": "date1",
+          "kind": "date",
+          "correct": [
+            true,
+            true,
+            false,
+            true
+          ]
+        },
+        "date2a": {
+          "pair": "date2",
+          "kind": "date",
+          "correct": [
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        "date2b": {
+          "pair": "date2",
+          "kind": "date",
+          "correct": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "quantity1a": {
+          "pair": "quantity1",
+          "kind": "quantity",
+          "correct": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "quantity1b": {
+          "pair": "quantity1",
+          "kind": "quantity",
+          "correct": [
+            true,
+            true,
+            false,
+            true
+          ]
+        },
+        "quantity2a": {
+          "pair": "quantity2",
+          "kind": "quantity",
+          "correct": [
+            true,
+            false,
+            true,
+            true
+          ]
+        },
+        "quantity2b": {
+          "pair": "quantity2",
+          "kind": "quantity",
+          "correct": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "densephrases": {
+      "header": {
+        "common": {
+          "format": "s2k-v1",
+          "requests": "9d7dd0037f1c4a2810d8d94754507d5ad5c1a2149e4813250ea641b0403e73ec",
+          "runner": "a6878d846b8227b2b1c6d2162a289ea9fea13487aaf06abde56a040d50fc1492",
+          "consumer": "ae229b4468823c5243b293b8f4c81debde096569271b27d13c732849f47dc6ef",
+          "adapters": "3996768df3915c06da522399855c3d9ecb998eafec9de6bb6f38f3ba3b4f99f9",
+          "threads": 2,
+          "batch": 1,
+          "seed": 11,
+          "device": "cpu"
+        },
+        "reader": "densephrases",
+        "git_commit": "dab9e3d2df9f020b84499e40a09189efff58f3b8",
+        "hf_hub_offline": "1",
+        "rss_unit": "KiB",
+        "supports_no_answer": false,
+        "pins": {
+          "config.json": "84b0a46434ca29bd723477195d2b1f854b0e49361ce4247f7218096f5f41cf89",
+          "vocab.txt": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02",
+          "pytorch_model.bin": "804aaf10502183c1544372b4695c0a06498e23aba775e46f93e68e4e51373fe4"
+        },
+        "weight_bytes": 1299998782,
+        "load_seconds": 5.695599020982627,
+        "torch": "2.15.0+cpu",
+        "transformers": "5.27.0",
+        "python": "3.12.3",
+        "machine": "x86_64"
+      },
+      "cost": {
+        "count": 48,
+        "seconds": 40.011637198971584,
+        "peak_rss_native": 1749496,
+        "os": "Linux",
+        "median_first_seconds": 1.2814534409844782,
+        "median_followup_seconds": 0.5115290639805607,
+        "peak_cache_bytes": 807936
+      },
+      "direct": 21,
+      "paraphrase": 6,
+      "both_wordings": 6,
+      "unsupported_declines": 0,
+      "unsupported_quotes": 12,
+      "supported_declines": 0,
+      "shared_by_kind": {
+        "name": 3,
+        "date": 3,
+        "quantity": 4
+      },
+      "traces": {
+        "name1a": {
+          "pair": "name1",
+          "kind": "name",
+          "correct": [
+            false,
+            true,
+            false,
+            false
+          ]
+        },
+        "name1b": {
+          "pair": "name1",
+          "kind": "name",
+          "correct": [
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "name2a": {
+          "pair": "name2",
+          "kind": "name",
+          "correct": [
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "name2b": {
+          "pair": "name2",
+          "kind": "name",
+          "correct": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "date1a": {
+          "pair": "date1",
+          "kind": "date",
+          "correct": [
+            false,
+            true,
+            false,
+            false
+          ]
+        },
+        "date1b": {
+          "pair": "date1",
+          "kind": "date",
+          "correct": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "date2a": {
+          "pair": "date2",
+          "kind": "date",
+          "correct": [
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "date2b": {
+          "pair": "date2",
+          "kind": "date",
+          "correct": [
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "quantity1a": {
+          "pair": "quantity1",
+          "kind": "quantity",
+          "correct": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "quantity1b": {
+          "pair": "quantity1",
+          "kind": "quantity",
+          "correct": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "quantity2a": {
+          "pair": "quantity2",
+          "kind": "quantity",
+          "correct": [
+            true,
+            false,
+            true,
+            false
+          ]
+        },
+        "quantity2b": {
+          "pair": "quantity2",
+          "kind": "quantity",
+          "correct": [
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    }
+  }
+}

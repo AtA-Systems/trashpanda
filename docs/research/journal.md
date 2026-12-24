@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-101](record/COG-J-101.md) | Choose the reader for the application |
 | [COG-J-100](record/COG-J-100.md) | Test whole-reader composition separately from accuracy |
 | [COG-J-099](record/COG-J-099.md) | Reject the verifier, not the possibility of role information |
 | [COG-J-098](record/COG-J-098.md) | Test support before ranking or scaling |
