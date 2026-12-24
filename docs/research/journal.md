@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-089](record/COG-J-089.md) | Do not advance to learned compression |
 | [COG-J-088](record/COG-J-088.md) | Test unmarked states before compression |
 | [COG-J-087](record/COG-J-087.md) | Separate frozen features from native answer extraction |
 | [COG-J-086](record/COG-J-086.md) | Compare existing extractive readers |
