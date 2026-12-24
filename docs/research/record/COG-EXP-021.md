@@ -8,4 +8,6 @@ Protocol: [A small core for Wikipedia questions](../../experiments/COG-EXP-021-p
 
 Train only the decisions needed for one English tool. Compare with searching the whole question and reading the first result: the index and frozen reader may already do most of the work. Separate controlled snapshot retrieval from live service behavior.
 
-Evidence: none yet. The owner authorized only the [one-T4 synthetic concurrency calibration](../../experiments/COG-EXP-021-protocol.md#t4-concurrency-calibration). No data acquisition, task training, evaluation or live search is authorized.
+[Calibration evidence](../evidence/COG-EXP-021-evidence.md) · [Throughput report](../../../reports/cognition/COG-EXP-021-report.md) · [Scheduling decision](COG-J-105.md)
+
+Only the [one-T4 synthetic concurrency calibration](../../experiments/COG-EXP-021-protocol.md#t4-concurrency-calibration) ran. It establishes no retrieval result. No data acquisition, task training, evaluation or live search is authorized.

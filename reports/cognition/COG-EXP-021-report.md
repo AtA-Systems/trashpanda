@@ -1,0 +1,86 @@
+# MS7 · How many scratch cores can share one T4?
+
+Owner: [COG-EXP-021](../../docs/research/record/COG-EXP-021.md)
+
+**Use three concurrent runs for the proposed mixed 256-token workload.** They reached 22.04 optimizer updates/s combined, 7.0% above the fastest tested solo configuration. Two reached 21.54 and were within 5% of peak. For consistently long, five-passage batches, one run was fastest. These are short synthetic measurements, not a model quality result.
+
+[Calibration protocol](../../docs/experiments/COG-EXP-021-protocol.md#t4-concurrency-calibration) · [Receipt](COG-EXP-021-t4.json) · [Decision](../../docs/research/record/COG-J-105.md)
+
+## Capacity versus useful work
+
+| Input per view | Solo updates/s | Fastest tested lanes | Combined updates/s | Fewest lanes within 5% | Most tested with microbatch 32 |
+|---|---:|---:|---:|---:|---:|
+| Mixed, 128 tokens | 32.22 | 6 | 35.23 | 2 | 24 |
+| Mixed, 256 tokens | 20.59 | 3 | 22.04 | 2 | 12 |
+| Five passages, 256 tokens | 14.73 | 1 | 14.73 | 1 | 12 |
+
+A lane is an independently initialized model, optimizer, gradient scaler, data and CUDA stream in **one process**, not a separate Python job. The host schedules microbatches round-robin and synchronizes each optimizer round. Event intervals overlapped (median 48% common span at three mixed 256 lanes); this is not proof that kernels executed simultaneously. Mixed means half one-passage, half five-passage views. Each lane accumulates 64 views per step; microbatch 32 requires two backward passes.
+
+- **Batching matters most.** At 256 mixed tokens, going from microbatch 4 to 32 on one lane raised throughput from 4.93 to 20.59. At microbatch 4 even **32 lanes** fit (6.35 GiB reserved), but together they delivered only 4.42 updates/s. Just one update per lane fit in each timed window at that width. The 32-lane ceiling was administrative, not a measured memory limit.
+- **GPU activity is not throughput.** Twelve mixed 256 lanes at microbatch 32 sampled 100% activity but ran slightly slower in aggregate than one. Three sampled 94% and delivered 7.35 updates/s each. With five long passages a single lane already sampled 99%.
+- **Compute-only projection:** three 20,000-update seeds at the three-lane mixed 256 median would take about 45.4 minutes combined (60,000 / 22.04 / 60), versus 48.6 minutes serially. At three lanes on the five-passage stress case the same arithmetic gives 73.4 minutes. No promise that an hour covers real training. Loading, variable lengths, data transfer, retrieval, checkpointing and validation are outside these timings.
+- **Scratch is still a candidate.** Every run started from random weights. This tests the proposed parameter shapes, not whether scratch matches pretrained initialization. No real questions, passages or reader outputs were used. Independent variants and seeds consume separate training work even if they fit simultaneously.
+
+## Run and checks
+
+Frozen at `47b0c91`. One Tesla T4, 15,637,086,208 bytes, driver 580.82.07, CUDA 13.0, PyTorch 2.14.1+cu130, Python 3.13.18. Colab request 2026-12-24 15:44:47 UTC, release confirmed 15:58:11 UTC, 804.28 of 3,600 seconds including setup and verification. Zero active assignments after release. Balance readings 774.88 before and 774.71 after are not a billing reconciliation. No interruption, replacement allocation, rerun or recovery.
+
+All 41 configurations completed: 10,396 timed optimizer updates summed over lanes, excluding three warm-up rounds per case. Each lane had 4,991,873 parameters, seeds 7300 + lane and 8300 + lane for input, fused AdamW and FP16 autocast. No failed update checks. The controller verified chunk digests and the receipt before release. A separate reduction checked the preserved output, runner digest, resource envelope, widths, counts and medians. The calibration intentionally retains no disposable model states.
+
+## All configurations
+
+Median aggregate rate in optimizer updates/s across three windows of at least five seconds each; range is min–max, not a confidence interval. Relative to each profile’s best solo median. Reserved is the process peak PyTorch reservation in GiB, including allocator history and persistent workspaces, not incremental per-model storage or whole-device usage. GPU % is the median of three end-window NVIDIA samples, not tensor-core efficiency. Cases ran in the displayed order. No out-of-memory search: larger widths were skipped if projected reserve would fall below 2 GiB. The observed minimum conservative headroom was 3.93 GiB.
+
+| Profile | Micro | Lanes | Total/s | Range | Per lane/s | Relative | Reserved | GPU % |
+|---|---:|---:|---:|---|---:|---:|---:|---:|
+| mixed128 | 4 | 1 | 5.05 | 4.53–5.24 | 5.05 | 15.7% | 0.14 | 39 |
+| mixed128 | 8 | 1 | 9.53 | 8.75–10.09 | 9.53 | 29.6% | 0.21 | 38 |
+| mixed128 | 16 | 1 | 18.79 | 17.88–19.46 | 18.79 | 58.3% | 0.31 | 40 |
+| mixed128 | 32 | 1 | 32.22 | 27.47–32.43 | 32.22 | 100.0% | 0.45 | 63 |
+| mixed128 | 32 | 2 | 33.64 | 32.14–34.17 | 16.82 | 104.4% | 0.87 | 65 |
+| mixed128 | 32 | 3 | 32.06 | 31.64–34.75 | 10.69 | 99.5% | 1.32 | 66 |
+| mixed128 | 32 | 4 | 34.20 | 33.27–35.29 | 8.55 | 106.1% | 1.81 | 63 |
+| mixed128 | 32 | 6 | 35.23 | 31.86–35.38 | 5.87 | 109.3% | 2.71 | 73 |
+| mixed128 | 32 | 8 | 33.47 | 31.80–34.28 | 4.18 | 103.9% | 3.69 | 68 |
+| mixed128 | 32 | 12 | 32.54 | 31.68–33.71 | 2.71 | 101.0% | 5.26 | 85 |
+| mixed128 | 32 | 16 | 31.68 | 31.35–32.57 | 1.98 | 98.3% | 6.56 | 87 |
+| mixed128 | 32 | 24 | 32.15 | 31.30–32.24 | 1.34 | 99.8% | 9.27 | 100 |
+| mixed256 | 4 | 1 | 4.93 | 4.47–5.02 | 4.93 | 24.0% | 1.37 | 37 |
+| mixed256 | 8 | 1 | 9.10 | 8.56–9.79 | 9.10 | 44.2% | 1.44 | 45 |
+| mixed256 | 16 | 1 | 16.03 | 15.47–17.24 | 16.03 | 77.9% | 1.55 | 76 |
+| mixed256 | 32 | 1 | 20.59 | 20.51–21.02 | 20.59 | 100.0% | 1.82 | 87 |
+| mixed256 | 32 | 2 | 21.54 | 21.17–22.22 | 10.77 | 104.6% | 2.43 | 91 |
+| mixed256 | 32 | 3 | 22.04 | 21.28–22.10 | 7.35 | 107.0% | 3.04 | 94 |
+| mixed256 | 32 | 4 | 21.45 | 20.80–21.77 | 5.36 | 104.2% | 3.65 | 90 |
+| mixed256 | 32 | 6 | 20.80 | 19.80–21.11 | 3.47 | 101.0% | 4.89 | 88 |
+| mixed256 | 32 | 8 | 20.67 | 19.76–20.78 | 2.58 | 100.4% | 6.09 | 93 |
+| mixed256 | 32 | 12 | 20.41 | 20.10–20.66 | 1.70 | 99.1% | 8.53 | 100 |
+| mixed256 | 4 | 2 | 4.77 | 4.56–4.97 | 2.39 | 23.2% | 1.53 | 36 |
+| mixed256 | 4 | 3 | 4.65 | 4.37–5.03 | 1.55 | 22.6% | 1.69 | 39 |
+| mixed256 | 4 | 4 | 4.69 | 4.57–4.88 | 1.17 | 22.8% | 1.85 | 40 |
+| mixed256 | 4 | 6 | 4.93 | 4.40–4.93 | 0.82 | 23.9% | 2.18 | 37 |
+| mixed256 | 4 | 8 | 4.80 | 4.45–4.91 | 0.60 | 23.3% | 2.49 | 37 |
+| mixed256 | 4 | 12 | 4.90 | 4.32–4.91 | 0.41 | 23.8% | 3.13 | 32 |
+| mixed256 | 4 | 16 | 4.51 | 4.41–4.87 | 0.28 | 21.9% | 3.78 | 36 |
+| mixed256 | 4 | 24 | 4.56 | 4.14–4.72 | 0.19 | 22.1% | 5.06 | 42 |
+| mixed256 | 4 | 32 | 4.42 | 4.41–4.77 | 0.14 | 21.5% | 6.35 | 41 |
+| five256 | 4 | 1 | 4.72 | 4.59–5.00 | 4.72 | 32.1% | 1.37 | 39 |
+| five256 | 8 | 1 | 9.16 | 8.58–9.85 | 9.16 | 62.2% | 1.44 | 67 |
+| five256 | 16 | 1 | 13.41 | 13.32–13.64 | 13.41 | 91.1% | 1.54 | 97 |
+| five256 | 32 | 1 | 14.73 | 14.46–14.75 | 14.73 | 100.0% | 1.82 | 99 |
+| five256 | 32 | 2 | 14.30 | 14.25–14.32 | 7.15 | 97.1% | 2.43 | 99 |
+| five256 | 32 | 3 | 13.62 | 13.52–13.70 | 4.54 | 92.5% | 3.04 | 100 |
+| five256 | 32 | 4 | 13.50 | 13.47–13.50 | 3.38 | 91.7% | 3.64 | 100 |
+| five256 | 32 | 6 | 13.72 | 13.68–13.75 | 2.29 | 93.2% | 4.86 | 100 |
+| five256 | 32 | 8 | 13.96 | 13.91–14.00 | 1.74 | 94.8% | 6.07 | 100 |
+| five256 | 32 | 12 | 13.93 | 13.90–13.96 | 1.16 | 94.6% | 8.52 | 100 |
+
+## Reproduce
+
+Verify without GPU or network, using the checkout containing this runner:
+
+```sh
+python scripts/bench_ms7.py --verify reports/cognition/COG-EXP-021-t4.json
+```
+
+For a separately authorized reproduction on one T4, use the same software and run `python -u scripts/bench_ms7.py --seconds 3300` with an external allocation deadline and release margin. Capture stdout JSON lines in order as the receipt’s `records` array. The worker time limit excludes provisioning and release; shorten it for setup time. Preserve partial lines on failure. The verifier checks the executable digest, adaptive sweep order, recorded lane checks and rates. It cannot remeasure timing or reconstruct discarded training states.
