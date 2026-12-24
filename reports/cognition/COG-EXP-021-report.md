@@ -83,6 +83,16 @@ Median aggregate rate in optimizer updates/s across three windows of at least fi
 
 Fixture tests cover local, empty, transport failure, invalid reference, decline, changed source and restoration. For reproduction place pinned shard zero at `0.parquet` in a fresh directory and run `python scripts/ms7_data.py DIRECTORY` with PyArrow 26.0.1 and SQLite 3.45.1. Audit judgements are separate from the rank computation. Retain attribution and CC BY-SA 3.0 terms for Natural Questions and Wikipedia contributors; raw text and audit files remain private.
 
+## Offline preparation
+
+[Prepared split counts, development exclusions and hashes](COG-EXP-021-prepare.json) · [Ranker](COG-EXP-021-ranker.json). In 407 seconds locally, including review, we found 53,884 eligible questions among 106,926 short-answer rows. Kept 40,000 train (24,852 normalized subjects; 200,000 passages) and 2,000 development (1,342 subjects; 10,000 passages). Retired pilot matches. Normalize case, punctuation and parenthetical title suffixes, reject repeated questions and check shared 16-word beginning, middle and end anchors across passages. These are entity and near-duplicate proxies, not exhaustive resolution of redirects, aliases or pretraining overlap. Pilot-style alignment and WordPiece limits are mechanical, not guarantees of question quality.
+
+Full-question lexical search found the labelled paragraph in the first five on 23,163/40,000 train and 1,520/2,000 development questions. For supervised selection, insert missing positives and remove ambiguous answer matches, use same-size absent lists and shuffle order. These constructed decisions are **not** a measure of natural search success. Lower-rank filling needed 173 random training and two random development distractors. A title- and body-weighted SQLite FTS5 index with a compiled posting-list scorer was checked against SQLite on fixtures.
+
+Five independent model reviewers checked disjoint groups of 40 questions (first 200 shuffled development items, each with one positive and five negatives). They excluded 72 groups for questionable support, ambiguity or an alternative answer. This is not human adjudication. Use the 128 retained groups, each with all four action conditions, for model selection; no post-score replacements. Another audit of every 800th training question’s first distractor found one clear and four possible alternate answers in 50. Down-weight negative-only supervision; mask flagged non-local-positive views. No inference about cleanliness of the other labels.
+
+Reproduce using the nine training shards in manifest order as `0.parquet` through `8.parquet`, and verified files in `ranker/`. The first shard is reused. A 338-byte HTTP redirect exceeded the initial 132-byte metadata download cap; allow redirect overhead while verifying exact final lengths and pins. No digest failed. Use Python 3.12, pinned library versions from the receipt, SQLite FTS5 and a C++17 compiler. With `PYTHONPATH=.:src`, run `python -m scripts.ms7_prepare DIRECTORY collect --retired PILOT/retired.json`, then `dev`, `train` and `verify --retired PILOT/retired.json` in place of the collect arguments. Reuse recorded review indices only with matching inputs. The private modified text remains subject to the source terms.
+
 ## Reproduce
 
 Verify without GPU or network, using the checkout containing this runner:

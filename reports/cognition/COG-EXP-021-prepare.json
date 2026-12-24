@@ -1,0 +1,147 @@
+{
+  "collection": {
+    "rows": 106926,
+    "excluded": {
+      "not_paragraph": 18460,
+      "retired_or_duplicate": 629,
+      "length_or_prose": 8155,
+      "multiple": 10427,
+      "unaligned_or_long": 4936,
+      "token_limits": 4589,
+      "overlap": 5828,
+      "other_title": 18
+    },
+    "eligible": 53884,
+    "seconds": 89.29000245803036,
+    "splits": {
+      "dev": {
+        "questions": 2000,
+        "passages": 10000,
+        "subjects": 1342,
+        "sha256": "43f8da71efa30757f86e5ac8f168818b9333779c40498c615bb5e2fa772e495e"
+      },
+      "train": {
+        "questions": 40000,
+        "passages": 200000,
+        "subjects": 24852,
+        "sha256": "9332c1ad5bbb669406194e43d3da3d47f12a6fff63eae33e45450fd20dd412a8"
+      }
+    }
+  },
+  "train-stats": {
+    "sha256": "9f09492f64e38209914059b9a6d99d9bd135135efb9f8b1628dde081f0a33d58",
+    "size": 40878982,
+    "questions": 40000,
+    "fallback": 173,
+    "top1": 13088,
+    "top5": 23163,
+    "seconds": 90.49946474196622
+  },
+  "dev-stats": {
+    "sha256": "f4c1ff475e96d546b0e2be79e1071817c071c0bfa584d3602e1bf2eaa04fcb24",
+    "size": 2057674,
+    "questions": 2000,
+    "fallback": 2,
+    "top1": 1007,
+    "top5": 1520,
+    "seconds": 4.128409635974094
+  },
+  "dev_review": {
+    "audit_sha256": "501512abf4b2b7629ca77a4dd69214e988b6c4d4d7b334eaabe27e03ad4e1800",
+    "reviewed_first": 200,
+    "excluded_zero_based": [
+      6,
+      8,
+      14,
+      17,
+      18,
+      22,
+      24,
+      26,
+      30,
+      32,
+      33,
+      34,
+      35,
+      38,
+      41,
+      42,
+      45,
+      49,
+      50,
+      51,
+      53,
+      56,
+      57,
+      59,
+      70,
+      71,
+      72,
+      75,
+      77,
+      78,
+      79,
+      82,
+      83,
+      84,
+      86,
+      87,
+      89,
+      92,
+      93,
+      96,
+      98,
+      99,
+      104,
+      113,
+      114,
+      116,
+      118,
+      123,
+      125,
+      126,
+      129,
+      130,
+      131,
+      132,
+      133,
+      137,
+      140,
+      141,
+      149,
+      150,
+      153,
+      161,
+      165,
+      167,
+      169,
+      170,
+      171,
+      174,
+      182,
+      185,
+      189,
+      196
+    ],
+    "accepted": 128
+  },
+  "train_review": {
+    "stride": 800,
+    "clear": [
+      4800
+    ],
+    "ambiguous": [
+      800,
+      11200,
+      20800,
+      36000
+    ]
+  },
+  "time_seconds": 407.01627135276794,
+  "versions": {
+    "tokenizers": "0.23.3",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1"
+  },
+  "ranker_sha256": "52b57b627efbc509f75ec24bbcdaf5bddd3b27b34876b81ce98fc648abca11d2"
+}
