@@ -75,6 +75,14 @@ Median aggregate rate in optimizer updates/s across three windows of at least fi
 | five256 | 32 | 8 | 13.96 | 13.91–14.00 | 1.74 | 94.8% | 6.07 | 100 |
 | five256 | 32 | 12 | 13.93 | 13.90–13.96 | 1.16 | 94.6% | 8.52 | 100 |
 
+## Data pilot
+
+[Protocol](../../docs/experiments/COG-EXP-021-protocol.md#data-pilot) · [Pilot receipt](COG-EXP-021-pilot.json) · [Decision](../../docs/research/record/COG-J-106.md). Freeze f25ab65, runner 5fe86e6. The official GCS URLs checked were unavailable anonymously; used the pinned short-answer rendering. Local CPU, source order, no model or random sampling. Download 260,587,604 bytes; scratch 261,329,272 bytes. 129 seconds from transfer through audit, including schema inspection and implementation. No retries or exclusions after scoring.
+
+100 distinct questions and titles from 172 source rows (36 non-paragraph, 14 multiple, 13 alignment/length, 9 other prose/length exclusions). 2,000 passages. Full question retrieved the annotated paragraph first on 72 questions and within five on 87. The training-only oracle improved 17 ranks (85 first, 91 within five). Rank 21 denotes outside the first 20. These are paragraph ranks, not answer scores. Independent text audit of 50 proposed negatives found 49 unsupported, one ambiguous (#16, a different installment) and no clear positives. Retire the entire pilot. The small index likely understates hard-negative noise. At this initial yield roughly 62k of 107k rows could qualify before split and duplicate losses; actual feasibility must be measured. All nine train shards total 2,358,677,671 bytes.
+
+Fixture tests cover local, empty, transport failure, invalid reference, decline, changed source and restoration. For reproduction place pinned shard zero at `0.parquet` in a fresh directory and run `python scripts/ms7_data.py DIRECTORY` with PyArrow 26.0.1 and SQLite 3.45.1. Audit judgements are separate from the rank computation. Retain attribution and CC BY-SA 3.0 terms for Natural Questions and Wikipedia contributors; raw text and audit files remain private.
+
 ## Reproduce
 
 Verify without GPU or network, using the checkout containing this runner:

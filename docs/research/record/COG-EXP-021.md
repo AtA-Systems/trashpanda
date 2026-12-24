@@ -1,6 +1,6 @@
 # Can a small Wikipedia specialist find useful evidence for a frozen reader?
 
-**COG-EXP-021 · MS7 · Proposed**
+**COG-EXP-021 · MS7 · Running**
 
 [COG-RQ-026](Cognition-Questions.md) · [MS7](../milestones/ms07.md) · [Design decision](COG-J-103.md) · [Revised core and training scale](COG-J-104.md)
 
@@ -10,4 +10,4 @@ Train only the decisions needed for one English tool. Compare with searching the
 
 [Calibration evidence](../evidence/COG-EXP-021-evidence.md) · [Throughput report](../../../reports/cognition/COG-EXP-021-report.md) · [Scheduling decision](COG-J-105.md)
 
-Only the [one-T4 synthetic concurrency calibration](../../experiments/COG-EXP-021-protocol.md#t4-concurrency-calibration) ran. It establishes no retrieval result. No data acquisition, task training, evaluation or live search is authorized.
+The [data pilot](COG-J-106.md) follows the [one-T4 synthetic concurrency calibration](../../experiments/COG-EXP-021-protocol.md#t4-concurrency-calibration). Preparation and conditional training are authorized; live search and final assessment are not.
