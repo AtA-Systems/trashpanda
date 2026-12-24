@@ -1,11 +1,13 @@
 # Build a Wikipedia assistant on a CPU
 
-Two notebooks run locally or in Google Colab. Neither needs a GPU, Drive mount, login or API key. [MS7 models](https://huggingface.co/trashpanda-ata/ms7-wiki-core) · [MS7 dataset](https://huggingface.co/datasets/trashpanda-ata/ms7-wiki-data).
+Two notebooks run locally or in Google Colab. Neither needs a GPU, Drive mount, GitHub or Hugging Face login, or API key. [MS7 models](https://huggingface.co/trashpanda-ata/ms7-wiki-core) · [MS7 dataset](https://huggingface.co/datasets/trashpanda-ata/ms7-wiki-data).
 
 1. [Train a decision core](01_train_wiki_core.ipynb). Construct four kinds of supervision for a fictional courier service, train a 4.99M-parameter WikiCore, compare before/after behavior and verify SDK checkpoint restoration. This tiny example is not Wikipedia training.
 2. [Build the assistant](02_wiki_assistant.ipynb). Build a seven-article SQLite index from pinned Wikipedia revisions, run MiniLM, inspect search calls and quote offsets, remove evidence and compare BM25 with the public TinyBERT policy, a released MS7 specialist and optionally the checkpoint from step 1. It uses a **local snapshot**, not the live API.
 
-For Colab, open each notebook via **File → Upload notebook** and select CPU. Upload a trusted `trashpanda.zip` from the same revision via **Files** before running the first cell. You can make it with `git archive --format=zip -o trashpanda.zip HEAD` in the repository. Download `wiki-demo.pt` after notebook 1; upload it and the source zip in notebook 2 if the runtime changes. The second notebook also works independently. It loads the pinned SafeTensors release, defaulting to `pre11`; set `arm` to `scratch11` or `scratch23` for the other starts. Run all cells in order. The main public downloads are about 235 MB. Hash failures stop setup rather than using changed weights or source text. See [source credits](wiki-demo-sources.json) and the in-notebook attribution links.
+**Open in Colab:** [Train a core](https://colab.research.google.com/github/AtA-Systems/trashpanda/blob/beac376fd10959b53b47c651a4fee91f1aa54d7a/examples/01_train_wiki_core.ipynb) · [Run the assistant](https://colab.research.google.com/github/AtA-Systems/trashpanda/blob/beac376fd10959b53b47c651a4fee91f1aa54d7a/examples/02_wiki_assistant.ipynb)
+
+Choose **Runtime → Run all** on CPU. Each notebook fetches [the pinned source](https://github.com/AtA-Systems/trashpanda/tree/74b3013a5d95eacb91fd97f6d973bd9ca9831608) with Git and downloads its own public inputs. No ZIP or checkpoint upload is required. The assistant works on its own. It loads the pinned SafeTensors release, defaulting to `pre11`; set `arm` to `scratch11` or `scratch23` for the other starts. To compare your own toy core across runtimes, transfer only `wiki-demo.pt`. Allow about 235 MB for data and models in addition to the Git checkout and packages. Hash failures stop setup rather than using changed weights or source text. See [source credits](wiki-demo-sources.json) and the in-notebook attribution links.
 
 ## Swap a reader without changing the citation application
 
