@@ -9,3 +9,5 @@ Compare the stock coding specialist, three final post-training checkpoints and t
 Protocol: [Fresh maintenance](../../experiments/COG-EXP-033-protocol.md)
 
 [Decision 135](COG-J-135.md)
+
+[Report](../../../reports/cognition/COG-EXP-033-report.md) · [Evidence](../evidence/COG-EXP-033-evidence.md)

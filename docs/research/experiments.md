@@ -137,4 +137,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-030](record/COG-EXP-030.md) | Can the assistant maintain two interacting Python modules? | Complete | [COG-EXP-030-evidence](evidence/COG-EXP-030-evidence.md) |
 | [COG-EXP-031](record/COG-EXP-031.md) | Does a larger coding model improve two-module maintenance? | Complete | [COG-EXP-031-evidence](evidence/COG-EXP-031-evidence.md) |
 | [COG-EXP-032](record/COG-EXP-032.md) | Can a T4 retrain selected channels in the 14B coding specialist? | Complete | [COG-EXP-032-evidence](evidence/COG-EXP-032-evidence.md) |
-| [COG-EXP-033](record/COG-EXP-033.md) | Does selective replacement help maintenance on new issues? | Running | — |
+| [COG-EXP-033](record/COG-EXP-033.md) | Does selective replacement help maintenance on new issues? | Running | [COG-EXP-033-evidence](evidence/COG-EXP-033-evidence.md) |
