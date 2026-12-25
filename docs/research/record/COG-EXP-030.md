@@ -9,3 +9,5 @@ Compare pairs of direct and negative requirements, checking first-pass correctne
 Protocol: [Two-module maintenance](../../experiments/COG-EXP-030-protocol.md)
 
 [Decision 129](COG-J-129.md)
+
+[Report](../../../reports/cognition/COG-EXP-030-report.md) · [Evidence](../evidence/COG-EXP-030-evidence.md)
