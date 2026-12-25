@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-135](record/COG-J-135.md) | Compare useful replacement against simple damage recovery |
 | [COG-J-134](record/COG-J-134.md) | Evaluate all three final checkpoints |
 | [COG-J-133](record/COG-J-133.md) | Separate post-training from component exchange |
 | [COG-J-132](record/COG-J-132.md) | Keep the intact coding specialist |
