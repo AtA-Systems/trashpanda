@@ -2,7 +2,7 @@
 
 Owner: [COG-EXP-022](../../docs/research/record/COG-EXP-022.md)
 
-**First control: 9 of 30 correct.** The intact Instruct model returned a valid boxed answer for nine questions, all correct. The other 21 reached the response limit without a parseable answer. This does not show that extra tokens would have solved them. No architectural advantage has been demonstrated.
+**The intact Instruct control scored 30.0%; Thinking scored 0.0%.** Instruct returned nine valid boxed answers, all correct. Thinking reached the token limit on all 30 questions without a parseable answer. The difference measures answer delivery under this limit, not reasoning ability in isolation. No architectural advantage has been demonstrated.
 
 ## Accuracy
 
@@ -11,13 +11,21 @@ Letters identify the input blocks, middle blocks and output blocks in order. I =
 | Combination | Correct | Valid but wrong | Invalid | At cap | Invalid at cap | Published below | Published above |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | III | 9/30 (30.0%) | 0 | 21 | 21 | 21 | DeepSeek-R1-Distill-Llama-8B (27.8%) | Qwen3-1.7B thinking (36.8%) |
+| TTT | 0/30 (0.0%) | 0 | 30 | 30 | 30 | — | Qwen2.5-1.5B-Instruct (0.4%) |
+
+## Paired comparisons
+
+Instruct won nine questions, lost none and tied on 21 failures against Thinking. The difference was +30.0 percentage points (95% paired item bootstrap interval +13.3 to +46.7). The interval describes question variability only. Thinking's published 81.3% used a different evaluation setup; this screen does not test its performance with extended reasoning.
 
 ## Cost and execution
 
 | Combination | Parameters | Load and probe (s) | Generation and parsing (s) | Peak allocated GPU memory (GiB) |
 | --- | --- | --- | --- | --- |
 | III | 4,022,468,096 | 116.9 | 3840.9 | 11.98 |
+| TTT | 4,022,468,096 | 148.7 | 3716.9 | 11.98 |
 
 III ran 25 December 2026, 03:19–04:26 UTC including provisioning. The reload probe matched exactly. PyTorch logged recoverable allocation warnings; no batch size change, lost outputs or restart. Colab balance decreased by 1.39 compute units across the run. Timing columns exclude environment setup. Peak allocation excludes memory reserved but unused by PyTorch.
+
+TTT ran 25 December 2026, 04:27–05:33 UTC including provisioning. The reload probe matched exactly. Allocation warnings again resolved without intervention. The balance decreased by 1.42 compute units. No restarts or batch changes.
 
 [Protocol](../../docs/experiments/COG-EXP-022-protocol.md) · [Replay and receipts](../../docs/research/evidence/COG-EXP-022-evidence.md#receipts)
