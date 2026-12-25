@@ -1,0 +1,9 @@
+# NF4 ARC-Challenge receipts
+
+Owner: [COG-EXP-028](../record/COG-EXP-028.md)
+
+Use the [replay commands](../../experiments/COG-EXP-028-protocol.md#replay-and-budget) and [FP16 receipts](COG-EXP-024-evidence.md#receipts). Each receipt contains pinned model identities, hardware, software, seed, projection count, tokenized input digest, all 1,172 score vectors and timing footer. Times below are UTC on 25 December 2026.
+
+| Arm | Source | Window | Restarts | Receipt SHA-256 |
+| --- | --- | --- | --- | --- |
+| [Q4III](../../../reports/cognition/COG-EXP-028-Q4III.jsonl) | `41da555` | 14:59–15:02 | 0 | `59ae934ae4f7383495507f6912330953ee82a56b7e96f08e927bb15231d80811` |
