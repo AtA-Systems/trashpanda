@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-116](record/COG-J-116.md) | Close the eight-way MMLU-Pro comparison |
 | [COG-J-115](record/COG-J-115.md) | Compare all three block positions on direct choice |
 | [COG-J-114](record/COG-J-114.md) | Close the AIME screen after both core swaps |
 | [COG-J-113](record/COG-J-113.md) | Test component exchange on public benchmarks |

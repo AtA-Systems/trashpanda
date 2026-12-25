@@ -53,3 +53,4 @@ Follow the [replay instructions](../../experiments/COG-EXP-023-protocol.md#repla
 | [IIT](../../../reports/cognition/COG-EXP-023-IIT.jsonl) | `f30e3b795615` | `eab17c620f990dd0dc5c1d9f92e65ddd6650df84d196ee302a7cf4106b777432` |
 | [TII](../../../reports/cognition/COG-EXP-023-TII.jsonl) | `f07bc8854d84` | `c62c3dffddfc466c1c57945e3c03edf5ccbb1b4ea445aa20ae5ac992c2dc516c` |
 | [ITT](../../../reports/cognition/COG-EXP-023-ITT.jsonl) | `65fb27cfbdac` | `ff27623cff7e9e3d1356c31bcb0e741d3e76291978869a44704e26eb0621e5ab` |
+| [TTI](../../../reports/cognition/COG-EXP-023-TTI.jsonl) | `88d15d46bd60` | `bddb78f02231d5880111d8c361dce870f6cce28c4b382364bfb3e6026f0d2699` |
