@@ -9,3 +9,5 @@ Use original HumanEval to compare short, one-shot generated functions. Include a
 Protocol: [Python generation](../../experiments/COG-EXP-029-protocol.md)
 
 [Evidence](../evidence/COG-EXP-029-evidence.md) · [Decision 127](COG-J-127.md)
+
+[Report](../../../reports/cognition/COG-EXP-029-report.md)

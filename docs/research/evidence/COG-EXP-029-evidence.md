@@ -26,3 +26,11 @@ Use the chat column below for strict published neighbors before rounding; keep t
 ## Grader calibration
 
 The [protocol](../../experiments/COG-EXP-029-protocol.md) specifies the CPython WASI archive and checks through the [grader](../../../scripts/ms8_wasi.py). Reference solution 75 timed out at the preliminary limits. After increasing the budget before model evaluation, all 164 passed. Use the frozen limits for every candidate, without a native execution fallback.
+
+## Receipts
+
+Seed 42, one T4 per arm. UTC on 25 December 2026. Private generation files are not distributed. Each sanitized receipt contains environment metadata, per-task digests and verdicts, and a resource footer. Recount with `python -m scripts.ms8_code --score FILE`. Verification checked each raw and extracted source digest against the private generation file.
+
+| Arm | Source | Window | Restarts | Sanitized SHA-256 | Private SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| [C7](../../../reports/cognition/COG-EXP-029-C7.jsonl) | `51b8f9b` | 16:18–16:42 | 0 | `753e1cea263a823e749dd8564d611b3a3b1b21d28c81a9339704d728968cf845` | `eb86064a3bd0fecf74068d17b77d8afe619cbb52b4f522d32afc35dd9b6a11f4` |
