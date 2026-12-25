@@ -9,3 +9,5 @@ Compare held-out generation with and without the same [fitted adapter](COG-EXP-0
 Protocol: [Held-out arithmetic](../../experiments/COG-EXP-026-protocol.md)
 
 [Decision 121](COG-J-121.md)
+
+[Report](../../../reports/cognition/COG-EXP-026-report.md) · [Evidence](../evidence/COG-EXP-026-evidence.md)
