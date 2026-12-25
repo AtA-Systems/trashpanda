@@ -8,6 +8,8 @@ Four-bit projection weights reduced peak allocation for intact Instruct by 51.4%
 
 Thinking lost 14 correct answers (87.46% to 86.26%) at the same peak memory reduction. Its paired interval includes zero. Scoring throughput fell 11.1% in this comparison.
 
+The quantized Qwen2.5-14B Base answered 45 more questions correctly than the FP16 Qwen3-4B hybrid, using 3.57 GiB more peak memory and scoring at 27.8% of its throughput. This comparison changes family, size and precision together. It does not measure a 14B quantization penalty.
+
 ## Accuracy
 
 Q4 and Q14 denote model sizes, not precision. All rows use NF4 with FP16 exceptions. The [published panel](../../docs/research/evidence/COG-EXP-024-evidence.md#published-comparison-panel) provides context, not matched comparisons. Source keys and example counts distinguish protocols.
@@ -17,6 +19,7 @@ Q4 and Q14 denote model sizes, not precision. All rows use NF4 with FP16 excepti
 | Q4III | 963/1172 (82.17%) | Llama 3 8B (79.3%, O, 5-shot) | Llama 3.1 8B Instruct (83.1%, P, 10-shot) |
 | Q4TTT | 1011/1172 (86.26%) | Mistral-Nemo 12B (84.8%, P, 10-shot) | Gemma 2 9B (87.6%, L, 0-shot) |
 | Q4TIT | 1033/1172 (88.14%) | Gemma 2 9B (87.6%, L, 0-shot) | Mixtral 8x22B (88.7%, L, 0-shot) |
+| Q14BBB | 1095/1172 (93.43%) | Gemini 1.5 Flash (92.8%, P, 10-shot) | GPT-4o mini (93.5%, P, 10-shot) |
 
 ## Paired differences
 
@@ -29,6 +32,7 @@ Unprefixed controls come from [FP16 evaluation](COG-EXP-024-report.md). Wins and
 | Q4TIT vs TIT | 16 | 33 | 1123 | −1.45 | −2.65 to −0.34 |
 | Q4TIT vs Q4III | 100 | 30 | 1042 | +5.97 | +4.10 to +7.94 |
 | Q4TIT vs Q4TTT | 49 | 27 | 1096 | +1.88 | +0.43 to +3.33 |
+| Q14BBB vs TIT | 76 | 31 | 1065 | +3.84 | +2.13 to +5.63 |
 
 ## Resources
 
@@ -39,5 +43,6 @@ One Tesla T4 per run. Peak includes assembly. Inference includes logging and exc
 | Q4III | 96.03 | 44.93 | 3.75 | 26.09 | 1779.39 |
 | Q4TTT | 109.22 | 44.13 | 3.75 | 26.56 | 1811.38 |
 | Q4TIT | 212.25 | 41.43 | 3.75 | 28.29 | 1929.60 |
+| Q14BBB | 364.02 | 134.51 | 11.28 | 8.71 | 594.33 |
 
 [Protocol](../../docs/experiments/COG-EXP-028-protocol.md) · [Receipts](../../docs/research/evidence/COG-EXP-028-evidence.md)
