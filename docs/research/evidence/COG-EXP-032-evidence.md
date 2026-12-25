@@ -23,3 +23,9 @@ requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(18
 ```
 
 The controller's missing checkpoint frame was a consequence, not a restore failure. Verified no deployment header, step record or checkpoint file, zero peak allocated bytes and 278.6488 seconds in the worker. Private log SHA-256 `1ec2b9d4c72138bf39472fb7408767f4e47277bf83fbcd71919abfb822fefdce`. Release recorded and no active session remained. Retry deadline remains 22:58:18 UTC.
+
+## Target attempt 2 — complete
+
+25 December 2026, 22:08:13–22:19:05 UTC through release. Source `c16ee5f`, one Tesla T4, seed 42, same software and original deadline. Fresh fit after more than four minutes of backoff. No pilot checkpoint loaded. The [target receipt](../../../reports/cognition/COG-EXP-032-target.json) (SHA-256 `e3685687bad295c3316fe6e5631bb63ddf81fb2a234e884ef61e16ddab2bd6ac`) gives selected indices, step order, lengths, losses, gradients, probes and all eight archive hashes. Verified the 64 updates and eight retrieved bundles against the plan, with finite weights and optimizer moments. At steps 8 and 16 the selected indices, loss history and trainable tensors also matched the pilot reference. Controller verification completed in 654.28 seconds from the retry start. Zero active assignments after release.
+
+Final step 64: 6,825,983 bytes, SHA-256 `bad5b72efd4e8dd3a0ec2f4f1405da5b65dab41865a63a4a65ba6737dcf36e13`.
