@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-113](record/COG-J-113.md) | Test component exchange on public benchmarks |
 | [COG-J-112](record/COG-J-112.md) | Close MS7 and release the Wikipedia cores and data |
 | [COG-J-111](record/COG-J-111.md) | Prefer lexical search for this offline assistant |
 | [COG-J-110](record/COG-J-110.md) | Freeze the offline Wikipedia comparison |
