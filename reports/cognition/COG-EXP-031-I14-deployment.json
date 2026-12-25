@@ -1,0 +1,19 @@
+{
+  "parameters": 14770033664,
+  "bitsandbytes": "0.49.2",
+  "projections": 336,
+  "shell": [
+    "Qwen/Qwen2.5-14B-Instruct",
+    "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+  ],
+  "core": [
+    "Qwen/Qwen2.5-14B-Instruct",
+    "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+  ],
+  "format": "NF4, FP16 compute, no double quantization",
+  "arm": "I14",
+  "first_prompt_sha256": "8615962ed86414dc09341403bc0bbaf3dcd2a8b4e68fa337fe6827141b332d19",
+  "assembly_peak_bytes": 12106833408,
+  "resident_bytes": 10596993536,
+  "ready_peak_bytes": 12106833408
+}

@@ -19,3 +19,11 @@ Controller exit 1. Termination confirmed with zero assignments and an independen
 - [Receipt](../../../reports/cognition/COG-EXP-031-C14.jsonl) SHA-256 `8933c519c2d81f4a4096ca9809ab973666017afab4da7a2b35fdfc6a190236f0`.
 - [Deployment](../../../reports/cognition/COG-EXP-031-C14-deployment.json) SHA-256 `f27e891159405070cccfafff604fe2285f3b904c2c14d0a83267718c5edd39d8`.
 - Private transcript SHA-256 `690389e678520db9480e95c71c3d890699b6c810eec8022465a785120216a8f9`.
+
+## I14 attempt 1 — complete
+
+25 December 2026, 19:28:11–19:48:14 UTC, source `6fd0fd6`, seed 42. One T4, no restart, exit 0 and no assignments after release. Initial token fingerprint matched C14. Verified all 24 requests and 17 repair digests, lengths and stop flags; independent WASI grading and receipt recount matched byte for byte.
+
+- [Receipt](../../../reports/cognition/COG-EXP-031-I14.jsonl) SHA-256 `fd3081eb3c2c253af0bc843395f9533cde2117477135ae4c9e2b5dbc55cc0616`.
+- [Deployment](../../../reports/cognition/COG-EXP-031-I14-deployment.json) SHA-256 `9b61c46e9ef279e83da3fa4928f9e613b1aa0575d31e3aa501567969c7645b46`.
+- Private transcript SHA-256 `61625faaf5de0f79318373da31b5551404082e558d99e0c82b5ac291b799927c`.
