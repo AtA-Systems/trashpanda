@@ -26,3 +26,4 @@ Use `python -m scripts.ms8_compare aime.parquet reports/cognition/COG-EXP-022-II
 | --- | --- | --- |
 | [III](../../../reports/cognition/COG-EXP-022-III.jsonl) | `fd4c389ac001` | `244df80b14310ee276dfeaa13c0a42bdb2fb90f35b4af5ea02c71dcda19361ba` |
 | [TTT](../../../reports/cognition/COG-EXP-022-TTT.jsonl) | `bc742ab6f97a` | `871ee2e3fdf3898cf1039570e84fe5a5c54e2b06f984c177a6dc670bfd1c96f2` |
+| [ITI](../../../reports/cognition/COG-EXP-022-ITI.jsonl) | `39da88f0a6dd` | `32cd38725e3cb6c94033f13a7e8307e2ba30164ad1708084526c033404e39d71` |
