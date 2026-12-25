@@ -1,6 +1,6 @@
 # Can a hybrid retain its direct-choice advantage at four bits?
 
-**COG-EXP-028 · MS8 · Running**
+**COG-EXP-028 · MS8 · Complete**
 
 [COG-RQ-003](Cognition-Questions.md) · [MS8](../milestones/ms08.md)
 
@@ -11,3 +11,5 @@ Protocol: [NF4 sensitivity](../../experiments/COG-EXP-028-protocol.md)
 [Decision 125](COG-J-125.md)
 
 [Report](../../../reports/cognition/COG-EXP-028-report.md) · [Evidence](../evidence/COG-EXP-028-evidence.md)
+
+[Decision 126](COG-J-126.md) · Only the 4B exchange cleared both paired thresholds.

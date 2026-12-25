@@ -12,3 +12,4 @@ Use the [replay commands](../../experiments/COG-EXP-028-protocol.md#replay-and-b
 | [Q14BBB](../../../reports/cognition/COG-EXP-028-Q14BBB.jsonl) | `8ecb291` | 15:27–15:36 | 0 | `29b9c69a51d2c3663fc8016e6357f6aa033fcafcbb283df787ce9a2b243e298c` |
 | [Q14III stop 1](../../../reports/cognition/COG-EXP-028-Q14III-stop01.jsonl) | `666418f` | 15:37–15:43 | 0 | `54082349498eb4906ccdc40350493a8dba105cdd9089d02d55ae3fa0a9735361` |
 | [Q14III attempt 2](../../../reports/cognition/COG-EXP-028-Q14III.jsonl) | `3f36960` | 15:47–15:56 | 1 | `9de72b88526967434e7f5962a34b48b9b2a50cbcc908bd9cf08135ddee227976` |
+| [Q14BIB](../../../reports/cognition/COG-EXP-028-Q14BIB.jsonl) | `8387e6c` | 15:57–16:10 | 0 | `1e2f5b1ec7c14e7bbb5c17971770496260fab71f0d501095f39d5ddf9e45fe1b` |

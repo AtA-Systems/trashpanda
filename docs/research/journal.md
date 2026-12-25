@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-126](record/COG-J-126.md) | Distinguish precision retention from larger-model gains |
 | [COG-J-125](record/COG-J-125.md) | Bound the quantization comparison |
 | [COG-J-124](record/COG-J-124.md) | Preserve the T4 memory failure |
 | [COG-J-123](record/COG-J-123.md) | Challenge the direct-choice advantage with free generation |

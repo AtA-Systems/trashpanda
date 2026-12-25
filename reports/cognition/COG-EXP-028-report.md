@@ -12,6 +12,8 @@ The quantized Qwen2.5-14B Base answered 45 more questions correctly than the FP1
 
 The 14B Instruct retry completed on a fresh T4 within the original budget. It tied Base overall, but each parent solved 24 questions the other missed (descriptive comparison).
 
+**The 14B hybrid did not clear the paired threshold.** It answered three more questions correctly than each parent. Both intervals include zero. Its score exceeds the FP16 4B hybrid by 4.10 points, but it took nearly four times as long to score the panel. The 14B family uses different donors; this is not a pure test of scaling.
+
 ## Accuracy
 
 Q4 and Q14 denote model sizes, not precision. All rows use NF4 with FP16 exceptions. The [published panel](../../docs/research/evidence/COG-EXP-024-evidence.md#published-comparison-panel) provides context, not matched comparisons. Source keys and example counts distinguish protocols.
@@ -23,6 +25,7 @@ Q4 and Q14 denote model sizes, not precision. All rows use NF4 with FP16 excepti
 | Q4TIT | 1033/1172 (88.14%) | Gemma 2 9B (87.6%, L, 0-shot) | Mixtral 8x22B (88.7%, L, 0-shot) |
 | Q14BBB | 1095/1172 (93.43%) | Gemini 1.5 Flash (92.8%, P, 10-shot) | GPT-4o mini (93.5%, P, 10-shot) |
 | Q14III | 1095/1172 (93.43%) | Gemini 1.5 Flash (92.8%, P, 10-shot) | GPT-4o mini (93.5%, P, 10-shot) |
+| Q14BIB | 1098/1172 (93.69%) | GPT-4o mini (93.5%, P, 10-shot) | Llama 3 70B (93.7%, O, 5-shot) |
 
 ## Paired differences
 
@@ -38,6 +41,9 @@ Unprefixed controls come from [FP16 evaluation](COG-EXP-024-report.md). Wins and
 | Q14BBB vs TIT | 76 | 31 | 1065 | +3.84 | +2.13 to +5.63 |
 | Q14III vs TIT | 73 | 28 | 1071 | +3.84 | +2.22 to +5.46 |
 | Q14III vs Q14BBB | 24 | 24 | 1124 | 0.00 | −1.19 to +1.19 |
+| Q14BIB vs TIT | 76 | 28 | 1068 | +4.10 | +2.47 to +5.80 |
+| Q14BIB vs Q14BBB | 20 | 17 | 1135 | +0.26 | −0.77 to +1.28 |
+| Q14BIB vs Q14III | 9 | 6 | 1157 | +0.26 | −0.43 to +0.94 |
 
 ## Resources
 
@@ -50,6 +56,7 @@ One Tesla T4 per run. Peak includes assembly. Inference includes logging and exc
 | Q4TIT | 212.25 | 41.43 | 3.75 | 28.29 | 1929.60 |
 | Q14BBB | 364.02 | 134.51 | 11.28 | 8.71 | 594.33 |
 | Q14III | 307.66 | 144.01 | 11.28 | 8.14 | 555.10 |
+| Q14BIB | 590.68 | 147.01 | 11.28 | 7.97 | 543.77 |
 
 [Protocol](../../docs/experiments/COG-EXP-028-protocol.md) · [Receipts](../../docs/research/evidence/COG-EXP-028-evidence.md)
 
