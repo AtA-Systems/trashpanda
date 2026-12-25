@@ -49,3 +49,4 @@ Follow the [replay instructions](../../experiments/COG-EXP-023-protocol.md#repla
 | [III](../../../reports/cognition/COG-EXP-023-III.jsonl) | `8d7b2aae19dd` | `e99d2031de46a13556e889b57b6d17f0c039bcbfef131fee1b5d1d1a9c430f6d` |
 | [TTT](../../../reports/cognition/COG-EXP-023-TTT.jsonl) | `dfaf8510ea34` | `ed243d9c65a2c95623c6c288dc8b0d8e29a5f53ad4e830c8584ab8c8dea4caeb` |
 | [ITI](../../../reports/cognition/COG-EXP-023-ITI.jsonl) | `fc3cc0b55339` | `0e33928d426ebc9de40b1318e3c8e20341c7a5cf04b10a952b014f082e3e50ed` |
+| [TIT](../../../reports/cognition/COG-EXP-023-TIT.jsonl) | `8403ae2b5e39` | `35c9a9e8fd3b6fad5f80ec56f53159c57c28619b14470d2e04f5d1d82f6faa72` |

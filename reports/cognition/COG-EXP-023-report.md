@@ -2,7 +2,9 @@
 
 Owner: [COG-EXP-023](../../docs/research/record/COG-EXP-023.md)
 
-**Intact Instruct led Thinking by 300 correct answers.** Thinking outscored Instruct in math and business, but trailed in the other 12 subjects. Replacing the middle of Instruct with Thinking blocks reduced accuracy in every subject relative to both parents. The hybrid gained 535 correct answers over Instruct but lost 1,720, with no reduction in peak allocated memory.
+**Thinking input and output blocks with the Instruct middle (TIT) beat both intact parents on this screen.** It answered 307 more questions correctly than Instruct and led both parents in 11 of 14 subjects. It trailed Instruct in history, law and philosophy. Parameter count and peak allocation matched the parents. This is an exploratory result on one prompt and test set; the same combination did not beat Instruct on [AIME](COG-EXP-022-report.md). A fresh task is needed to test transfer.
+
+Intact Instruct led Thinking by 300 correct answers. Thinking outscored Instruct in math and business, but trailed in the other 12 subjects. Replacing the middle of Instruct with Thinking blocks reduced accuracy in every subject relative to both parents. The hybrid gained 535 correct answers over Instruct but lost 1,720, with no reduction in peak allocated memory.
 
 ## Accuracy
 
@@ -13,6 +15,7 @@ Letters identify input, middle and output blocks in order: I = Qwen3-4B-Instruct
 | III | 5063/12032 (42.08%) | google/gemma-2-9b (41.03%) | Qwen/Qwen2.5-7B-Instruct (42.87%) |
 | TTT | 4763/12032 (39.59%) | google/gemma-2-9b-it (38.75%) | google/gemma-2-9b (41.03%) |
 | ITI | 3878/12032 (32.23%) | Qwen/Qwen2.5-3B (32.03%) | Qwen/Qwen2.5-3B-Instruct (32.55%) |
+| TIT | 5370/12032 (44.63%) | google/gemma-2-27b-it (44.51%) | meta-llama/Llama-3.1-70B (46.54%) |
 
 ## Paired comparisons
 
@@ -23,6 +26,8 @@ Wins and losses count questions only the first or only the second model got righ
 | TTT vs III | 810 | 1110 | 10112 | -2.49 | -3.21 to -1.79 |
 | ITI vs III | 535 | 1720 | 9777 | -9.85 | -10.60 to -9.08 |
 | ITI vs TTT | 537 | 1422 | 10073 | -7.36 | -8.07 to -6.64 |
+| TIT vs III | 854 | 547 | 10631 | +2.55 | +1.95 to +3.17 |
+| TIT vs TTT | 1268 | 661 | 10103 | +5.04 | +4.33 to +5.77 |
 
 ## Resources
 
@@ -33,6 +38,7 @@ Times exclude provisioning and dataset download. Inference includes output loggi
 | III | 4,022,468,096 | 129.5 | 6.6 | 1366.0 | 7.81 |
 | TTT | 4,022,468,096 | 143.7 | 7.8 | 1308.2 | 7.81 |
 | ITI | 4,022,468,096 | 244.3 | 8.6 | 1303.6 | 7.81 |
+| TIT | 4,022,468,096 | 232.9 | 7.9 | 1130.4 | 7.81 |
 
 III ran 25 December 2026, 08:19–08:45 UTC, without restart. The Colab balance decreased by 0.52 units. All 12,032 IDs were present exactly once. The identical-weight reload check passed.
 
@@ -40,23 +46,25 @@ TTT ran 25 December 2026, 08:47–09:13 UTC. The identical-weight reload check p
 
 ITI ran 25 December 2026, 09:17–09:44 UTC. The hybrid passed the finite-logits check. No restart; the balance decreased by 0.67 units.
 
+TIT ran 25 December 2026, 09:47–10:11 UTC. The hybrid passed the finite-logits check. No restart; the balance decreased by 0.44 units.
+
 ## Correct by subject
 
-| Subject | Questions | III | TTT | ITI |
-| --- | --- | --- | --- | --- |
-| biology | 717 | 540 | 500 | 458 |
-| business | 789 | 224 | 227 | 174 |
-| chemistry | 1132 | 350 | 297 | 258 |
-| computer science | 410 | 199 | 191 | 161 |
-| economics | 844 | 486 | 468 | 356 |
-| engineering | 969 | 382 | 316 | 256 |
-| health | 818 | 427 | 411 | 300 |
-| history | 381 | 170 | 159 | 116 |
-| law | 1101 | 324 | 308 | 254 |
-| math | 1351 | 411 | 434 | 361 |
-| other | 924 | 391 | 385 | 308 |
-| philosophy | 499 | 221 | 196 | 158 |
-| physics | 1299 | 423 | 393 | 306 |
-| psychology | 798 | 515 | 478 | 412 |
+| Subject | Questions | III | TTT | ITI | TIT |
+| --- | --- | --- | --- | --- | --- |
+| biology | 717 | 540 | 500 | 458 | 548 |
+| business | 789 | 224 | 227 | 174 | 273 |
+| chemistry | 1132 | 350 | 297 | 258 | 371 |
+| computer science | 410 | 199 | 191 | 161 | 206 |
+| economics | 844 | 486 | 468 | 356 | 519 |
+| engineering | 969 | 382 | 316 | 256 | 414 |
+| health | 818 | 427 | 411 | 300 | 454 |
+| history | 381 | 170 | 159 | 116 | 165 |
+| law | 1101 | 324 | 308 | 254 | 319 |
+| math | 1351 | 411 | 434 | 361 | 481 |
+| other | 924 | 391 | 385 | 308 | 396 |
+| philosophy | 499 | 221 | 196 | 158 | 218 |
+| physics | 1299 | 423 | 393 | 306 | 484 |
+| psychology | 798 | 515 | 478 | 412 | 522 |
 
 [Protocol](../../docs/experiments/COG-EXP-023-protocol.md) · [Receipts](../../docs/research/evidence/COG-EXP-023-evidence.md#receipts)
