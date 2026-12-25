@@ -3,7 +3,7 @@
 The programme studies performant modular architecture; bilingual inputs are test cases.
 All entries are provisional experiment records; none is a reviewed finding.
 
-Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](milestones/ms03.md) · [MS4](milestones/ms04.md) · [MS5](milestones/ms05.md) · [MS6](milestones/ms06.md) · [MS7](milestones/ms07.md)
+Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](milestones/ms03.md) · [MS4](milestones/ms04.md) · [MS5](milestones/ms05.md) · [MS6](milestones/ms06.md) · [MS7](milestones/ms07.md) · [MS8](milestones/ms08.md)
 
 [Publishing conventions](publishing.md) · [Reproduce](reproduce.md) · [Journal](journal.md) · [Limits](findings.md)
 
@@ -121,3 +121,9 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | Study | Question | Status | Evidence |
 | --- | --- | --- | --- |
 | [COG-EXP-021](record/COG-EXP-021.md) | Can a small Wikipedia specialist find useful evidence for a frozen reader? | Complete | [COG-EXP-021-evidence](evidence/COG-EXP-021-evidence.md) |
+
+## [MS8](milestones/ms08.md)
+
+| Study | Question | Status | Evidence |
+| --- | --- | --- | --- |
+| [COG-EXP-022](record/COG-EXP-022.md) | Can pretrained reasoning blocks transfer between frozen language partners on a T4? | Proposed | — |

@@ -4,7 +4,7 @@ Can a modular architecture preserve useful quality while lowering or controlling
 
 These are provisional experiment records; no reviewed or published findings are reported here.
 
-**[MS7 closed](record/COG-J-112.md) · 24 December 2026.** The English Wikipedia application demonstrated evidence retrieval on a fixed snapshot. [Public models and data](reproduce.md#ms7-public-artifacts) and [two tutorials](../../examples/README.md) are available. No next milestone is scheduled.
+**[MS7 closed](record/COG-J-112.md) · 24 December 2026.** The English Wikipedia application demonstrated evidence retrieval on a fixed snapshot. [Public models and data](reproduce.md#ms7-public-artifacts) and [two tutorials](../../examples/README.md) are available. [MS8](milestones/ms08.md) investigates component exchange on public benchmarks.
 
 ## Milestones
 
@@ -17,6 +17,7 @@ These are provisional experiment records; no reviewed or published findings are 
 | [MS5 · Core interchange](milestones/ms05.md) | Can replacing the core change the operation behind fixed language components? | Closed. Reading/two-hop interchange qualified. The tool handoff passed on retired keys. Conversation stopped at the language interface. |
 | [MS6 · Real-world language acquisition](milestones/ms06.md) | Can independently trained language components carry unfamiliar questions, prose and answers? | Closed for English whole-reader interchange on supplied prose. [S2K](record/COG-EXP-020S2K.md) documents differing capabilities and costs. |
 | [MS7 · Wikipedia retrieval](milestones/ms07.md) | Can a small core find the evidence it needs through Wikipedia? | [Closed on the offline demonstration](record/COG-J-112.md). Live retrieval remains untested. |
+| [MS8 · Public benchmarks](milestones/ms08.md) | Can internal components be exchanged on a T4? | Exploratory. |
 
 ## What comes next
 

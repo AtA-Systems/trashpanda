@@ -1,0 +1,11 @@
+# AIME 2025 component screen
+
+Owner: [COG-EXP-022](../research/record/COG-EXP-022.md)
+
+The requested 36-hour campaign ends 2026-12-26 15:17 UTC. Training and inference on one Colab T4 only. First screen: up to eight separate runs, at most 90 minutes per run including loading. Stop at the earlier limit, on resource failure or invalid controls. Preserve failures; no partial-set scores. Do not reuse a completed run. Later changes require a new registration or amendment.
+
+I and T denote Qwen3-4B Instruct and Thinking 2507 (Apache 2.0). The three positions select embedding and blocks 0–8, core blocks 9–26, and blocks 27–35 with final norm and vocabulary projection. Use the decoder's tokenizer and template. Untie projection and embedding when their donors differ. Check native reload logits on a fixed probe. Prioritize III, TTT, ITI, TIT then individual outer exchanges if useful. This tests shared-lineage components, not separately developed modules. No weight updates. Compare same-shell pairs first.
+
+Use all 30 [MathArena AIME 2025](https://huggingface.co/datasets/MathArena/aime_2025) questions (the single split labelled train) for evaluation only. Public access, no assumption of redistribution rights for contest content. Publish predictions and digests, not questions or generations. Pretraining exposure unknown. Model revisions, input SHA, prompt and parser are fixed in `scripts/ms8_aime.py`. One greedy FP16 sample, seed 42, batches of six in dataset order, 4096 generated tokens maximum. Score the last flat boxed expression as an unsigned one-to-three-digit integer; missing or invalid counts wrong. Report correct/30, invalid count, time and peak allocated VRAM. Each question moves the score 3.33 points; rankings are descriptive, not significance tests. Published same-edition scores are context only; label different sampling and budgets and leave unsupported neighbors blank.
+
+Replay: with CUDA PyTorch, transformers 4.57.6, accelerate, safetensors and pyarrow, download `DATA` from the script as `aime.parquet`. Run `python scripts/ms8_aime.py aime.parquet --combo III > III.jsonl` then `python scripts/ms8_aime.py aime.parquet --score III.jsonl`. Substitute the registered combination for each run.
