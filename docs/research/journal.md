@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-121](record/COG-J-121.md) | Test a fixed learned update in two shells |
 | [COG-J-120](record/COG-J-120.md) | Separate successful training from benchmark utility |
 | [COG-J-119](record/COG-J-119.md) | Gate a fitted middle update on verified recovery |
 | [COG-J-118](record/COG-J-118.md) | Record bounded direct-choice transfer |
