@@ -13,3 +13,13 @@ Owner: [COG-EXP-032](../record/COG-EXP-032.md) · [Protocol](../../experiments/C
 | Reference | 16 | 6,825,535 | `cff3dcaf5d8fc79c69d9b5d6f1432b237b7f14456c854d8cc7b385a143330bdc` |
 
 Each bundle was retrieved and verified byte for byte off the VM before acknowledging the worker. The restored process received the verified step-eight bytes. After release, recursive comparisons checked types, dictionary keys, scalar values, tensor shapes, dtypes and exact tensor values. The two update traces also matched in order, token counts, objective values and gradient norms. A separate session listing confirmed release. Private checkpoint binaries and storage receipts are not in Git.
+
+## Target attempt 1 — interrupted before training
+
+25 December 2026, 21:58:18–22:03:37 UTC, `f4a2e3a`, Tesla T4, seed 42, unchanged pilot software. During `ms8_nf4.assemble_nf4` the Hub HTTP transfer failed:
+
+```text
+requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(1840974664 bytes read, 3113872728 more expected)', IncompleteRead(1840974664 bytes read, 3113872728 more expected))
+```
+
+The controller's missing checkpoint frame was a consequence, not a restore failure. Verified no deployment header, step record or checkpoint file, zero peak allocated bytes and 278.6488 seconds in the worker. Private log SHA-256 `1ec2b9d4c72138bf39472fb7408767f4e47277bf83fbcd71919abfb822fefdce`. Release recorded and no active session remained. Retry deadline remains 22:58:18 UTC.

@@ -13,3 +13,7 @@ Owner: [COG-EXP-032](../../docs/research/record/COG-EXP-032.md) · [Protocol](..
 | Independent uninterrupted reference | 1–16 | 1,196 | 236.77 | 10.09 |
 
 Process times include model loading and checkpoint acknowledgements. Later processes could reuse downloaded weights. All 12 tensors and all structured checkpoint fields matched at each comparison, including the selected indices, losses, probes and optimizer state. At step 16 the serialized files differed, but their decoded contents agreed. There was no unplanned restart. The 853.88-second pilot passed the recovery gate; no pilot weights enter the 64-update fits.
+
+## Interrupted attempts
+
+**Target attempt 1 — no updates.** The pretrained checkpoint download broke before the model loaded. The worker ended after 278.65 seconds with zero peak PyTorch allocation and no training checkpoint. The T4 was released. No training loss or accuracy is assigned. A backed-off retry from the same pretrained source is eligible within the original hour; no pilot state is reused.
