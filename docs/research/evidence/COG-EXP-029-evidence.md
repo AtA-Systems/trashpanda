@@ -34,3 +34,4 @@ Seed 42, one T4 per arm. UTC on 25 December 2026. Private generation files are n
 | Arm | Source | Window | Restarts | Sanitized SHA-256 | Private SHA-256 |
 | --- | --- | --- | --- | --- | --- |
 | [C7](../../../reports/cognition/COG-EXP-029-C7.jsonl) | `51b8f9b` | 16:18–16:42 | 0 | `753e1cea263a823e749dd8564d611b3a3b1b21d28c81a9339704d728968cf845` | `eb86064a3bd0fecf74068d17b77d8afe619cbb52b4f522d32afc35dd9b6a11f4` |
+| [III](../../../reports/cognition/COG-EXP-029-III.jsonl) | `8d93b5d` | 16:48–17:07 | 0 | `786abf716dd3e35fed43b98a4fe04f500c8d3d33e25932772ba73a47be44e7b9` | `48f366dfb11e8fce6fe873825dae0fac1624ac91587d3599f42a688b48569bda` |

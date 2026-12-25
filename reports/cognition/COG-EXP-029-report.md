@@ -11,16 +11,20 @@ The [published chat panel](../../docs/research/evidence/COG-EXP-029-evidence.md#
 | Arm | Pass@1 | Published below | Published above |
 | --- | --- | --- | --- |
 | C7 | 140/164 (85.37%) | CodeQwen1.5-7B-Chat (83.5%) | DeepSeek-Coder-V2-Instruct (85.4%) |
+| III | 140/164 (85.37%) | CodeQwen1.5-7B-Chat (83.5%) | DeepSeek-Coder-V2-Instruct (85.4%) |
 
 | Arm | Assertion | Runtime | Syntax | Timeout | Capped |
 | --- | --- | --- | --- | --- | --- |
 | C7 | 19 | 5 | 0 | 0 | 0 |
+| III | 18 | 3 | 3 | 0 | 3 |
+
+FP16 Qwen3-4B Instruct (III) tied C7 overall. Each passed eight tasks the other failed, with 148 matching pass/fail outcomes (difference 0.00 percentage points, paired 95% interval −4.88 to +4.88). This does not establish equivalence. III used more peak memory but finished generation sooner in these sessions. The two configurations differ in model family, size, precision and template.
 
 ## Diagnostic examples
 
 These post-hoc examples are the first C7 assertion and runtime failures by ID. They do not change the score.
 
-- **HumanEval/10: valid but not shortest.** The function checked the empty suffix first, immediately accepting it as a palindrome. In a separate sandbox probe, input `ab` produced `abba` instead of the shorter `aba`. A test checking only symmetry and prefix would miss the defect.
+- **HumanEval/10: valid but not shortest.** The function checked the empty suffix first, immediately accepting it as a palindrome. In a separate sandbox probe, input `ab` produced `abba` instead of the shorter `aba`. A test checking only symmetry and prefix would miss the defect. III passed the original tests for this task.
 - **HumanEval/32: unavailable dependency.** The proposed polynomial solver imported NumPy, absent from the standard-library-only guest. The runtime failure does not establish whether its numerical method would work with that dependency.
 
 ## Resources
@@ -30,5 +34,6 @@ Load includes prompt preparation. Generation uses batches of four; peak allocati
 | Arm | Load (s) | Generation (s) | Peak GiB |
 | --- | --- | --- | --- |
 | C7 | 162.32 | 1188.10 | 6.59 |
+| III | 123.66 | 963.50 | 8.23 |
 
 [Protocol](../../docs/experiments/COG-EXP-029-protocol.md) · [Receipts](../../docs/research/evidence/COG-EXP-029-evidence.md#receipts)
