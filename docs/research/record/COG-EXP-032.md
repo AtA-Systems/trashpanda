@@ -9,3 +9,5 @@ Gate controlled post-training on exact interrupted recovery. Compare targeted ch
 Protocol: [14B channel specialization](../../experiments/COG-EXP-032-protocol.md)
 
 [Decision 133](COG-J-133.md)
+
+[Report](../../../reports/cognition/COG-EXP-032-report.md) · [Evidence](../evidence/COG-EXP-032-evidence.md)

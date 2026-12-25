@@ -1,0 +1,15 @@
+# Channel post-training evidence
+
+Owner: [COG-EXP-032](../record/COG-EXP-032.md) · [Protocol](../../experiments/COG-EXP-032-protocol.md)
+
+## Recovery pilot
+
+25 December 2026, 21:40:31–21:54:43 UTC through release. Source `5151f9e`, seed 42, one Tesla T4, PyTorch 2.14.1+cu130, Transformers 4.57.6, bitsandbytes 0.49.2, Accelerate 1.16.0. [Pilot receipt](../../../reports/cognition/COG-EXP-032-pilot.json) SHA-256 `ffcfbe9549bdab45e7d48bd200f81053355ee088728dbed5044cf60552001838` records the exact plan and source hashes, per-update diagnostics and probe values. Probe order follows `PROBE` in the [runner](../../../scripts/ms8_specialize.py).
+
+| Branch | Step | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| Interrupted and reference | 8 | 6,825,471 each | `d0cb8958d9706d4c310e6157daf0fc75bec67f00b073db5017ee029cfbe19f36` |
+| Restored | 16 | 6,825,599 | `a594fff7cc3c4d151b21c404b9713fecf6de39255f1e1536be9f18838a2e143a` |
+| Reference | 16 | 6,825,535 | `cff3dcaf5d8fc79c69d9b5d6f1432b237b7f14456c854d8cc7b385a143330bdc` |
+
+Each bundle was retrieved and verified byte for byte off the VM before acknowledging the worker. The restored process received the verified step-eight bytes. After release, recursive comparisons checked types, dictionary keys, scalar values, tensor shapes, dtypes and exact tensor values. The two update traces also matched in order, token counts, objective values and gradient norms. A separate session listing confirmed release. Private checkpoint binaries and storage receipts are not in Git.
