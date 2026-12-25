@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-128](record/COG-J-128.md) | Keep the intact coding baselines |
 | [COG-J-127](record/COG-J-127.md) | Start with executable function correctness |
 | [COG-J-126](record/COG-J-126.md) | Distinguish precision retention from larger-model gains |
 | [COG-J-125](record/COG-J-125.md) | Bound the quantization comparison |
