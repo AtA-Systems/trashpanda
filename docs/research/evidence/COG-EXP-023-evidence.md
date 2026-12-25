@@ -39,3 +39,11 @@ Parquet SHA-256: `f13a7061e63133bc8745d89f8c7a56148584940ede22d3b27e21cad1e078dc
 | Qwen/Qwen2.5-32B-Instruct | 6818 | 56.67 | bfloat16 | True |
 | Qwen/Qwen2.5-32B | 6985 | 58.05 | bfloat16 | False |
 | Qwen/Qwen2.5-72B | 7181 | 59.68 | bfloat16 | False |
+
+## Receipts
+
+Follow the [replay instructions](../../experiments/COG-EXP-023-protocol.md#replay) with the linked JSONL paths. Each receipt begins with hardware, software, seed and input fingerprints, followed by one record per question with its ID, token count and option logits. The final record contains peak allocated bytes and runtime. Scoring requires the pinned dataset but no model or GPU.
+
+| Combination | Runner commit | JSONL SHA-256 |
+| --- | --- | --- |
+| [III](../../../reports/cognition/COG-EXP-023-III.jsonl) | `8d7b2aae19dd` | `e99d2031de46a13556e889b57b6d17f0c039bcbfef131fee1b5d1d1a9c430f6d` |
