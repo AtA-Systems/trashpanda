@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-119](record/COG-J-119.md) | Gate a fitted middle update on verified recovery |
 | [COG-J-118](record/COG-J-118.md) | Record bounded direct-choice transfer |
 | [COG-J-117](record/COG-J-117.md) | Test direct-choice transfer on AI2 science questions |
 | [COG-J-116](record/COG-J-116.md) | Close the eight-way MMLU-Pro comparison |
