@@ -1,0 +1,2 @@
+{"combo": "TIT", "gpu": "Tesla T4", "bytes": 15637086208, "torch": "2.14.1+cu130", "transformers": "4.57.6", "cuda": "13.0", "seed": 42}
+{"parameters": 4022468096, "load_s": 155.99445819599998}

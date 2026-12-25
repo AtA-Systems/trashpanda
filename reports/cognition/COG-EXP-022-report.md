@@ -35,3 +35,7 @@ TTT ran 25 December 2026, 04:27–05:33 UTC including provisioning. The reload p
 ITI ran 25 December 2026, 05:37–06:46 UTC including provisioning. The hybrid passed the finite-logits probe. Allocation warnings resolved without restart or batch changes. The balance decreased by 1.43 compute units.
 
 [Protocol](../../docs/experiments/COG-EXP-022-protocol.md) · [Replay and receipts](../../docs/research/evidence/COG-EXP-022-evidence.md#receipts)
+
+## Interrupted attempts
+
+**TIT attempt 1 — no score.** On 25 December 2026 at 06:48 UTC, Thinking input and output blocks with the Instruct middle loaded on a T4 in 156.0 seconds. The host reported the controller job killed at 06:58, before the first batch returned. At 07:07 the VM had no worker, GPU process or persisted output. The runtime was released and zero assignments verified. Balance decreased by 0.32 units. Allocation warnings occurred, but the cause of termination is unknown. Zero rows survived; no checkpoint or partial score can be used. Count this as one of the eight allowed runs. A fresh attempt with a controller independent of the chat job lifetime will retain the same model, task and limits.
