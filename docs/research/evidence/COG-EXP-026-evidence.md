@@ -7,3 +7,4 @@ Seed 42 for inference, seed 43 for the [registered synthetic panel](../../experi
 | Arm | Source | Receipt SHA-256 |
 | --- | --- | --- |
 | [III](../../../reports/cognition/COG-EXP-026-III.jsonl) | `bc52ae0` | `8b4e4cc90c4ef8021e88d735b7d50b2c2dbf402950ddc511a1be7f32d5efaca2` |
+| [IIIA](../../../reports/cognition/COG-EXP-026-IIIA.jsonl) | `56b101f` | `999d565aa120018b945537b00b851fe38aa75df69be94039bbb2643f3b2577c2` |

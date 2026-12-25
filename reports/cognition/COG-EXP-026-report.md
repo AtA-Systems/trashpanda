@@ -11,6 +11,11 @@ Each arm uses the same 256 unseen synthetic prompts. Invalid answers count as in
 | Arm | Correct | Invalid | Capped | Exact traces |
 | --- | --- | --- | --- | --- |
 | III | 0/256 (0.00%) | 256 | 256 | 0 |
+| IIIA | 18/256 (7.03%) | 0 | 0 | 2 |
+
+## Paired comparisons
+
+IIIA beat III on 18 questions, lost on none and tied on 238. The gain was 7.03 percentage points (paired 95% interval +3.91 to +10.16). All 256 adapted responses were parseable and finished before the limit, but only two matched the complete worked solution exactly. For descriptive context, guessing uniformly among residues for each question’s modulus would yield 14.07 correct in expectation (sum of reciprocal moduli). This is not a registered comparison or evidence of above-chance computation.
 
 ## Execution
 
@@ -19,5 +24,6 @@ One Tesla T4 per arm, 25 December 2026 UTC. Times exclude environment setup. Pea
 | Arm | Window | Parameters | Load (s) | Inference (s) | Peak bytes | Restarts |
 | --- | --- | --- | --- | --- | --- | --- |
 | III | 13:19–13:30 | 4,022,468,096 | 117.83 | 461.72 | 8,451,817,472 | 0 |
+| IIIA | 13:37–13:43 | 4,022,836,736 | 131.95 | 175.91 | 8,311,536,640 | 0 |
 
 [Protocol](../../docs/experiments/COG-EXP-026-protocol.md) · [Receipts](../../docs/research/evidence/COG-EXP-026-evidence.md)
