@@ -1,0 +1,11 @@
+# Can a hybrid retain its direct-choice advantage at four bits?
+
+**COG-EXP-028 · MS8 · Planned**
+
+[COG-RQ-003](Cognition-Questions.md) · [MS8](../milestones/ms08.md)
+
+Measure paired changes against the existing FP16 receipts, and screen a larger quantized family under the same T4 constraint. These are science questions, not a measure of coding ability.
+
+Protocol: [NF4 sensitivity](../../experiments/COG-EXP-028-protocol.md)
+
+[Decision 125](COG-J-125.md)
