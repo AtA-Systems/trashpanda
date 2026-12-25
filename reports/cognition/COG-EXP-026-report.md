@@ -2,7 +2,7 @@
 
 Owner: [COG-EXP-026](../../docs/research/record/COG-EXP-026.md)
 
-**The unadapted Instruct control reached the 160-token limit on every question.** None of its answers contained a parseable final residue. This measures failure to deliver an answer under the registered conditions, not 256 observed arithmetic mistakes. The prompt asks for intermediate residues but does not specify the `Final:` line required by the scorer. The training targets demonstrate that format. Any adapter gain could therefore reflect shorter or more consistently formatted answers rather than improved calculation.
+**Both unadapted models reached the 160-token limit on every question.** Neither Instruct (III) nor the hybrid (TIT) produced a parseable final residue. This measures failure to deliver an answer under the registered conditions, not 256 observed arithmetic mistakes. The prompt asks for intermediate residues but does not specify the `Final:` line required by the scorer. The training targets demonstrate that format. Any adapter gain could therefore reflect shorter or more consistently formatted answers rather than improved calculation.
 
 ## Results
 
@@ -12,6 +12,7 @@ Each arm uses the same 256 unseen synthetic prompts. Invalid answers count as in
 | --- | --- | --- | --- | --- |
 | III | 0/256 (0.00%) | 256 | 256 | 0 |
 | IIIA | 18/256 (7.03%) | 0 | 0 | 2 |
+| TIT | 0/256 (0.00%) | 256 | 256 | 0 |
 
 ## Paired comparisons
 
@@ -25,5 +26,6 @@ One Tesla T4 per arm, 25 December 2026 UTC. Times exclude environment setup. Pea
 | --- | --- | --- | --- | --- | --- | --- |
 | III | 13:19–13:30 | 4,022,468,096 | 117.83 | 461.72 | 8,451,817,472 | 0 |
 | IIIA | 13:37–13:43 | 4,022,836,736 | 131.95 | 175.91 | 8,311,536,640 | 0 |
+| TIT | 13:47–14:00 | 4,022,468,096 | 228.77 | 482.00 | 8,451,817,472 | 0 |
 
 [Protocol](../../docs/experiments/COG-EXP-026-protocol.md) · [Receipts](../../docs/research/evidence/COG-EXP-026-evidence.md)
