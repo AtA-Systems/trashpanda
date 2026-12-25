@@ -9,3 +9,5 @@ Compare two stock NF4 parents with a coding-core hybrid and its factorized varia
 Protocol: [Larger coding alternatives](../../experiments/COG-EXP-031-protocol.md)
 
 [Decision 131](COG-J-131.md)
+
+[Report](../../../reports/cognition/COG-EXP-031-report.md) · [Evidence](../evidence/COG-EXP-031-evidence.md)
