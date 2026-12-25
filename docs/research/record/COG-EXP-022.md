@@ -9,3 +9,5 @@ Differences can reflect formatting and decoding limits as well as reasoning.
 Protocol: [AIME component screen](../../experiments/COG-EXP-022-protocol.md)
 
 [Decision 113](COG-J-113.md) · [Evidence and comparison panel](../evidence/COG-EXP-022-evidence.md)
+
+[Results and resource use](../../../reports/cognition/COG-EXP-022-report.md)

@@ -17,3 +17,11 @@ Nearest strict neighbors by reported AIME 2025 percentage **within this fixed pa
 | [Table 14](https://arxiv.org/html/2505.09388v1#S4.T14) | GPT-4o-mini-2024-07-18 8.8 |
 | [Instruct card](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md) | Qwen3-30B-A3B non-thinking 21.6; GPT-4.1-nano 22.7; Qwen3-4B-Instruct-2507 47.4 |
 | [Thinking card](https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md) | Qwen3-30B-A3B thinking 70.9; Qwen3-4B-Thinking-2507 81.3 |
+
+## Receipts
+
+Use `python -m scripts.ms8_compare aime.parquet reports/cognition/COG-EXP-022-III.jsonl` with NumPy and PyArrow to check the receipt and count capped outputs. Append additional complete receipt paths for paired item comparisons (10,000 bootstrap draws, seed 42). These describe item variability, not model selection or repeated decoding.
+
+| Combination | Runner commit | JSONL SHA-256 |
+| --- | --- | --- |
+| [III](../../../reports/cognition/COG-EXP-022-III.jsonl) | `fd4c389ac001` | `244df80b14310ee276dfeaa13c0a42bdb2fb90f35b4af5ea02c71dcda19361ba` |
