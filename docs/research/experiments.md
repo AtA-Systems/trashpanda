@@ -133,3 +133,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-026](record/COG-EXP-026.md) | Does a learned arithmetic update transfer to a different shell? | Complete | [COG-EXP-026-evidence](evidence/COG-EXP-026-evidence.md) |
 | [COG-EXP-027](record/COG-EXP-027.md) | Does the selected block exchange outperform a uniform merge on AIME 2024? | Deferred | [COG-EXP-027-evidence](evidence/COG-EXP-027-evidence.md) |
 | [COG-EXP-028](record/COG-EXP-028.md) | Can a hybrid retain its direct-choice advantage at four bits? | Complete | [COG-EXP-028-evidence](evidence/COG-EXP-028-evidence.md) |
+| [COG-EXP-029](record/COG-EXP-029.md) | Does the selected exchange help generate working Python functions? | Running | [COG-EXP-029-evidence](evidence/COG-EXP-029-evidence.md) |
