@@ -11,3 +11,11 @@ requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(32
 ```
 
 Private stderr SHA-256 `a4b32acc2d46f8e9f218f0e5a04f2157da9f2da24fbeb16dea2c8f0d79121ebf`. Output was empty (0 bytes, SHA-256 `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`), with no score. Controller exit 1, zero active assignments and independent empty session listing. A backed-off pre-inference retry is eligible within the original deadline of 26 December 00:19:31 UTC.
+
+## Stock attempt 2 — complete
+
+25 December 2026, 22:57:59–23:22:38 UTC, source `8cf5c47`, seed 42, one Tesla T4. Fresh transfer after 121 seconds of backoff inside the original deadline. Exit 0, zero assignments after release. Checked response digests, token counts and stop flags for all 24 requests and 15 repairs. Independent WASI grading and score replay matched byte for byte, including two combined-suite timeouts.
+
+- [Receipt](../../../reports/cognition/COG-EXP-033-stock.jsonl) SHA-256 `f79e12316e8fb91356bd3084dd808e3f8f9fef543fa5f68d4b5d057c0daa40ed`.
+- [Deployment](../../../reports/cognition/COG-EXP-033-stock-deployment.json) SHA-256 `60636147be2ef90b17e4b8cb65916bd8d9d825aa49bfdd6e087e7189ebd5d9cc`.
+- Private transcript SHA-256 `f04e485142cd3f169a99f1e33a3a30a1909611bae2902be745e5a465a39b0ad9`.
