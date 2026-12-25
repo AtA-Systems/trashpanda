@@ -47,3 +47,4 @@ Follow the [replay instructions](../../experiments/COG-EXP-023-protocol.md#repla
 | Combination | Runner commit | JSONL SHA-256 |
 | --- | --- | --- |
 | [III](../../../reports/cognition/COG-EXP-023-III.jsonl) | `8d7b2aae19dd` | `e99d2031de46a13556e889b57b6d17f0c039bcbfef131fee1b5d1d1a9c430f6d` |
+| [TTT](../../../reports/cognition/COG-EXP-023-TTT.jsonl) | `dfaf8510ea34` | `ed243d9c65a2c95623c6c288dc8b0d8e29a5f53ad4e830c8584ab8c8dea4caeb` |
