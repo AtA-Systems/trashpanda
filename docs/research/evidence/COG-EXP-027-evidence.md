@@ -21,3 +21,7 @@ Source: [DeepSeek-R1 evaluation tables](https://github.com/deepseek-ai/DeepSeek-
 | DeepSeek-R1-Distill-Qwen-32B | 72.6 |
 | o1-1217 | 79.2 |
 | DeepSeek R1 | 79.8 |
+
+## IIIA attempt 1
+
+[Header-only receipt](../../../reports/cognition/COG-EXP-027-IIIA-stop01.jsonl), SHA-256 `e6b16b8ef5a1d0279d05a5166835d729d5e8fd105f58118dd1ff881b9c79e5fc`. Source `c42f7a7d444028d590d59ec790adbbe1583c9dc8`. Private stderr SHA-256 `d00b7f16cf7089059107d86af01ccb424e09099831c68f4f35bc0a3467c0305c`. Transformers 4.57.6, `integrations/sdpa_attention.py`, `repeat_kv` during value expansion: `torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 278.00 MiB.` No predictions or footer. Controller exit 1; release verified.
