@@ -128,4 +128,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | --- | --- | --- | --- |
 | [COG-EXP-022](record/COG-EXP-022.md) | Can pretrained reasoning blocks transfer between frozen language partners on a T4? | Complete | [COG-EXP-022-evidence](evidence/COG-EXP-022-evidence.md) |
 | [COG-EXP-023](record/COG-EXP-023.md) | Can a block exchange beat both parents on direct choice without long generation? | Complete | [COG-EXP-023-evidence](evidence/COG-EXP-023-evidence.md) |
-| [COG-EXP-024](record/COG-EXP-024.md) | Does the selected hybrid beat both intact models on new science questions? | Running | [COG-EXP-024-evidence](evidence/COG-EXP-024-evidence.md) |
+| [COG-EXP-024](record/COG-EXP-024.md) | Does the selected hybrid beat both intact models on new science questions? | Complete | [COG-EXP-024-evidence](evidence/COG-EXP-024-evidence.md) |

@@ -52,3 +52,4 @@ Use the linked paths with the [replay commands](../../experiments/COG-EXP-024-pr
 | --- | --- | --- |
 | [III](../../../reports/cognition/COG-EXP-024-III.jsonl) | `4aec19bc8a0e` | `378b224d9a7f9074df2791b33384f4117f4637d8be81a25a7b3638e68b2b4317` |
 | [TTT](../../../reports/cognition/COG-EXP-024-TTT.jsonl) | `73217f9f9195` | `e04f53fe6beed9e4c3e8ead7d9d0bcc4d2f01cc1f6e3f2b034c222039a22fac3` |
+| [TIT](../../../reports/cognition/COG-EXP-024-TIT.jsonl) | `6858d64aa79e` | `203324f6edfac922e5c394c9f001bf15b1dae0ed10cec36b52a862d784bef845` |
