@@ -19,3 +19,7 @@ Private stderr SHA-256 `a4b32acc2d46f8e9f218f0e5a04f2157da9f2da24fbeb16dea2c8f0d
 - [Receipt](../../../reports/cognition/COG-EXP-033-stock.jsonl) SHA-256 `f79e12316e8fb91356bd3084dd808e3f8f9fef543fa5f68d4b5d057c0daa40ed`.
 - [Deployment](../../../reports/cognition/COG-EXP-033-stock-deployment.json) SHA-256 `60636147be2ef90b17e4b8cb65916bd8d9d825aa49bfdd6e087e7189ebd5d9cc`.
 - Private transcript SHA-256 `f04e485142cd3f169a99f1e33a3a30a1909611bae2902be745e5a465a39b0ad9`.
+
+### Post-hoc stock timeout diagnosis
+
+On 25 December, after stock publication, tested the two original `dma-wrap` first responses and the reference in separate fresh WASI guests. For a one-byte buffer containing `a`, start 0, count 1, limit 1: (1) a writer asserted it was called at most once and returned zero; require one call with the original byte and zero total, (2) a writer returned Boolean `True`; require `ValueError`. Both stock versions failed both assertions, while the reference passed both. The first probe bounds retries and demonstrates failure to stop without relying on a timeout. These probes did not enter the model prompts, feedback or registered scoring.

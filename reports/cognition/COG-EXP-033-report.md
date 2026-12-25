@@ -12,6 +12,8 @@ Owner: [COG-EXP-033](../../docs/research/record/COG-EXP-033.md) · [Protocol](..
 
 The first hidden failure was plain handle cleanup. The fix closed handles in reverse order, but popped them from a list it had to preserve. It swallowed ordinary close errors and stopped cleanup when a broader exception escaped. The public example did not expose those defects. There was no wording-dependent full pass or successful repair to inspect.
 
+**Why did both circular-write fixes time out?** Both stock answers retried the same bytes after the writer accepted zero, rather than returning the count immediately. On a one-byte buffer a bounded post-hoc test caught a second write under each wording. Both also treated Boolean `True` as a valid count, despite the requirement for a built-in integer. The reference passed both probes. These separate checks establish concrete defects without changing the registered timeout verdicts.
+
 Each row covers the same 12 issues. Public, full, hidden failures, format failures and caps refer to first answers. Elapsed seconds include public checks and repair generation but exclude independent regrading. Allocation is measured by PyTorch on one T4.
 
 ## Paired issues
