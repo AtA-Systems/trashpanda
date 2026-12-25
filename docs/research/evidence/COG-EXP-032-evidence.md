@@ -29,3 +29,9 @@ The controller's missing checkpoint frame was a consequence, not a restore failu
 25 December 2026, 22:08:13–22:19:05 UTC through release. Source `c16ee5f`, one Tesla T4, seed 42, same software and original deadline. Fresh fit after more than four minutes of backoff. No pilot checkpoint loaded. The [target receipt](../../../reports/cognition/COG-EXP-032-target.json) (SHA-256 `e3685687bad295c3316fe6e5631bb63ddf81fb2a234e884ef61e16ddab2bd6ac`) gives selected indices, step order, lengths, losses, gradients, probes and all eight archive hashes. Verified the 64 updates and eight retrieved bundles against the plan, with finite weights and optimizer moments. At steps 8 and 16 the selected indices, loss history and trainable tensors also matched the pilot reference. Controller verification completed in 654.28 seconds from the retry start. Zero active assignments after release.
 
 Final step 64: 6,825,983 bytes, SHA-256 `bad5b72efd4e8dd3a0ec2f4f1405da5b65dab41865a63a4a65ba6737dcf36e13`.
+
+## Random control — complete
+
+25 December 2026, 22:19:55–22:29:15 UTC through release. Source `1e00c2a`, one Tesla T4, seed 42, same software, no restart. The [random receipt](../../../reports/cognition/COG-EXP-032-random.json) (SHA-256 `772f760a7425a193b0d746191755fb4a3a8e139fe3ff1fde72da4c11289cc52f`) records all 37 indices, 64 updates and eight bundle hashes. Verified each retrieved checkpoint, finite tensors and optimizer moments. Example order, token counts and all nine stock probe values matched the targeted fit exactly. None of the randomly sampled indices occurred in the targeted set. Verification completed 561.52 seconds after launch. Confirmed zero active assignments after release.
+
+Final step 64: 6,825,983 bytes, SHA-256 `f6eb97684307b47c443c72e013ce2582cd2f0c3515ed11cb58f5de7fa6fb7750`.
