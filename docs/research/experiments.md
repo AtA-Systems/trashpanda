@@ -126,4 +126,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 
 | Study | Question | Status | Evidence |
 | --- | --- | --- | --- |
-| [COG-EXP-022](record/COG-EXP-022.md) | Can pretrained reasoning blocks transfer between frozen language partners on a T4? | Running | [COG-EXP-022-evidence](evidence/COG-EXP-022-evidence.md) |
+| [COG-EXP-022](record/COG-EXP-022.md) | Can pretrained reasoning blocks transfer between frozen language partners on a T4? | Complete | [COG-EXP-022-evidence](evidence/COG-EXP-022-evidence.md) |
