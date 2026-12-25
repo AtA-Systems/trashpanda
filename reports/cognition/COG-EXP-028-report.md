@@ -2,7 +2,9 @@
 
 Owner: [COG-EXP-028](../../docs/research/record/COG-EXP-028.md)
 
-**Four-bit projection weights reduced peak allocation for intact Instruct by 51.4%, but cost 43 correct answers.** Accuracy fell from 85.84% to 82.17%. Scoring throughput was 10.8% lower in this pair of sessions. This measures direct-choice science questions, not coding or decoding speed.
+**The 4B hybrid retained its advantage over both parents at NF4.** Both paired lower bounds exceeded zero. Relative to its own FP16 result, the hybrid lost 17 correct answers and 9.8% of scoring throughput while peak allocation fell from 7.70 to 3.75 GiB. This is a precision check on the same panel, not an independent replication.
+
+Four-bit projection weights reduced peak allocation for intact Instruct by 51.4%, but cost 43 correct answers. Accuracy fell from 85.84% to 82.17%. Scoring throughput was 10.8% lower in this pair of sessions. This measures direct-choice science questions, not coding or decoding speed.
 
 Thinking lost 14 correct answers (87.46% to 86.26%) at the same peak memory reduction. Its paired interval includes zero. Scoring throughput fell 11.1% in this comparison.
 
@@ -14,6 +16,7 @@ Q4 and Q14 denote model sizes, not precision. All rows use NF4 with FP16 excepti
 | --- | --- | --- | --- |
 | Q4III | 963/1172 (82.17%) | Llama 3 8B (79.3%, O, 5-shot) | Llama 3.1 8B Instruct (83.1%, P, 10-shot) |
 | Q4TTT | 1011/1172 (86.26%) | Mistral-Nemo 12B (84.8%, P, 10-shot) | Gemma 2 9B (87.6%, L, 0-shot) |
+| Q4TIT | 1033/1172 (88.14%) | Gemma 2 9B (87.6%, L, 0-shot) | Mixtral 8x22B (88.7%, L, 0-shot) |
 
 ## Paired differences
 
@@ -23,6 +26,9 @@ Unprefixed controls come from [FP16 evaluation](COG-EXP-024-report.md). Wins and
 | --- | --- | --- | --- | --- | --- |
 | Q4III vs III | 34 | 77 | 1061 | −3.67 | −5.46 to −1.96 |
 | Q4TTT vs TTT | 18 | 32 | 1122 | −1.19 | −2.39 to 0.00 |
+| Q4TIT vs TIT | 16 | 33 | 1123 | −1.45 | −2.65 to −0.34 |
+| Q4TIT vs Q4III | 100 | 30 | 1042 | +5.97 | +4.10 to +7.94 |
+| Q4TIT vs Q4TTT | 49 | 27 | 1096 | +1.88 | +0.43 to +3.33 |
 
 ## Resources
 
@@ -32,5 +38,6 @@ One Tesla T4 per run. Peak includes assembly. Inference includes logging and exc
 | --- | --- | --- | --- | --- | --- |
 | Q4III | 96.03 | 44.93 | 3.75 | 26.09 | 1779.39 |
 | Q4TTT | 109.22 | 44.13 | 3.75 | 26.56 | 1811.38 |
+| Q4TIT | 212.25 | 41.43 | 3.75 | 28.29 | 1929.60 |
 
 [Protocol](../../docs/experiments/COG-EXP-028-protocol.md) · [Receipts](../../docs/research/evidence/COG-EXP-028-evidence.md)
