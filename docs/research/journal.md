@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-134](record/COG-J-134.md) | Evaluate all three final checkpoints |
 | [COG-J-133](record/COG-J-133.md) | Separate post-training from component exchange |
 | [COG-J-132](record/COG-J-132.md) | Keep the intact coding specialist |
 | [COG-J-131](record/COG-J-131.md) | Test intact larger models before compression |

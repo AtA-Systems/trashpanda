@@ -26,6 +26,7 @@ Each fit uses 64 updates and 4,682 assistant tokens, including end markers, with
 | --- | ---: | ---: | ---: | ---: |
 | Targeted replacement | 0.2735 | 610.59 | 10.10 | 8/8 |
 | Random replacement | 0.2738 | 520.99 | 10.10 | 8/8 |
+| Matched LoRA | 0.2680 | 549.04 | 10.10 | 8/8 |
 
 ### Off-task probes
 
@@ -38,7 +39,11 @@ Mean per-example negative log likelihood in nats per token, lower is better. Eac
 | Targeted replacement, step 64 | 0.0245 | 0.4746 | 3.1106 | 1.2032 |
 | Random mask | 0.0141 | 0.3737 | 2.6684 | 1.0187 |
 | Random replacement, step 64 | 0.0169 | 0.4253 | 2.6317 | 1.0246 |
+| LoRA, initial | 0.0141 | 0.3855 | 2.6852 | 1.0283 |
+| LoRA, step 64 | 0.0230 | 0.4638 | 2.3290 | 0.9386 |
 
 **Random replacement:** The random and targeted sets shared no channels. Relative to stock, masking the random set changed mean probe loss by −0.0095 versus +0.1732 for the targeted set. This one draw suggests the selection rule found channels that mattered more to these probes. Similar training losses do not tell us whether either replacement improved engineering.
 
-**Targeted replacement:** Most of the aggregate increase occurred when the original channels were masked, before training. The largest category change was on the three factual answers. This does not establish broad forgetting or productive reuse. We need the matched controls and separate coding evaluation to test whether the replacement helped engineering.
+**Targeted replacement:** Most of the aggregate increase occurred when the original channels were masked, before training. The largest category change was on the three factual answers. This does not establish broad forgetting or productive reuse. A separate coding evaluation is needed to test whether the replacement helped engineering.
+
+**Matched LoRA:** The mean probe loss fell, but only the factual group improved on average. Both translation groups worsened. LoRA also had the lowest mean training loss, by 0.0055 relative to targeted replacement. Neither measurement ranks the models on unseen maintenance work. All three final checkpoints qualify for evaluation; no intermediate checkpoint was selected.

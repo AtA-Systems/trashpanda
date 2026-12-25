@@ -35,3 +35,9 @@ Final step 64: 6,825,983 bytes, SHA-256 `bad5b72efd4e8dd3a0ec2f4f1405da5b65dab41
 25 December 2026, 22:19:55–22:29:15 UTC through release. Source `1e00c2a`, one Tesla T4, seed 42, same software, no restart. The [random receipt](../../../reports/cognition/COG-EXP-032-random.json) (SHA-256 `772f760a7425a193b0d746191755fb4a3a8e139fe3ff1fde72da4c11289cc52f`) records all 37 indices, 64 updates and eight bundle hashes. Verified each retrieved checkpoint, finite tensors and optimizer moments. Example order, token counts and all nine stock probe values matched the targeted fit exactly. None of the randomly sampled indices occurred in the targeted set. Verification completed 561.52 seconds after launch. Confirmed zero active assignments after release.
 
 Final step 64: 6,825,983 bytes, SHA-256 `f6eb97684307b47c443c72e013ce2582cd2f0c3515ed11cb58f5de7fa6fb7750`.
+
+## Matched LoRA — complete
+
+25 December 2026, 22:38:05–22:47:54 UTC through release. Source `7f31a53`, one Tesla T4, seed 42, same software, no restart. Verified all eight off-machine bundles, six FP32 trainable tensors, corresponding optimizer moments and 64 finite update records. The [LoRA receipt](../../../reports/cognition/COG-EXP-032-lora.json) (SHA-256 `ebe77e6db595aefc338616a294fdafb6de9cf50a64b4150e3fd0c6cb1f55a2a0`) contains all checkpoint hashes and diagnostic values. Stock probe values, update order and token counts matched the other fits. No channel mask was applied. Verification completed 590.78 seconds after launch. Confirmed zero assignments after release.
+
+Final step 64: 6,828,827 bytes, SHA-256 `5ede57bc082d8da9debebb5a4a3f563b78f034af802350feba9820d6ed1959cc`.
