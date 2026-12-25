@@ -130,4 +130,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-023](record/COG-EXP-023.md) | Can a block exchange beat both parents on direct choice without long generation? | Complete | [COG-EXP-023-evidence](evidence/COG-EXP-023-evidence.md) |
 | [COG-EXP-024](record/COG-EXP-024.md) | Does the selected hybrid beat both intact models on new science questions? | Complete | [COG-EXP-024-evidence](evidence/COG-EXP-024-evidence.md) |
 | [COG-EXP-025](record/COG-EXP-025.md) | Can an arithmetic adapter be trained and recovered behind frozen language blocks? | Complete | [COG-EXP-025-evidence](evidence/COG-EXP-025-evidence.md) |
-| [COG-EXP-026](record/COG-EXP-026.md) | Does a learned arithmetic update transfer to a different shell? | Running | [COG-EXP-026-evidence](evidence/COG-EXP-026-evidence.md) |
+| [COG-EXP-026](record/COG-EXP-026.md) | Does a learned arithmetic update transfer to a different shell? | Complete | [COG-EXP-026-evidence](evidence/COG-EXP-026-evidence.md) |
