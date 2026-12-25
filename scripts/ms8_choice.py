@@ -1,4 +1,4 @@
-"""Full MMLU-Pro direct-choice diagnostic, not five-shot chain-of-thought.
+"""Direct choice on MMLU-Pro (default) or AI2 ARC-Challenge (--dataset arc).
 
 python -m scripts.ms8_choice --combo III > III.jsonl
 python -m scripts.ms8_choice --score III.jsonl
@@ -10,7 +10,7 @@ import hashlib
 import json
 import math
 import time
-from collections import Counter
+from collections import Counter, namedtuple
 from pathlib import Path
 
 from .ms8_aime import assemble
@@ -21,13 +21,27 @@ INPUT_SHA = "3ef7e8e5f3c8b3c13fcd7ced057c43771fed6216d51656ee58c701d5e5c12e28"
 LETTER_IDS = [362, 425, 356, 422, 468, 434, 479, 472, 358, 619]
 
 
-def verify_inputs(examples, letters):
+Panel = namedtuple("Panel", "test_sha input_sha tokens")
+MMLU = Panel(TEST_SHA256, INPUT_SHA, 2388569)
+
+
+def select(dataset):
+    if dataset == "arc":
+        from . import ms8_arc as arc
+
+        return Panel(arc.TEST_SHA256, arc.INPUT_SHA, arc.TOTAL_TOKENS), arc.items()
+    if dataset != "mmlu":
+        raise ValueError("unknown dataset")
+    return MMLU, items()
+
+
+def verify_inputs(examples, letters, panel=MMLU):
     if letters != [[i] for i in LETTER_IDS]:
         raise ValueError("unexpected choice tokens")
     digest = hashlib.sha256(
         json.dumps(examples, separators=(",", ":")).encode()
     ).hexdigest()
-    if digest != INPUT_SHA:
+    if digest != panel.input_sha:
         raise ValueError("tokenized question mismatch")
     return digest
 
@@ -68,11 +82,11 @@ def batches(examples, budget=4096, max_batch=16):
         yield batch
 
 
-def run(combo):
+def run(combo, dataset="mmlu"):
     import torch
     import transformers
 
-    rows = items()
+    panel, rows = select(dataset)
     gpu = torch.cuda.get_device_properties(0)
     if gpu.name not in ("Tesla T4", "NVIDIA T4") or torch.cuda.device_count() != 1:
         raise RuntimeError("one T4 required")
@@ -90,7 +104,7 @@ def run(combo):
             )
             for row in rows
         ]
-        input_sha = verify_inputs(examples, letters)
+        input_sha = verify_inputs(examples, letters, panel)
         cols = torch.tensor(LETTER_IDS, device="cuda")
         print(
             json.dumps(
@@ -100,7 +114,7 @@ def run(combo):
                     "torch": torch.__version__,
                     "cuda": torch.version.cuda,
                     "transformers": transformers.__version__,
-                    "dataset": TEST_SHA256,
+                    "dataset": panel.test_sha,
                     "seed": 42,
                     "parameters": model.num_parameters(),
                     "load_s": load_s,
@@ -193,17 +207,17 @@ def paired(candidate, parent):
     }
 
 
-def receipt(path, rows):
+def receipt(path, rows, panel=MMLU):
     header, *records, end = map(json.loads, path.read_text().splitlines())
     if (
-        header["dataset"] != TEST_SHA256
-        or header["input_sha256"] != INPUT_SHA
+        header["dataset"] != panel.test_sha
+        or header["input_sha256"] != panel.input_sha
         or header["gpu"] not in ("Tesla T4", "NVIDIA T4")
         or header["seed"] != 42
         or header["transformers"] != "4.57.6"
         or end["peak_bytes"] <= 0
         or not end["total_s"] > header["load_s"] + header["prepare_s"]
-        or sum(p["tokens"] for p in records) != 2388569
+        or sum(p["tokens"] for p in records) != panel.tokens
     ):
         raise ValueError("invalid receipt")
     return header["combo"], *evaluate(records, rows)
@@ -217,13 +231,14 @@ if __name__ == "__main__":
     )
     mode.add_argument("--score", type=Path)
     parser.add_argument("--against", nargs="+", type=Path, default=[])
+    parser.add_argument("--dataset", choices=("mmlu", "arc"), default="mmlu")
     args = parser.parse_args()
     if args.score:
-        rows = items()
-        name, solved, result = receipt(args.score, rows)
+        panel, rows = select(args.dataset)
+        name, solved, result = receipt(args.score, rows, panel)
         comparisons = {}
         for path in args.against:
-            other, baseline, _ = receipt(path, rows)
+            other, baseline, _ = receipt(path, rows, panel)
             if other == name or other in comparisons or other not in ("III", "TTT"):
                 parser.error("expected distinct intact parents")
             comparisons[other] = paired(solved, baseline)
@@ -231,4 +246,4 @@ if __name__ == "__main__":
     elif args.against:
         parser.error("--against requires --score")
     else:
-        run(args.combo)
+        run(args.combo, args.dataset)
