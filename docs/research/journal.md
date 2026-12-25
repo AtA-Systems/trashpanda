@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-123](record/COG-J-123.md) | Challenge the direct-choice advantage with free generation |
 | [COG-J-122](record/COG-J-122.md) | Do not infer arithmetic transfer from formatting |
 | [COG-J-121](record/COG-J-121.md) | Test a fixed learned update in two shells |
 | [COG-J-120](record/COG-J-120.md) | Separate successful training from benchmark utility |
