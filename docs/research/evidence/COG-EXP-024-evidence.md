@@ -43,3 +43,11 @@ For a score in percent, use the **nearest strictly lower and strictly higher** v
 - **P** — [Phi-3 Technical Report, v4, Table 3](https://arxiv.org/html/2404.14219v4), `ARC Challenge (10-shot)`. Scores for comparison models are from Microsoft’s table, not necessarily their developers’ evaluations.
 
 M explicitly labels the metric `acc`; O evaluates answer labels directly. L and P give benchmark scores and shot counts without labeling the rows `acc` versus `acc_norm`. Treat these as reported, not verified raw harness metrics. No explicitly normalized results enter the panel. Repeated names denote separate published evaluations; checkpoint revisions, prompts and decoding can differ. Do not infer a shot-count effect from their differences.
+
+## Receipts
+
+Use the linked paths with the [replay commands](../../experiments/COG-EXP-024-protocol.md#replay). Each JSONL contains a runtime and input fingerprint header, item IDs with option logits and token counts, then a timing and memory footer. Scoring does not require model inference.
+
+| Combination | Runner commit | JSONL SHA-256 |
+| --- | --- | --- |
+| [III](../../../reports/cognition/COG-EXP-024-III.jsonl) | `4aec19bc8a0e` | `378b224d9a7f9074df2791b33384f4117f4637d8be81a25a7b3638e68b2b4317` |
