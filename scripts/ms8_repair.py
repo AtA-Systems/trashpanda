@@ -68,7 +68,7 @@ def messages(case, style, previous=None):
     return turns
 
 
-def run(arm):
+def run(arm, loader=load):
     import torch
     import transformers
 
@@ -112,7 +112,7 @@ def run(arm):
 
     start = time.monotonic()
     with torch.no_grad():
-        model, tok = load(arm)
+        model, tok = loader(arm)
         emit(
             arm=arm,
             seed=42,
@@ -182,11 +182,11 @@ def discordance(records, repaired):
     return counts
 
 
-def process(path, private):
+def process(path, private, arms=ARMS):
     head, *records, foot = map(json.loads, path.read_text().splitlines())
     if (
         set(head) != {"arm", "seed", "gpu", "torch", "transformers", "cuda", "load_s"}
-        or head["arm"] not in ARMS
+        or head["arm"] not in arms
         or head["seed"] != 42
         or head["gpu"] not in ("Tesla T4", "NVIDIA T4")
         or set(foot) != {"peak_bytes", "elapsed_s"}

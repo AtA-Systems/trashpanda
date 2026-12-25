@@ -1,0 +1,11 @@
+# Does a larger coding model improve two-module maintenance?
+
+**COG-EXP-031 · MS8 · Running**
+
+[COG-RQ-003](Cognition-Questions.md) · [MS8](../milestones/ms08.md)
+
+Compare two stock NF4 parents with a coding-core hybrid and its factorized variant. Measure correctness, regression coverage and deployment cost on a single T4.
+
+Protocol: [Larger coding alternatives](../../experiments/COG-EXP-031-protocol.md)
+
+[Decision 131](COG-J-131.md)

@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-131](record/COG-J-131.md) | Test intact larger models before compression |
 | [COG-J-130](record/COG-J-130.md) | Keep regression checks separate from visible success |
 | [COG-J-129](record/COG-J-129.md) | Separate public fixes from regression coverage |
 | [COG-J-128](record/COG-J-128.md) | Keep the intact coding baselines |

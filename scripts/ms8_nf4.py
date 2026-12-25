@@ -16,6 +16,10 @@ def design(arm):
         return MODELS, 36, 4022468096
     if arm in ("Q14BBB", "Q14III", "Q14BIB"):
         return LARGE, 48, 14770033664
+    if arm in ("C14CCC", "C14III", "C14ICI"):
+        from .ms8_svd import CODER, REVISION
+
+        return {"I": LARGE["I"], "C": (CODER, REVISION)}, 48, 14770033664
     raise ValueError("NF4 arm")
 
 
