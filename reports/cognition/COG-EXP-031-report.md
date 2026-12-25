@@ -4,7 +4,7 @@ Owner: [COG-EXP-031](../../docs/research/record/COG-EXP-031.md) · [Protocol](..
 
 ## Interrupted attempts
 
-**C14 attempt 1 — unscored.** A checkpoint shard transfer ended 395,707,583 bytes short. No response was generated. This tells us nothing about the stock coding model’s accuracy or whether the workload fits in T4 memory. The runtime was released. Retry only the interrupted arm after backoff within its original 90 minutes.
+**C14 attempt 1 — unscored.** A checkpoint shard transfer ended 395,707,583 bytes short. No response was generated. This tells us nothing about the stock coding model’s accuracy or whether the workload fits in T4 memory. The runtime was released. Attempt 2 succeeded after backoff within the original 90 minutes.
 
 ## Full checks and repair
 
@@ -24,6 +24,8 @@ Public, full, hidden failures, format failures and caps describe first responses
 | I14 | Negative | 3 | 0 | 3 | 0 | 0 | 0/9 | 0/12 |
 | ICI | Plain | 2 | 2 | 0 | 4 | 1 | 0/10 | 2/12 |
 | ICI | Negative | 1 | 1 | 0 | 4 | 0 | 0/11 | 1/12 |
+| SVD | Plain | 0 | 0 | 0 | 7 | 4 | 0/12 | 0/12 |
+| SVD | Negative | 0 | 0 | 0 | 9 | 1 | 0/12 | 0/12 |
 
 | Arm | Stage | Both | Plain only | Negative only | Neither |
 | --- | --- | --- | --- | --- | --- |
@@ -33,6 +35,8 @@ Public, full, hidden failures, format failures and caps describe first responses
 | I14 | Final | 0 | 1 | 0 | 11 |
 | ICI | First | 1 | 1 | 0 | 10 |
 | ICI | Final | 1 | 1 | 0 | 10 |
+| SVD | First | 0 | 0 | 0 | 12 |
+| SVD | Final | 0 | 0 | 0 | 12 |
 
 ## Case notes
 
@@ -55,3 +59,10 @@ Successful attempt only. Load includes assembly. Memory figures are PyTorch allo
 | C14 | 284.72 | 506.25 | 4,071 | 8.04 | 9.86 | 10.47 | 10.39 | 10.47 |
 | I14 | 381.81 | 774.38 | 5,281 | 6.82 | 9.87 | 11.28 | 10.57 | 11.28 |
 | ICI | 701.28 | 1,633.86 | 8,150 | 4.99 | 9.87 | 11.28 | 11.52 | 11.52 |
+| SVD | 710.43 | 2,483.97 | 11,646 | 4.69 | 9.71 | 11.28 | 11.63 | 11.63 |
+
+## Compression outcome
+
+**Rank-3072 factorization plus NF4 saved 159.05 MiB of resident memory but lost all three ICI passes.** It lost both queue variants and plain cache, gained none and never passed a public check, even after feedback. Of 24 first responses, 16 failed extraction, three had syntax errors, four failed assertions and one failed at runtime. There was no wording-dependent success, hidden regression after a public pass or successful repair to inspect.
+
+The 24 down projections lost 301,989,888 logical parameters (17.78% of those matrices, 2.04% of the model). Transformation took 57.29 seconds, peaking at 10.72 GiB during that phase. Mean relative Frobenius error against original weights was 37.24% before factor quantization and 39.18% afterward. This measures weight reconstruction, not activation error. Lower resident allocation did not translate to a lower observed peak or better throughput. Different output lengths and retries prevent attributing elapsed time to matrix arithmetic alone. This is a negative result for one untrained factorization, not a test of retrained factors or of SVD on the intact coder. Keep C14 as the deployment baseline.

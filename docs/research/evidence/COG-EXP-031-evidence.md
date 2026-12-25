@@ -37,3 +37,11 @@ Controller exit 1. Termination confirmed with zero assignments and an independen
 - Private transcript SHA-256 `4d18a73219903f5aded9b3a8982a5266455e7f324a61e658d4674db6d7750184`.
 
 Exploratory checks on the first plain locale-cache modules in separate fresh WASI guests, not part of the frozen suite: read `('fr','a')` prefilled with `None` using a loader returning `'new'`, expecting `None` (ICI assertion, C14 pass); read the same key on an empty cache with a loader raising `ValueError('fault')`, requiring a `ValueError` (ICI runtime, C14 pass).
+
+## SVD attempt 1 — complete
+
+25 December 2026, 20:38:29–21:32:28 UTC, source `1fad505`, seed 42. One T4, no restart, exit 0 and no assignments after release. Initial token fingerprint matched all three alternatives. All 24 first responses and 24 repairs checked against private hashes, lengths and stop flags. Independent WASI grading and recount were byte-identical. All 24 targeted layers had measured pre-quantization relative errors within 0.000001 of the square root of discarded energy.
+
+- [Receipt](../../../reports/cognition/COG-EXP-031-SVD.jsonl) SHA-256 `fa55d3dadca6203ce3546a5f5ca0be6198a39205294c22dc537fca3ba3a5cff6`.
+- [Deployment](../../../reports/cognition/COG-EXP-031-SVD-deployment.json) SHA-256 `d7c20e5017aeee3ef8cee729f0f5ea8d7e7e295c3fdadd3ad7f5ac6993f17739`.
+- Private transcript SHA-256 `51bbee449dbf0d8468b5cb1c4ab05f0a1e991561d51d51a2beb11704c29260a9`.

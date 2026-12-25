@@ -135,4 +135,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-028](record/COG-EXP-028.md) | Can a hybrid retain its direct-choice advantage at four bits? | Complete | [COG-EXP-028-evidence](evidence/COG-EXP-028-evidence.md) |
 | [COG-EXP-029](record/COG-EXP-029.md) | Does the selected exchange help generate working Python functions? | Complete | [COG-EXP-029-evidence](evidence/COG-EXP-029-evidence.md) |
 | [COG-EXP-030](record/COG-EXP-030.md) | Can the assistant maintain two interacting Python modules? | Complete | [COG-EXP-030-evidence](evidence/COG-EXP-030-evidence.md) |
-| [COG-EXP-031](record/COG-EXP-031.md) | Does a larger coding model improve two-module maintenance? | Running | [COG-EXP-031-evidence](evidence/COG-EXP-031-evidence.md) |
+| [COG-EXP-031](record/COG-EXP-031.md) | Does a larger coding model improve two-module maintenance? | Complete | [COG-EXP-031-evidence](evidence/COG-EXP-031-evidence.md) |
