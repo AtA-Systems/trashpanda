@@ -46,3 +46,7 @@ One Tesla T4 per run. Peak includes assembly. Inference includes logging and exc
 | Q14BBB | 364.02 | 134.51 | 11.28 | 8.71 | 594.33 |
 
 [Protocol](../../docs/experiments/COG-EXP-028-protocol.md) · [Receipts](../../docs/research/evidence/COG-EXP-028-evidence.md)
+
+## Unscored attempts
+
+Q14III attempt 1 stopped on 25 December 2026 at 15:43 UTC. A checkpoint shard download broke during model loading, before any predictions. The controller released the T4. No score or recoverable model state exists. Treat this as a transient transfer failure; a fresh attempt must use the same pinned revision, settings and original budget.

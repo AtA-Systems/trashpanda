@@ -2,7 +2,7 @@
 
 Owner: [COG-EXP-028](../record/COG-EXP-028.md)
 
-Use the [replay commands](../../experiments/COG-EXP-028-protocol.md#replay-and-budget) and [FP16 receipts](COG-EXP-024-evidence.md#receipts). Each receipt contains pinned model identities, hardware, software, seed, projection count, tokenized input digest, all 1,172 score vectors and timing footer. Times below are UTC on 25 December 2026.
+Use the [replay commands](../../experiments/COG-EXP-028-protocol.md#replay-and-budget) and [FP16 receipts](COG-EXP-024-evidence.md#receipts). Each completed receipt contains pinned model identities, hardware, software, seed, projection count, tokenized input digest, all 1,172 score vectors and timing footer. Times below are UTC on 25 December 2026.
 
 | Arm | Source | Window | Restarts | Receipt SHA-256 |
 | --- | --- | --- | --- | --- |
@@ -10,3 +10,4 @@ Use the [replay commands](../../experiments/COG-EXP-028-protocol.md#replay-and-b
 | [Q4TTT](../../../reports/cognition/COG-EXP-028-Q4TTT.jsonl) | `a810896` | 15:08–15:11 | 0 | `b6f1bffc60c23931277838d40bd599a9ebcd8f4005122fa7af97d28f194fc749` |
 | [Q4TIT](../../../reports/cognition/COG-EXP-028-Q4TIT.jsonl) | `e56ac04` | 15:17–15:22 | 0 | `5d371264bbb55a2cc8457903134d08f0a98b5df895e0398af171eaffd816480e` |
 | [Q14BBB](../../../reports/cognition/COG-EXP-028-Q14BBB.jsonl) | `8ecb291` | 15:27–15:36 | 0 | `29b9c69a51d2c3663fc8016e6357f6aa033fcafcbb283df787ce9a2b243e298c` |
+| [Q14III stop 1](../../../reports/cognition/COG-EXP-028-Q14III-stop01.jsonl) | `666418f` | 15:37–15:43 | 0 | `54082349498eb4906ccdc40350493a8dba105cdd9089d02d55ae3fa0a9735361` |
