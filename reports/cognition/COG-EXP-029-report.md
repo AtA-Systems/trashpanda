@@ -12,13 +12,17 @@ The [published chat panel](../../docs/research/evidence/COG-EXP-029-evidence.md#
 | --- | --- | --- | --- |
 | C7 | 140/164 (85.37%) | CodeQwen1.5-7B-Chat (83.5%) | DeepSeek-Coder-V2-Instruct (85.4%) |
 | III | 140/164 (85.37%) | CodeQwen1.5-7B-Chat (83.5%) | DeepSeek-Coder-V2-Instruct (85.4%) |
+| TTT | 8/164 (4.88%) | None in panel | StarCoder2-15B-Instruct-v0.1 (67.7%) |
 
 | Arm | Assertion | Runtime | Syntax | Timeout | Capped |
 | --- | --- | --- | --- | --- | --- |
 | C7 | 19 | 5 | 0 | 0 | 0 |
 | III | 18 | 3 | 3 | 0 | 3 |
+| TTT | 0 | 156 | 0 | 0 | 156 |
 
 FP16 Qwen3-4B Instruct (III) tied C7 overall. Each passed eight tasks the other failed, with 148 matching pass/fail outcomes (difference 0.00 percentage points, paired 95% interval −4.88 to +4.88). This does not establish equivalence. III used more peak memory but finished generation sooner in these sessions. The two configurations differ in model family, size, precision and template.
+
+The stock Thinking control used the same Instruct prompt tokens as III. All 156 capped responses yielded empty extracted code and were classified as runtime failures; all eight uncapped responses passed. Against C7, TTT had zero unique passes, 132 losses and 32 ties (−80.49 points, paired 95% interval −86.59 to −74.39). This measures failure to deliver code under this short interface, not native long-reasoning ability.
 
 ## Diagnostic examples
 
@@ -35,5 +39,6 @@ Load includes prompt preparation. Generation uses batches of four; peak allocati
 | --- | --- | --- | --- |
 | C7 | 162.32 | 1188.10 | 6.59 |
 | III | 123.66 | 963.50 | 8.23 |
+| TTT | 133.80 | 2445.66 | 8.23 |
 
 [Protocol](../../docs/experiments/COG-EXP-029-protocol.md) · [Receipts](../../docs/research/evidence/COG-EXP-029-evidence.md#receipts)
