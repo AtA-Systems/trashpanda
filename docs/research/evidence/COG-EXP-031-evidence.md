@@ -27,3 +27,13 @@ Controller exit 1. Termination confirmed with zero assignments and an independen
 - [Receipt](../../../reports/cognition/COG-EXP-031-I14.jsonl) SHA-256 `fd3081eb3c2c253af0bc843395f9533cde2117477135ae4c9e2b5dbc55cc0616`.
 - [Deployment](../../../reports/cognition/COG-EXP-031-I14-deployment.json) SHA-256 `9b61c46e9ef279e83da3fa4928f9e613b1aa0575d31e3aa501567969c7645b46`.
 - Private transcript SHA-256 `61625faaf5de0f79318373da31b5551404082e558d99e0c82b5ac291b799927c`.
+
+## ICI attempt 1 — complete
+
+25 December 2026, 19:49:17–20:28:56 UTC, source `fc3e0b2`, seed 42. One T4, no restart, exit 0 and no assignments after release. Initial token fingerprint matched both parents. Verified all 24 requests and 21 repairs against the private transcript. Independent WASI regrading and receipt recount matched byte for byte.
+
+- [Receipt](../../../reports/cognition/COG-EXP-031-ICI.jsonl) SHA-256 `6ae8a2aea1bfb0ad22c3b541f8c0c18a11202771944ddc7c36a3b7261c4c9a8b`.
+- [Deployment](../../../reports/cognition/COG-EXP-031-ICI-deployment.json) SHA-256 `55eaddb1a900d44552ea049c447b3594a8a27cbb77d230580236f4f55dcd3a76`.
+- Private transcript SHA-256 `4d18a73219903f5aded9b3a8982a5266455e7f324a61e658d4674db6d7750184`.
+
+Exploratory checks on the first plain locale-cache modules in separate fresh WASI guests, not part of the frozen suite: read `('fr','a')` prefilled with `None` using a loader returning `'new'`, expecting `None` (ICI assertion, C14 pass); read the same key on an empty cache with a loader raising `ValueError('fault')`, requiring a `ValueError` (ICI runtime, C14 pass).
