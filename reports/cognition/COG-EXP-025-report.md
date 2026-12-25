@@ -15,3 +15,9 @@ On 25 December 2026, 12:51–12:57 UTC, the pilot used one Tesla T4 for three su
 | Reference | 1–16 | 94.46 | 8,251,003,392 |
 
 Total elapsed through verification was 374.17 seconds against a 45-minute limit. The displayed balance moved from 764.05 to 764.03 compute units; this is not an itemized cost. The runtime was released. [Checkpoint receipts and environment](../../docs/research/evidence/COG-EXP-025-evidence.md) document the equality checks.
+
+## Fresh 64-update fit
+
+**The fit completed without a restart.** The selected checkpoint is update 64 by design, not the lowest observed loss. Its 368,640 trained parameters add approximately 0.0092% to the frozen 4,022,468,096 parameters. No training examples were used for evaluation. Accuracy and transfer remain untested.
+
+On 25 December 2026, 13:08–13:12 UTC, one new Tesla T4 ran the fit in 199.73 seconds including loading and checkpointing. Peak allocated memory was 8,251,003,392 bytes (7.68 GiB). Total time through verification was 243.36 seconds against 45 minutes. The runtime was released. The displayed balance remained 763.92 units; this does not imply zero cost. The [eight receipts](../../docs/research/evidence/COG-EXP-025-evidence.md#fresh-fit) record individual training examples’ losses, not a learning curve on fixed examples.
