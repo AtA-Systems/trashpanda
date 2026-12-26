@@ -9,3 +9,5 @@ Compare stock and eight fixed endpoints on the twelve validation issues using fi
 Protocol: [Execution after training](../../experiments/COG-EXP-043-protocol.md)
 
 [Decision 155](COG-J-155.md)
+
+[Report](../../../reports/cognition/COG-EXP-043-report.md) · [Evidence](../evidence/COG-EXP-043-evidence.md)
