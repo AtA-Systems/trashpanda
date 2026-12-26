@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-146](record/COG-J-146.md) | Test a full programming panel after fast later requests |
 | [COG-J-145](record/COG-J-145.md) | Measure coding speed on a shared server |
 | [COG-J-144](record/COG-J-144.md) | Measure sustained decoding before budgeting a coding panel |
 | [COG-J-143](record/COG-J-143.md) | Pin the entire request independently of chat rendering |

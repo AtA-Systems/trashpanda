@@ -142,4 +142,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-035](record/COG-EXP-035.md) | Can explicit driver lookup restore the 30B placement test? | Deferred | [COG-EXP-035-evidence](evidence/COG-EXP-035-evidence.md) |
 | [COG-EXP-036](record/COG-EXP-036.md) | Can regional delivery unblock the 30B placement pilot? | Deferred | [COG-EXP-036-evidence](evidence/COG-EXP-036-evidence.md) |
 | [COG-EXP-037](record/COG-EXP-037.md) | Can the 30B coder generate from verified token IDs? | Complete | [COG-EXP-037-evidence](evidence/COG-EXP-037-evidence.md) |
-| [COG-EXP-038](record/COG-EXP-038.md) | Can the 30B coder sustain three small programming requests? | Running | — |
+| [COG-EXP-038](record/COG-EXP-038.md) | Can the 30B coder sustain three small programming requests? | Complete | [COG-EXP-038-evidence](evidence/COG-EXP-038-evidence.md) |
