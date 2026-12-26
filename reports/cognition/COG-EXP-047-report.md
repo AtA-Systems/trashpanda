@@ -5,3 +5,17 @@ Owner: [COG-EXP-047](../../docs/research/record/COG-EXP-047.md) · [Evidence](..
 ## Copied attempt 1 — no new training
 
 A base-weight download ended 1,168,780,750 bytes short. No new optimizer update ran. The runtime was released and the original step-64 checkpoint verified. This attempt does not measure the effect of the new examples.
+
+## Copied channels: diverse examples versus repetition
+
+The [diverse continuation](COG-EXP-047-copied.json) reduced mean validation reference NLL by 0.05140 versus [repetition](COG-EXP-042-copied.json) at step 256. Nine of twelve issue means improved and three worsened. Most of that advantage came from avoiding deterioration: the diverse endpoint only narrowly improved on its own step-64 parent (−0.00357). Lower is better.
+
+| Checkpoint | Original training NLL | Validation NLL | Off-task NLL |
+|---|---:|---:|---:|
+| Stock | 0.46276 | 0.45289 | 1.02825 |
+| Shared 64 | 0.15071 | 0.33336 | 1.35918 |
+| Diverse 128 | 0.19512 | 0.35376 | 1.23201 |
+| Diverse 256 | 0.17738 | 0.32979 | 1.62347 |
+| Repeated 256 | 0.02416 | 0.38119 | 2.00694 |
+
+Repetition fit the original examples much better. Both continuations worsened off-task probes from the parent. The diverse curriculum used 19,946 supervised targets versus 18,728 at the same update count. This one seed and previously examined validation set do not establish better executable repairs or isolate diversity from task mix and token exposure.
