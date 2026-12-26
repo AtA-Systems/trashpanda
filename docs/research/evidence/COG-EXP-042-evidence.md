@@ -11,3 +11,7 @@ All four bundles were below 10 MiB, stored off-machine, retrieved and byte-verif
 ## Targeted replacement — complete
 
 26 December 2026, 04:21:43–04:32:41 UTC. Source `ef73d5f`, one Tesla T4, seed 42. Worker 618.35 s, peak allocation 10.20 GiB, 660.16 s through verification. [Target receipt](../../../reports/cognition/COG-EXP-042-target.json) includes the step-64 parent digest, plan, all 512 losses and seven new bundle digests. Verified the restored parent history and indices, every 64-step checkpoint from 128 through 512, optimizer state, diagnostic continuity and worker log hashes. The stock arrays and channel indices matched the copied pilot exactly. Step-512 SHA-256 `1b53aefcfc0c73e8e5ead74cb0f14cd09e5d0b4ead6f2753a425ff19ea8adbae`. No retry. Release confirmed; independent post-release verification passed.
+
+## Random replacement — complete
+
+26 December 2026, 04:38:02–04:48:03 UTC. Source `5ee0333`, one Tesla T4, seed 42. Worker 559.82 s, peak 10.20 GiB, 603.03 s through verification. [Random receipt](../../../reports/cognition/COG-EXP-042-random.json) includes all losses, diagnostics and seven new bundle digests. Verified parent identity, indices, history prefix, each optimizer state, checkpoint continuity and logged hashes. Stock diagnostic arrays matched target exactly; no selected indices overlapped. Final SHA-256 `bb4ea2e0c79cbcd4f769dc2e901c4fa917941a5fb8f17644ae8dd5fa3df36f50`. No retry. Release confirmed, independent post-release verification passed.

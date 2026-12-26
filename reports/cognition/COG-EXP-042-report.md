@@ -29,3 +29,14 @@ Copying the selected slices closely preserved initial reference likelihood. The 
 | 512 | 0.00173 | 0.39224 | 1.22324 |
 
 At step 64 the donor-initialized pilot had lower held-out NLL (0.33336) than the fresh targeted replacement (0.35941), despite higher training NLL. The copied trajectory has not yet reached the second endpoint. No functional improvement follows from these likelihoods alone.
+
+## Random replacement: the same divergence
+
+**Held-out NLL increased by 0.05152 from step 64 to 512.** Three issues improved, nine worsened and none tied. Training NLL fell by about 95%. The random replacement and targeted replacement had nearly identical validation means at step 64. At step 512, target was lower by 0.01909, but both were worse than their own one-pass results. A single random draw and one seed cannot establish a selection advantage. Random replacement had lower off-task loss at both endpoints.
+
+| Step | Training | Held-out maintenance | Off-task probes |
+| --- | ---: | ---: | ---: |
+| 64 | 0.10662 | 0.35980 | 1.02464 |
+| 128 | 0.02422 | 0.37090 | 1.01959 |
+| 256 | 0.01329 | 0.37448 | 1.04629 |
+| 512 | 0.00521 | 0.41133 | 1.07889 |
