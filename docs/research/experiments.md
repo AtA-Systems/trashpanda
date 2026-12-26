@@ -3,7 +3,7 @@
 The programme studies performant modular architecture; bilingual inputs are test cases.
 All entries are provisional experiment records; none is a reviewed finding.
 
-Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](milestones/ms03.md) · [MS4](milestones/ms04.md) · [MS5](milestones/ms05.md) · [MS6](milestones/ms06.md) · [MS7](milestones/ms07.md)
+Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](milestones/ms03.md) · [MS4](milestones/ms04.md) · [MS5](milestones/ms05.md) · [MS6](milestones/ms06.md) · [MS7](milestones/ms07.md) · [MS8](milestones/ms08.md)
 
 [Publishing conventions](publishing.md) · [Reproduce](reproduce.md) · [Journal](journal.md) · [Limits](findings.md)
 
@@ -121,3 +121,37 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | Study | Question | Status | Evidence |
 | --- | --- | --- | --- |
 | [COG-EXP-021](record/COG-EXP-021.md) | Can a small Wikipedia specialist find useful evidence for a frozen reader? | Complete | [COG-EXP-021-evidence](evidence/COG-EXP-021-evidence.md) |
+
+## [MS8](milestones/ms08.md)
+
+| Study | Question | Status | Evidence |
+| --- | --- | --- | --- |
+| [COG-EXP-022](record/COG-EXP-022.md) | Can pretrained reasoning blocks transfer between frozen language partners on a T4? | Complete | [COG-EXP-022-evidence](evidence/COG-EXP-022-evidence.md) |
+| [COG-EXP-023](record/COG-EXP-023.md) | Can a block exchange beat both parents on direct choice without long generation? | Complete | [COG-EXP-023-evidence](evidence/COG-EXP-023-evidence.md) |
+| [COG-EXP-024](record/COG-EXP-024.md) | Does the selected hybrid beat both intact models on new science questions? | Complete | [COG-EXP-024-evidence](evidence/COG-EXP-024-evidence.md) |
+| [COG-EXP-025](record/COG-EXP-025.md) | Can an arithmetic adapter be trained and recovered behind frozen language blocks? | Complete | [COG-EXP-025-evidence](evidence/COG-EXP-025-evidence.md) |
+| [COG-EXP-026](record/COG-EXP-026.md) | Does a learned arithmetic update transfer to a different shell? | Complete | [COG-EXP-026-evidence](evidence/COG-EXP-026-evidence.md) |
+| [COG-EXP-027](record/COG-EXP-027.md) | Does the selected block exchange outperform a uniform merge on AIME 2024? | Deferred | [COG-EXP-027-evidence](evidence/COG-EXP-027-evidence.md) |
+| [COG-EXP-028](record/COG-EXP-028.md) | Can a hybrid retain its direct-choice advantage at four bits? | Complete | [COG-EXP-028-evidence](evidence/COG-EXP-028-evidence.md) |
+| [COG-EXP-029](record/COG-EXP-029.md) | Does the selected exchange help generate working Python functions? | Complete | [COG-EXP-029-evidence](evidence/COG-EXP-029-evidence.md) |
+| [COG-EXP-030](record/COG-EXP-030.md) | Can the assistant maintain two interacting Python modules? | Complete | [COG-EXP-030-evidence](evidence/COG-EXP-030-evidence.md) |
+| [COG-EXP-031](record/COG-EXP-031.md) | Does a larger coding model improve two-module maintenance? | Complete | [COG-EXP-031-evidence](evidence/COG-EXP-031-evidence.md) |
+| [COG-EXP-032](record/COG-EXP-032.md) | Can a T4 retrain selected channels in the 14B coding specialist? | Complete | [COG-EXP-032-evidence](evidence/COG-EXP-032-evidence.md) |
+| [COG-EXP-033](record/COG-EXP-033.md) | Does selective replacement help maintenance on new issues? | Deferred | [COG-EXP-033-evidence](evidence/COG-EXP-033-evidence.md) |
+| [COG-EXP-034](record/COG-EXP-034.md) | Can one T4 serve a short request with a 30B coding model? | Deferred | [COG-EXP-034-evidence](evidence/COG-EXP-034-evidence.md) |
+| [COG-EXP-035](record/COG-EXP-035.md) | Can explicit driver lookup restore the 30B placement test? | Deferred | [COG-EXP-035-evidence](evidence/COG-EXP-035-evidence.md) |
+| [COG-EXP-036](record/COG-EXP-036.md) | Can regional delivery unblock the 30B placement pilot? | Deferred | [COG-EXP-036-evidence](evidence/COG-EXP-036-evidence.md) |
+| [COG-EXP-037](record/COG-EXP-037.md) | Can the 30B coder generate from verified token IDs? | Complete | [COG-EXP-037-evidence](evidence/COG-EXP-037-evidence.md) |
+| [COG-EXP-038](record/COG-EXP-038.md) | Can the 30B coder sustain three small programming requests? | Complete | [COG-EXP-038-evidence](evidence/COG-EXP-038-evidence.md) |
+| [COG-EXP-039](record/COG-EXP-039.md) | How many HumanEval tasks does the 30B coder solve on a T4? | Deferred | [COG-EXP-039-evidence](evidence/COG-EXP-039-evidence.md) |
+| [COG-EXP-040](record/COG-EXP-040.md) | Can the 30B coder solve more paired maintenance issues on its first answer? | Complete | [COG-EXP-040-evidence](evidence/COG-EXP-040-evidence.md) |
+| [COG-EXP-041](record/COG-EXP-041.md) | Does the 30B coder solve issues on the second maintenance panel? | Complete | [COG-EXP-041-evidence](evidence/COG-EXP-041-evidence.md) |
+| [COG-EXP-042](record/COG-EXP-042.md) | Does longer training improve held-out maintenance likelihood? | Complete | [COG-EXP-042-evidence](evidence/COG-EXP-042-evidence.md) |
+| [COG-EXP-043](record/COG-EXP-043.md) | Do additional training passes improve executable fixes? | Complete | [COG-EXP-043-evidence](evidence/COG-EXP-043-evidence.md) |
+| [COG-EXP-044](record/COG-EXP-044.md) | Does showing the public check improve a second attempt? | Deferred | [COG-EXP-044-evidence](evidence/COG-EXP-044-evidence.md) |
+| [COG-EXP-045](record/COG-EXP-045.md) | Public feedback with isolated loader prompts | Complete | [COG-EXP-045-evidence](evidence/COG-EXP-045-evidence.md)<br>[COG-EXP-045-evidence-correction-01](evidence/COG-EXP-045-evidence-correction-01.md) |
+| [COG-EXP-046](record/COG-EXP-046.md) | Independent two-module maintenance baseline | Complete | [COG-EXP-046-evidence](evidence/COG-EXP-046-evidence.md) |
+| [COG-EXP-047](record/COG-EXP-047.md) | Diverse continuation from matched 14B checkpoints | Complete | [COG-EXP-047-evidence](evidence/COG-EXP-047-evidence.md) |
+| [COG-EXP-048](record/COG-EXP-048.md) | Repeated copied-channel execution control | Complete | [COG-EXP-048-evidence](evidence/COG-EXP-048-evidence.md) |
+| [COG-EXP-049](record/COG-EXP-049.md) | Diverse LoRA on independent engineering issues | Complete | [COG-EXP-049-evidence](evidence/COG-EXP-049-evidence.md) |
+| [COG-EXP-050](record/COG-EXP-050.md) | Do new issues improve working repairs at a fixed training step? | Running | [COG-EXP-050-evidence](evidence/COG-EXP-050-evidence.md) |

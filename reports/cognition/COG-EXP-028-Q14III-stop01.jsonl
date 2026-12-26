@@ -1,0 +1,1 @@
+{"arm":"Q14III","attempt":1,"source":"666418f096c87d22a617bf18c33259a5529eb551","gpu":"Tesla T4","seed":42,"stage":"pretrained shard download","error":"ChunkedEncodingError: IncompleteRead","bytes_read":998097609,"bytes_remaining":2887057207,"predictions":0,"score":null,"exit":1,"released":true,"stderr_sha256":"c0b44937eff96a7c1d2b189bb9090cc888754fb59f7425ddb75b8a18e304dc22"}
