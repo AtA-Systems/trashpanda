@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-180](record/COG-J-180.md) | Retain both direct selection designs and both controls |
 | [COG-J-179](record/COG-J-179.md) | Coding contrast reversed, but the control changed too |
 | [COG-J-178](record/COG-J-178.md) | Protect coding, English and reasoning in both token views |
 | [COG-J-177](record/COG-J-177.md) | Original-weight editing passed the pilot |
