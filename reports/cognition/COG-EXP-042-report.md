@@ -40,3 +40,7 @@ At step 64 the donor-initialized pilot had lower held-out NLL (0.33336) than the
 | 128 | 0.02422 | 0.37090 | 1.01959 |
 | 256 | 0.01329 | 0.37448 | 1.04629 |
 | 512 | 0.00521 | 0.41133 | 1.07889 |
+
+## LoRA attempt 1 — no training result
+
+The training connection was refused after setup because the service reported an SSH session already active. No update ran. The T4 was released, and the original step-64 state was verified again. This was a transport failure, not evidence about LoRA or GPU memory.
