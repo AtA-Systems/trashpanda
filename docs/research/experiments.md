@@ -148,4 +148,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-041](record/COG-EXP-041.md) | Does the 30B coder solve issues on the second maintenance panel? | Complete | [COG-EXP-041-evidence](evidence/COG-EXP-041-evidence.md) |
 | [COG-EXP-042](record/COG-EXP-042.md) | Does longer training improve held-out maintenance likelihood? | Complete | [COG-EXP-042-evidence](evidence/COG-EXP-042-evidence.md) |
 | [COG-EXP-043](record/COG-EXP-043.md) | Do additional training passes improve executable fixes? | Complete | [COG-EXP-043-evidence](evidence/COG-EXP-043-evidence.md) |
-| [COG-EXP-044](record/COG-EXP-044.md) | Does showing the public check improve a second attempt? | Running | — |
+| [COG-EXP-044](record/COG-EXP-044.md) | Does showing the public check improve a second attempt? | Deferred | [COG-EXP-044-evidence](evidence/COG-EXP-044-evidence.md) |
