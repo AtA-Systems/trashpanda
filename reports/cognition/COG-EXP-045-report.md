@@ -25,3 +25,7 @@ The base model download stopped before inference. The T4 was released; no revisi
 ## Copied informed review, attempt 2 — unscored
 
 The second base download ended 612,091,103 bytes short. No answer was generated. The runtime was released and all 13 original inputs and the checkpoint were verified again.
+
+## Copied informed review, attempt 3 — unscored
+
+Another interrupted weight download prevented inference. The runtime was released. The repeated transfer failures leave the copied-model feedback comparison unresolved; they are not coding failures.

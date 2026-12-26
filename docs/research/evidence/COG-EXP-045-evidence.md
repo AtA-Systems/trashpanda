@@ -21,3 +21,7 @@ Owner: [COG-EXP-045](../record/COG-EXP-045.md) · [Protocol](../../experiments/C
 ## Copied step 64 informed, attempt 2 — interrupted transfer
 
 26 December 2026, 10:59:04–11:05:17 UTC. Source `79676c2`, one fresh Tesla T4, seed 42 planned. Over five minutes after prior release, the base-weight download again failed in NF4 assembly with `requests.exceptions.ChunkedEncodingError` (4,374,120,177 bytes read, 612,091,103 more expected). Private stderr SHA-256 `0cb741b90882b819cb1a003953f385cf1d63513443f0e98ed39c7afa0dc12363`. Zero output bytes; no deployment header or inference. Verified release, zero assignments, identical blind input file and controller restoration of the original copied checkpoint. The 12:03:02 UTC deadline remains unchanged.
+
+## Copied step 64 informed, attempt 3 — interrupted transfer
+
+26 December 2026, 11:10:02–11:14:50 UTC. Source `46c1737`, one fresh Tesla T4, seed 42 planned. More than four minutes after release, base-weight assembly again failed during HTTP transfer: `requests.exceptions.ChunkedEncodingError` (3,417,312,260 bytes read, 1,568,899,020 more expected). Private stderr SHA-256 `167ee0707270ac149e2aa7814bfcdfadfedd34c4210c2a83b3cd4d387fe1597a`. Zero output bytes, no deployment or inference. Verified termination, zero assignments, exact blind input match and successful restoration of the pinned step-64 checkpoint. Only one transient retry remains, within the original 12:03:02 UTC deadline.
