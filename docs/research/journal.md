@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-181](record/COG-J-181.md) | One small pass does not settle targeting |
 | [COG-J-180](record/COG-J-180.md) | Retain both direct selection designs and both controls |
 | [COG-J-179](record/COG-J-179.md) | Coding contrast reversed, but the control changed too |
 | [COG-J-178](record/COG-J-178.md) | Protect coding, English and reasoning in both token views |

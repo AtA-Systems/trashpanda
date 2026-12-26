@@ -15,6 +15,8 @@ Mean negative log likelihood of the reference assistant answer in nats per token
 | Original target 256 | 0.49083 | 2.10204 | 1.73377 | 0.38880 | 1.34486 | 2.20172 | 1.31179 |
 | Uniform random 64 | 0.53883 | 1.65660 | 1.70333 | 0.36465 | 1.41264 | 3.20695 | 1.66141 |
 | Uniform random 256 | 0.48597 | 1.61093 | 1.78953 | 0.36319 | 1.39839 | 3.22448 | 1.66202 |
+| LoRA 64 | 0.53816 | 1.60045 | 1.63907 | 0.36261 | 1.40755 | 3.10590 | 1.62535 |
+| LoRA 256 | 0.47988 | 1.55544 | 1.74768 | 0.36443 | 1.41148 | 3.01169 | 1.59587 |
 
 ## Refined selection
 
@@ -45,3 +47,16 @@ The improvement came with a trade-off. English loss rose from 1.77094 to 2.10204
 Both uniform arms finished with lower coding reference losses than both globally allocated arms. Uniform random versus layer-matched random was −0.03177 (11 better, none tied, one worse). This suggests that the layer distribution merits further testing. One draw per design and inspected references cannot establish which distribution improves actual repairs.
 
 All 2,903,040 selected values changed by step 256. Worker time 183.44 seconds, update time 14.58/60.18 seconds through 64/256, peak 2.97 GiB. Cumulative training loss means 0.25030/0.23194.
+
+## Rank-seven LoRA and limits of this comparison
+
+[LoRA](COG-EXP-055-lora.json) had the lowest mean coding loss at the 256 endpoint (0.47988), 0.19946 below stock. Both checkpoints improved on stock on all 12 issues; from 64 to 256 LoRA improved 11 and worsened one. It also finished with the lowest English loss, but its reasoning loss increased from 64 to 256. All 2,903,040 additive parameters changed. Worker time 188.84 seconds, update time 15.63/64.79 seconds, peak 3.13 GiB. Cumulative training loss means 0.25684/0.23073.
+
+| LoRA minus direct coding loss | Step 64 | Better/tied/worse | Step 256 | Better/tied/worse |
+|---|---:|---:|---:|---:|
+| Refined | −0.08839 | 12/0/0 | −0.03702 | 11/0/1 |
+| Matched random | −0.06748 | 12/0/0 | −0.03786 | 11/0/1 |
+| Original target | +0.00778 | 3/0/9 | −0.01095 | 9/0/3 |
+| Uniform random | −0.00067 | 6/0/6 | −0.00609 | 7/0/5 |
+
+Neither targeting design met the prespecified joint criterion. Step 64 was an early checkpoint, not a separate full training run. One pass over 256 examples (17,539 assistant tokens), one seed and twelve inspected issues cannot establish the best training duration, rank the methods for program execution or settle the capacity hypothesis. All ten checkpoints remain archived. No generation results are inferred from these losses.

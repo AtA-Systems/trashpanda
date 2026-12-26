@@ -21,3 +21,7 @@ Verified archived sources and eight durable shard digests. CPU reconstruction re
 ## Uniform random
 
 [Receipt](../../../reports/cognition/COG-EXP-055-random.json), source `0215547`, 26 December 2026, 1:54:29–1:58:18 PM CST through release. One attempt, one Tesla T4, same seed and runtime versions. Noninteractive storage probe passed; release, no sessions and zero assignments verified. Checked eight durable component digests, reconstructed both optimizer states, checked history and token lengths, all 72 changed slices, and identical frozen identity and stock probe measurements across the four direct arms. Compared the 12 paired issue means against each prior arm at both steps.
+
+## LoRA
+
+[Receipt](../../../reports/cognition/COG-EXP-055-lora.json), source `b4d0265`, 26 December 2026, 1:59:40–2:03:34 PM CST through release. One attempt, one Tesla T4, same seed and versions. Noninteractive storage probe passed; no sessions and zero assignments confirmed. CPU verification reconstructed both optimizer digests from eight durable shards, checked all 144 trainable tensors, histories and ordered lengths, and confirmed identical base fingerprint and stock measurements across all five arms. Both checkpoints were compared with all four direct arms on 12 issue means.
