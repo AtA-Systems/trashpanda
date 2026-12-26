@@ -155,3 +155,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-048](record/COG-EXP-048.md) | Repeated copied-channel execution control | Complete | [COG-EXP-048-evidence](evidence/COG-EXP-048-evidence.md) |
 | [COG-EXP-049](record/COG-EXP-049.md) | Diverse LoRA on independent engineering issues | Complete | [COG-EXP-049-evidence](evidence/COG-EXP-049-evidence.md) |
 | [COG-EXP-050](record/COG-EXP-050.md) | Do new issues improve working repairs at a fixed training step? | Complete | [COG-EXP-050-evidence](evidence/COG-EXP-050-evidence.md) |
+| [COG-EXP-051](record/COG-EXP-051.md) | Can a 0.5B coder provide a useful FP32 and NF4 baseline on one T4? | Running | — |
