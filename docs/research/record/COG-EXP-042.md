@@ -9,3 +9,5 @@ Compare one and eight passes over the same engineering examples, including an in
 Protocol: [Training duration and initialization](../../experiments/COG-EXP-042-protocol.md)
 
 [Decision 153](COG-J-153.md)
+
+[Report](../../../reports/cognition/COG-EXP-042-report.md) · [Evidence](../evidence/COG-EXP-042-evidence.md)

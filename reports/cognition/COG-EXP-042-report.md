@@ -1,0 +1,18 @@
+# Training duration and copied-channel initialization on 14B
+
+Owner: [COG-EXP-042](../../docs/research/record/COG-EXP-042.md) · [Protocol](../../docs/experiments/COG-EXP-042-protocol.md) · [Evidence](../../docs/research/evidence/COG-EXP-042-evidence.md)
+
+## Recovery pilot
+
+**The copied branch matched uninterrupted training exactly** after restoring the step-64 checkpoint and reaching step 128. The peak allocation was 10.20 GiB. This passes the recovery gate, not the 512-step endpoint. The two branches verify one trajectory, not independent training seeds.
+
+Mean assistant-token negative log likelihood per example, lower is better:
+
+| Copied trajectory | Training | Held-out maintenance | Off-task probes |
+| --- | ---: | ---: | ---: |
+| Stock | 0.46276 | 0.45289 | 1.02825 |
+| Copied before training | 0.46277 | 0.45289 | 1.02828 |
+| Step 64 | 0.15071 | 0.33336 | 1.35918 |
+| Step 128 | 0.03829 | 0.34458 | 1.69613 |
+
+Copying the selected slices closely preserved initial reference likelihood. The first pass improved prediction of held-out solutions relative to stock. The second pass reduced training loss substantially but slightly worsened held-out likelihood relative to step 64. Off-task loss rose on both passes. These are teacher-forced measurements, not executed fixes. The main comparison remains fixed at steps 64 and 512; no checkpoint was selected using these results.

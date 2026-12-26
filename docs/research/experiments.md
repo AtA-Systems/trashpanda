@@ -146,4 +146,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-039](record/COG-EXP-039.md) | How many HumanEval tasks does the 30B coder solve on a T4? | Deferred | [COG-EXP-039-evidence](evidence/COG-EXP-039-evidence.md) |
 | [COG-EXP-040](record/COG-EXP-040.md) | Can the 30B coder solve more paired maintenance issues on its first answer? | Complete | [COG-EXP-040-evidence](evidence/COG-EXP-040-evidence.md) |
 | [COG-EXP-041](record/COG-EXP-041.md) | Does the 30B coder solve issues on the second maintenance panel? | Complete | [COG-EXP-041-evidence](evidence/COG-EXP-041-evidence.md) |
-| [COG-EXP-042](record/COG-EXP-042.md) | Does longer training improve held-out maintenance likelihood? | Running | — |
+| [COG-EXP-042](record/COG-EXP-042.md) | Does longer training improve held-out maintenance likelihood? | Running | [COG-EXP-042-evidence](evidence/COG-EXP-042-evidence.md) |
