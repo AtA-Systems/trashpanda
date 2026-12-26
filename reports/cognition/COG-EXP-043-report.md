@@ -17,3 +17,11 @@ On negative `carton-digit`, the model correctly weighted digits from the right a
 The trained replacement passed public checks on **3/12 plain and 4/12 negative** prompts and full checks on **2/12 and 3/12**. It solved `tile-recency` and `dial-prefix` both ways but lost stock’s consistent `sheet-range` fix: **2/12 versus 1/12**, two paired wins, one loss and nine ties. Both models passed five individual prompts. This small change in consistency is not enough to establish an advantage from channel selection.
 
 On plain `sheet-range`, the model fixed column naming across Z and AA and included the endpoint. But its loop ran only when the first index was at most the last. For columns 704 down to 702 it returned an empty list instead of AAB, AAA, ZZ. The negative wording passed, as did both stock answers. The other lost stock pass, plain `log-runs`, hit the 1,024-token cap without two extractable modules.
+
+## Targeted replacement after eight passes: no net gain
+
+Public checks passed on **2/12 plain and 3/12 negative** prompts. Full checks passed on **2/12 of each**, down from five individual passes to four. Both wordings passed on **2/12** issues, unchanged from step 64 (one win, one loss, ten ties). Versus stock, two wins, one loss and nine ties. This is not evidence of equivalence.
+
+- **Gain:** `console-tabs` now moved a full tab width when already at a stop. At column 8 with width 4, the plain one-pass answer returned zero spaces instead of four.
+- **Loss:** `dial-prefix` went from passing both ways to runtime errors. The plain eight-pass answer stripped `00` without adding `+` and returned an uninitialized price if nothing matched. The earlier passes also hid a defect: both one-pass answers chose the cheaper tied rule instead of the first. Reversing the prices in a separate WASI check exposed this without changing frozen scores.
+- **Hidden regression:** negative `switch-settle` counted consecutive samples but did not track the last confirmed bit. It could announce the same state twice. Public checks missed that distinction.
