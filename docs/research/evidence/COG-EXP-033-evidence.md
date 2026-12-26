@@ -31,3 +31,11 @@ On 25 December, after stock publication, tested the two original `dma-wrap` firs
 - [Receipt](../../../reports/cognition/COG-EXP-033-target.jsonl) SHA-256 `0be55eaec80a59346ec68ddd2478e9f22b079470a2584aef53df94c0e2f30dcc`.
 - [Deployment](../../../reports/cognition/COG-EXP-033-target-deployment.json) SHA-256 `4fec90117a3b3b1c867daea63bb6899ad155b7de23dfe3d314764ff9c5162f1e`.
 - Private transcript SHA-256 `bb69bbdb5c8af0f88bcd9dbfdcf074305423cebfb4e07d525d9327ec2558fd9c`.
+
+## Random replacement attempt 1 — complete
+
+26 December 2026, 00:08:06–00:42:58 UTC. Source `8625f84`, seed 42, one Tesla T4, no restart. The step-64 checkpoint matched the [random fit](../../../reports/cognition/COG-EXP-032-random.json), and the initial prompt token fingerprint matched stock. Verified all 24 first answers and 17 repairs against transcript digests, token counts and stop flags. Independent WASI regrading and recount matched byte for byte. Exit 0, confirmed no active assignments. For the exploratory comparison, align target and random by issue and wording, then compare `sha256` and the pair of public and full verdicts separately for each attempt.
+
+- [Receipt](../../../reports/cognition/COG-EXP-033-random.jsonl) SHA-256 `7a32539ff451bc11fc1044900c76016fb78ecf28a800b682d35de4a2fe5d44ec`.
+- [Deployment](../../../reports/cognition/COG-EXP-033-random-deployment.json) SHA-256 `31ab694ae3b610ed0c963b43228bc503ddcb9634b750b800a281e1463ba3228f`.
+- Private transcript SHA-256 `346690ebe552aab6fffe0eb21443b69951e7128338d54f07af657089d5ac0ac4`.

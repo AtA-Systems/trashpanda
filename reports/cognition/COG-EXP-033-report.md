@@ -20,6 +20,12 @@ The first hidden failure was plain handle cleanup. The fix closed handles in rev
 
 The plain handle cleanup answer again removed entries from the caller’s list and discarded ordinary close errors. Neither wording of the circular-buffer task produced two extractable modules before the 1,024-token cap. These were format failures, unlike the stock runtime timeouts. No wording-specific full pass or successful repair was available to inspect. The targeted fit’s off-task loss increase therefore has no demonstrated engineering payoff on this panel.
 
+## Random channel replacement
+
+**Targeted and random replacement had the same verdicts on every first answer and every repair.** Both passed seven visible checks but no full suite. The first hidden failure was again plain handle cleanup: the random replacement also removed handles from a list it should have left intact and suppressed ordinary close exceptions. Neither a wording-dependent full pass nor a successful repair occurred.
+
+A post-hoc digest comparison found identical response text on 19 of 24 first answers and 12 of 17 repairs. The remaining differences did not change the verdicts. This single random selection does not establish equivalent behavior outside the tested panel.
+
 Each row covers the same 12 issues. Public, full, hidden failures, format failures and caps refer to first answers. Elapsed seconds include public checks and repair generation but exclude independent regrading. Allocation is measured by PyTorch on one T4.
 
 ## Paired issues
@@ -30,6 +36,8 @@ Each row covers the same 12 issues. Public, full, hidden failures, format failur
 | stock | final | 0 | 0 | 0 | 12 | — |
 | target | first | 0 | 0 | 0 | 12 | — |
 | target | final | 0 | 0 | 0 | 12 | — |
+| random | first | 0 | 0 | 0 | 12 | — |
+| random | final | 0 | 0 | 0 | 12 | — |
 
 ## First answers and repairs
 
@@ -39,6 +47,8 @@ Each row covers the same 12 issues. Public, full, hidden failures, format failur
 | stock | negative | 5 | 0 | 5 | 0 | 0 | 0/7 | 0 |
 | target | plain | 3 | 0 | 3 | 1 | 1 | 0/9 | 0 |
 | target | negative | 4 | 0 | 4 | 1 | 1 | 0/8 | 0 |
+| random | plain | 3 | 0 | 3 | 1 | 1 | 0/9 | 0 |
+| random | negative | 4 | 0 | 4 | 1 | 1 | 0/8 | 0 |
 
 ## T4 deployment
 
@@ -46,9 +56,11 @@ Each row covers the same 12 issues. Public, full, hidden failures, format failur
 | --- | --- | --- | --- | --- | --- | --- |
 | stock | 317.84 | 1106.1 | 9.86 | 10.0 | 10.7 | 10.7 |
 | target | 296.71 | 1838.2 | 9.87 | 10.0 | 11.83 | 11.83 |
+| random | 368.92 | 1680.18 | 9.87 | 10.0 | 11.83 | 11.83 |
 
 ## Paired final comparisons
 
 | Left | Right | Wins | Losses | Ties | Exact p | Only left | Only right |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | target | stock | 0 | 0 | 12 | 1.0 | — | — |
+| target | random | 0 | 0 | 12 | 1.0 | — | — |

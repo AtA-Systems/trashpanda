@@ -1,0 +1,7 @@
+{
+  "arm": "random",
+  "sha256": "f6eb97684307b47c443c72e013ce2582cd2f0c3515ed11cb58f5de7fa6fb7750",
+  "prompt_sha256": "2c8f53b60fd2b63ae0d806f02e0d6b2b386fce6709aae9bb6c5100c29c62d9a7",
+  "resident_bytes": 10592680960,
+  "load_peak_bytes": 10735120896
+}
