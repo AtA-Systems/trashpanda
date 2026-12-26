@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-182](record/COG-J-182.md) | Train one fixed selection on the larger corpus |
 | [COG-J-181](record/COG-J-181.md) | One small pass does not settle targeting |
 | [COG-J-180](record/COG-J-180.md) | Retain both direct selection designs and both controls |
 | [COG-J-179](record/COG-J-179.md) | Coding contrast reversed, but the control changed too |
