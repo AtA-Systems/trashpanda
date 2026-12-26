@@ -153,4 +153,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-046](record/COG-EXP-046.md) | Independent two-module maintenance baseline | Complete | [COG-EXP-046-evidence](evidence/COG-EXP-046-evidence.md) |
 | [COG-EXP-047](record/COG-EXP-047.md) | Diverse continuation from matched 14B checkpoints | Complete | [COG-EXP-047-evidence](evidence/COG-EXP-047-evidence.md) |
 | [COG-EXP-048](record/COG-EXP-048.md) | Repeated copied-channel execution control | Complete | [COG-EXP-048-evidence](evidence/COG-EXP-048-evidence.md) |
-| [COG-EXP-049](record/COG-EXP-049.md) | Diverse LoRA on independent engineering issues | Running | — |
+| [COG-EXP-049](record/COG-EXP-049.md) | Diverse LoRA on independent engineering issues | Complete | [COG-EXP-049-evidence](evidence/COG-EXP-049-evidence.md) |
