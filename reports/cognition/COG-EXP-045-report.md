@@ -17,3 +17,7 @@ On plain `switch-settle`, the model changed the trigger from “at least the thr
 The copied model changed three of 13 answers and made **one full repair**. It passed 12 public and 10 full checks across 24 prompts, up from 11 and nine. The paired result stayed at **4/12** because only the negative quota prompt was fixed.
 
 For five blocks and three equal weights, the original allocator awarded both leftover blocks to the first recipient. The revision marked each selected remainder ineligible for subsequent awards, producing the required 2, 2, 1 split. This fixed the underlying repeat-award bug without seeing the public check. It also passed hidden checks including zero blocks and integer arithmetic above floating-point precision.
+
+## Copied informed review, attempt 1 — unscored
+
+The base model download stopped before inference. The T4 was released; no revision was attempted. This interruption provides no evidence about feedback quality.
