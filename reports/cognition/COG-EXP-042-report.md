@@ -16,3 +16,16 @@ Mean assistant-token negative log likelihood per example, lower is better:
 | Step 128 | 0.03829 | 0.34458 | 1.69613 |
 
 Copying the selected slices closely preserved initial reference likelihood. The first pass improved prediction of held-out solutions relative to stock. The second pass reduced training loss substantially but slightly worsened held-out likelihood relative to step 64. Off-task loss rose on both passes. These are teacher-forced measurements, not executed fixes. The main comparison remains fixed at steps 64 and 512; no checkpoint was selected using these results.
+
+## Targeted replacement: more passes hurt held-out prediction
+
+**Seven more passes over the same examples reduced training NLL but increased held-out NLL by 0.03282.** Averaging the two wordings per issue, three improved, nine worsened and none tied. The final model still predicted the reference answers better than stock (0.45289), but worse than after one pass. This pattern is consistent with overfitting; it does not test adding more varied examples.
+
+| Step | Training | Held-out maintenance | Off-task probes |
+| --- | ---: | ---: | ---: |
+| 64 | 0.10621 | 0.35941 | 1.20325 |
+| 128 | 0.02565 | 0.37278 | 1.19599 |
+| 256 | 0.02034 | 0.38762 | 1.20632 |
+| 512 | 0.00173 | 0.39224 | 1.22324 |
+
+At step 64 the donor-initialized pilot had lower held-out NLL (0.33336) than the fresh targeted replacement (0.35941), despite higher training NLL. The copied trajectory has not yet reached the second endpoint. No functional improvement follows from these likelihoods alone.
