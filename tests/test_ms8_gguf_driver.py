@@ -64,3 +64,27 @@ def test_regional_model_redirect(capsys):
     with pytest.raises(ValueError):
         redirect(good, g.RUNTIME[0].url)
     assert "secret" not in capsys.readouterr().err
+
+
+def test_direct():
+    g = d.g
+    ids = list(g.DIRECT_IDS)
+
+    def call(route, body):
+        assert route == "/tokenize"
+        if body["content"] == "<|endoftext|>":
+            return {"tokens": [151643]}
+        assert (
+            body["content"]
+            == f"<|im_start|>user\n{g.SMOKE}<|im_end|>\n<|im_start|>assistant\n"
+        )
+        return {"tokens": ids.copy()}
+
+    assert g.fixed_prompt(call, g.SMOKE, 16, direct=True)["prompt"] == ids
+    with pytest.raises(ValueError):
+        g.fixed_prompt(call, "different", 16, direct=True)
+    for i in range(len(ids)):
+        ids[i] += 1
+        with pytest.raises(ValueError):
+            g.fixed_prompt(call, g.SMOKE, 16, direct=True)
+        ids[i] -= 1

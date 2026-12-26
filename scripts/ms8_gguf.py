@@ -568,7 +568,33 @@ def request(port, key, path, body=None):
         conn.close()
 
 
-def fixed_prompt(call, text, cap):
+# EXP-037: exact reference tokens, not a general chat formatter.
+DIRECT_IDS = (
+    151644,
+    872,
+    198,
+    7985,
+    279,
+    5109,
+    825,
+    1526,
+    4236,
+    304,
+    6364,
+    11,
+    18663,
+    553,
+    12621,
+    13,
+    151645,
+    198,
+    151644,
+    77091,
+    198,
+)
+
+
+def fixed_prompt(call, text, cap, *, direct=False):
     """Prepare one plain user turn for /completion. No tool/template parameters."""
     require(
         type(cap) is int
@@ -579,13 +605,18 @@ def fixed_prompt(call, text, cap):
         and len(text) <= 32768,
         "invalid fixed prompt",
     )
-    template = call("/props")["chat_template"]
-    require(
-        hashlib.sha256(template.encode()).hexdigest() == TEMPLATE, "unreviewed template"
-    )
-    rendered = call(
-        "/apply-template", {"messages": [{"role": "user", "content": text}]}
-    )["prompt"]
+    if direct:
+        require(text == SMOKE and cap == 16, "direct mode is smoke only")
+        rendered = f"<|im_start|>user\n{text}<|im_end|>\n<|im_start|>assistant\n"
+    else:
+        template = call("/props")["chat_template"]
+        require(
+            hashlib.sha256(template.encode()).hexdigest() == TEMPLATE,
+            "unreviewed template",
+        )
+        rendered = call(
+            "/apply-template", {"messages": [{"role": "user", "content": text}]}
+        )["prompt"]
     require(
         rendered == f"<|im_start|>user\n{text}<|im_end|>\n<|im_start|>assistant\n",
         "unexpected role framing",
@@ -602,7 +633,7 @@ def fixed_prompt(call, text, cap):
     require(
         8 < len(ids) <= 1792
         and len(ids) + cap <= 2048
-        and ids[:3] == [151644, 882, 198]
+        and (tuple(ids) == DIRECT_IDS if direct else ids[:3] == [151644, 882, 198])
         and ids[-5:] == [151645, 198, 151644, 77091, 198]
         and all(type(i) is int and 0 <= i < 151643 for i in ids[3:-5]),
         "prompt budget or tokenizer mismatch",
@@ -676,7 +707,7 @@ def monitor(proc, device, samples, stop):
         stop.set()
 
 
-def pilot(root, output, device, report):
+def pilot(root, output, device, report, *, direct=False):
     server, env = prepare(root, device, report)
     key = secrets.token_hex(32)
     (root / "key").write_text(key + "\n")
@@ -735,8 +766,11 @@ def pilot(root, output, device, report):
         report["storage"] = placement(startup)
         report["startup_splits_nodes"] = assignments(startup)
         report["user"] = SMOKE
-        payload = report["request"] = fixed_prompt(call, SMOKE, 16)
-        report["template_sha256"] = TEMPLATE
+        payload = report["request"] = fixed_prompt(call, SMOKE, 16, direct=direct)
+        if direct:
+            report["input_mode"] = "pinned_direct_tokens"
+        else:
+            report["template_sha256"] = TEMPLATE
         offset = report["request_log_offset"] = log.stat().st_size
         begin = time.monotonic()
         response = report["response"] = call("/completion", payload)
@@ -774,6 +808,7 @@ def pilot(root, output, device, report):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("--run", type=Path, required=True, metavar="NEW_DIRECTORY")
+    parser.add_argument("--direct-smoke", action="store_true")
     args = parser.parse_args(argv)
     require(
         platform.system() == "Linux"
@@ -803,7 +838,7 @@ def main(argv=None):
     }
     try:
         with tempfile.TemporaryDirectory(dir=output) as root:
-            pilot(Path(root), output, device, report)
+            pilot(Path(root), output, device, report, direct=args.direct_smoke)
     except Exception as exc:
         report["error"] = (
             str(exc) if isinstance(exc, ValueError) else type(exc).__name__
