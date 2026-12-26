@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-159](record/COG-J-159.md) | Bind the original fingerprint builder before review |
 | [COG-J-158](record/COG-J-158.md) | Stop at the loader fingerprint failure |
 | [COG-J-157](record/COG-J-157.md) | Compare feedback against another review |
 | [COG-J-156](record/COG-J-156.md) | More passes did not improve consistent fixes |
