@@ -44,3 +44,14 @@ At step 64 the donor-initialized pilot had lower held-out NLL (0.33336) than the
 ## LoRA attempt 1 — no training result
 
 The training connection was refused after setup because the service reported an SSH session already active. No update ran. The T4 was released, and the original step-64 state was verified again. This was a transport failure, not evidence about LoRA or GPU memory.
+
+## LoRA attempt 2: all twelve issues worsened with more passes
+
+**Held-out NLL increased by 0.31297 from step 64 to step 512.** None of the twelve paired issues improved or tied. LoRA had the lowest mean validation loss of the four interventions at step 64, but its mean exceeded stock (0.45289) by step 256. Training loss continued to fall while off-task loss also worsened. This is stronger evidence of overfitting on these repeated examples than for either freshly initialized channel replacement. It does not show that longer training on different data would have the same effect.
+
+| Step | Training | Held-out maintenance | Off-task probes |
+| --- | ---: | ---: | ---: |
+| 64 | 0.12847 | 0.29663 | 0.93862 |
+| 128 | 0.03736 | 0.35892 | 1.09732 |
+| 256 | 0.02181 | 0.55797 | 1.34884 |
+| 512 | 0.00304 | 0.60959 | 1.51335 |
