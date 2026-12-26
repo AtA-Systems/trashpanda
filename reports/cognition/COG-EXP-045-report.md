@@ -29,3 +29,16 @@ The second base download ended 612,091,103 bytes short. No answer was generated.
 ## Copied informed review, attempt 3 — unscored
 
 Another interrupted weight download prevented inference. The runtime was released. The repeated transfer failures leave the copied-model feedback comparison unresolved; they are not coding failures.
+
+## Copied informed review and final comparison
+
+**Public feedback changed more answers but added no full repair beyond blind review for either model.** The copied model recovered the same negative quota case as blind review. Both switch revisions passed the public check but failed hidden checks. In the first, the plain answer emitted an event exactly when a run reached threshold without comparing the bit to the confirmed state. There was no informed-only full recovery to inspect.
+
+| Model and review | Changed | New public only | New full | Final public /24 | Final full /24 | Both /12 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Stock blind | 1/17 | 0 | 0 | 7 | 5 | 1 |
+| Stock informed | 5/17 | 1 | 0 | 8 | 5 | 1 |
+| Copied blind | 3/13 | 0 | 1 | 12 | 10 | 4 |
+| Copied informed | 10/13 | 2 | 1 | 14 | 10 | 4 |
+
+Within each model, informed versus blind had zero paired wins, zero losses and twelve ties. Each policy also tied its original baseline on every paired issue. Public passes were never reconsidered, so this policy cannot correct bugs hidden by the first public check. Both copied tariff answers remain known false positives under the extra probe. The models faced different eligible sets, and the copied checkpoint was selected on this panel. These results concern one greedy revision with test source and category, not iterative debugging or an independent comparison of model quality.
