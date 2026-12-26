@@ -6,12 +6,27 @@ const root = path.resolve(__dirname, '..');
 const docs = path.join(root, 'docs');
 const inDocs = (target: string) => target === docs || target.startsWith(docs + path.sep);
 
-type Node = {type: string; url?: string; children?: Node[]};
+type Node = {type: string; url?: string; value?: string; depth?: number; children?: Node[]};
 
-// Keep GitHub Markdown intact. Only links leaving the documentation need rewriting.
+// The frozen AIME protocol uses an inline label, but later protocols link to
+// #replay. Promote that label before Docusaurus generates heading IDs.
+function promoteReplayLabel(tree: Node) {
+  const blocks = tree.children ?? [];
+  const index = blocks.findIndex(block => block.type === 'paragraph' &&
+    block.children?.[0]?.value?.startsWith('Replay: '));
+  if (index < 0) return;
+  const text = blocks[index].children![0];
+  text.value = text.value!.slice('Replay: '.length);
+  blocks.splice(index, 0, {type: 'heading', depth: 2, children: [{type: 'text', value: 'Replay'}]});
+}
+
+// Keep frozen GitHub Markdown intact.
 export default function repoLinks() {
   return (tree: Node, file: {path: string}) => {
     if (!file.path || !inDocs(file.path)) return;
+    if (file.path === path.join(docs, 'experiments', 'COG-EXP-022-protocol.md')) {
+      promoteReplayLabel(tree);
+    }
     function visit(node: Node) {
       node.children?.forEach(visit);
       if (node.type !== 'link' && node.type !== 'definition') return;
