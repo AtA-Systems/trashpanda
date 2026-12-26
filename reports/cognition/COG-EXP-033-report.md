@@ -14,6 +14,12 @@ The first hidden failure was plain handle cleanup. The fix closed handles in rev
 
 **Why did both circular-write fixes time out?** Both stock answers retried the same bytes after the writer accepted zero, rather than returning the count immediately. On a one-byte buffer a bounded post-hoc test caught a second write under each wording. Both also treated Boolean `True` as a valid count, despite the requirement for a built-in integer. The reference passed both probes. These separate checks establish concrete defects without changing the registered timeout verdicts.
 
+## Targeted channel replacement
+
+**The trained replacement did not improve the primary outcome: both target and stock solved zero issues.** Seven first responses passed public checks, versus nine for stock. All seven failed hidden assertions. No repair recovered a full pass in 17 attempts. With no discordant full passes the exact test has no power to distinguish these configurations; the tie is not evidence of equivalence.
+
+The plain handle cleanup answer again removed entries from the caller’s list and discarded ordinary close errors. Neither wording of the circular-buffer task produced two extractable modules before the 1,024-token cap. These were format failures, unlike the stock runtime timeouts. No wording-specific full pass or successful repair was available to inspect. The targeted fit’s off-task loss increase therefore has no demonstrated engineering payoff on this panel.
+
 Each row covers the same 12 issues. Public, full, hidden failures, format failures and caps refer to first answers. Elapsed seconds include public checks and repair generation but exclude independent regrading. Allocation is measured by PyTorch on one T4.
 
 ## Paired issues
@@ -22,6 +28,8 @@ Each row covers the same 12 issues. Public, full, hidden failures, format failur
 | --- | --- | --- | --- | --- | --- | --- |
 | stock | first | 0 | 0 | 0 | 12 | — |
 | stock | final | 0 | 0 | 0 | 12 | — |
+| target | first | 0 | 0 | 0 | 12 | — |
+| target | final | 0 | 0 | 0 | 12 | — |
 
 ## First answers and repairs
 
@@ -29,9 +37,18 @@ Each row covers the same 12 issues. Public, full, hidden failures, format failur
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | stock | plain | 4 | 0 | 4 | 0 | 0 | 0/8 | 0 |
 | stock | negative | 5 | 0 | 5 | 0 | 0 | 0/7 | 0 |
+| target | plain | 3 | 0 | 3 | 1 | 1 | 0/9 | 0 |
+| target | negative | 4 | 0 | 4 | 1 | 1 | 0/8 | 0 |
 
 ## T4 deployment
 
 | Arm | Load s | Elapsed s | Resident GiB | Load peak GiB | Generation peak GiB | Overall peak GiB |
 | --- | --- | --- | --- | --- | --- | --- |
 | stock | 317.84 | 1106.1 | 9.86 | 10.0 | 10.7 | 10.7 |
+| target | 296.71 | 1838.2 | 9.87 | 10.0 | 11.83 | 11.83 |
+
+## Paired final comparisons
+
+| Left | Right | Wins | Losses | Ties | Exact p | Only left | Only right |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| target | stock | 0 | 0 | 12 | 1.0 | — | — |

@@ -23,3 +23,11 @@ Private stderr SHA-256 `a4b32acc2d46f8e9f218f0e5a04f2157da9f2da24fbeb16dea2c8f0d
 ### Post-hoc stock timeout diagnosis
 
 On 25 December, after stock publication, tested the two original `dma-wrap` first responses and the reference in separate fresh WASI guests. For a one-byte buffer containing `a`, start 0, count 1, limit 1: (1) a writer asserted it was called at most once and returned zero; require one call with the original byte and zero total, (2) a writer returned Boolean `True`; require `ValueError`. Both stock versions failed both assertions, while the reference passed both. The first probe bounds retries and demonstrates failure to stop without relying on a timeout. These probes did not enter the model prompts, feedback or registered scoring.
+
+## Targeted replacement attempt 1 — complete
+
+25 December 23:23:49 to 26 December 00:00:11 UTC, 2026. Source `3a34cb5`, seed 42, one Tesla T4, no restart. The step-64 checkpoint digest matched the [target fit](../../../reports/cognition/COG-EXP-032-target.json), and the initial prompt token fingerprint matched stock. Verified all 24 first responses and 17 repairs against digest, token and stop records. Independent WASI regrading and recount matched byte for byte. Exit 0 and no active sessions after release.
+
+- [Receipt](../../../reports/cognition/COG-EXP-033-target.jsonl) SHA-256 `0be55eaec80a59346ec68ddd2478e9f22b079470a2584aef53df94c0e2f30dcc`.
+- [Deployment](../../../reports/cognition/COG-EXP-033-target-deployment.json) SHA-256 `4fec90117a3b3b1c867daea63bb6899ad155b7de23dfe3d314764ff9c5162f1e`.
+- Private transcript SHA-256 `bb69bbdb5c8af0f88bcd9dbfdcf074305423cebfb4e07d525d9327ec2558fd9c`.
