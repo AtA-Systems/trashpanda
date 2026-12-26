@@ -59,3 +59,7 @@ The training connection was refused after setup because the service reported an 
 ## Copied continuation attempt 1 — no new updates
 
 The pretrained model download ended 1,160,338,955 bytes short before training could continue. The T4 was released. The verified step-128 restart remains intact; this attempt provides no new training or validation result.
+
+## Copied continuation attempt 2 — second transfer interruption
+
+A different-sized transfer failed 1,401,786,326 bytes short. The worker never reached model deployment or a new update. The runtime was released. The two transport failures provide no evidence about the effect of longer training.
