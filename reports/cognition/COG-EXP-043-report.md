@@ -63,3 +63,27 @@ Both tariff answers now stripped the leading `00` without replacing it with `+`.
 LoRA passed **3/12 public checks per wording** and **2/12 plain and 3/12 negative** full suites. Tile recency and telephone tariffs passed both ways, matching the one-pass random and targeted replacements at **2/12**. Against stock that is two wins, one loss and nine ties. Only four responses were text-identical to targeted replacement, yet all 24 full pass/fail outcomes matched. The lower reference loss for LoRA did not translate to more fixes.
 
 The plain spreadsheet answer handled ascending ranges only. The negative answer explicitly switched to a descending range when necessary, passing the hidden check. Neither tariff answer met the supplemental reversed-price requirement despite passing the frozen tests.
+
+## Eight-pass LoRA: only one individual pass
+
+Public checks passed on two plain and one negative prompt. Only plain tile recency passed all tests. The negative answer returned immediately on a cache miss, never inserting the tile. Starting empty, the cache therefore stayed empty. Both tariff answers replaced every `00` rather than just the leading pair. The public example worked, but internal zeros were corrupted.
+
+## Comparison across all nine configurations
+
+**No intervention improved its paired count with seven extra passes.** A pass here means all frozen checks, not demonstrated correctness beyond them. Each row has 12 issues and 24 first answers. The last column compares eight passes against one within the same intervention, counting issues, not independent prompts.
+
+| Configuration | Public plain / negative | Full plain / negative | Both /12 | Wins / losses / ties |
+| --- | ---: | ---: | ---: | ---: |
+| Stock NF4 | 4 / 3 | 3 / 2 | 1 | — |
+| Targeted 64 | 3 / 4 | 2 / 3 | 2 | — |
+| Targeted 512 | 2 / 3 | 2 / 2 | 2 | 1 / 1 / 10 |
+| Copied 64 | 6 / 5 | 5 / 4 | 4 | — |
+| Copied 512 | 2 / 0 | 2 / 0 | 0 | 0 / 4 / 8 |
+| Random 64 | 3 / 4 | 2 / 2 | 2 | — |
+| Random 512 | 3 / 3 | 1 / 1 | 1 | 0 / 1 / 11 |
+| LoRA 64 | 3 / 3 | 2 / 3 | 2 | — |
+| LoRA 512 | 2 / 1 | 1 / 0 | 0 | 0 / 2 / 10 |
+
+The best observed count came from training the selected slices from pretrained values for one pass, not from choosing channels alone. One of those four successes hid a tariff bug. Targeted replacement tied random and LoRA on exactly the same issues after one pass. After eight it led random by one issue and LoRA and copied by two. No configuration solved even half the panel consistently. Wording differences varied by model and issue.
+
+Together with the [loss curves](COG-EXP-042-report.md), these results argue against simply repeating these 32 training issues more often. They do not establish a general initialization or selection advantage. This is one seed, a small validation panel whose reference losses were already inspected, and one final-layer budget. The study did not test more distinct examples, physically reclaim storage or measure frontier-model parity.
