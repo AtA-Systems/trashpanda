@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-175](record/COG-J-175.md) | Selected removal also affected coding |
 | [COG-J-174](record/COG-J-174.md) | Measure selected channel removal before retraining |
 | [COG-J-173](record/COG-J-173.md) | Keep both precision baselines for the 0.5B screen |
 | [COG-J-172](record/COG-J-172.md) | Start the direct editing investigation at 0.5B |
