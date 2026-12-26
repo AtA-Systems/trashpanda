@@ -19,3 +19,7 @@ The [diverse continuation](COG-EXP-047-copied.json) reduced mean validation refe
 | Repeated 256 | 0.02416 | 0.38119 | 2.00694 |
 
 Repetition fit the original examples much better. Both continuations worsened off-task probes from the parent. The diverse curriculum used 19,946 supervised targets versus 18,728 at the same update count. This one seed and previously examined validation set do not establish better executable repairs or isolate diversity from task mix and token exposure.
+
+## LoRA attempt 1 — no new training
+
+The base-weight transfer stopped 1,595,700,633 bytes short before deployment. No optimizer updates ran. The T4 was released and the original LoRA parent verified. No LoRA comparison is available from this attempt.
