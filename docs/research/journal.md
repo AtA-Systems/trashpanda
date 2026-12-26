@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-178](record/COG-J-178.md) | Protect coding, English and reasoning in both token views |
 | [COG-J-177](record/COG-J-177.md) | Original-weight editing passed the pilot |
 | [COG-J-176](record/COG-J-176.md) | Verify physical updates before specialization |
 | [COG-J-175](record/COG-J-175.md) | Selected removal also affected coding |
