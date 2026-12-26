@@ -9,3 +9,5 @@ Complete the matched curriculum comparison with repeated LoRA and diverse copied
 Protocol: [Matched curricula](../../experiments/COG-EXP-050-protocol.md)
 
 [Decision 170](COG-J-170.md)
+
+[Report](../../../reports/cognition/COG-EXP-050-report.md) · [Evidence](../evidence/COG-EXP-050-evidence.md)
