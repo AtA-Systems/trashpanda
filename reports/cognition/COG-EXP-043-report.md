@@ -37,3 +37,7 @@ The tariff gain needs qualification. Both tariff answers passed the frozen suite
 The copied model fell from **4/12 to 0/12** under both wordings (zero gains, four losses, eight ties). Public and full results were both **2/12 plain and 0/12 negative**. Only plain tile recency and telephone tariffs survived from the nine individual passes. Even that tariff answer failed the additional tie check. On paired issues the eight-pass checkpoint lost one against stock and two against freshly initialized step 512, with no wins against either.
 
 The first lost issue, `console-tabs`, shows a caller regression. Both answers retained the correct tab-width helper but replaced the running display column with the input character index. That index ignores expansion of earlier tabs and never resets at a newline. One pass had handled both requirements. The decline agrees with worsening held-out likelihood for this intervention, but the same likelihood direction did not predict a paired score decline for fresh initialization. These results concern repeated exposure to the same examples, not additional distinct data.
+
+## One-pass random control, attempt 1 — unscored
+
+The base model transfer stopped 531,760,461 bytes short. No answer was generated. The T4 was released and the existing random-channel checkpoint remained intact.
