@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-157](record/COG-J-157.md) | Compare feedback against another review |
 | [COG-J-156](record/COG-J-156.md) | More passes did not improve consistent fixes |
 | [COG-J-155](record/COG-J-155.md) | Separate reference prediction from working code |
 | [COG-J-154](record/COG-J-154.md) | Test executable fixes at both fixed endpoints |
