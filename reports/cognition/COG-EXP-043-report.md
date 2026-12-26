@@ -51,3 +51,9 @@ The base download again ended prematurely, this time 316,720,745 bytes short. No
 Random replacement passed public checks on **3/12 plain and 4/12 negative** prompts and full checks on **2/12 for each wording**. It passed the same two issues both ways as fresh targeted replacement: tile recency and telephone tariffs. That gives 12 paired ties against targeted, and two wins, one loss and nine ties against stock. Both random tariff answers failed the additional reversed-price check.
 
 Despite disjoint channel sets, **21 of 24 answers were text-identical** to the targeted model’s. The sole full-verdict difference was negative spreadsheet ranges: targeted passed, while random used the same ascending-only loop under both wordings. The first hidden failure was the plain version of that bug. This single random draw does not establish equivalence, but the paired results give no reason to prefer the selection rule here.
+
+## Eight-pass random control: only tile recency survived
+
+Public checks passed on **3/12 prompts per wording**, but full checks passed on **1/12 per wording**. Tile recency was the only paired success. Against random step 64 this was zero wins, one loss and eleven ties. Against stock it was one win and one loss; against targeted step 512 the only difference in paired success was tab alignment, which targeted passed and random missed.
+
+Both tariff answers now stripped the leading `00` without replacing it with `+`. This broke the public example and lost the earlier paired pass, which itself had missed the supplemental tie case. The first hidden regression, negative `switch-settle`, still counted matching samples without checking whether the confirmed value actually changed. At threshold one, even an initial zero was reported as a change from zero.
