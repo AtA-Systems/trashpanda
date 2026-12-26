@@ -298,6 +298,10 @@ def check_runtime(version, help_text, devices):
     )
 
 
+def nonempty_paths(runtime, drivers):
+    return str(runtime) if not drivers else f"{runtime}:{drivers}"
+
+
 def prepare(root, device, report):
     archives = [download(asset, root) for asset in RUNTIME]
     bin_dir = root / "bin"
@@ -309,7 +313,7 @@ def prepare(root, device, report):
     env = dict(
         BASE_ENV,
         HOME=str(root),
-        LD_LIBRARY_PATH=str(bin_dir),
+        LD_LIBRARY_PATH=nonempty_paths(bin_dir, BASE_ENV.get("LD_LIBRARY_PATH")),
         CUDA_VISIBLE_DEVICES=device["uuid"],
         GGML_SCHED_DEBUG="2",
     )
