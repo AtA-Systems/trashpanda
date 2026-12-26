@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-173](record/COG-J-173.md) | Keep both precision baselines for the 0.5B screen |
 | [COG-J-172](record/COG-J-172.md) | Start the direct editing investigation at 0.5B |
 | [COG-J-171](record/COG-J-171.md) | No consistent repair from either training curriculum |
 | [COG-J-170](record/COG-J-170.md) | Complete both curriculum comparisons |
