@@ -9,3 +9,5 @@ Compare public-test feedback and blind review after correcting the [044 loader f
 Protocol: [Isolated loader prompts](../../experiments/COG-EXP-045-protocol.md)
 
 [Decision 159](COG-J-159.md)
+
+[Report](../../../reports/cognition/COG-EXP-045-report.md) · [Evidence](../evidence/COG-EXP-045-evidence.md)
