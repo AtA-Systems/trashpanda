@@ -57,3 +57,9 @@ Despite disjoint channel sets, **21 of 24 answers were text-identical** to the t
 Public checks passed on **3/12 prompts per wording**, but full checks passed on **1/12 per wording**. Tile recency was the only paired success. Against random step 64 this was zero wins, one loss and eleven ties. Against stock it was one win and one loss; against targeted step 512 the only difference in paired success was tab alignment, which targeted passed and random missed.
 
 Both tariff answers now stripped the leading `00` without replacing it with `+`. This broke the public example and lost the earlier paired pass, which itself had missed the supplemental tie case. The first hidden regression, negative `switch-settle`, still counted matching samples without checking whether the confirmed value actually changed. At threshold one, even an initial zero was reported as a change from zero.
+
+## One-pass LoRA: same five full passes as targeted replacement
+
+LoRA passed **3/12 public checks per wording** and **2/12 plain and 3/12 negative** full suites. Tile recency and telephone tariffs passed both ways, matching the one-pass random and targeted replacements at **2/12**. Against stock that is two wins, one loss and nine ties. Only four responses were text-identical to targeted replacement, yet all 24 full pass/fail outcomes matched. The lower reference loss for LoRA did not translate to more fixes.
+
+The plain spreadsheet answer handled ascending ranges only. The negative answer explicitly switched to a descending range when necessary, passing the hidden check. Neither tariff answer met the supplemental reversed-price requirement despite passing the frozen tests.
