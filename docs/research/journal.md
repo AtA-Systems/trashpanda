@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-151](record/COG-J-151.md) | Test the 30B deployment on the second maintenance panel |
 | [COG-J-150](record/COG-J-150.md) | Keep the smaller coder as the maintenance baseline |
 | [COG-J-149](record/COG-J-149.md) | Compare first answers before introducing feedback |
 | [COG-J-148](record/COG-J-148.md) | Preserve the incomplete HumanEval panel without scoring |
