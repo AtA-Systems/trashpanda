@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-155](record/COG-J-155.md) | Separate reference prediction from working code |
 | [COG-J-154](record/COG-J-154.md) | Test executable fixes at both fixed endpoints |
 | [COG-J-153](record/COG-J-153.md) | Separate training duration from initial channel damage |
 | [COG-J-152](record/COG-J-152.md) | Return to training duration after the second 30B panel |
