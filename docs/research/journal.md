@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-142](record/COG-J-142.md) | Distinguish successful 30B loading from generation |
 | [COG-J-141](record/COG-J-141.md) | Keep the 30B artifact fixed across delivery routes |
 | [COG-J-140](record/COG-J-140.md) | Separate working driver discovery from model delivery |
 | [COG-J-139](record/COG-J-139.md) | Test driver lookup under the original placement budget |

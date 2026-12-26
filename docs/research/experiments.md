@@ -140,4 +140,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-033](record/COG-EXP-033.md) | Does selective replacement help maintenance on new issues? | Deferred | [COG-EXP-033-evidence](evidence/COG-EXP-033-evidence.md) |
 | [COG-EXP-034](record/COG-EXP-034.md) | Can one T4 serve a short request with a 30B coding model? | Deferred | [COG-EXP-034-evidence](evidence/COG-EXP-034-evidence.md) |
 | [COG-EXP-035](record/COG-EXP-035.md) | Can explicit driver lookup restore the 30B placement test? | Deferred | [COG-EXP-035-evidence](evidence/COG-EXP-035-evidence.md) |
-| [COG-EXP-036](record/COG-EXP-036.md) | Can regional delivery unblock the 30B placement pilot? | Running | — |
+| [COG-EXP-036](record/COG-EXP-036.md) | Can regional delivery unblock the 30B placement pilot? | Deferred | [COG-EXP-036-evidence](evidence/COG-EXP-036-evidence.md) |
