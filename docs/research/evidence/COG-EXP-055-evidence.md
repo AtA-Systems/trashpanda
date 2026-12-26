@@ -9,3 +9,7 @@ Owner: [COG-EXP-055](../record/COG-EXP-055.md)
 [Receipt](../../../reports/cognition/COG-EXP-055-refined.json), source `41d4c24`, 26 December 2026, 1:34:04–1:37:41 PM CST through release. One Tesla T4, seed 42, PyTorch 2.14.1+cu130, CUDA 13.0, Transformers 4.57.6. One attempt. Noninteractive checkpoint probe passed. No sessions and zero assignments after release.
 
 Verified archived sources and eight durable shard digests. CPU reconstruction reproduced state digests for 64 and 256, both histories and the pinned token-length sequence (65,658 positions, 17,539 supervised tokens at 256). Initial reference losses matched 052 stock exactly. The worker checked zero-edit identity, physical writes in all 66 selected slices across 22 layers, frozen parameter identity, and exact state and probe recovery at each boundary. Both generations are retained independently of diagnostic results.
+
+## Matched random
+
+[Receipt](../../../reports/cognition/COG-EXP-055-matched.json), source `4ec3e2b`, 26 December 2026, 1:39:14–1:42:56 PM CST through release. One attempt, one Tesla T4, same seed and runtime versions. Storage probe passed, release and zero assignments confirmed. Verified both four-shard generations against durable receipts, recomputed both state digests, checked training histories and token counts, all 66 edited slices, and matched stock NLL and frozen identity to refined. Compared all 12 paired issue means at each checkpoint.
