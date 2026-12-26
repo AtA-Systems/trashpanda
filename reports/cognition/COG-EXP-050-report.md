@@ -16,3 +16,7 @@ Owner: [COG-EXP-050](../../docs/research/record/COG-EXP-050.md) · [Evidence](..
 Each LoRA endpoint lost `ha-spool` to stock, gained none and tied on 23 issues. Neither shared an exact answer with stock. Repeated copied and repeated LoRA tied on all 24 issues with no identical answers.
 
 On the first diverse public-only success, plain `ha-listeners`, diverse LoRA removed one-shot callbacks correctly but also removed persistent ones. Repeated LoRA returned no callback and spent much of its answer listing imports. Repetition generated almost twice the tokens at 6.70 versus 6.23 tokens/s. Truncation alone cannot explain the result: even the answers that passed the visible check were incomplete fixes. These are two curricula with different tasks and token exposure, not a controlled change in diversity alone.
+
+## Diverse copied channels, attempt 1
+
+The base model download ended 2,456,242,803 bytes short before inference. No answers were generated and no score was assigned. The T4 was released.
