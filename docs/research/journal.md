@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-170](record/COG-J-170.md) | Complete both curriculum comparisons |
 | [COG-J-169](record/COG-J-169.md) | Diverse LoRA did not solve the independent panel |
 | [COG-J-168](record/COG-J-168.md) | Evaluate diverse LoRA independently |
 | [COG-J-167](record/COG-J-167.md) | Repeated copied training passed no full repair |
