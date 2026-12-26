@@ -9,3 +9,5 @@ Measure stock precision effects and establish the range available for a small-mo
 Protocol: [Small coder baselines](../../experiments/COG-EXP-051-protocol.md)
 
 [Decision 172](COG-J-172.md)
+
+[Report](../../../reports/cognition/COG-EXP-051-report.md) · [Evidence](../evidence/COG-EXP-051-evidence.md)
