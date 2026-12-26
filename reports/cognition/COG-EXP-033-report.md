@@ -2,6 +2,8 @@
 
 Owner: [COG-EXP-033](../../docs/research/record/COG-EXP-033.md) · [Protocol](../../docs/experiments/COG-EXP-033-protocol.md) · [Evidence](../../docs/research/evidence/COG-EXP-033-evidence.md)
 
+**Deferred after four of six configurations.** No tested configuration solved a fresh issue even under one wording. Targeted replacement therefore cannot meet the registered requirement to outperform stock, random replacement and LoRA. A zero count throughout gives little information about relative ability. The two mask-only comparisons remain unmeasured while the campaign prioritizes a larger coding model. The short training schedule had no longer-duration control, so these results cannot distinguish insufficient training from limitations of the intervention.
+
 ## Interrupted attempts
 
 **Stock attempt 1 — unscored.** A pretrained weight transfer ended 1,727,544,711 bytes short. The T4 was released before any answers were generated. This was a download failure, not a failed engineering task or an out-of-memory result. Retain the original 90-minute arm budget for recovery.
@@ -26,6 +28,12 @@ The plain handle cleanup answer again removed entries from the caller’s list a
 
 A post-hoc digest comparison found identical response text on 19 of 24 first answers and 12 of 17 repairs. The remaining differences did not change the verdicts. This single random selection does not establish equivalent behavior outside the tested panel.
 
+## Conventional LoRA
+
+Five first answers passed public checks, but all five failed hidden assertions. None of 19 repairs recovered. Eight first answers hit the cap without two extractable modules, versus two for each replacement and none for stock. This happened under both wordings of dependency scheduling, peak metering, transferable ballots and circular writes. The elapsed time includes repairs and checks, not just decoding.
+
+In the first hidden failure, plain handle cleanup, LoRA preserved the list by iterating in reverse rather than popping entries. It still swallowed ordinary close failures and could abandon cleanup on broader exceptions. This is one partial fix, not a full pass. No successful repair or wording-dependent full pass was available.
+
 Each row covers the same 12 issues. Public, full, hidden failures, format failures and caps refer to first answers. Elapsed seconds include public checks and repair generation but exclude independent regrading. Allocation is measured by PyTorch on one T4.
 
 ## Paired issues
@@ -38,6 +46,8 @@ Each row covers the same 12 issues. Public, full, hidden failures, format failur
 | target | final | 0 | 0 | 0 | 12 | — |
 | random | first | 0 | 0 | 0 | 12 | — |
 | random | final | 0 | 0 | 0 | 12 | — |
+| lora | first | 0 | 0 | 0 | 12 | — |
+| lora | final | 0 | 0 | 0 | 12 | — |
 
 ## First answers and repairs
 
@@ -49,6 +59,8 @@ Each row covers the same 12 issues. Public, full, hidden failures, format failur
 | target | negative | 4 | 0 | 4 | 1 | 1 | 0/8 | 0 |
 | random | plain | 3 | 0 | 3 | 1 | 1 | 0/9 | 0 |
 | random | negative | 4 | 0 | 4 | 1 | 1 | 0/8 | 0 |
+| lora | plain | 3 | 0 | 3 | 4 | 4 | 0/9 | 0 |
+| lora | negative | 2 | 0 | 2 | 4 | 4 | 0/10 | 0 |
 
 ## T4 deployment
 
@@ -57,6 +69,7 @@ Each row covers the same 12 issues. Public, full, hidden failures, format failur
 | stock | 317.84 | 1106.1 | 9.86 | 10.0 | 10.7 | 10.7 |
 | target | 296.71 | 1838.2 | 9.87 | 10.0 | 11.83 | 11.83 |
 | random | 368.92 | 1680.18 | 9.87 | 10.0 | 11.83 | 11.83 |
+| lora | 359.86 | 3214.68 | 9.87 | 10.0 | 11.91 | 11.91 |
 
 ## Paired final comparisons
 
@@ -64,3 +77,4 @@ Each row covers the same 12 issues. Public, full, hidden failures, format failur
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | target | stock | 0 | 0 | 12 | 1.0 | — | — |
 | target | random | 0 | 0 | 12 | 1.0 | — | — |
+| target | lora | 0 | 0 | 12 | 1.0 | — | — |

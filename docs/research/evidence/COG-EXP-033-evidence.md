@@ -39,3 +39,11 @@ On 25 December, after stock publication, tested the two original `dma-wrap` firs
 - [Receipt](../../../reports/cognition/COG-EXP-033-random.jsonl) SHA-256 `7a32539ff451bc11fc1044900c76016fb78ecf28a800b682d35de4a2fe5d44ec`.
 - [Deployment](../../../reports/cognition/COG-EXP-033-random-deployment.json) SHA-256 `31ab694ae3b610ed0c963b43228bc503ddcb9634b750b800a281e1463ba3228f`.
 - Private transcript SHA-256 `346690ebe552aab6fffe0eb21443b69951e7128338d54f07af657089d5ac0ac4`.
+
+## LoRA attempt 1 — complete
+
+26 December 2026, 00:48:10–01:48:37 UTC. Source `480a8e1`, seed 42, one Tesla T4, no restart. Verified the step-64 checkpoint against the [LoRA fit](../../../reports/cognition/COG-EXP-032-lora.json) and initial prompt fingerprint against stock. Checked response digests, token counts and stop flags for 24 first answers and 19 repairs. Independent WASI regrading and recount matched byte for byte. Exit 0, no active assignments. No mask-only inference was attempted before deferral.
+
+- [Receipt](../../../reports/cognition/COG-EXP-033-lora.jsonl) SHA-256 `b1bbea7aa9b8eab31f932eb92ec9ff65f4a9a209b76d68f8dc1af9e38685ff69`.
+- [Deployment](../../../reports/cognition/COG-EXP-033-lora-deployment.json) SHA-256 `95bbab75e40c53fac4a5e3975426baf595ec66c54355fbf45bb80df2d72b5751`.
+- Private transcript SHA-256 `3b422d8abe1841b57399af805a34fe8cb52faf07a1f05b175e0e3322ee893c42`.
