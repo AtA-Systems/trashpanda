@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-149](record/COG-J-149.md) | Compare first answers before introducing feedback |
 | [COG-J-148](record/COG-J-148.md) | Preserve the incomplete HumanEval panel without scoring |
 | [COG-J-147](record/COG-J-147.md) | Compare the 30B coder on all original HumanEval tasks |
 | [COG-J-146](record/COG-J-146.md) | Test a full programming panel after fast later requests |

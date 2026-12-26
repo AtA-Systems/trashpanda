@@ -144,3 +144,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-037](record/COG-EXP-037.md) | Can the 30B coder generate from verified token IDs? | Complete | [COG-EXP-037-evidence](evidence/COG-EXP-037-evidence.md) |
 | [COG-EXP-038](record/COG-EXP-038.md) | Can the 30B coder sustain three small programming requests? | Complete | [COG-EXP-038-evidence](evidence/COG-EXP-038-evidence.md) |
 | [COG-EXP-039](record/COG-EXP-039.md) | How many HumanEval tasks does the 30B coder solve on a T4? | Deferred | [COG-EXP-039-evidence](evidence/COG-EXP-039-evidence.md) |
+| [COG-EXP-040](record/COG-EXP-040.md) | Can the 30B coder solve more paired maintenance issues on its first answer? | Running | — |
