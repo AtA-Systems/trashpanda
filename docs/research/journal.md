@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-177](record/COG-J-177.md) | Original-weight editing passed the pilot |
 | [COG-J-176](record/COG-J-176.md) | Verify physical updates before specialization |
 | [COG-J-175](record/COG-J-175.md) | Selected removal also affected coding |
 | [COG-J-174](record/COG-J-174.md) | Measure selected channel removal before retraining |

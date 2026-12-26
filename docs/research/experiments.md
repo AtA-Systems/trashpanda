@@ -157,4 +157,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-050](record/COG-EXP-050.md) | Do new issues improve working repairs at a fixed training step? | Complete | [COG-EXP-050-evidence](evidence/COG-EXP-050-evidence.md) |
 | [COG-EXP-051](record/COG-EXP-051.md) | Can a 0.5B coder provide a useful FP32 and NF4 baseline on one T4? | Complete | [COG-EXP-051-evidence](evidence/COG-EXP-051-evidence.md) |
 | [COG-EXP-052](record/COG-EXP-052.md) | Does removing selected 0.5B channels spare code more than random removal? | Complete | [COG-EXP-052-evidence](evidence/COG-EXP-052-evidence.md) |
-| [COG-EXP-053](record/COG-EXP-053.md) | Can we update only the selected original weights and resume exactly? | Running | — |
+| [COG-EXP-053](record/COG-EXP-053.md) | Can we update only the selected original weights and resume exactly? | Complete | [COG-EXP-053-evidence](evidence/COG-EXP-053-evidence.md) |
