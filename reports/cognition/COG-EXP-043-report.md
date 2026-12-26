@@ -25,3 +25,9 @@ Public checks passed on **2/12 plain and 3/12 negative** prompts. Full checks pa
 - **Gain:** `console-tabs` now moved a full tab width when already at a stop. At column 8 with width 4, the plain one-pass answer returned zero spaces instead of four.
 - **Loss:** `dial-prefix` went from passing both ways to runtime errors. The plain eight-pass answer stripped `00` without adding `+` and returned an uninitialized price if nothing matched. The earlier passes also hid a defect: both one-pass answers chose the cheaper tied rule instead of the first. Reversing the prices in a separate WASI check exposed this without changing frozen scores.
 - **Hidden regression:** negative `switch-settle` counted consecutive samples but did not track the last confirmed bit. It could announce the same state twice. Public checks missed that distinction.
+
+## Copied replacement after one pass: more passes, one confirmed false positive
+
+Initializing the same 37 selected channels from their pretrained values before training produced **4/12 paired passes**, versus 1/12 stock (three wins, no losses, nine ties) and 2/12 freshly initialized at the same step (two wins, no losses, ten ties). Public checks passed on 6/12 plain and 5/12 negative prompts; full checks passed on **5/12 and 4/12**. All five individual stock passes were retained. The four additional passes covered tab alignment under both wordings, negative tile recency and plain telephone tariffs.
+
+The tariff gain needs qualification. Both tariff answers passed the frozen suite but selected the cheaper of two equally specific rules instead of the first when prices were reversed. And both carton validators accepted a non-ASCII zero despite the ASCII requirement. The higher frozen score is encouraging, but does not establish four correct implementations or a general advantage for copying weights. This was one seed on twelve issues, with the original packed weights still allocated.
