@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-152](record/COG-J-152.md) | Return to training duration after the second 30B panel |
 | [COG-J-151](record/COG-J-151.md) | Test the 30B deployment on the second maintenance panel |
 | [COG-J-150](record/COG-J-150.md) | Keep the smaller coder as the maintenance baseline |
 | [COG-J-149](record/COG-J-149.md) | Compare first answers before introducing feedback |
