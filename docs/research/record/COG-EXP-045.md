@@ -13,3 +13,5 @@ Protocol: [Isolated loader prompts](../../experiments/COG-EXP-045-protocol.md)
 [Report](../../../reports/cognition/COG-EXP-045-report.md) · [Evidence](../evidence/COG-EXP-045-evidence.md)
 
 [Decision 160](COG-J-160.md) · All four review policies verified.
+
+**Interpretation correction:** [Both policies already saw the public test](../evidence/COG-EXP-045-evidence-correction-01.md). [Decision 161](COG-J-161.md).

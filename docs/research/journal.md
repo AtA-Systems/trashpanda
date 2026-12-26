@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-161](record/COG-J-161.md) | Correct what blind review could see |
 | [COG-J-160](record/COG-J-160.md) | Separate visible repairs from full recoveries |
 | [COG-J-159](record/COG-J-159.md) | Bind the original fingerprint builder before review |
 | [COG-J-158](record/COG-J-158.md) | Stop at the loader fingerprint failure |
