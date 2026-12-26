@@ -31,3 +31,7 @@ Supplemental, not scored: for both wordings at both steps, independently run the
 ## Random replacement, step 64, attempt 1 — interrupted transfer
 
 26 December 2026, 07:58:04–08:04:03 UTC. Source `6ae9d63`, one Tesla T4, seed 42 planned. The pretrained C14 download in `AutoModelForCausalLM.from_pretrained` raised `requests.exceptions.ChunkedEncodingError` (4,202,772,699 bytes read, 531,760,461 more expected). Private stderr SHA-256 `e889d236e58740f317001b1dbf06ffd11ba859b1a3e5a068721fe49b324c0d18`. Empty output, no deployment or inference. Confirmed release, zero active assignments and no remaining session. Rechecked the 032 random step-64 bundle against its published digest. The original deadline remains 09:28:04 UTC.
+
+## Random replacement, step 64, attempt 2 — interrupted transfer
+
+26 December 2026, 08:08:39–08:13:28 UTC. Source `cd1a43f`, one fresh Tesla T4, seed 42 planned. After more than four minutes from the prior release, another base-weight HTTP download failed in `from_pretrained` with `requests.exceptions.ChunkedEncodingError` (4,638,126,647 bytes read, 316,720,745 more expected). Private stderr SHA-256 `d9c1037a6de95e660035f1788c6a1a2e58eb8fd33dd495cb61f152c69f65e22b`. No deployment, zero output bytes, no answers. Verified termination, zero active assignments and successful controller restoration of the pinned step-64 bundle. Recovery retains the 09:28:04 UTC deadline.

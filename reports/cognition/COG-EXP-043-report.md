@@ -41,3 +41,7 @@ The first lost issue, `console-tabs`, shows a caller regression. Both answers re
 ## One-pass random control, attempt 1 — unscored
 
 The base model transfer stopped 531,760,461 bytes short. No answer was generated. The T4 was released and the existing random-channel checkpoint remained intact.
+
+## One-pass random control, attempt 2 — unscored
+
+The base download again ended prematurely, this time 316,720,745 bytes short. No inference ran. The runtime was released and the checkpoint verified. Neither interruption measures the random intervention’s coding performance.
