@@ -21,3 +21,7 @@ For five blocks and three equal weights, the original allocator awarded both lef
 ## Copied informed review, attempt 1 — unscored
 
 The base model download stopped before inference. The T4 was released; no revision was attempted. This interruption provides no evidence about feedback quality.
+
+## Copied informed review, attempt 2 — unscored
+
+The second base download ended 612,091,103 bytes short. No answer was generated. The runtime was released and all 13 original inputs and the checkpoint were verified again.
