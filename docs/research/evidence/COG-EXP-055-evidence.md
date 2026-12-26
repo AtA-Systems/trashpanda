@@ -13,3 +13,7 @@ Verified archived sources and eight durable shard digests. CPU reconstruction re
 ## Matched random
 
 [Receipt](../../../reports/cognition/COG-EXP-055-matched.json), source `4ec3e2b`, 26 December 2026, 1:39:14–1:42:56 PM CST through release. One attempt, one Tesla T4, same seed and runtime versions. Storage probe passed, release and zero assignments confirmed. Verified both four-shard generations against durable receipts, recomputed both state digests, checked training histories and token counts, all 66 edited slices, and matched stock NLL and frozen identity to refined. Compared all 12 paired issue means at each checkpoint.
+
+## Original target
+
+[Receipt](../../../reports/cognition/COG-EXP-055-target.json), source `8f8399a`, 26 December 2026, 1:48:31–1:52:17 PM CST through release. One attempt, one Tesla T4, same seed and runtime versions. Storage probe passed; release, no sessions and zero assignments confirmed. CPU verification matched all eight archived shards to durable receipts, reconstructed both optimizer state digests and checked the two histories, token lengths and 72 changed slices. Frozen identity and initial stock measurements matched both earlier arms. Compared issue means after averaging the two leads.
