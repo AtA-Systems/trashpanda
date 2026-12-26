@@ -45,3 +45,9 @@ The base model transfer stopped 531,760,461 bytes short. No answer was generated
 ## One-pass random control, attempt 2 — unscored
 
 The base download again ended prematurely, this time 316,720,745 bytes short. No inference ran. The runtime was released and the checkpoint verified. Neither interruption measures the random intervention’s coding performance.
+
+## One-pass random control: no paired advantage for selection
+
+Random replacement passed public checks on **3/12 plain and 4/12 negative** prompts and full checks on **2/12 for each wording**. It passed the same two issues both ways as fresh targeted replacement: tile recency and telephone tariffs. That gives 12 paired ties against targeted, and two wins, one loss and nine ties against stock. Both random tariff answers failed the additional reversed-price check.
+
+Despite disjoint channel sets, **21 of 24 answers were text-identical** to the targeted model’s. The sole full-verdict difference was negative spreadsheet ranges: targeted passed, while random used the same ascending-only loop under both wordings. The first hidden failure was the plain version of that bug. This single random draw does not establish equivalence, but the paired results give no reason to prefer the selection rule here.
