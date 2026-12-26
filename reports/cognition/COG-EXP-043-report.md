@@ -11,3 +11,9 @@ A pretrained weight download ended 320,922,305 bytes short. The T4 was released 
 The unmodified NF4 Qwen2.5-Coder-14B-Instruct passed public checks on **4/12 plain and 3/12 negative** prompts. Full checks reduced these to **3/12 and 2/12**. Only `sheet-range` passed both ways. The plain wording also succeeded on `log-runs` and `tile-recency`; the negative wording also succeeded on `dial-prefix`. These are paired prompts, not 24 independent issues. There was no repair round.
 
 On negative `carton-digit`, the model correctly weighted digits from the right and compared the check digit separately. But it used Python’s `isdigit()` without an ASCII check. It therefore accepted a payload containing Arabic-Indic zero followed by an ASCII zero check digit. Passing the public example concealed a validation error despite the instruction not to accept malformed codes. This example does not establish a general wording effect.
+
+## Targeted replacement after one pass: different fixes, same overall count
+
+The trained replacement passed public checks on **3/12 plain and 4/12 negative** prompts and full checks on **2/12 and 3/12**. It solved `tile-recency` and `dial-prefix` both ways but lost stock’s consistent `sheet-range` fix: **2/12 versus 1/12**, two paired wins, one loss and nine ties. Both models passed five individual prompts. This small change in consistency is not enough to establish an advantage from channel selection.
+
+On plain `sheet-range`, the model fixed column naming across Z and AA and included the endpoint. But its loop ran only when the first index was at most the last. For columns 704 down to 702 it returned an empty list instead of AAB, AAA, ZZ. The negative wording passed, as did both stock answers. The other lost stock pass, plain `log-runs`, hit the 1,024-token cap without two extractable modules.
