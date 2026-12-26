@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-168](record/COG-J-168.md) | Evaluate diverse LoRA independently |
 | [COG-J-167](record/COG-J-167.md) | Repeated copied training passed no full repair |
 | [COG-J-166](record/COG-J-166.md) | Test the repeated copied checkpoint on working repairs |
 | [COG-J-165](record/COG-J-165.md) | Diverse continuation limited overfitting |
