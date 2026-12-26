@@ -14,3 +14,7 @@ On the separate two-module panel, public and full passes were 0/24 plain and 0/2
 | Maintenance | 3,203 | 22.67 | 141.31 | 2.36 |
 
 Load and prompt preparation took 22.77 seconds, resident allocation 1.84 GiB. Token rates are aggregate across batches. No training memory claim follows from these inference peaks.
+
+## NF4 attempt 1 — unscored
+
+The benchmark host returned HTTP 503 before model loading. No answers were generated. The runtime was released. This is not a quantization outcome.
