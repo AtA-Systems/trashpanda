@@ -151,3 +151,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-044](record/COG-EXP-044.md) | Does showing the public check improve a second attempt? | Deferred | [COG-EXP-044-evidence](evidence/COG-EXP-044-evidence.md) |
 | [COG-EXP-045](record/COG-EXP-045.md) | Public feedback with isolated loader prompts | Complete | [COG-EXP-045-evidence](evidence/COG-EXP-045-evidence.md)<br>[COG-EXP-045-evidence-correction-01](evidence/COG-EXP-045-evidence-correction-01.md) |
 | [COG-EXP-046](record/COG-EXP-046.md) | Independent two-module maintenance baseline | Complete | [COG-EXP-046-evidence](evidence/COG-EXP-046-evidence.md) |
+| [COG-EXP-047](record/COG-EXP-047.md) | Diverse continuation from matched 14B checkpoints | Running | — |
