@@ -1,0 +1,21 @@
+# Can we update only the selected original weights and resume exactly?
+
+Owner: [COG-EXP-053](../research/record/COG-EXP-053.md)
+
+## Scope
+
+One engineering pilot, not an accuracy comparison. Use [052 selected indices](../../reports/cognition/COG-EXP-052-paired.json), SHA-256 `74bf2d50fd6f908d825b89ef3fd20852c2d35537e9e8d99fc00611467941acc6`, regardless of the ablation outcome. The [pilot](../../scripts/ms8_edit_pilot.py) loads the same pinned Qwen2.5-Coder-0.5B-Instruct donor in FP32 on one T4 as [051](COG-EXP-051-protocol.md). No mixed precision, TF32, compilation, activation checkpointing or quantization. Seed 42, deterministic algorithms, `CUBLAS_WORKSPACE_CONFIG=:4096:8`, eval mode with gradients enabled for training. Use PyTorch 2.14.1 CUDA 13 as the reference runtime with Transformers 4.57.6, Accelerate 1.16.0 and bitsandbytes 0.49.2. Record actual environment.
+
+The [editor](../../scripts/ms8_dense_edit.py) gathers 45 existing gate rows, up rows and down columns per layer (24 × 45 × 3 × 896 = 2,903,040 values). It stores optimizer variables only for these slices and writes their updated values into the original tensors. Forward execution uses the original projections without masks, adapters or replacement contributions. This saves no model storage. Use the first four [032 training issues](../../scripts/ms8_traincases.py), in order, plain lead only, public example included. Teacher-forced mean assistant cross entropy including EOS. One example per update, AdamW default betas and epsilon, learning rate 0.00005, weight decay 0.01, global selected gradient norm clip 1. No endpoint is used to initialize a subsequent experiment.
+
+## Joint engineering gates
+
+1. On the first example require exactly equal stock, dense-gradient and zero-update editor losses. Compute ordinary dense gradients for the 72 gate/up/down matrices without stepping, then compare only selected entries to hook gradients before clipping. Require finite nonzero reference gradient in each slice and pointwise absolute discrepancy at most `1e-6 + 1e-3 * abs(reference)`.
+2. Pause at step two. Save four six-layer shards, each below 10 MiB, including FP32 weights, both AdamW moments and step counters, plan and loss history. Block until every shard is durably stored off-machine, retrieved and byte-verified before step three. Require all four matching shards before any restart. No inference or benchmark generation.
+3. Complete four steps uninterrupted by a reload. Verify physical selected values against optimizer variables, a nonzero change in all 72 slices and exact SHA-256 equality with the initial parameter stream after substituting **only** original selected values into scratch storage. Restore the initial values and check identity. Create a fresh editor and optimizer in the same process, load the retrieved step-two state and repeat only steps three and four. Require identical step-two snapshot, loss history, change counts, frozen identity and final snapshot digest including all optimizer tensors. This tests state restoration, not process or hardware migration.
+
+## Reproduction and stop rule
+
+From the repository root call `scripts.ms8_edit_pilot.run(directory, checkpoint)` with a fresh `pathlib.Path` directory and a blocking callback that receives each closed path, archives it on independent storage and returns its retrieved bytes. Save the returned mapping to `result.json` alongside `part0.pt` through `part3.pt` on the controller. After release run `OMP_NUM_THREADS=1 python -m scripts.ms8_edit_pilot DIRECTORY` there. Require full CPU validation of restored schemas, indices, step, losses and digests plus worker checks. Publish the numeric and digest receipt only. Independent validation can inspect the boundary and reported comparisons, not reconstruct final gradients from the receipt.
+
+One attempt, no retries. Forty-five minutes including preflight, release and verification, reserve the final five for release and verification. Require noninteractive storage probe and no active sessions before allocation. Start only with full headroom before 9:17 PM CST on 27 December 2026. Any missing gate stops advancement and requires a failure record. Success permits a separately registered training design, not a claim of retained capabilities.
