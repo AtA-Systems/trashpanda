@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-150](record/COG-J-150.md) | Keep the smaller coder as the maintenance baseline |
 | [COG-J-149](record/COG-J-149.md) | Compare first answers before introducing feedback |
 | [COG-J-148](record/COG-J-148.md) | Preserve the incomplete HumanEval panel without scoring |
 | [COG-J-147](record/COG-J-147.md) | Compare the 30B coder on all original HumanEval tasks |
