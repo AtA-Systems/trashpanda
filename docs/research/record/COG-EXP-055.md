@@ -9,3 +9,7 @@ Train the two fixed selections, their respective random controls and rank-seven 
 Protocol: [Matched training](../../experiments/COG-EXP-055-protocol.md)
 
 [Decision 180](COG-J-180.md)
+
+Evidence: [Verified checkpoints](../evidence/COG-EXP-055-evidence.md)
+
+Report: [One-pass specialization](../../../reports/cognition/COG-EXP-055-report.md)

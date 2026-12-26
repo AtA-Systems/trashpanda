@@ -1,0 +1,11 @@
+# One-pass specialization checkpoint evidence
+
+Owner: [COG-EXP-055](../record/COG-EXP-055.md)
+
+[Protocol](../../experiments/COG-EXP-055-protocol.md) · [Report](../../../reports/cognition/COG-EXP-055-report.md)
+
+## Refined
+
+[Receipt](../../../reports/cognition/COG-EXP-055-refined.json), source `41d4c24`, 26 December 2026, 1:34:04–1:37:41 PM CST through release. One Tesla T4, seed 42, PyTorch 2.14.1+cu130, CUDA 13.0, Transformers 4.57.6. One attempt. Noninteractive checkpoint probe passed. No sessions and zero assignments after release.
+
+Verified archived sources and eight durable shard digests. CPU reconstruction reproduced state digests for 64 and 256, both histories and the pinned token-length sequence (65,658 positions, 17,539 supervised tokens at 256). Initial reference losses matched 052 stock exactly. The worker checked zero-edit identity, physical writes in all 66 selected slices across 22 layers, frozen parameter identity, and exact state and probe recovery at each boundary. Both generations are retained independently of diagnostic results.
