@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-171](record/COG-J-171.md) | No consistent repair from either training curriculum |
 | [COG-J-170](record/COG-J-170.md) | Complete both curriculum comparisons |
 | [COG-J-169](record/COG-J-169.md) | Diverse LoRA did not solve the independent panel |
 | [COG-J-168](record/COG-J-168.md) | Evaluate diverse LoRA independently |
