@@ -13,3 +13,7 @@ Owner: [COG-EXP-047](../record/COG-EXP-047.md) · [Protocol](../../experiments/C
 ## LoRA attempt 1 — interrupted base-weight transfer
 
 26 December 2026, 6:56:11–7:00:13 AM CST, source `479d0d0`, one Tesla T4, seed 42. Worker and controller plans matched registered sources. `requests.exceptions.ChunkedEncodingError` (3,359,146,711 bytes read, 1,595,700,633 more expected) left the controller without a checkpoint frame. Worker elapsed 201.85 s, zero peak allocated bytes, no deployment or update. Private log SHA-256 `80161514734ecc0e58f6c32ec18320535b0030e86d8cc0470903281c36214b5b`. Verified release, zero assignments, no new bundle and successful independent restore of the pinned LoRA step-64 parent with all 64 losses. Original deadline remains 7:56:11 AM CST.
+
+## LoRA attempt 2 — complete
+
+[Receipt](../../../reports/cognition/COG-EXP-047-lora.json). After more than seven minutes of backoff, ran 7:07:57–7:19:48 AM CST on 26 December 2026 within the original deadline. One T4, worker 669.87 s, peak allocated 10.24 GiB, 715.36 s through verification. Confirmed release and zero assignments. Restored all three bundles, checking plan, parent history, optimizer cursors, indices, shapes, nonzero trainables and diagnostic continuity. All 192 length pairs matched copied exactly. Stock and starting diagnostics matched [042 LoRA](../../../reports/cognition/COG-EXP-042-lora.json) exactly. Computed issue differences against its step-256 validation panel as for copied.

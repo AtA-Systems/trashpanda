@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-165](record/COG-J-165.md) | Diverse continuation limited overfitting |
 | [COG-J-164](record/COG-J-164.md) | Change examples at the same optimizer cursor |
 | [COG-J-163](record/COG-J-163.md) | Reuse the stock baseline without regeneration |
 | [COG-J-162](record/COG-J-162.md) | Freeze a separate execution panel |
