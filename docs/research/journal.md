@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-140](record/COG-J-140.md) | Separate working driver discovery from model delivery |
 | [COG-J-139](record/COG-J-139.md) | Test driver lookup under the original placement budget |
 | [COG-J-138](record/COG-J-138.md) | Separate GPU discovery failure from model fit |
 | [COG-J-137](record/COG-J-137.md) | Check expert placement before benchmarking the 30B coder |
