@@ -63,3 +63,20 @@ The pretrained model download ended 1,160,338,955 bytes short before training co
 ## Copied continuation attempt 2 — second transfer interruption
 
 A different-sized transfer failed 1,401,786,326 bytes short. The worker never reached model deployment or a new update. The runtime was released. The two transport failures provide no evidence about the effect of longer training.
+
+## Copied continuation attempt 3: the early advantage disappeared
+
+The copied replacement resumed from step 128 without replaying an update. Training, held-out and off-task NLL at 256 were 0.02416, 0.38119 and 2.00694. At 512 they were 0.00242, 0.39372 and 2.34705. Copied began 0.02605 below fresh targeted replacement on held-out NLL at step 64 but ended 0.00149 above it. Copying closely preserved the initial function on the probes, not its behavior after optimization.
+
+## Duration comparison
+
+**All four interventions predicted the held-out references worse after eight passes than after one.** The table averages both wordings per issue; negative change favors longer training. Stock held-out NLL was 0.45289. These are not program pass rates.
+
+| Intervention | Step 64 | Step 512 | Change | Improved / tied / worsened issues |
+| --- | ---: | ---: | ---: | ---: |
+| Targeted | 0.35941 | 0.39224 | +0.03282 | 3 / 0 / 9 |
+| Random | 0.35980 | 0.41133 | +0.05152 | 3 / 0 / 9 |
+| LoRA | 0.29663 | 0.60959 | +0.31297 | 0 / 0 / 12 |
+| Copied | 0.33336 | 0.39372 | +0.06036 | 1 / 0 / 11 |
+
+The pattern supports overfitting on this small repeated dataset. It does not test more diverse training data, other layers, or a different learning-rate schedule. Executing the fixed endpoints is necessary to tell whether the changes affect actual fixes.
