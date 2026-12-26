@@ -19,6 +19,7 @@ import secrets
 import shutil
 import socket
 import subprocess
+import sys
 import tarfile
 import tempfile
 import threading
@@ -77,19 +78,30 @@ def require(condition, reason):
 class Redirects(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         dest = urlsplit(newurl)
+        host = dest.hostname or ""
+        regional = bool(
+            req is not None
+            and req.full_url == MODEL.url
+            and re.fullmatch(r"(?:[a-z0-9][a-z0-9-]{0,62}\.){1,3}cdn\.hf\.co", host)
+        )
+        if re.fullmatch(r"[a-z0-9.-]{1,253}", host):
+            print("redirect host:", host, file=sys.stderr, flush=True)
         require(
             dest.scheme == "https"
             and dest.port in (443, None)
             and dest.username is None
-            and dest.hostname
-            in {
-                "github.com",
-                "release-assets.githubusercontent.com",
-                "huggingface.co",
-                "cas-bridge.xethub.hf.co",
-                "us.aws.cdn.hf.co",
-                "cdn-lfs.huggingface.co",
-            },
+            and (
+                regional
+                or dest.hostname
+                in {
+                    "github.com",
+                    "release-assets.githubusercontent.com",
+                    "huggingface.co",
+                    "cas-bridge.xethub.hf.co",
+                    "us.aws.cdn.hf.co",
+                    "cdn-lfs.huggingface.co",
+                }
+            ),
             "unexpected asset redirect",
         )
         return super().redirect_request(req, fp, code, msg, headers, newurl)

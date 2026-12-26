@@ -40,3 +40,27 @@ def test_driver(monkeypatch, code):
     else:
         d.probe()
         assert mock.call_count == 2 and d.g.BASE_ENV == {"LD_LIBRARY_PATH": "/driver"}
+
+
+def test_regional_model_redirect(capsys):
+    from urllib.request import Request
+
+    g = d.g
+
+    def redirect(url, source=g.MODEL.url):
+        return g.Redirects().redirect_request(Request(source), None, 302, "", {}, url)
+
+    good = "https://example.gcp.cdn.hf.co/blob?secret=test"
+    assert redirect(good).full_url == good
+    for url in (
+        "http://example.cdn.hf.co/x",
+        "https://example.cdn.hf.co.invalid/x",
+        "https://user@example.cdn.hf.co/x",
+        "https://example.cdn.hf.co:8443/x",
+        "https://other.hf.co/x",
+    ):
+        with pytest.raises(ValueError):
+            redirect(url)
+    with pytest.raises(ValueError):
+        redirect(good, g.RUNTIME[0].url)
+    assert "secret" not in capsys.readouterr().err
