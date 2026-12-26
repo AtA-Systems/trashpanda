@@ -11,3 +11,9 @@ Asked to review its previous work without seeing a diagnostic, stock NF4 Qwen2.5
 Seeing the public test and failure category changed five answers rather than one. Public passes rose from seven to eight, but **0/17 revisions passed the full suite**. Full results stayed at 5/24 prompts and 1/12 paired issues: zero wins, zero losses and twelve ties against both blind review and the original baseline.
 
 On plain `switch-settle`, the model changed the trigger from “at least the threshold” to “exactly the threshold.” That stopped repeat notifications during a long run and passed the visible example. It still tracked only the previous raw sample, not the last confirmed state. After a single noisy zero interrupted a confirmed run of ones, the next two ones caused another notification even though the switch had never changed. The patch fixed the visible symptom, not the underlying state tracking.
+
+## Copied step 64 blind review: a correct quota repair
+
+The copied model changed three of 13 answers and made **one full repair**. It passed 12 public and 10 full checks across 24 prompts, up from 11 and nine. The paired result stayed at **4/12** because only the negative quota prompt was fixed.
+
+For five blocks and three equal weights, the original allocator awarded both leftover blocks to the first recipient. The revision marked each selected remainder ineligible for subsequent awards, producing the required 2, 2, 1 split. This fixed the underlying repeat-award bug without seeing the public check. It also passed hidden checks including zero blocks and integer arithmetic above floating-point precision.
