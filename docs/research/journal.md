@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-147](record/COG-J-147.md) | Compare the 30B coder on all original HumanEval tasks |
 | [COG-J-146](record/COG-J-146.md) | Test a full programming panel after fast later requests |
 | [COG-J-145](record/COG-J-145.md) | Measure coding speed on a shared server |
 | [COG-J-144](record/COG-J-144.md) | Measure sustained decoding before budgeting a coding panel |
