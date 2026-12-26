@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-137](record/COG-J-137.md) | Check expert placement before benchmarking the 30B coder |
 | [COG-J-136](record/COG-J-136.md) | Defer masking controls to prioritize a larger coder |
 | [COG-J-135](record/COG-J-135.md) | Compare useful replacement against simple damage recovery |
 | [COG-J-134](record/COG-J-134.md) | Evaluate all three final checkpoints |
