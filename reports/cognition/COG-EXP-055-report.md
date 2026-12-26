@@ -13,6 +13,8 @@ Mean negative log likelihood of the reference assistant answer in nats per token
 | Matched random 256 | 0.51774 | 1.66154 | 1.64858 | 0.37792 | 1.39205 | 3.16758 | 1.64585 |
 | Original target 64 | 0.53038 | 1.81600 | 1.39423 | 0.37920 | 1.31879 | 2.31303 | 1.33701 |
 | Original target 256 | 0.49083 | 2.10204 | 1.73377 | 0.38880 | 1.34486 | 2.20172 | 1.31179 |
+| Uniform random 64 | 0.53883 | 1.65660 | 1.70333 | 0.36465 | 1.41264 | 3.20695 | 1.66141 |
+| Uniform random 256 | 0.48597 | 1.61093 | 1.78953 | 0.36319 | 1.39839 | 3.22448 | 1.66202 |
 
 ## Refined selection
 
@@ -35,3 +37,11 @@ The control changed 2,903,039 selected coordinates by step 256. Worker time 167.
 The improvement came with a trade-off. English loss rose from 1.77094 to 2.10204. Reasoning loss remained below stock but rose from 1.39423 at step 64 to 1.73377 at 256. The pooled translation and facts improvement was concentrated in factual answers. No generated program was evaluated here.
 
 2,903,038 coordinates changed by step 256. Worker time 175.10 seconds, update time 14.29/58.17 seconds through 64/256, peak 2.97 GiB. Cumulative training loss means 0.23634/0.22449.
+
+## Uniform random control
+
+**The original selection also missed the joint criterion.** At 64 updates, target had lower coding loss than [uniform random](COG-EXP-055-random.json) by 0.00845, leading on 10 of 12 issues. At 256 the direction reversed: random was lower by 0.00487, with seven issues better, none tied and five worse. Target had higher English loss (+0.49111) but lower reasoning loss (−0.05576) than random at 256. The random arm improved all 12 coding issue means versus stock at both boundaries and all 12 from 64 to 256.
+
+Both uniform arms finished with lower coding reference losses than both globally allocated arms. Uniform random versus layer-matched random was −0.03177 (11 better, none tied, one worse). This suggests that the layer distribution merits further testing. One draw per design and inspected references cannot establish which distribution improves actual repairs.
+
+All 2,903,040 selected values changed by step 256. Worker time 183.44 seconds, update time 14.58/60.18 seconds through 64/256, peak 2.97 GiB. Cumulative training loss means 0.25030/0.23194.
