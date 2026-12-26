@@ -55,3 +55,7 @@ The training connection was refused after setup because the service reported an 
 | 128 | 0.03736 | 0.35892 | 1.09732 |
 | 256 | 0.02181 | 0.55797 | 1.34884 |
 | 512 | 0.00304 | 0.60959 | 1.51335 |
+
+## Copied continuation attempt 1 — no new updates
+
+The pretrained model download ended 1,160,338,955 bytes short before training could continue. The T4 was released. The verified step-128 restart remains intact; this attempt provides no new training or validation result.
