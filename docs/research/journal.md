@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-202](record/COG-J-202.md) | Separate net improvement from retention |
 | [COG-J-201](record/COG-J-201.md) | Return to MBPP |
 | [COG-J-200](record/COG-J-200.md) | Freeze the completed scalar endpoint |
 | [COG-J-199](record/COG-J-199.md) | Close the CPU snapshot comparison |

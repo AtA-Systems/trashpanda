@@ -168,4 +168,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-061](record/COG-EXP-061.md) | Independent qualification and held-out execution of a fixed mask | Complete | [COG-EXP-061-evidence](evidence/COG-EXP-061-evidence.md) |
 | [COG-EXP-062](record/COG-EXP-062.md) | One coding pass on independently qualified scalar zeros | Complete | [COG-EXP-062-evidence](evidence/COG-EXP-062-evidence.md) |
 | [COG-EXP-063](record/COG-EXP-063.md) | Local CPU repair diagnostic at update 18,432 | Complete | [COG-EXP-063-evidence](evidence/COG-EXP-063-evidence.md) |
-| [COG-EXP-064](record/COG-EXP-064.md) | Final scalar weights on the original MBPP test panel | Running | — |
+| [COG-EXP-064](record/COG-EXP-064.md) | Final scalar weights on the original MBPP test panel | Complete | [COG-EXP-064-evidence](evidence/COG-EXP-064-evidence.md) |
