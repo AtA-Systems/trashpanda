@@ -161,3 +161,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-054](record/COG-EXP-054.md) | Can a global channel budget with protection thresholds spare coding? | Complete | [COG-EXP-054-evidence](evidence/COG-EXP-054-evidence.md) |
 | [COG-EXP-055](record/COG-EXP-055.md) | One-pass FP32 specialization at a matched trainable count | Complete | [COG-EXP-055-evidence](evidence/COG-EXP-055-evidence.md) |
 | [COG-EXP-056](record/COG-EXP-056.md) | Single full pass on the verified Python corpus | Complete | [COG-EXP-056-evidence](evidence/COG-EXP-056-evidence.md) |
+| [COG-EXP-057](record/COG-EXP-057.md) | Coding after direct edits and a matched shuffle | Running | — |

@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-184](record/COG-J-184.md) | Test generated programs after direct edits |
 | [COG-J-183](record/COG-J-183.md) | Retain the final direct edit |
 | [COG-J-182](record/COG-J-182.md) | Train one fixed selection on the larger corpus |
 | [COG-J-181](record/COG-J-181.md) | One small pass does not settle targeting |
