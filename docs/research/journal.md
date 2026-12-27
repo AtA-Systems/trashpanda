@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-199](record/COG-J-199.md) | Close the CPU snapshot comparison |
 | [COG-J-198](record/COG-J-198.md) | Preserve the intermediate repair result |
 | [COG-J-197](record/COG-J-197.md) | Freeze the requested intermediate checkpoint |
 | [COG-J-196](record/COG-J-196.md) | Reuse the coding corpus for the qualified scalar mask |
