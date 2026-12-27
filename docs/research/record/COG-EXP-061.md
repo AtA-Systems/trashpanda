@@ -8,4 +8,8 @@ Does a fixed set of zeros preserve individual short-function implementations bey
 
 Protocol: [Fixed-mask evaluation](../../experiments/COG-EXP-061-protocol.md)
 
-[Decision 192](COG-J-192.md)
+[Decision 192](COG-J-192.md) · [Qualification 193](COG-J-193.md)
+
+Evidence: [Fixed-mask receipts](../evidence/COG-EXP-061-evidence.md)
+
+Report: [Development qualification and paired evaluation](../../../reports/cognition/COG-EXP-061-report.md)

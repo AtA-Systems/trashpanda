@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-193](record/COG-J-193.md) | Fixed mask qualifies for held-out execution |
 | [COG-J-192](record/COG-J-192.md) | Qualify one fixed intervention before unseen execution |
 | [COG-J-191](record/COG-J-191.md) | Stop scalar search and preserve the last durable boundary |
 | [COG-J-190](record/COG-J-190.md) | Correct session lookup without changing the search |
