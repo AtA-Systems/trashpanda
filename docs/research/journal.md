@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-190](record/COG-J-190.md) | Correct session lookup without changing the search |
 | [COG-J-189](record/COG-J-189.md) | Stop after the session lookup failure |
 | [COG-J-188](record/COG-J-188.md) | Screen groups and verify the whole mask |
 | [COG-J-187](record/COG-J-187.md) | Keep the full development trace |
