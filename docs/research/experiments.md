@@ -165,4 +165,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-058](record/COG-EXP-058.md) | Stock MBPP development baseline for cumulative removal | Complete | [COG-EXP-058-evidence](evidence/COG-EXP-058-evidence.md) |
 | [COG-EXP-059](record/COG-EXP-059.md) | Cumulative scalar removal under exact generation constraints | Deferred | [COG-EXP-059-evidence](evidence/COG-EXP-059-evidence.md) |
 | [COG-EXP-060](record/COG-EXP-060.md) | Cumulative scalar removal with corrected session lookup | Deferred | [COG-EXP-060-evidence](evidence/COG-EXP-060-evidence.md) |
-| [COG-EXP-061](record/COG-EXP-061.md) | Independent qualification and held-out execution of a fixed mask | Running | [COG-EXP-061-evidence](evidence/COG-EXP-061-evidence.md) |
+| [COG-EXP-061](record/COG-EXP-061.md) | Independent qualification and held-out execution of a fixed mask | Complete | [COG-EXP-061-evidence](evidence/COG-EXP-061-evidence.md) |
