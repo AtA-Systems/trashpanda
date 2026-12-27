@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-191](record/COG-J-191.md) | Stop scalar search and preserve the last durable boundary |
 | [COG-J-190](record/COG-J-190.md) | Correct session lookup without changing the search |
 | [COG-J-189](record/COG-J-189.md) | Stop after the session lookup failure |
 | [COG-J-188](record/COG-J-188.md) | Screen groups and verify the whole mask |
