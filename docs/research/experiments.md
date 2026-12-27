@@ -167,4 +167,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-060](record/COG-EXP-060.md) | Cumulative scalar removal with corrected session lookup | Deferred | [COG-EXP-060-evidence](evidence/COG-EXP-060-evidence.md) |
 | [COG-EXP-061](record/COG-EXP-061.md) | Independent qualification and held-out execution of a fixed mask | Complete | [COG-EXP-061-evidence](evidence/COG-EXP-061-evidence.md) |
 | [COG-EXP-062](record/COG-EXP-062.md) | One coding pass on independently qualified scalar zeros | Running | — |
-| [COG-EXP-063](record/COG-EXP-063.md) | Local CPU repair diagnostic at update 18,432 | Running | — |
+| [COG-EXP-063](record/COG-EXP-063.md) | Local CPU repair diagnostic at update 18,432 | Running | [COG-EXP-063-evidence](evidence/COG-EXP-063-evidence.md) |

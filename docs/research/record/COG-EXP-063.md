@@ -8,4 +8,8 @@ How does the latest complete snapshot at the time of the request perform on the 
 
 Protocol: [Matched CPU repair diagnostic](../../experiments/COG-EXP-063-protocol.md)
 
-[Decision 197](COG-J-197.md)
+[Decision 197](COG-J-197.md) · [Snapshot 198](COG-J-198.md)
+
+Evidence: [CPU receipts](../evidence/COG-EXP-063-evidence.md)
+
+Report: [Local repair results](../../../reports/cognition/COG-EXP-063-report.md)

@@ -1,0 +1,251 @@
+{
+  "arm": "scalar",
+  "state": "c452912d087930f10d0dd19a3eae4cf0cf53f3a3127505bde3834635ddaa752c",
+  "inputs": "9e8bfb38e55f1150f52e976862325af60890967a12df2f1b01c2e55b92701e52",
+  "torch": "2.15.0+cpu",
+  "transformers": "5.27.0",
+  "seconds": 281.43011808698066,
+  "private_sha256": "1999a3b19532ff0e6c4b7b00e1a5de154498c86c6f2731632927a53c3700c51e",
+  "repairs": [
+    {
+      "key": "carton_count",
+      "difficulty": "easy",
+      "sha256": "8a5c0c9de32590032b0b47f481108cd825c9fd5115c28cbf732f4dbc9f893d9d",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 89,
+      "eos": true,
+      "token_sha256": "f8fd485d7747cf10c3a6e69761489ddf2e4d75030299d131e11da2b08a197d9c"
+    },
+    {
+      "key": "badge_label",
+      "difficulty": "easy",
+      "sha256": "58ccfa31d2a5747eb34859b5d0e81deb6d55f258fa82e7157ca8874c2baa36e2",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 66,
+      "eos": true,
+      "token_sha256": "38bd3512aa3e60fe6a0cc1ad06b0ea728f2eacdd693c28707d9a6fa52895671a"
+    },
+    {
+      "key": "freezer_alerts",
+      "difficulty": "easy",
+      "sha256": "69e0472bacc604e836243eaab841e162ff2565996a29d76d79fa444106241524",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 90,
+      "eos": true,
+      "token_sha256": "a6a25db3a770f42d3be717fd35e966cfd9f1923c9b3cd392a1f9059743c585f1"
+    },
+    {
+      "key": "courier_tip",
+      "difficulty": "easy",
+      "sha256": "5db0d61212d6d146974913936d669a7b00c776966f64633257a15f377e8aef94",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 19,
+      "eos": true,
+      "token_sha256": "94078020e840bb200cdac6c9281fa120216c522cbb5ba886220725a3cc315b21"
+    },
+    {
+      "key": "local_hour",
+      "difficulty": "easy",
+      "sha256": "5c4a183236a6ec8609fca223cb2c86790556948f856cc179dad400633e18b01b",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 90,
+      "eos": true,
+      "token_sha256": "9baa8c0ee6bd75c572066e8f89398989983f4b7e09440f621e1c8ab8b6a7b0e1"
+    },
+    {
+      "key": "receipt_tail",
+      "difficulty": "easy",
+      "sha256": "509d34ea5cfcdc7cadf3f014fb92502267cce4359336bab8c4fa2e5033293daa",
+      "public": "pass",
+      "full": "assertion",
+      "tokens": 72,
+      "eos": true,
+      "token_sha256": "4b06f4cc8ed36684630d792f14ee626c46a65922790c30d9c909e3a698c0cc97"
+    },
+    {
+      "key": "lowest_bid",
+      "difficulty": "easy",
+      "sha256": "c8ef8ddc6aa68a261ade46be9d0f49107dbc475a923830cb5675f3df15bfcf12",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 20,
+      "eos": true,
+      "token_sha256": "7222d724366cc071ab8dcf7d4229b7c1a7c2a67449181d4de9433187d8555ff5"
+    },
+    {
+      "key": "sensor_stem",
+      "difficulty": "easy",
+      "sha256": "ce9d30162b24ce5030315d6b2ddef2a91fb64127b467de92228533e3faebea42",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 18,
+      "eos": true,
+      "token_sha256": "3fd6effd37828e41633b227fc955940a0206f9556349f81b0209a93fb266d44e"
+    },
+    {
+      "key": "retry_batches",
+      "difficulty": "medium",
+      "sha256": "0d6650c41ead1a6db7a5da3b86a32774f83cd15c3decc6a6190271bb9bdfb555",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 117,
+      "eos": true,
+      "token_sha256": "87f867b93cdfac6c9d9a7ea66a388278893bcedd00add8bdb4d5afeb845df2a7"
+    },
+    {
+      "key": "stock_snapshot",
+      "difficulty": "medium",
+      "sha256": "b68482fed09215958425730bb1427656c617c103e08ed697cd31cc20e701f409",
+      "public": "pass",
+      "full": "assertion",
+      "tokens": 59,
+      "eos": true,
+      "token_sha256": "6f03b9f94afe56633e896409550dc70ce3c9809487e906c2b0efa64929505b24"
+    },
+    {
+      "key": "invite_list",
+      "difficulty": "medium",
+      "sha256": "7823cb7ef97e755e8095b762de2e6cfa707827d2e77f975c54eac32d4507ea44",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 45,
+      "eos": true,
+      "token_sha256": "03a36a9826a2641b2329032fbcf2117af12c71731fef9b2f984af1781f9b43fd"
+    },
+    {
+      "key": "peak_desk",
+      "difficulty": "medium",
+      "sha256": "fe445e41c9d340e2d75b89c1f6b129c5ad11c3bc7a855fa48bd74c3e10787b9f",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 55,
+      "eos": true,
+      "token_sha256": "036dafd327462c84b5bdcfe6d1c3340c0eaec018ae5dadc40881aa3ef66a2168"
+    },
+    {
+      "key": "print_ranges",
+      "difficulty": "medium",
+      "sha256": "12950764ec594c3fe0d1451e879af98ab64ab2066ab544e20ddfa5b246de250b",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 122,
+      "eos": true,
+      "token_sha256": "7426dff30627097bed46915053320d0a33ff63dae4c13373d755dd13cfd4b457"
+    },
+    {
+      "key": "config_pairs",
+      "difficulty": "medium",
+      "sha256": "161202fe5836186ad4228cc472150b79584a2cbddf7a41859ef0a8bd530a8e1c",
+      "public": "pass",
+      "full": "assertion",
+      "tokens": 55,
+      "eos": true,
+      "token_sha256": "7c91999b4f2a66fc372e2dbcb7dea9712ade41a929cd4bf56f3da6358c902ab5"
+    },
+    {
+      "key": "meter_usage",
+      "difficulty": "medium",
+      "sha256": "aff783dd87792d43ec24c4c9a5a1f10e156b0c0bed02d8fb0179f850a99f709e",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 43,
+      "eos": true,
+      "token_sha256": "977a7cdd65209b05675760ca069aeb9abdf15ca2ff4450d39b9743802dbdc749"
+    },
+    {
+      "key": "split_fund",
+      "difficulty": "medium",
+      "sha256": "e2b1d5ad414371f9b2b6969435535369042724f97464f041b94098c54200628e",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 117,
+      "eos": true,
+      "token_sha256": "ca8c957f737c4ed73626cddb2734537b0b4a291fa1f85d3db6d34c3d62a9e845"
+    },
+    {
+      "key": "outage_minutes",
+      "difficulty": "hard",
+      "sha256": "651ce1ea9c04b8c9e23702aab90cc3470b75dc2c4ef3866319ccf4809a84f967",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 45,
+      "eos": true,
+      "token_sha256": "18e38473d99294a34059b7cd171ff5116d034c621968be14983f5133b73f060c"
+    },
+    {
+      "key": "admit_events",
+      "difficulty": "hard",
+      "sha256": "216066b87adc78b257315b79c0f130fbaf6a7e515f120623ef36992509137332",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 73,
+      "eos": true,
+      "token_sha256": "b96252230812e45b10c7edbe36d2f14af498e4e20941d7060468734505ab830a"
+    },
+    {
+      "key": "archive_path",
+      "difficulty": "hard",
+      "sha256": "ece26af3ac067b2a3456377a6e828f91a90a3282168b2bf05ad58ea24c549611",
+      "public": "pass",
+      "full": "assertion",
+      "tokens": 65,
+      "eos": true,
+      "token_sha256": "e3e80a0404693def1f9b7e7c37f8ddbce01ef2e5f08fbfc1b2f6afef85861ded"
+    },
+    {
+      "key": "scan_fields",
+      "difficulty": "hard",
+      "sha256": "4184063f5c5f4d7fd87222159bd4d8fa596a1fef42e822c8905cb65fcefeefd8",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 144,
+      "eos": true,
+      "token_sha256": "9a08f92d1ba87326048dda68b89c95915a6aa9f639c65e7cfc8890cecd2d1c23"
+    },
+    {
+      "key": "deploy_waves",
+      "difficulty": "hard",
+      "sha256": "9d6b7d578fa5794b382c7eb3c87ddb41440a9207550cc0c4272cac4332a3f9b5",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 75,
+      "eos": true,
+      "token_sha256": "a9a6e4cc5a9c0910f5c8fd0959d68f3c85a82f54629ee8e19d40686ef9f3dd9e"
+    },
+    {
+      "key": "cheapest_slot",
+      "difficulty": "hard",
+      "sha256": "12df097f23566c4346a24ca03785ffd1c00e91c87f506c7d08db9506b449f0ee",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 82,
+      "eos": true,
+      "token_sha256": "0ba2c302477cd0964d8984a24bd95e3acd0770680b09a98fc09c607146231791"
+    },
+    {
+      "key": "relay_route",
+      "difficulty": "hard",
+      "sha256": "36d05746f9eeb0cd91c440e4922e7cd1b344c2a93a6d8882855391b3c30c69d5",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 70,
+      "eos": true,
+      "token_sha256": "ef5e3e439bacddda91f69222acf604ce7ee3f596f4603b56b48b8a553035b151"
+    },
+    {
+      "key": "grant_seats",
+      "difficulty": "hard",
+      "sha256": "9234107ab18b1e6701a4da673e262f749b89c8f433db94a44d676344de046fd9",
+      "public": "assertion",
+      "full": "not_run",
+      "tokens": 184,
+      "eos": true,
+      "token_sha256": "94dbc7d61379d826381a3f9ca96aed51217c6a3d351e5426b3ae9e96988d4458"
+    }
+  ]
+}
