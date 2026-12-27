@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-194](record/COG-J-194.md) | Freeze the held-out stock comparison |
 | [COG-J-193](record/COG-J-193.md) | Fixed mask qualifies for held-out execution |
 | [COG-J-192](record/COG-J-192.md) | Qualify one fixed intervention before unseen execution |
 | [COG-J-191](record/COG-J-191.md) | Stop scalar search and preserve the last durable boundary |
