@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-187](record/COG-J-187.md) | Keep the full development trace |
 | [COG-J-186](record/COG-J-186.md) | Preserve individual outcomes during deletion |
 | [COG-J-185](record/COG-J-185.md) | Hold after the three-way comparison |
 | [COG-J-184](record/COG-J-184.md) | Test generated programs after direct edits |

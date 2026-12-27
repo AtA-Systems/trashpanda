@@ -162,4 +162,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-055](record/COG-EXP-055.md) | One-pass FP32 specialization at a matched trainable count | Complete | [COG-EXP-055-evidence](evidence/COG-EXP-055-evidence.md) |
 | [COG-EXP-056](record/COG-EXP-056.md) | Single full pass on the verified Python corpus | Complete | [COG-EXP-056-evidence](evidence/COG-EXP-056-evidence.md) |
 | [COG-EXP-057](record/COG-EXP-057.md) | Coding after direct edits and a matched shuffle | Complete | [COG-EXP-057-evidence](evidence/COG-EXP-057-evidence.md) |
-| [COG-EXP-058](record/COG-EXP-058.md) | Stock MBPP development baseline for cumulative removal | Running | — |
+| [COG-EXP-058](record/COG-EXP-058.md) | Stock MBPP development baseline for cumulative removal | Complete | [COG-EXP-058-evidence](evidence/COG-EXP-058-evidence.md) |
