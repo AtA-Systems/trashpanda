@@ -9,3 +9,7 @@ Compare the final [full-pass endpoint](COG-EXP-056.md) with unmodified stock and
 Protocol: [Three-way execution](../../experiments/COG-EXP-057-protocol.md)
 
 [Decision 184](COG-J-184.md)
+
+Evidence: [Execution receipts](../evidence/COG-EXP-057-evidence.md)
+
+Report: [Three-way coding results](../../../reports/cognition/COG-EXP-057-report.md)
