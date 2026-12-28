@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-213](record/COG-J-213.md) | Compare the two starts on reclaimed coordinates |
 | [COG-J-212](record/COG-J-212.md) | Admit the verified C endpoint |
 | [COG-J-211](record/COG-J-211.md) | Require an exact initialization digest |
 | [COG-J-210](record/COG-J-210.md) | Stop the matched campaign after C initialization failure |

@@ -24,6 +24,19 @@ def test_identity():
         e.check("b", {**e.expected("b"), "mask": e.fixed.plan("masked")["mask"]})
 
 
+def test_corrected_c_identity():
+    plan = e.plan("c")
+    assert e.TRAIN["c"] == 69
+    assert plan["mask"] == e.fixed.plan("masked")["mask"]
+    assert e.receipt("c")["plan"]["initialization"] == "stock"
+    assert (
+        plan["state"]
+        == "074e53bb524dd5d6c75e926a7927bb6fabfdb7df5f9a329859162d9307cc5223"
+    )
+    with pytest.raises(ValueError, match="audit"):
+        e.check("c", e.expected("b"))
+
+
 def test_tamper(monkeypatch):
     monkeypatch.setitem(e.PINS, "b", "x")
     with pytest.raises(ValueError, match="digest"):

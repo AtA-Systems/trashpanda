@@ -14,8 +14,11 @@ from . import ms8_small as old
 from .ms8_compare57 import BASE, CAP, PRIOR, baseline, fresh, sha
 from .ms8_compare65 import controls
 
-TRAIN = {"b": 66, "c": 68, "d": 70}
-PINS = {"b": "b64cd76fabe54eba09fa1f6354b2289a55bdee5e9b80626625357eecf093e342"}
+TRAIN = {"b": 66, "c": 69, "d": 71}
+PINS = {
+    "b": "b64cd76fabe54eba09fa1f6354b2289a55bdee5e9b80626625357eecf093e342",
+    "c": "01358d1836396fc35b6786173669e05139a74ffa194f29eb6ab45259720491c9",
+}
 
 
 def receipt(arm):
