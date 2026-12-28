@@ -172,3 +172,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-065](record/COG-EXP-065.md) | Scalar training on three earlier execution panels | Complete | [COG-EXP-065-evidence](evidence/COG-EXP-065-evidence.md) |
 | [COG-EXP-066](record/COG-EXP-066.md) | Matched sparse controls: B, random coordinates from zero | Complete | [COG-EXP-066-evidence](evidence/COG-EXP-066-evidence.md) |
 | [COG-EXP-067](record/COG-EXP-067.md) | B execution: random scalar locations from zero | Complete | [COG-EXP-067-evidence](evidence/COG-EXP-067-evidence.md) |
+| [COG-EXP-068](record/COG-EXP-068.md) | C training: reclaimed coordinates from pretrained values | Running | — |
