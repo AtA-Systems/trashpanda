@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-208](record/COG-J-208.md) | Retain the random-mask comparison |
 | [COG-J-207](record/COG-J-207.md) | Evaluate random locations from zero |
 | [COG-J-206](record/COG-J-206.md) | Freeze the random-zero endpoint |
 | [COG-J-205](record/COG-J-205.md) | Separate location from initialization |
