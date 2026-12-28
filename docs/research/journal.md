@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-210](record/COG-J-210.md) | Stop the matched campaign after C initialization failure |
 | [COG-J-209](record/COG-J-209.md) | Retain the original values at reclaimed coordinates |
 | [COG-J-208](record/COG-J-208.md) | Retain the random-mask comparison |
 | [COG-J-207](record/COG-J-207.md) | Evaluate random locations from zero |
