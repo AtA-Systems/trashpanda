@@ -132,7 +132,15 @@ def run(directory, checkpoint, arm, mask_folder=MASK):
     receipts = {}
     last = 0
     update_s = 0.0
-    with scalar.ScalarEdit(model, ids, base_id=old.small.REV, lr=LR) as edit:
+    with scalar.ScalarEdit(
+        model,
+        ids,
+        base_id=old.small.REV,
+        lr=LR,
+        stock_sha256=spec["original_sha256"]
+        if spec["initialization"] == "stock"
+        else None,
+    ) as edit:
         initial = edit.state_dict()
         if (
             sum(audit(model, ids, original, initial)[1]) != (0 if arm == "b" else SIZE)

@@ -1,4 +1,4 @@
-"""Physical scalar edits after Pruner.zero. Use eager FP32 without autocast."""
+"""Physical scalar edits from zero or verified stock. Use eager FP32 without autocast."""
 
 import hashlib
 from math import isfinite
@@ -53,9 +53,10 @@ class _Scalars:
 
 
 class ScalarEdit(DenseEdit):
-    """Train only the sorted global IDs zeroed by the caller, in Pruner order."""
+    """Require zeroed coordinates unless the caller pins original FP32 bytes."""
 
-    def __init__(self, model, ids, *, base_id, lr=1e-5, weight_decay=0.01):
+    def __init__(self, model, ids, *, base_id, lr=1e-5, weight_decay=0.01,
+                 stock_sha256=None):
         self._spec = spec(ids, base_id, lr, weight_decay)
         pruner = Pruner(model)
         groups = pruner._groups(ids)
@@ -77,8 +78,14 @@ class ScalarEdit(DenseEdit):
             self._parts[ordinal, name, ()] = _Scalars(weight, row * weight.size(1) + col)
             modules.append(linear)
         self.masters = tuple(p.master for p in self._parts.values())
-        if torch.stack([p.detach().ne(0).any() for p in self.masters]).any():
-            raise ValueError('selected weights must already be zero')
+        if stock_sha256 is None:
+            if torch.stack([p.detach().ne(0).any() for p in self.masters]).any():
+                raise ValueError('selected weights must already be zero')
+        else:
+            values = torch.cat([p.detach() for p in self.masters]).cpu()
+            if (not torch.isfinite(values).all() or (values == 0).any()
+                    or hashlib.sha256(values.numpy().tobytes()).hexdigest() != stock_sha256):
+                raise ValueError('stock selection mismatch')
         self._optimizer = torch.optim.AdamW(self.masters, lr=lr, weight_decay=weight_decay,
                                             foreach=False, fused=False, capturable=False)
         model.requires_grad_(False)
