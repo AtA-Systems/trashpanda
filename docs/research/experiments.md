@@ -173,4 +173,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-066](record/COG-EXP-066.md) | Matched sparse controls: B, random coordinates from zero | Complete | [COG-EXP-066-evidence](evidence/COG-EXP-066-evidence.md) |
 | [COG-EXP-067](record/COG-EXP-067.md) | B execution: random scalar locations from zero | Complete | [COG-EXP-067-evidence](evidence/COG-EXP-067-evidence.md) |
 | [COG-EXP-068](record/COG-EXP-068.md) | C training: reclaimed coordinates from pretrained values | Deferred | [COG-EXP-068-evidence](evidence/COG-EXP-068-evidence.md) |
-| [COG-EXP-069](record/COG-EXP-069.md) | C with verified pretrained initialization | Running | — |
+| [COG-EXP-069](record/COG-EXP-069.md) | C with verified pretrained initialization | Complete | [COG-EXP-069-evidence](evidence/COG-EXP-069-evidence.md) |
