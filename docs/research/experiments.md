@@ -176,4 +176,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-069](record/COG-EXP-069.md) | C with verified pretrained initialization | Complete | [COG-EXP-069-evidence](evidence/COG-EXP-069-evidence.md) |
 | [COG-EXP-070](record/COG-EXP-070.md) | C execution after training from stock | Complete | [COG-EXP-070-evidence](evidence/COG-EXP-070-evidence.md) |
 | [COG-EXP-071](record/COG-EXP-071.md) | D on B’s random coordinates from stock | Complete | [COG-EXP-071-evidence](evidence/COG-EXP-071-evidence.md) |
-| [COG-EXP-072](record/COG-EXP-072.md) | D execution at B’s random positions | Running | — |
+| [COG-EXP-072](record/COG-EXP-072.md) | D execution at B’s random positions | Complete | [COG-EXP-072-evidence](evidence/COG-EXP-072-evidence.md) |

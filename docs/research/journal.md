@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-218](record/COG-J-218.md) | Close the matched sparse campaign |
 | [COG-J-217](record/COG-J-217.md) | Register the last matched execution comparison |
 | [COG-J-216](record/COG-J-216.md) | Verify D before comparing initialization |
 | [COG-J-215](record/COG-J-215.md) | Hold the random draw fixed |
