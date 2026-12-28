@@ -37,6 +37,19 @@ def test_corrected_c_identity():
         e.check("c", e.expected("b"))
 
 
+def test_d_matches_b_mask_not_endpoint():
+    plan = e.plan("d")
+    assert e.TRAIN["d"] == 71
+    assert plan["mask"] == e.plan("b")["mask"]
+    assert e.receipt("d")["plan"]["initialization"] == "stock"
+    assert (
+        plan["state"]
+        == "c5d538023a049627a13a7e6f1e6cf1dd6ec3118390cb03d4e651e4890d8bb86e"
+    )
+    with pytest.raises(ValueError, match="audit"):
+        e.check("d", e.expected("b"))
+
+
 def test_tamper(monkeypatch):
     monkeypatch.setitem(e.PINS, "b", "x")
     with pytest.raises(ValueError, match="digest"):
