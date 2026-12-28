@@ -170,3 +170,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-063](record/COG-EXP-063.md) | Local CPU repair diagnostic at update 18,432 | Complete | [COG-EXP-063-evidence](evidence/COG-EXP-063-evidence.md) |
 | [COG-EXP-064](record/COG-EXP-064.md) | Final scalar weights on the original MBPP test panel | Complete | [COG-EXP-064-evidence](evidence/COG-EXP-064-evidence.md) |
 | [COG-EXP-065](record/COG-EXP-065.md) | Scalar training on three earlier execution panels | Complete | [COG-EXP-065-evidence](evidence/COG-EXP-065-evidence.md) |
+| [COG-EXP-066](record/COG-EXP-066.md) | Matched sparse controls: B, random coordinates from zero | Running | — |
