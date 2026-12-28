@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-206](record/COG-J-206.md) | Freeze the random-zero endpoint |
 | [COG-J-205](record/COG-J-205.md) | Separate location from initialization |
 | [COG-J-204](record/COG-J-204.md) | Separate generation gains from repair losses |
 | [COG-J-203](record/COG-J-203.md) | Compare the final endpoint on the earlier T4 panels |
