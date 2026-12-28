@@ -169,4 +169,4 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-062](record/COG-EXP-062.md) | One coding pass on independently qualified scalar zeros | Complete | [COG-EXP-062-evidence](evidence/COG-EXP-062-evidence.md) |
 | [COG-EXP-063](record/COG-EXP-063.md) | Local CPU repair diagnostic at update 18,432 | Complete | [COG-EXP-063-evidence](evidence/COG-EXP-063-evidence.md) |
 | [COG-EXP-064](record/COG-EXP-064.md) | Final scalar weights on the original MBPP test panel | Complete | [COG-EXP-064-evidence](evidence/COG-EXP-064-evidence.md) |
-| [COG-EXP-065](record/COG-EXP-065.md) | Scalar training on three earlier execution panels | Running | — |
+| [COG-EXP-065](record/COG-EXP-065.md) | Scalar training on three earlier execution panels | Complete | [COG-EXP-065-evidence](evidence/COG-EXP-065-evidence.md) |

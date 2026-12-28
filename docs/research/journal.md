@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-204](record/COG-J-204.md) | Separate generation gains from repair losses |
 | [COG-J-203](record/COG-J-203.md) | Compare the final endpoint on the earlier T4 panels |
 | [COG-J-202](record/COG-J-202.md) | Separate net improvement from retention |
 | [COG-J-201](record/COG-J-201.md) | Return to MBPP |
