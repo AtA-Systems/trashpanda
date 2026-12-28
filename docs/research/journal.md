@@ -2,6 +2,7 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-216](record/COG-J-216.md) | Verify D before comparing initialization |
 | [COG-J-215](record/COG-J-215.md) | Hold the random draw fixed |
 | [COG-J-214](record/COG-J-214.md) | No change in solved tasks at reclaimed positions |
 | [COG-J-213](record/COG-J-213.md) | Compare the two starts on reclaimed coordinates |
