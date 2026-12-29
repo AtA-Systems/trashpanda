@@ -4,7 +4,9 @@ Can a modular architecture preserve useful quality while lowering or controlling
 
 These are provisional experiment records; no reviewed or published findings are reported here.
 
-**[MS7 closed](record/COG-J-112.md) · 24 December 2026.** The English Wikipedia application demonstrated evidence retrieval on a fixed snapshot. [Public models and data](reproduce.md#ms7-public-artifacts) and [two tutorials](../../examples/README.md) are available. [MS8](milestones/ms08.md) investigates component exchange on public benchmarks.
+**[MS8 closed](record/COG-J-219.md) · 29 December 2026.** The [campaign summary](milestones/ms08.md#campaign-summary) distinguishes task-specific gains on one T4 from the unproven goal of a general architectural advantage.
+
+[MS7 closed](record/COG-J-112.md) on 24 December 2026. The English Wikipedia application demonstrated evidence retrieval on a fixed snapshot. [Public models and data](reproduce.md#ms7-public-artifacts) and [two tutorials](../../examples/README.md) are available.
 
 ## Milestones
 
@@ -17,9 +19,11 @@ These are provisional experiment records; no reviewed or published findings are 
 | [MS5 · Core interchange](milestones/ms05.md) | Can replacing the core change the operation behind fixed language components? | Closed. Reading/two-hop interchange qualified. The tool handoff passed on retired keys. Conversation stopped at the language interface. |
 | [MS6 · Real-world language acquisition](milestones/ms06.md) | Can independently trained language components carry unfamiliar questions, prose and answers? | Closed for English whole-reader interchange on supplied prose. [S2K](record/COG-EXP-020S2K.md) documents differing capabilities and costs. |
 | [MS7 · Wikipedia retrieval](milestones/ms07.md) | Can a small core find the evidence it needs through Wikipedia? | [Closed on the offline demonstration](record/COG-J-112.md). Live retrieval remains untested. |
-| [MS8 · Public benchmarks](milestones/ms08.md) | Can internal components be exchanged on a T4? | Exploratory. |
+| [MS8 · Public benchmarks](milestones/ms08.md) | Can component exchange or selective training deliver a competitive advantage on one T4? | Closed as exploratory. Gains depended on task and initialization; no general advantage demonstrated. |
 
 ## What comes next
+
+No successor milestone is defined. The [repository edit pool](../implementation/ms8-repository-pool.md) is data preparation, not a verified curriculum. Comparing editing interfaces and testing transfer to unfamiliar repositories remain open questions.
 
 [MS6](milestones/ms06.md) supplied a passage. [MS7](milestones/ms07.md) added retrieval and passage selection. Its routing failures are open research questions, not a commitment to another milestone.
 
