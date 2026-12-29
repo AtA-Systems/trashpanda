@@ -2,6 +2,113 @@
 
 | Entry | Topic |
 | --- | --- |
+| [COG-J-219](record/COG-J-219.md) | Close MS8 as an exploratory T4 campaign |
+| [COG-J-218](record/COG-J-218.md) | Close the matched sparse campaign |
+| [COG-J-217](record/COG-J-217.md) | Register the last matched execution comparison |
+| [COG-J-216](record/COG-J-216.md) | Verify D before comparing initialization |
+| [COG-J-215](record/COG-J-215.md) | Hold the random draw fixed |
+| [COG-J-214](record/COG-J-214.md) | No change in solved tasks at reclaimed positions |
+| [COG-J-213](record/COG-J-213.md) | Compare the two starts on reclaimed coordinates |
+| [COG-J-212](record/COG-J-212.md) | Admit the verified C endpoint |
+| [COG-J-211](record/COG-J-211.md) | Require an exact initialization digest |
+| [COG-J-210](record/COG-J-210.md) | Stop the matched campaign after C initialization failure |
+| [COG-J-209](record/COG-J-209.md) | Retain the original values at reclaimed coordinates |
+| [COG-J-208](record/COG-J-208.md) | Retain the random-mask comparison |
+| [COG-J-207](record/COG-J-207.md) | Evaluate random locations from zero |
+| [COG-J-206](record/COG-J-206.md) | Freeze the random-zero endpoint |
+| [COG-J-205](record/COG-J-205.md) | Separate location from initialization |
+| [COG-J-204](record/COG-J-204.md) | Separate generation gains from repair losses |
+| [COG-J-203](record/COG-J-203.md) | Compare the final endpoint on the earlier T4 panels |
+| [COG-J-202](record/COG-J-202.md) | Separate net improvement from retention |
+| [COG-J-201](record/COG-J-201.md) | Return to MBPP |
+| [COG-J-200](record/COG-J-200.md) | Freeze the completed scalar endpoint |
+| [COG-J-199](record/COG-J-199.md) | Close the CPU snapshot comparison |
+| [COG-J-198](record/COG-J-198.md) | Preserve the intermediate repair result |
+| [COG-J-197](record/COG-J-197.md) | Freeze the requested intermediate checkpoint |
+| [COG-J-196](record/COG-J-196.md) | Reuse the coding corpus for the qualified scalar mask |
+| [COG-J-195](record/COG-J-195.md) | Close the fixed-mask test |
+| [COG-J-194](record/COG-J-194.md) | Freeze the held-out stock comparison |
+| [COG-J-193](record/COG-J-193.md) | Fixed mask qualifies for held-out execution |
+| [COG-J-192](record/COG-J-192.md) | Qualify one fixed intervention before unseen execution |
+| [COG-J-191](record/COG-J-191.md) | Stop scalar search and preserve the last durable boundary |
+| [COG-J-190](record/COG-J-190.md) | Correct session lookup without changing the search |
+| [COG-J-189](record/COG-J-189.md) | Stop after the session lookup failure |
+| [COG-J-188](record/COG-J-188.md) | Screen groups and verify the whole mask |
+| [COG-J-187](record/COG-J-187.md) | Keep the full development trace |
+| [COG-J-186](record/COG-J-186.md) | Preserve individual outcomes during deletion |
+| [COG-J-185](record/COG-J-185.md) | Hold after the three-way comparison |
+| [COG-J-184](record/COG-J-184.md) | Test generated programs after direct edits |
+| [COG-J-183](record/COG-J-183.md) | Retain the final direct edit |
+| [COG-J-182](record/COG-J-182.md) | Train one fixed selection on the larger corpus |
+| [COG-J-181](record/COG-J-181.md) | One small pass does not settle targeting |
+| [COG-J-180](record/COG-J-180.md) | Retain both direct selection designs and both controls |
+| [COG-J-179](record/COG-J-179.md) | Coding contrast reversed, but the control changed too |
+| [COG-J-178](record/COG-J-178.md) | Protect coding, English and reasoning in both token views |
+| [COG-J-177](record/COG-J-177.md) | Original-weight editing passed the pilot |
+| [COG-J-176](record/COG-J-176.md) | Verify physical updates before specialization |
+| [COG-J-175](record/COG-J-175.md) | Selected removal also affected coding |
+| [COG-J-174](record/COG-J-174.md) | Measure selected channel removal before retraining |
+| [COG-J-173](record/COG-J-173.md) | Keep both precision baselines for the 0.5B screen |
+| [COG-J-172](record/COG-J-172.md) | Start the direct editing investigation at 0.5B |
+| [COG-J-171](record/COG-J-171.md) | No consistent repair from either training curriculum |
+| [COG-J-170](record/COG-J-170.md) | Complete both curriculum comparisons |
+| [COG-J-169](record/COG-J-169.md) | Diverse LoRA did not solve the independent panel |
+| [COG-J-168](record/COG-J-168.md) | Evaluate diverse LoRA independently |
+| [COG-J-167](record/COG-J-167.md) | Repeated copied training passed no full repair |
+| [COG-J-166](record/COG-J-166.md) | Test the repeated copied checkpoint on working repairs |
+| [COG-J-165](record/COG-J-165.md) | Diverse continuation limited overfitting |
+| [COG-J-164](record/COG-J-164.md) | Change examples at the same optimizer cursor |
+| [COG-J-163](record/COG-J-163.md) | Reuse the stock baseline without regeneration |
+| [COG-J-162](record/COG-J-162.md) | Freeze a separate execution panel |
+| [COG-J-161](record/COG-J-161.md) | Correct what blind review could see |
+| [COG-J-160](record/COG-J-160.md) | Separate visible repairs from full recoveries |
+| [COG-J-159](record/COG-J-159.md) | Bind the original fingerprint builder before review |
+| [COG-J-158](record/COG-J-158.md) | Stop at the loader fingerprint failure |
+| [COG-J-157](record/COG-J-157.md) | Compare feedback against another review |
+| [COG-J-156](record/COG-J-156.md) | More passes did not improve consistent fixes |
+| [COG-J-155](record/COG-J-155.md) | Separate reference prediction from working code |
+| [COG-J-154](record/COG-J-154.md) | Test executable fixes at both fixed endpoints |
+| [COG-J-153](record/COG-J-153.md) | Separate training duration from initial channel damage |
+| [COG-J-152](record/COG-J-152.md) | Return to training duration after the second 30B panel |
+| [COG-J-151](record/COG-J-151.md) | Test the 30B deployment on the second maintenance panel |
+| [COG-J-150](record/COG-J-150.md) | Keep the smaller coder as the maintenance baseline |
+| [COG-J-149](record/COG-J-149.md) | Compare first answers before introducing feedback |
+| [COG-J-148](record/COG-J-148.md) | Preserve the incomplete HumanEval panel without scoring |
+| [COG-J-147](record/COG-J-147.md) | Compare the 30B coder on all original HumanEval tasks |
+| [COG-J-146](record/COG-J-146.md) | Test a full programming panel after fast later requests |
+| [COG-J-145](record/COG-J-145.md) | Measure coding speed on a shared server |
+| [COG-J-144](record/COG-J-144.md) | Measure sustained decoding before budgeting a coding panel |
+| [COG-J-143](record/COG-J-143.md) | Pin the entire request independently of chat rendering |
+| [COG-J-142](record/COG-J-142.md) | Distinguish successful 30B loading from generation |
+| [COG-J-141](record/COG-J-141.md) | Keep the 30B artifact fixed across delivery routes |
+| [COG-J-140](record/COG-J-140.md) | Separate working driver discovery from model delivery |
+| [COG-J-139](record/COG-J-139.md) | Test driver lookup under the original placement budget |
+| [COG-J-138](record/COG-J-138.md) | Separate GPU discovery failure from model fit |
+| [COG-J-137](record/COG-J-137.md) | Check expert placement before benchmarking the 30B coder |
+| [COG-J-136](record/COG-J-136.md) | Defer masking controls to prioritize a larger coder |
+| [COG-J-135](record/COG-J-135.md) | Compare useful replacement against simple damage recovery |
+| [COG-J-134](record/COG-J-134.md) | Evaluate all three final checkpoints |
+| [COG-J-133](record/COG-J-133.md) | Separate post-training from component exchange |
+| [COG-J-132](record/COG-J-132.md) | Keep the intact coding specialist |
+| [COG-J-131](record/COG-J-131.md) | Test intact larger models before compression |
+| [COG-J-130](record/COG-J-130.md) | Keep regression checks separate from visible success |
+| [COG-J-129](record/COG-J-129.md) | Separate public fixes from regression coverage |
+| [COG-J-128](record/COG-J-128.md) | Keep the intact coding baselines |
+| [COG-J-127](record/COG-J-127.md) | Start with executable function correctness |
+| [COG-J-126](record/COG-J-126.md) | Distinguish precision retention from larger-model gains |
+| [COG-J-125](record/COG-J-125.md) | Bound the quantization comparison |
+| [COG-J-124](record/COG-J-124.md) | Preserve the T4 memory failure |
+| [COG-J-123](record/COG-J-123.md) | Challenge the direct-choice advantage with free generation |
+| [COG-J-122](record/COG-J-122.md) | Do not infer arithmetic transfer from formatting |
+| [COG-J-121](record/COG-J-121.md) | Test a fixed learned update in two shells |
+| [COG-J-120](record/COG-J-120.md) | Separate successful training from benchmark utility |
+| [COG-J-119](record/COG-J-119.md) | Gate a fitted middle update on verified recovery |
+| [COG-J-118](record/COG-J-118.md) | Record bounded direct-choice transfer |
+| [COG-J-117](record/COG-J-117.md) | Test direct-choice transfer on AI2 science questions |
+| [COG-J-116](record/COG-J-116.md) | Close the eight-way MMLU-Pro comparison |
+| [COG-J-115](record/COG-J-115.md) | Compare all three block positions on direct choice |
+| [COG-J-114](record/COG-J-114.md) | Close the AIME screen after both core swaps |
+| [COG-J-113](record/COG-J-113.md) | Test component exchange on public benchmarks |
 | [COG-J-112](record/COG-J-112.md) | Close MS7 and release the Wikipedia cores and data |
 | [COG-J-111](record/COG-J-111.md) | Prefer lexical search for this offline assistant |
 | [COG-J-110](record/COG-J-110.md) | Freeze the offline Wikipedia comparison |

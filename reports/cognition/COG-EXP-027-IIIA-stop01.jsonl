@@ -1,0 +1,1 @@
+{"arm": "IIIA", "dataset": "26139847601a5037c237d5928b195e7260ca8074cf4f264b794af42847f79ccf", "inputs": "ef2c77dcb6cab896d008508bd944352ff7d0fc7a4f50bccc3d1470903598d65c", "seed": 42, "parameters": 4022468096, "gpu": "Tesla T4", "torch": "2.14.1+cu130", "cuda": "13.0", "transformers": "4.57.6", "load_s": 144.11488046299996}

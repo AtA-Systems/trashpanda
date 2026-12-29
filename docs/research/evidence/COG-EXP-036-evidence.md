@@ -1,0 +1,7 @@
+# Regional delivery and loader evidence
+
+Owner: [COG-EXP-036](../record/COG-EXP-036.md) · [Protocol](../../experiments/COG-EXP-036-protocol.md) · [Report](../../../reports/cognition/COG-EXP-036-report.md)
+
+26 December 2026, 02:19:19–02:24:48 UTC. Source `a7711d87c424696fda16d10ffcef1eadab20e96f`, Tesla T4, driver 580.82.07. Recovery two in the original placement window. Baseline query exit 12, explicit driver query succeeded. Regional host `us.gcp.cdn.hf.co`. The pinned runtime and 11,849,329,696-byte GGUF passed length and SHA-256 gates before loading. Server startup 177.94 seconds. Rechecked archive metadata against source pins and server arguments against the fixed options. Reparsed the 2,616,623-byte server log: 579 CUDA weights including 144 packed expert tensors, 49/49 offload count, 48 KV layers, 11,294.71 MiB CUDA0 model buffer, 192 MiB CUDA0 FP16 KV buffer for 2,048 cells. Seven startup splits and 12,831 nodes assigned to CUDA0. Over 945 samples the device maximum was 12,066 MiB, server host high-water mark 1,379,968 KiB.
+
+The server reported a specialized Qwen3-Coder template. The `/props` template digest did not match the pinned expectation. `fixed_prompt` raised `ValueError: unreviewed template` before `/completion`. The failed report has no request or response. Seed 42 planned but not used for generation. Controller exit 1, session terminated, zero active assignments. Private report SHA-256 `f8c5530c461358724f07399103e75ec410e2d72c89b4ca3e0ce816acdbed2ac1`; server log `c17ebbdd71e751a799c9dcf54acc924b425e41c326e9280b885127d77012924a`.

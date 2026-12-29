@@ -1,0 +1,77 @@
+{
+  "startup_seconds": 174.28656863600008,
+  "storage": {
+    "cuda_weights": 579,
+    "packed_expert_tensors": 144,
+    "model_mib": 11294.71,
+    "kv_mib": 192
+  },
+  "first_scheduler": {
+    "request_splits": 2,
+    "request_nodes": 3666,
+    "embedding_kib": [
+      408,
+      8
+    ]
+  },
+  "full_splits_nodes": [
+    13,
+    23829
+  ],
+  "sampled_device_peak_mib": 12088,
+  "server_hwm_kib": 1395720,
+  "log_sha256": "e6a2b0ad4706852b66daa8f6d373e27703a2390bb80944147498de6a2a0add87",
+  "report_sha256": "03c62e2e04eab7895db2efbd58da21c542eb27ef31edeaf733bb7f93c5a6433e",
+  "driver": "580.82.07",
+  "sample_count": 1522,
+  "items": [
+    {
+      "name": "bill_pages",
+      "request_s": 107.96997662700005,
+      "stop": "eos",
+      "timings": {
+        "prompt_n": 51,
+        "prompt_ms": 88160.922,
+        "predicted_n": 58,
+        "predicted_ms": 19796.16,
+        "predicted_per_second": 2.8793462974637505
+      },
+      "content_sha256": "d09b319b7be2157466c595ae9b82beb3ea038dd3c563b44a0b4bbcc912d71dcd",
+      "source_sha256": "409c2e8cc1151c869044697ebd5588371fc462dd5747a45647f1f899d8af1097"
+    },
+    {
+      "name": "live_flags",
+      "request_s": 1.6447603639999215,
+      "stop": "eos",
+      "timings": {
+        "prompt_n": 54,
+        "prompt_ms": 159.299,
+        "predicted_n": 87,
+        "predicted_ms": 1481.555,
+        "predicted_per_second": 58.04711941169919
+      },
+      "content_sha256": "f4a3222225c571602a96fc05d1ef0fe7228dd0e6b634bb6fad8c15a7e541a9d4",
+      "source_sha256": "70f4aaea6e11fea64477dba391e3795f6c3a897f6c45ace41d29311497cb5a95"
+    },
+    {
+      "name": "retry_at",
+      "request_s": 1.987040357999831,
+      "stop": "eos",
+      "timings": {
+        "prompt_n": 64,
+        "prompt_ms": 199.489,
+        "predicted_n": 107,
+        "predicted_ms": 1785.132,
+        "predicted_per_second": 59.37936242249872
+      },
+      "content_sha256": "ac1f7104a03a06cd0d9ccc0a5b7eee4664bd620d7a6a0e638276bdd33e803fe4",
+      "source_sha256": "b52506b4d83e5a064fb790d0d1c7208af7706989e894df196618fec330b38e50"
+    }
+  ],
+  "scores": {
+    "bill_pages": "pass",
+    "live_flags": "pass",
+    "retry_at": "assertion"
+  },
+  "worker_status": "generation_complete_ungraded"
+}

@@ -1,0 +1,233 @@
+{
+  "source": "21ff1fd1352057e25325e74ea93be6434b7125b1",
+  "baseline": "61b66ee8834c2d2206348b31218fead789f133962fe91b5bf36472b1c4f15315",
+  "disposition": "user-stopped",
+  "incomplete_round": 17,
+  "excluded_proposal": 1646,
+  "boundaries": [
+    {
+      "round": 1,
+      "status": "verified",
+      "trials": 1,
+      "proposed": 262144,
+      "cumulative": 262144,
+      "parts": [
+        "6f470e67e4451e43f75b189adc93ccdba1ddaa4611421420e0addbac896fb190",
+        "1822796664ef66db20ee4cfb86d3d1d43b99ca33768f68a89c931da5094bfe3d",
+        "0b613981412d3083d983e039b738c3bf9512230436831e69c06a82f46115070b",
+        "c2c1b6cb7bca684260ed1b31e9e36ffe6ef03a84a0669626aff71354acef93ec"
+      ],
+      "indices_le_i64": "3a74e6810a4c7abe4895190e8bb56f114ff4ecdb0ead00bec5ff15f2d6e8cb70"
+    },
+    {
+      "round": 2,
+      "status": "rollback",
+      "trials": 354,
+      "proposed": 111466,
+      "cumulative": 262144,
+      "parts": [
+        "6f470e67e4451e43f75b189adc93ccdba1ddaa4611421420e0addbac896fb190",
+        "1822796664ef66db20ee4cfb86d3d1d43b99ca33768f68a89c931da5094bfe3d",
+        "0b613981412d3083d983e039b738c3bf9512230436831e69c06a82f46115070b",
+        "c2c1b6cb7bca684260ed1b31e9e36ffe6ef03a84a0669626aff71354acef93ec"
+      ],
+      "indices_le_i64": "3a74e6810a4c7abe4895190e8bb56f114ff4ecdb0ead00bec5ff15f2d6e8cb70"
+    },
+    {
+      "round": 3,
+      "status": "verified",
+      "trials": 233,
+      "proposed": 10537,
+      "cumulative": 272681,
+      "parts": [
+        "a53d2fbee01c2c19f634fc780bb489c62e40366412560f6c5ed7b890190745f7",
+        "5366f7ae0ba8fa769a15bc6a97385a0ecc50ad2dd5c3d262c03a254d137f551c",
+        "e2541291837cb8bf5229ec37cd0363d514e6073474f0dddcef4b61a4fc9e8bc1",
+        "622404eecfa44d1b4dc1245a593063b42102ce128a5f7503aa113151018263ba"
+      ],
+      "indices_le_i64": "1d094838294cfb177a0063c77ecd9c1552e1adf27c64e3519a6fadf1f72e8111"
+    },
+    {
+      "round": 4,
+      "status": "rollback",
+      "trials": 292,
+      "proposed": 312,
+      "cumulative": 272681,
+      "parts": [
+        "a53d2fbee01c2c19f634fc780bb489c62e40366412560f6c5ed7b890190745f7",
+        "5366f7ae0ba8fa769a15bc6a97385a0ecc50ad2dd5c3d262c03a254d137f551c",
+        "e2541291837cb8bf5229ec37cd0363d514e6073474f0dddcef4b61a4fc9e8bc1",
+        "622404eecfa44d1b4dc1245a593063b42102ce128a5f7503aa113151018263ba"
+      ],
+      "indices_le_i64": "1d094838294cfb177a0063c77ecd9c1552e1adf27c64e3519a6fadf1f72e8111"
+    },
+    {
+      "round": 5,
+      "status": "verified",
+      "trials": 254,
+      "proposed": 249,
+      "cumulative": 272930,
+      "parts": [
+        "8ccde5ef73df15795d3d444c7a06b3418450e2b19478ebf41a0d04caccbdba45",
+        "500dedf9bae2c0d185c59f3201f072b9f43c8d86429e69ee260aac2d20b4286a",
+        "a45ea158cfc435b7b067c6e7601becfa06fc0e55dc30446ee24300ff93c98f0c",
+        "e3742d9f2c74f0344732e72e0688c6091f87be6b64070203296c186be52e57e6"
+      ],
+      "indices_le_i64": "e0969f73a99018538df6e426a9c12d8e042b2b18c2b0f4c80dbb7d157b2fb01d"
+    },
+    {
+      "round": 6,
+      "status": "verified",
+      "trials": 280,
+      "proposed": 191,
+      "cumulative": 273121,
+      "parts": [
+        "0d12da0e9cc00e21a7991284c97d8373e247273eb918d45170e954bd65dc28eb",
+        "1a5badf03a587b40c82ef94c18feede107698b0a96155d94579726598bbf44c2",
+        "85dff0a3e42601b33394c295e949edb4b8889d9cf1cf15bbcea4f537c143f806",
+        "6f7b1584585874d8a9422ac2e3264c6b29a5b6e2905da034399e788eb857d87b"
+      ],
+      "indices_le_i64": "b54742aa80308eea157d07500a510c832ef58f3c79fd7130685c93450e496c5f"
+    },
+    {
+      "round": 7,
+      "status": "verified",
+      "trials": 285,
+      "proposed": 208,
+      "cumulative": 273329,
+      "parts": [
+        "c4cf91fe22bef4717c987b56dd632b34bbe6a6d79ff8077b546afa3f7fb23320",
+        "b8e217b9437dc3c2a004b2dde6b57ad88fdf7b12041ff48d59e10db4a447447d",
+        "6ff58db962b1a159ff386450abea6a8969c4e7b3fc99f8ea0ce7e896f78b7782",
+        "f041e04f606e2642a3f89ed94db3f758f4b7954e9525c0e06eb01caffc2f233b"
+      ],
+      "indices_le_i64": "3e34c373e71b35a6fa078c27ab39ea973471fc01818315ee808bd8915b7c39d6"
+    },
+    {
+      "round": 8,
+      "status": "rollback",
+      "trials": 470,
+      "proposed": 1222,
+      "cumulative": 273329,
+      "parts": [
+        "c4cf91fe22bef4717c987b56dd632b34bbe6a6d79ff8077b546afa3f7fb23320",
+        "b8e217b9437dc3c2a004b2dde6b57ad88fdf7b12041ff48d59e10db4a447447d",
+        "6ff58db962b1a159ff386450abea6a8969c4e7b3fc99f8ea0ce7e896f78b7782",
+        "f041e04f606e2642a3f89ed94db3f758f4b7954e9525c0e06eb01caffc2f233b"
+      ],
+      "indices_le_i64": "3e34c373e71b35a6fa078c27ab39ea973471fc01818315ee808bd8915b7c39d6"
+    },
+    {
+      "round": 9,
+      "status": "rollback",
+      "trials": 319,
+      "proposed": 17032,
+      "cumulative": 273329,
+      "parts": [
+        "c4cf91fe22bef4717c987b56dd632b34bbe6a6d79ff8077b546afa3f7fb23320",
+        "b8e217b9437dc3c2a004b2dde6b57ad88fdf7b12041ff48d59e10db4a447447d",
+        "6ff58db962b1a159ff386450abea6a8969c4e7b3fc99f8ea0ce7e896f78b7782",
+        "f041e04f606e2642a3f89ed94db3f758f4b7954e9525c0e06eb01caffc2f233b"
+      ],
+      "indices_le_i64": "3e34c373e71b35a6fa078c27ab39ea973471fc01818315ee808bd8915b7c39d6"
+    },
+    {
+      "round": 10,
+      "status": "rollback",
+      "trials": 334,
+      "proposed": 4630,
+      "cumulative": 273329,
+      "parts": [
+        "c4cf91fe22bef4717c987b56dd632b34bbe6a6d79ff8077b546afa3f7fb23320",
+        "b8e217b9437dc3c2a004b2dde6b57ad88fdf7b12041ff48d59e10db4a447447d",
+        "6ff58db962b1a159ff386450abea6a8969c4e7b3fc99f8ea0ce7e896f78b7782",
+        "f041e04f606e2642a3f89ed94db3f758f4b7954e9525c0e06eb01caffc2f233b"
+      ],
+      "indices_le_i64": "3e34c373e71b35a6fa078c27ab39ea973471fc01818315ee808bd8915b7c39d6"
+    },
+    {
+      "round": 11,
+      "status": "rollback",
+      "trials": 308,
+      "proposed": 220,
+      "cumulative": 273329,
+      "parts": [
+        "c4cf91fe22bef4717c987b56dd632b34bbe6a6d79ff8077b546afa3f7fb23320",
+        "b8e217b9437dc3c2a004b2dde6b57ad88fdf7b12041ff48d59e10db4a447447d",
+        "6ff58db962b1a159ff386450abea6a8969c4e7b3fc99f8ea0ce7e896f78b7782",
+        "f041e04f606e2642a3f89ed94db3f758f4b7954e9525c0e06eb01caffc2f233b"
+      ],
+      "indices_le_i64": "3e34c373e71b35a6fa078c27ab39ea973471fc01818315ee808bd8915b7c39d6"
+    },
+    {
+      "round": 12,
+      "status": "verified",
+      "trials": 341,
+      "proposed": 177,
+      "cumulative": 273506,
+      "parts": [
+        "1a057101f504cca62436a9e99a153a2263dfedb92b45bc35098c4853aee913e3",
+        "d825f21a7d7c766c09f065727cb08ac89bffb8fd791bfccbd9fa1388f7e8bd4c",
+        "568854ce11eee40e81d07b9e5513087c071b025cba0b1666fff7fad075b19f33",
+        "86bfc80c72686d510b875c7ef2c069308bed3470e96ca9775e8d60fd5c1a3da6"
+      ],
+      "indices_le_i64": "ff4b96d2cbe3db3c8f92efa9436afc0662e98ba469e4c096a810a5a8a5e61261"
+    },
+    {
+      "round": 13,
+      "status": "rollback",
+      "trials": 247,
+      "proposed": 2715,
+      "cumulative": 273506,
+      "parts": [
+        "1a057101f504cca62436a9e99a153a2263dfedb92b45bc35098c4853aee913e3",
+        "d825f21a7d7c766c09f065727cb08ac89bffb8fd791bfccbd9fa1388f7e8bd4c",
+        "568854ce11eee40e81d07b9e5513087c071b025cba0b1666fff7fad075b19f33",
+        "86bfc80c72686d510b875c7ef2c069308bed3470e96ca9775e8d60fd5c1a3da6"
+      ],
+      "indices_le_i64": "ff4b96d2cbe3db3c8f92efa9436afc0662e98ba469e4c096a810a5a8a5e61261"
+    },
+    {
+      "round": 14,
+      "status": "rollback",
+      "trials": 507,
+      "proposed": 239,
+      "cumulative": 273506,
+      "parts": [
+        "1a057101f504cca62436a9e99a153a2263dfedb92b45bc35098c4853aee913e3",
+        "d825f21a7d7c766c09f065727cb08ac89bffb8fd791bfccbd9fa1388f7e8bd4c",
+        "568854ce11eee40e81d07b9e5513087c071b025cba0b1666fff7fad075b19f33",
+        "86bfc80c72686d510b875c7ef2c069308bed3470e96ca9775e8d60fd5c1a3da6"
+      ],
+      "indices_le_i64": "ff4b96d2cbe3db3c8f92efa9436afc0662e98ba469e4c096a810a5a8a5e61261"
+    },
+    {
+      "round": 15,
+      "status": "verified",
+      "trials": 283,
+      "proposed": 296,
+      "cumulative": 273802,
+      "parts": [
+        "47f15c444f8de1f07653d999606c4a05b02d4503894a25898573e0715eed2378",
+        "a115ed5b3eb4e89752a22583b5292400785148a726bd77786fa8da722eeccb54",
+        "096dca89f4c66adcf732d60a6302ab7f453679b4f313b2421b1af4faa9a285e0",
+        "3ee1cdd4a983b15e6b3a1cd87f56abf74577c63a03b8e82b1805c6a9b6fd74be"
+      ],
+      "indices_le_i64": "5bdad8ebb25728fde96462a65ec4b33c7e6962edbdc0646fbc5f639fccc6bcbf"
+    },
+    {
+      "round": 16,
+      "status": "rollback",
+      "trials": 309,
+      "proposed": 5232,
+      "cumulative": 273802,
+      "parts": [
+        "47f15c444f8de1f07653d999606c4a05b02d4503894a25898573e0715eed2378",
+        "a115ed5b3eb4e89752a22583b5292400785148a726bd77786fa8da722eeccb54",
+        "096dca89f4c66adcf732d60a6302ab7f453679b4f313b2421b1af4faa9a285e0",
+        "3ee1cdd4a983b15e6b3a1cd87f56abf74577c63a03b8e82b1805c6a9b6fd74be"
+      ],
+      "indices_le_i64": "5bdad8ebb25728fde96462a65ec4b33c7e6962edbdc0646fbc5f639fccc6bcbf"
+    }
+  ]
+}

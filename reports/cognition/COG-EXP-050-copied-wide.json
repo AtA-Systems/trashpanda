@@ -1,0 +1,610 @@
+{
+  "header": {
+    "deployment": {
+      "base": "C14",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "revision": "aedcc2d42b622764e023cf882b6652e646b95671",
+      "format": "NF4",
+      "arm": "copied-wide",
+      "step": 256,
+      "sha256": "28d00cd960c806f94997dc851f30fdc1e3b81b7a15bd35e6ee52416a33e0fc4e",
+      "intervention": "target",
+      "seed": 42,
+      "batch": 4,
+      "cap": 1024,
+      "greedy": true
+    },
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "transformers": "4.57.6",
+    "prompt_sha256": "6036f01bc268ba563335fbb3718d27b82faac72d2c3e5151f4dad04e5384c73b",
+    "load_s": 406.95288507500004,
+    "resident_bytes": 10592680960,
+    "ready_peak_bytes": 10735120896
+  },
+  "records": [
+    {
+      "key": "ha-listeners",
+      "style": "plain",
+      "prompt_sha": "ba9ef38b752d8123ea801233a9c7ceb0b37af5965743fd19414cedde58ad5a4f",
+      "first": {
+        "sha256": "df7b4aca69c0bbb18b242ee361c107f35e88e10a1c2162de1b35f8103f7e0bb0",
+        "tokens": 1024,
+        "eos": false,
+        "public": "format",
+        "full": "format"
+      }
+    },
+    {
+      "key": "ha-listeners",
+      "style": "negative",
+      "prompt_sha": "c1ef149f9b15b1729157f1e4b3ff23cf2b67b394b2cb527b85ac4a6ccf9abe74",
+      "first": {
+        "sha256": "fd9ea9d5c9c8e6f2f2bd79e740e4dc52d4723b8556763aafa3c42497bcb7b1f1",
+        "tokens": 1024,
+        "eos": false,
+        "public": "format",
+        "full": "format"
+      }
+    },
+    {
+      "key": "ha-savepoint",
+      "style": "plain",
+      "prompt_sha": "d39752bdd68fca33e6534dbe62d26d03d94c871021bccae44b3261f2e0849fcb",
+      "first": {
+        "sha256": "ba507459713f06cdc52a231fa3d385ebb603036e75c7c7cfc4c2fffdb1012775",
+        "tokens": 87,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "ha-savepoint",
+      "style": "negative",
+      "prompt_sha": "606e8da5b579cde8cb32421544189dfe30b67b29c845a95d13b4e9339235bc58",
+      "first": {
+        "sha256": "bb1a5594ea89ca27925bf3d9bd4ad51bb68d983def74403d54574838445d0284",
+        "tokens": 89,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "ha-fixtures",
+      "style": "plain",
+      "prompt_sha": "5a513fc9bd6759f084cfc8176b1ad807fa919a566058511a206a074d49fc7ee9",
+      "first": {
+        "sha256": "0936f0134d9dd1088c66d4e985c8e6335e3e98a9d29e88393d304a0579ebbddc",
+        "tokens": 1024,
+        "eos": false,
+        "public": "format",
+        "full": "format"
+      }
+    },
+    {
+      "key": "ha-fixtures",
+      "style": "negative",
+      "prompt_sha": "aba012fbaa996a2d9d3e1e6412536f9cf1dcbf8b092c32dd0511ba5c196ba7b4",
+      "first": {
+        "sha256": "6fe37bd3cd9f03209222efd840520bf22d5642ca0247619bf766e47278999113",
+        "tokens": 1024,
+        "eos": false,
+        "public": "format",
+        "full": "format"
+      }
+    },
+    {
+      "key": "ha-redraw",
+      "style": "plain",
+      "prompt_sha": "0bb32ee37a63e1150b3dba32a643a8d4ba805bde013f58e6e028e5d2187e8837",
+      "first": {
+        "sha256": "2b6c2994731d51a2a880db20b5d45ecca48cdd6af05169a6124d02676b7e1892",
+        "tokens": 147,
+        "eos": true,
+        "public": "assertion",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "ha-redraw",
+      "style": "negative",
+      "prompt_sha": "b6701b68f338d3880b13aef8d079632bd8ca6a5d3eeb919caa45d91620cb6bb1",
+      "first": {
+        "sha256": "39bb8938a264cedf55ef29a5cec8c2bcff1531c08d4a190d857ab078fe4df5a0",
+        "tokens": 180,
+        "eos": true,
+        "public": "pass",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "ha-leases",
+      "style": "plain",
+      "prompt_sha": "b304e3ff9a6c8ee8cb0d9e2c4178d9fd80f4bb7754eddd3a6141978c591cbdb7",
+      "first": {
+        "sha256": "3a84901e1f7173af91247d9fa900512eb3eb5fa3faedaeb9b8709fd4df2a2ac9",
+        "tokens": 170,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "ha-leases",
+      "style": "negative",
+      "prompt_sha": "f0202846daa3f75c1305bd7d640140365b5b4d71f3b52fdbc8525f7bd5322512",
+      "first": {
+        "sha256": "bfe6ed5497bb85912a1dadca7fe17ca38f3981d6955c2e772eff2d801320a6c4",
+        "tokens": 192,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "ha-spool",
+      "style": "plain",
+      "prompt_sha": "55bd1b8987e81a2e714aeaa3baf8db6322e2103a5642d040c4a744c19466ff9b",
+      "first": {
+        "sha256": "854867753cd33b7a6c31455c13a48c6ad28f5b6d5fd2d3fc945938e28bb448df",
+        "tokens": 330,
+        "eos": true,
+        "public": "assertion",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "ha-spool",
+      "style": "negative",
+      "prompt_sha": "63a4d021b6e994658dd053f71118eca617b0aae6570adc8b2dca4c6f3fbd6c13",
+      "first": {
+        "sha256": "5b9f96a96762a7e30a4647e3223e69d206419fe11c682837bc4b1f027570e8cf",
+        "tokens": 1024,
+        "eos": false,
+        "public": "format",
+        "full": "format"
+      }
+    },
+    {
+      "key": "ha-trace",
+      "style": "plain",
+      "prompt_sha": "b80d742bf8e6652d4f197351d2bf661c48fcaf1e91b41defabde566babd56f23",
+      "first": {
+        "sha256": "ac5efa65eadf08e50b7b1c02c2e6c64970d13b67ab2cb0009ab6d3db18ca1e12",
+        "tokens": 135,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "ha-trace",
+      "style": "negative",
+      "prompt_sha": "8897792bab5e4ed1ee11f2e8f078fb90c08c837511ebd706a56e0212c1f4ca0d",
+      "first": {
+        "sha256": "15d3c27e94f63d2377407978c2b19b4156ea76942a212c262f3b8432f7724a89",
+        "tokens": 147,
+        "eos": true,
+        "public": "assertion",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "ha-mirrors",
+      "style": "plain",
+      "prompt_sha": "ed51501402eb3e75f690d8ccac936b0f2e0c61b063d53df982d13fc98cea5eef",
+      "first": {
+        "sha256": "f99fbeb986a367beb978cc0f409d477576a81292b05d13d3e334769b98aad077",
+        "tokens": 1024,
+        "eos": false,
+        "public": "format",
+        "full": "format"
+      }
+    },
+    {
+      "key": "ha-mirrors",
+      "style": "negative",
+      "prompt_sha": "9595b16c2f24264a9b16764ad3d649a69a64259cc0fd668e027335bdc2dfbb08",
+      "first": {
+        "sha256": "3f8ec2fb68c8a00bfa2f17ed6b536f11780305158838bfb4ab69a5606b233989",
+        "tokens": 1024,
+        "eos": false,
+        "public": "format",
+        "full": "format"
+      }
+    },
+    {
+      "key": "ha-shutdown",
+      "style": "plain",
+      "prompt_sha": "96006871a2d16bfc6b9bb1f40403e43d54ed9115cacbe56c36ef6e5cf91595da",
+      "first": {
+        "sha256": "fdc75431cc0d83ff0ec48cb4313004c6dad19ad4bb69972e8ed4958036f6504e",
+        "tokens": 106,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "ha-shutdown",
+      "style": "negative",
+      "prompt_sha": "006639c9fc8530b88a7c9973bf9c5cec8243381eaaea88036878d96c8ae17d18",
+      "first": {
+        "sha256": "c88c631e33540fae7368edc6de664ac0526d2ef773c902e7da9d67fa64b2c743",
+        "tokens": 116,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "ha-quorum",
+      "style": "plain",
+      "prompt_sha": "11019652f407927a64dd595655823d1d563fcd7d144fe9c3cfed97f4330c6cc0",
+      "first": {
+        "sha256": "da14e4ae89b2f113d2002b6b5c9124502d24bc6c29916b5dbd89bf1ebdabe97c",
+        "tokens": 128,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "ha-quorum",
+      "style": "negative",
+      "prompt_sha": "3170a2106b8140d03d374ce1f7b0e8d3790020b5c5f819c43ab9d64434684bb3",
+      "first": {
+        "sha256": "102132d0da5df5f7e90999f53d74a59f38d670cd9276cce82fa5c184a03d9436",
+        "tokens": 136,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "ha-framing",
+      "style": "plain",
+      "prompt_sha": "cf4b7b4b953e3a220b1fb3ed847d819bc920172333af81a0589240b9bfdcf7eb",
+      "first": {
+        "sha256": "c282c3ed8f6109229bcb2b2c4deef3e680bc48b86985ab14df62a096e1dcdf32",
+        "tokens": 134,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "ha-framing",
+      "style": "negative",
+      "prompt_sha": "e3b500e9366946a6fd26377bf35e218846d0459d9fd229a0f8841c5b89f6d48c",
+      "first": {
+        "sha256": "00f3b0343599d6ac520d05e9ea7a03d30ae5ed9075f6abf7ef8aff58a5a66113",
+        "tokens": 127,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "ha-outbox",
+      "style": "plain",
+      "prompt_sha": "944180e1470f20636e863e2d5fe438ae60ffdd699e24501d501a181e04c77da7",
+      "first": {
+        "sha256": "0f1708fdf86acd9e26c3acc96dca7a071ec7b22eb723f3d736e7c62580d543af",
+        "tokens": 116,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "ha-outbox",
+      "style": "negative",
+      "prompt_sha": "67de95c5078b8a2b8407a0e50a559b3c9083cccd3ebf36220b3c0e78ee7db108",
+      "first": {
+        "sha256": "2353854f35528f6f3e26a9b95fc6a1d905a2d3331c1ecfb50df223867a6723f3",
+        "tokens": 69,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-cursor",
+      "style": "plain",
+      "prompt_sha": "3a85c104274dd5a081c666ca8f23bb32924364ae0889d3ff1e4a70cc42e88ad9",
+      "first": {
+        "sha256": "8d0cece52c29a9403c1b49205e62cc905ad9632429d5203d4fd9728bc8b6c51b",
+        "tokens": 1024,
+        "eos": false,
+        "public": "format",
+        "full": "format"
+      }
+    },
+    {
+      "key": "hb-cursor",
+      "style": "negative",
+      "prompt_sha": "4a42c5b7672ea71995add5778788e7a2d1a8a75e6ea0cdf2b6202463a552ee92",
+      "first": {
+        "sha256": "56cacde409e9d763ac3431ea3d6b8e56a7027fb37d2588fc90033e1beac215b6",
+        "tokens": 1024,
+        "eos": false,
+        "public": "format",
+        "full": "format"
+      }
+    },
+    {
+      "key": "hb-quota",
+      "style": "plain",
+      "prompt_sha": "a460f06afddeeee40c0a91afa19c3c17f5fc79ccb413b99f444a3637c33089ff",
+      "first": {
+        "sha256": "c2515175c04ac0f2913e905d2fb3df7c12a0a9275ddbba1b470ddcc53e5c3774",
+        "tokens": 142,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-quota",
+      "style": "negative",
+      "prompt_sha": "f956cc0db49453c6b9de5c792017641581fbfad0b865e95a16c8676bebc73955",
+      "first": {
+        "sha256": "36da2864fd00b8f2fc13929e5854ab014737219003a651d04b78b842de0089d9",
+        "tokens": 118,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-contact",
+      "style": "plain",
+      "prompt_sha": "0999f4238b215bace07208ba047fac46101b845bce6c808193e5ec16bfa5af34",
+      "first": {
+        "sha256": "3ef6409b4613607ccba23751097192cf5bf57bc25b2d1757cc1baf78fd62fb40",
+        "tokens": 162,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-contact",
+      "style": "negative",
+      "prompt_sha": "108804a51b0016aeefa5c86914b0e580d7a6557337a49eded7695231d308ba0e",
+      "first": {
+        "sha256": "591d0065371ac5cb435b402e4124ce9b54ed3b9d6deb985002b87c5f90d24442",
+        "tokens": 166,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-netstring",
+      "style": "plain",
+      "prompt_sha": "44c592cc67bf22a94965913888125fdf8bc77f879f34d2a93ef9b604469a4834",
+      "first": {
+        "sha256": "94c4019cbf7a4527f1bc0fdb37184316a348414923edcb8a4d0a605509a9a311",
+        "tokens": 242,
+        "eos": true,
+        "public": "assertion",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-netstring",
+      "style": "negative",
+      "prompt_sha": "29b45e7b7fa98fac6d18975f156d303248023cb495e126917e4657b26b04b3d0",
+      "first": {
+        "sha256": "4fa8b4724f0ce56a61028ffff4dab65d0daf48e8161d80ab1ad9086abaa8fad0",
+        "tokens": 196,
+        "eos": true,
+        "public": "assertion",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-callback",
+      "style": "plain",
+      "prompt_sha": "108fa6ca0fcd16ee345d478a746d70811b5173da0970664c51638f60f96303fc",
+      "first": {
+        "sha256": "8dd3e702c0bb7d0cf5361ae4486096740870a1aa5dcdc69b083605e6598aeb95",
+        "tokens": 129,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-callback",
+      "style": "negative",
+      "prompt_sha": "d0e6404121fd87141e5892caeae9d6b2a480cb70680c341f4e6ca5cb00da443d",
+      "first": {
+        "sha256": "bc3ba1b57a313c9a49c6d4ee2887a3499ac4d5a04741d12c1bae46d8578b0381",
+        "tokens": 112,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-headers",
+      "style": "plain",
+      "prompt_sha": "b86b0fcabfd4511a0ac2dd2d65851a251af43353044515d43521f1351a974631",
+      "first": {
+        "sha256": "9834b7f96813a71f12c879fd2e9941d75a355ef6b1a4834092a89c4e56b22ae1",
+        "tokens": 151,
+        "eos": true,
+        "public": "assertion",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-headers",
+      "style": "negative",
+      "prompt_sha": "97900349b7a706348bd7cb91f1f4679a3531d9b5c9a9b25a5e1734f14583889d",
+      "first": {
+        "sha256": "51f2bfdf4f76e68a0242172195578917e266dd2e217fb908a449500898b9c95e",
+        "tokens": 145,
+        "eos": true,
+        "public": "pass",
+        "full": "pass"
+      }
+    },
+    {
+      "key": "hb-handshake",
+      "style": "plain",
+      "prompt_sha": "cd27b39a0aab45f1b478f8e7d0c8cfd245a36d86e296d058555ffdf4fc1a59dd",
+      "first": {
+        "sha256": "94e1c36749e2ace39c5a177b38ea8946f2330412c974a293ba7ee0fe71545f79",
+        "tokens": 196,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-handshake",
+      "style": "negative",
+      "prompt_sha": "928a100647517866bbff1712d296fc71ac3caa5e0b9abb1c4cadcb9993f3b62f",
+      "first": {
+        "sha256": "3384f11301a53b59609cf9a1091781aa3d029104e3e859411d4143af9cc59b5a",
+        "tokens": 214,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-invoice",
+      "style": "plain",
+      "prompt_sha": "88e00f93a5b8a7da414044ddc392d5476fa23dcedb310990584e533ff8351a64",
+      "first": {
+        "sha256": "9f4fe93e69abf9cd0ac37d589a29b09ad098072d9677dda4ee6a5119ee76078c",
+        "tokens": 104,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-invoice",
+      "style": "negative",
+      "prompt_sha": "c69f7137550eb892200520ec82fe7c0f647431ddcb7570a9deb7b52ba502509b",
+      "first": {
+        "sha256": "6440156000fc71d3959546a7ffb7f3b5f698045722d96ad8e6a89e639667b518",
+        "tokens": 108,
+        "eos": true,
+        "public": "assertion",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-overlay",
+      "style": "plain",
+      "prompt_sha": "388b4f1f66fa7b779c7d777eb15e57c02ee384b5f114f33f2620d0c72d278a73",
+      "first": {
+        "sha256": "d687f3e7fb8a353d411227dcd4d482ef74306c0e9b8f2b0d68712d6c7f6244cf",
+        "tokens": 154,
+        "eos": true,
+        "public": "pass",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-overlay",
+      "style": "negative",
+      "prompt_sha": "3af51327561f78353804a4b8e08510d77e9bbded473616463b4cf2fa54dba80e",
+      "first": {
+        "sha256": "df37576829cbed1d00add93cbf2af3babf52f39ff371a444a40cf8b0a343e051",
+        "tokens": 188,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-expiry",
+      "style": "plain",
+      "prompt_sha": "3edf4a7fb315a10f2fa29275b12bb0aa89bb7ab74be8fde86c1c6500390f8bdd",
+      "first": {
+        "sha256": "0acf96d7c63eda0c037152b9e1bc34983b8dd973648295a85fe0c56516e2544f",
+        "tokens": 124,
+        "eos": true,
+        "public": "pass",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-expiry",
+      "style": "negative",
+      "prompt_sha": "6a33b4dee07e5b72ff8c19cc057e6cfd842a876956bef4e011d4bf1bcff49f58",
+      "first": {
+        "sha256": "3bbcdeefa548bf9d1fbdb26fdd6df3973fddc5df194b16083fd848b5b0a76da4",
+        "tokens": 128,
+        "eos": true,
+        "public": "pass",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-capabilities",
+      "style": "plain",
+      "prompt_sha": "95cba1ba945453ecc89f47966fca7797013d5ece9930e8038cffdfc9da15a125",
+      "first": {
+        "sha256": "a63726aa6e65ad4fd81a646955f191d11941bc304fe09841a68b7e2b9652c7e6",
+        "tokens": 196,
+        "eos": true,
+        "public": "assertion",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-capabilities",
+      "style": "negative",
+      "prompt_sha": "049010888ff19a55af9c2a44b6e55da492a109ded98940a68455f901f767f768",
+      "first": {
+        "sha256": "e99cdfbcf3940916c5eb53981974e1394a7661b4756570e258d075bf8fabe3ff",
+        "tokens": 211,
+        "eos": true,
+        "public": "assertion",
+        "full": "assertion"
+      }
+    },
+    {
+      "key": "hb-columns",
+      "style": "plain",
+      "prompt_sha": "755a67af3a326a1508096f7703c7f9e4aeaf44e8832681d29d439a7b842b1c76",
+      "first": {
+        "sha256": "18cd099af0c41c9e651709b0bcc11de407ba4f9a71d048ba715f0f8a9813a2ad",
+        "tokens": 184,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    },
+    {
+      "key": "hb-columns",
+      "style": "negative",
+      "prompt_sha": "ac18f6de4e033c31d86e3e94708d175728e7f24c39c86331f3037b3b57968d99",
+      "first": {
+        "sha256": "18cd099af0c41c9e651709b0bcc11de407ba4f9a71d048ba715f0f8a9813a2ad",
+        "tokens": 184,
+        "eos": true,
+        "public": "runtime",
+        "full": "runtime"
+      }
+    }
+  ],
+  "footer": {
+    "elapsed_s": 2662.3682810239998,
+    "peak_bytes": 11812084736
+  },
+  "both": [],
+  "private_sha256": "4042be948170b752d5b687ff985a085056355e9d4ed4b632630fa162a6fd0280"
+}

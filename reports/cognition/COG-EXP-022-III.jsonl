@@ -1,0 +1,33 @@
+{"combo": "III", "gpu": "Tesla T4", "bytes": 15637086208, "torch": "2.14.1+cu130", "transformers": "4.57.6", "cuda": "13.0", "seed": 42}
+{"parameters": 4022468096, "load_s": 116.92492613599995}
+{"id": 1, "prediction": 70, "tokens": 1044, "digest": "0c66243040c547c6a348ffe3068d8de5b480f88c4d6b877bbed1390cd1d72a45", "elapsed_s": 915.108828506}
+{"id": 2, "prediction": null, "tokens": 4096, "digest": "7234c7a4fa886f43a9ac5c636a00b45f8728c92a19f0756b64938b5768400536", "elapsed_s": 915.1312757129999}
+{"id": 3, "prediction": 16, "tokens": 1336, "digest": "4878657d9e9048758178ef6c1889f61e87a4527990bc61282c3b92d955b8f312", "elapsed_s": 915.1524031659999}
+{"id": 4, "prediction": null, "tokens": 4096, "digest": "48c8739fa593e21ddcc7785c3fe33c7de88bdfd893f3b0b8271b6c7427da8bb1", "elapsed_s": 915.1747129569999}
+{"id": 5, "prediction": null, "tokens": 4096, "digest": "06fbc3f90dc9dda487b340d98bade49d2bd22e4d61833aaeb4bacf4b9fb168e2", "elapsed_s": 915.1964815709998}
+{"id": 6, "prediction": 504, "tokens": 2330, "digest": "c5605c37f26f83c033f005141af0101136fe1766b233774230909f02051f8bc1", "elapsed_s": 915.2181244669998}
+{"id": 7, "prediction": null, "tokens": 4096, "digest": "fc3ef51db20d6181b6536307fceed4af7a118ae54cc24ade362c045291d320a6", "elapsed_s": 1685.4191350899998}
+{"id": 8, "prediction": 77, "tokens": 2200, "digest": "2f7a7262dcb50c720690d18cd766c9c98c13fe582c57a203785f7e47508631b5", "elapsed_s": 1685.4399938669999}
+{"id": 9, "prediction": null, "tokens": 4096, "digest": "dd847af2208d2c4145b7756b5459507fc38118ec0ca08fb3990040eeef656050", "elapsed_s": 1685.461279446}
+{"id": 10, "prediction": null, "tokens": 4096, "digest": "6a857b8fd1bb3ab62b66c8d6d7ae4d0da065862f56cc1fc8066c997e88679082", "elapsed_s": 1685.482600414}
+{"id": 11, "prediction": null, "tokens": 4096, "digest": "05b2b2daa486dd23a727b091a6f8eaabb769f7544e9ef91b5c7ec05a2b32dc57", "elapsed_s": 1685.505979807}
+{"id": 12, "prediction": null, "tokens": 4096, "digest": "a41363e6c781ff887e83b77dc32f82b1f74187aae087aac50b170d8020418988", "elapsed_s": 1685.526914799}
+{"id": 13, "prediction": null, "tokens": 4096, "digest": "c919a876c0dbd2838b95b20cce2ab54747f8c23a87c36c223da0817450bdbac9", "elapsed_s": 2407.167306955}
+{"id": 14, "prediction": null, "tokens": 4096, "digest": "bdef83399ff2f0416b0b36bebdd0dafaee59f8c286cd0e0f29331e2bd521bf09", "elapsed_s": 2407.180509368}
+{"id": 15, "prediction": null, "tokens": 4096, "digest": "c3be236b4af1587c6965ea8836b60fab6b16675541f47257d01a2af3c0834dc3", "elapsed_s": 2407.192274454}
+{"id": 16, "prediction": 468, "tokens": 1767, "digest": "41ee8bbbdd3d574a38087adaba070cfaa79f3cf9e68167703b745b78e2e58c12", "elapsed_s": 2407.203841805}
+{"id": 17, "prediction": 49, "tokens": 1293, "digest": "3198b7b59200b2713396c453dfa82b15daa84c063e9a01bd11a4b0e76197cade", "elapsed_s": 2407.214978773}
+{"id": 18, "prediction": null, "tokens": 4096, "digest": "93038e9fe61d391d6149242040833df2d673771642fbf2c17416a74a52b2ca15", "elapsed_s": 2407.2265593380002}
+{"id": 19, "prediction": 106, "tokens": 1988, "digest": "b806eba02863cbbc44930a8f5c2fa5fdfc5aff4781d9397dc6c0d66b82c5f19b", "elapsed_s": 3238.9086335760003}
+{"id": 20, "prediction": null, "tokens": 4096, "digest": "351de2a98e0c77822f3ac97aaa9fc34269bd8f68e13ec00514d8ea4a809a1300", "elapsed_s": 3238.929959206}
+{"id": 21, "prediction": 293, "tokens": 4041, "digest": "16edb29668b98fc1a0849bcb6f61cb8a7a769c87273dab57ef36752efc7a4e09", "elapsed_s": 3238.951475671}
+{"id": 22, "prediction": null, "tokens": 4096, "digest": "d091a786d05cf7fe604b14979690c16bb9745b784db445febba2d989acee1b2c", "elapsed_s": 3238.972564768}
+{"id": 23, "prediction": null, "tokens": 4096, "digest": "37f2d613dfa649a40a18e4822aa5e362b470d59d39c8366fdb155d27473b2c1f", "elapsed_s": 3238.984816134}
+{"id": 24, "prediction": 149, "tokens": 3998, "digest": "874662960152c501637233e1565b4ea27bd843d842d7f77e15a4b2952c10bc62", "elapsed_s": 3238.9964964150004}
+{"id": 25, "prediction": null, "tokens": 4096, "digest": "a7e7c86d1c0481e6e17d4e06e574d46703069d191f157ed8a415490a21b97ea6", "elapsed_s": 3957.715937802}
+{"id": 26, "prediction": null, "tokens": 4096, "digest": "ae2d137ebe4b96c9de868ade4f0a2d9572a33a1cc036bb0731abe90bce9237d0", "elapsed_s": 3957.739252778}
+{"id": 27, "prediction": null, "tokens": 4096, "digest": "5f7f37d0edeaaae860dc6845dde398f157edbcec1842470561ed8f6657f4a442", "elapsed_s": 3957.761629033}
+{"id": 28, "prediction": null, "tokens": 4096, "digest": "ca723c40aa677642099145a30cc639a781df70fca1c89729dcee8ee9331dfa3d", "elapsed_s": 3957.783233103}
+{"id": 29, "prediction": null, "tokens": 4096, "digest": "c74c2ddf0e2554f7c18e3cbc5bc31af663d1a9a89582b1e019ec5a4ec367cb7b", "elapsed_s": 3957.8085533999997}
+{"id": 30, "prediction": null, "tokens": 4096, "digest": "c4279478571b411c480bc4788d4cc58bd55ec816851df9142115c3b851776b3b", "elapsed_s": 3957.831529376}
+{"peak_bytes": 12866199552, "total_s": 3957.8324142920005}

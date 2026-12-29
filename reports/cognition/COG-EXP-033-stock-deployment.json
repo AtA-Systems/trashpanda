@@ -1,0 +1,7 @@
+{
+  "arm": "stock",
+  "sha256": null,
+  "prompt_sha256": "2c8f53b60fd2b63ae0d806f02e0d6b2b386fce6709aae9bb6c5100c29c62d9a7",
+  "resident_bytes": 10590407168,
+  "load_peak_bytes": 10732847104
+}

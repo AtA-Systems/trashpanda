@@ -1,0 +1,7 @@
+{
+  "arm": "lora",
+  "sha256": "5ede57bc082d8da9debebb5a4a3f563b78f034af802350feba9820d6ed1959cc",
+  "prompt_sha256": "2c8f53b60fd2b63ae0d806f02e0d6b2b386fce6709aae9bb6c5100c29c62d9a7",
+  "resident_bytes": 10592680448,
+  "load_peak_bytes": 10735234048
+}
