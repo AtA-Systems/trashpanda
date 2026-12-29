@@ -3,7 +3,7 @@
 The programme studies performant modular architecture; bilingual inputs are test cases.
 All entries are provisional experiment records; none is a reviewed finding.
 
-Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](milestones/ms03.md) · [MS4](milestones/ms04.md) · [MS5](milestones/ms05.md) · [MS6](milestones/ms06.md) · [MS7](milestones/ms07.md) · [MS8](milestones/ms08.md)
+Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](milestones/ms03.md) · [MS4](milestones/ms04.md) · [MS5](milestones/ms05.md) · [MS6](milestones/ms06.md) · [MS7](milestones/ms07.md) · [MS8](milestones/ms08.md) · [MS9](milestones/ms09.md) · [MS10](milestones/ms10.md)
 
 [Publishing conventions](publishing.md) · [Reproduce](reproduce.md) · [Journal](journal.md) · [Limits](findings.md)
 
@@ -177,3 +177,13 @@ Milestones: [MS1](milestones/ms01.md) · [MS2](milestones/ms02.md) · [MS3](mile
 | [COG-EXP-070](record/COG-EXP-070.md) | C execution after training from stock | Complete | [COG-EXP-070-evidence](evidence/COG-EXP-070-evidence.md) |
 | [COG-EXP-071](record/COG-EXP-071.md) | D on B’s random coordinates from stock | Complete | [COG-EXP-071-evidence](evidence/COG-EXP-071-evidence.md) |
 | [COG-EXP-072](record/COG-EXP-072.md) | D execution at B’s random positions | Complete | [COG-EXP-072-evidence](evidence/COG-EXP-072-evidence.md) |
+
+## [MS9](milestones/ms09.md)
+
+| Study | Question | Status | Evidence |
+| --- | --- | --- | --- |
+
+## [MS10](milestones/ms10.md)
+
+| Study | Question | Status | Evidence |
+| --- | --- | --- | --- |
